@@ -34,11 +34,21 @@ def load_curated(folder: Path) -> tuple[list[Opportunity], list[str]]:
     return items, problems
 
 
+GIGS_PER_COMPANY = 4
+
+
 def from_jobs(rows: list[dict]) -> list[Opportunity]:
     """Remote teaching and advisory-board postings that the job feeds carry but the
-    job lanes exclude (they're side work, not a next job)."""
+    job lanes exclude (they're side work, not a next job). AI-training marketplaces
+    post dozens of near-identical listings, so each keeps its first few."""
     out = []
+    per_company: dict[str, int] = {}
     for j in rows:
+        if j.get("gig"):
+            c = (j.get("company") or "").lower()
+            per_company[c] = per_company.get(c, 0) + 1
+            if per_company[c] > GIGS_PER_COMPANY:
+                continue
         title = j.get("title", "")
         board = re.search(r"advisory board|board (member|director|of directors)|\badvisor\b", title, re.I)
         kind = "paid" if j.get("gig") else ("board" if board else "teach")

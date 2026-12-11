@@ -76,8 +76,10 @@ def parse_ashby(payload: dict, name: str, slug: str) -> list[Job]:
             source="ashby", source_id=f"{slug}:{r.get('id')}", title=r.get("title", ""),
             company=name, url=r.get("jobUrl", ""), apply_url=r.get("applyUrl") or r.get("jobUrl", ""),
             location=r.get("location", ""),
-            work_mode="remote" if (r.get("isRemote") or wt == "remote") else
-                      ("hybrid" if wt == "hybrid" else ("onsite" if wt == "onsite" else "unknown")),
+            # workplaceType is the employer's own answer; isRemote alone is set on many
+            # office roles that merely allow remote work, so it only decides when wt is blank.
+            work_mode={"remote": "remote", "hybrid": "hybrid", "onsite": "onsite"}.get(
+                wt, "remote" if r.get("isRemote") else "unknown"),
             employment=infer_employment(r.get("title", ""), body, r.get("employmentType", "")),
             posted_at=iso(r.get("publishedAt")), description=plain(body), attribution=f"{name} careers",
         ))

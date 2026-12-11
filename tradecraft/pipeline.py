@@ -39,8 +39,9 @@ LEVEL_PTS = {"executive": 12, "director": 12, "principal": 12, "staff": 10, "lea
              "senior": 8, "unknown": 3}
 _EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]")
 _CITY_ST = re.compile(r"([A-Za-z .'-]+),\s*([A-Z]{2})\b")
-_NOT_US = re.compile(r"\b(EMEA|Europe|EU only|UK only|United Kingdom|Canada only|LATAM|APAC|India|Philippines|"
-                     r"Germany|Poland|Brazil|Mexico|Australia|Singapore|Israel)\b", re.I)
+_NOT_US = re.compile(r"\b(EMEA|Europe|EU only|UK only|United Kingdom|London|Canada|Toronto|LATAM|APAC|India|Philippines|"
+                     r"Germany|Poland|Brazil|Mexico|Australia|Singapore|Israel|France|Paris|Spain|Ireland|Dublin|"
+                     r"Netherlands|Amsterdam|Japan|Tokyo|Korea|Seoul|Sweden|Switzerland|Zurich|Portugal|Italy|Romania)\b", re.I)
 
 
 def now() -> datetime:
@@ -76,7 +77,7 @@ def enrich(job: Job, cfg: dict) -> Job | None:
     us_ok = job.country in ("", "US", "USA", "United States") or "United States" in job.location
     if not us_ok:
         return None
-    if job.work_mode == "remote" and _NOT_US.search(job.location) and not re.search(r"\b(US|USA|United States|North America|Americas|Worldwide|Anywhere)\b", job.location):
+    if _NOT_US.search(job.location) and not re.search(r"\b(US|USA|United States|North America|Americas|Worldwide|Anywhere)\b", job.location):
         return None
     if job.salary_min is None and job.description:
         lo, hi, period = parse_salary(job.description)
