@@ -22,7 +22,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       # actions/checkout initializes a SHA-1 repository and cannot fetch from a
       # SHA-256 one, so check out with plain git instead.

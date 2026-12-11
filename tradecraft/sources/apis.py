@@ -119,8 +119,13 @@ def fetch_adzuna(cfg: dict) -> list[Job]:
     jobs: list[Job] = []
     base = {"app_id": app_id, "app_key": app_key, "results_per_page": 50, "max_days_old": 30}
     for term in cfg["search"]["terms"]:
-        jobs += parse_adzuna(get_json("https://api.adzuna.com/v1/api/jobs/us/search/1",
-                                      {**base, "what": f"{term} remote"}))
+        # Page until a short page; adzuna_pages caps it to stay inside the free quota.
+        for page in range(1, cfg["search"].get("adzuna_pages", 5) + 1):
+            batch = parse_adzuna(get_json(f"https://api.adzuna.com/v1/api/jobs/us/search/{page}",
+                                          {**base, "what": f"{term} remote"}))
+            jobs += batch
+            if len(batch) < base["results_per_page"]:
+                break
         if cfg["home"].get("radius_km"):
             jobs += parse_adzuna(get_json("https://api.adzuna.com/v1/api/jobs/us/search/1",
                                           {**base, "what": term, "where": cfg["home"]["adzuna_where"],
@@ -189,7 +194,7 @@ def parse_himalayas(payload: dict) -> list[Job]:
 def fetch_himalayas(cfg: dict) -> list[Job]:
     jobs: list[Job] = []
     for term in cfg["search"]["terms"]:
-        for page in range(1, cfg["search"].get("himalayas_pages", 2) + 1):
+        for page in range(1, cfg["search"].get("himalayas_pages", 25) + 1):
             batch = parse_himalayas(get_json("https://himalayas.app/jobs/api/search",
                                              {"q": term, "country": "US", "sort": "recent", "page": page}))
             jobs += batch
@@ -276,7 +281,7 @@ def fetch_jobicy(cfg: dict) -> list[Job]:
     jobs: list[Job] = []
     # One OR-query over all tags; the feed covers the last 7 days.
     params = {"count": 100, "geo": "usa", "tag": cfg["search"]["jobicy_tag"]}
-    for _ in range(5):
+    for _ in range(50):                               # until the feed says there is no more
         payload = get_json("https://jobicy.com/api/jobs", params)
         jobs += parse_jobicy(payload)
         if not payload.get("hasMore") or not payload.get("nextCursor"):

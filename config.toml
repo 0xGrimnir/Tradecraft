@@ -61,8 +61,13 @@ terms = [
   "adversarial machine learning", "AI governance", "responsible AI", "AI risk", "security architect",
   "security operations manager", "CISO", "head of security", "red team", "malware analysis",
   "MDR", "SentinelOne", "AI engineer security", "trust and safety AI",
+  "security engineer", "cybersecurity", "information security", "security manager", "SOC manager",
+  "threat detection", "cloud security", "application security", "product security", "GRC",
+  "vulnerability research", "penetration tester", "reverse engineer", "security director",
+  "AI engineer", "machine learning engineer", "AI architect", "AI policy", "model risk", "AI safety",
 ]
-himalayas_pages = 2
+himalayas_pages = 25        # pages of 20 per term; stops early when a term runs out
+adzuna_pages = 5            # pages of 50 per term (free quota allows this)
 usajobs_keywords = ["artificial intelligence", "incident response", "cyber threat intelligence", "digital forensics"]
 jobicy_tag = "security,cybersecurity,infosec,incident response,threat,ai security,machine learning,ai,llm"
 jooble_max_terms = 6
@@ -74,8 +79,8 @@ enabled = ["sec-deadlines", "ai-deadlines", "confs.tech", "developers.events", "
 curated_dir = "curated"
 grant_terms = ["cybersecurity", "artificial intelligence", "information security", "machine learning", "digital forensics"]
 comment_terms = ["artificial intelligence", "cybersecurity", "information security", "post-quantum cryptography"]
-ctftime_min_weight = 20
-ctftime_limit = 15
+ctftime_min_weight = 0
+ctftime_limit = 500         # every open online CTF in the next 60 days
 advisory_days = 45
 # ecosystem:package pairs from the AI stack, for research leads.
 ai_packages = [

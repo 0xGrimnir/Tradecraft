@@ -385,7 +385,7 @@ def fetch_issues(cfg: dict) -> list[Opportunity]:
         for label in ("help wanted", "good first issue"):
             try:
                 rows = get_json(f"https://api.github.com/repos/{r['repo']}/issues",
-                                {"labels": label, "state": "open", "per_page": 8, "sort": "updated"})
+                                {"labels": label, "state": "open", "per_page": 100, "sort": "updated"})
             except FetchError:
                 continue
             for o in parse_issues(rows, r["repo"], label, r):
@@ -498,12 +498,19 @@ def fetch_bluesky(cfg: dict) -> list[Opportunity]:
     since = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
     out, seen = [], set()
     for tag in cfg["press"]["hashtags"]:
-        payload = get_json("https://bsky.social/xrpc/app.bsky.feed.searchPosts",
-                           {"q": f"#{tag}", "sort": "latest", "limit": 100, "since": since}, hdr)
-        for o in parse_bluesky(payload, _today()):
-            if o.url not in seen:
-                seen.add(o.url)
-                out.append(o)
+        cursor = None
+        for _ in range(10):                           # follow the cursor through the last 7 days
+            params = {"q": f"#{tag}", "sort": "latest", "limit": 100, "since": since}
+            if cursor:
+                params["cursor"] = cursor
+            payload = get_json("https://bsky.social/xrpc/app.bsky.feed.searchPosts", params, hdr)
+            for o in parse_bluesky(payload, _today()):
+                if o.url not in seen:
+                    seen.add(o.url)
+                    out.append(o)
+            cursor = payload.get("cursor")
+            if not cursor or not payload.get("posts"):
+                break
     return out
 
 

@@ -128,7 +128,7 @@ function drawDesk(sections, extra) {
         : `<h2>${SECTIONS[sec]}<span class="n">${g.length}</span></h2>` + g.map(opItem).join('');
       return sub;
     }).join('');
-    document.getElementById('list').innerHTML = groups || '<div class="empty">Nothing matches.</div>';
+    document.getElementById('list').innerHTML = `<p class="meta">Showing ${xs.length} of ${D.ops.filter(o => sections.includes(o.section)).length} opportunities.</p>` + (groups || '<div class="empty">Nothing matches.</div>');
   };
   ['q','kind','sort','aisec','hidepassed'].forEach(id => document.getElementById(id).addEventListener('input', fill));
   document.getElementById('export').onclick = () => {
@@ -145,17 +145,17 @@ function jobs() {
   v.innerHTML = `<div class="bar"><input type="search" id="jq" placeholder="Search jobs">
     <label>Lane <select id="lane"><option value="">all</option>${lanes.map(l => `<option value="${l.id}">${esc(l.label)}</option>`).join('')}</select></label>
     <label><input type="checkbox" id="noclear"> Hide clearance-required</label>
-    <label><input type="checkbox" id="floor" checked> Hide below $${Math.round((D.market?.settings?.salary_floor || 0) / 1000)}k floor</label>
+    <label><input type="checkbox" id="floor"> Hide below $${Math.round((D.market?.settings?.salary_floor || 0) / 1000)}k floor</label>
     <label><input type="checkbox" id="mix"> AI × security only</label></div><div id="jl"></div>`;
   const fill = () => {
     const q = document.getElementById('jq').value.toLowerCase(), lane = document.getElementById('lane').value,
       nc = document.getElementById('noclear').checked, fl = document.getElementById('floor').checked, mix = document.getElementById('mix').checked;
     const xs = D.jobs.filter(j => (!q || (j.title + ' ' + j.company).toLowerCase().includes(q)) && (!lane || j.lanes[lane])
       && (!nc || j.clearance !== 'required') && (!fl || !(j.flags || []).includes('below-floor')) && (!mix || j.ai_x_security));
-    document.getElementById('jl').innerHTML = xs.length ? `<table><thead><tr><th>Fit</th><th>Role</th><th>Level</th><th>Pay</th><th>Flags</th><th>Posted</th></tr></thead><tbody>${
+    document.getElementById('jl').innerHTML = `<p class="meta">Showing ${xs.length} of ${D.jobs.length} jobs.</p>` + (xs.length ? `<table><thead><tr><th>Fit</th><th>Role</th><th>Level</th><th>Pay</th><th>Flags</th><th>Posted</th></tr></thead><tbody>${
       xs.map(j => `<tr><td>${j.fit}</td><td><a href="${esc(j.apply_url || j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a><div class="meta">${esc(j.company)} · ${esc(j.location)} · ${esc((j.fit_reasons || []).join(' · '))}</div></td>
         <td>${esc(j.seniority)}</td><td>${money(j)}</td><td>${(j.flags || []).map(f => `<span class="flag ${f === 'clearance-required' ? 'hot' : ''}">${esc(f)}</span>`).join('')}</td><td>${esc((j.posted_at || j.first_seen || '').slice(0, 10))}</td></tr>`).join('')
-    }</tbody></table>` : '<div class="empty">No jobs in the current data. The first live run fills this tab.</div>';
+    }</tbody></table>` : '<div class="empty">No jobs match these filters.</div>');
   };
   ['jq','lane','noclear','floor','mix'].forEach(id => document.getElementById(id).addEventListener('input', fill));
   fill();
