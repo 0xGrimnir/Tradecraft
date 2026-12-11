@@ -1,0 +1,485 @@
+{
+ "generated_at": "2026-12-11T13:04:19+00:00",
+ "total": 366,
+ "ai_x_security": 56,
+ "lanes": {
+  "ai-security": {
+   "label": "AI security",
+   "family": "ai",
+   "count": 110,
+   "ai_x_security": 50,
+   "clearance_required": 4,
+   "levels": {
+    "executive": 4,
+    "senior": 29,
+    "lead": 12,
+    "staff": 9,
+    "unknown": 46,
+    "principal": 5,
+    "director": 3,
+    "manager": 2
+   },
+   "salary_disclosed": 65,
+   "salary_median": 187200,
+   "top_employers": [
+    [
+     "OpenAI",
+     19
+    ],
+    [
+     "Mercor",
+     18
+    ],
+    [
+     "Anthropic",
+     4
+    ],
+    [
+     "NVIDIA",
+     3
+    ],
+    [
+     "SentinelOne",
+     3
+    ],
+    [
+     "Alignerr",
+     3
+    ]
+   ]
+  },
+  "dfir": {
+   "label": "DFIR & incident response",
+   "family": "security",
+   "count": 139,
+   "ai_x_security": 9,
+   "clearance_required": 4,
+   "levels": {
+    "unknown": 42,
+    "director": 7,
+    "principal": 10,
+    "lead": 19,
+    "staff": 6,
+    "manager": 20,
+    "executive": 6,
+    "senior": 29
+   },
+   "salary_disclosed": 88,
+   "salary_median": 189600,
+   "top_employers": [
+    [
+     "Palo Alto Networks",
+     6
+    ],
+    [
+     "Mercor",
+     5
+    ],
+    [
+     "OpenAI",
+     5
+    ],
+    [
+     "NBCUniversal",
+     4
+    ],
+    [
+     "GuidePoint Security LLC",
+     4
+    ],
+    [
+     "At-Bay",
+     4
+    ]
+   ]
+  },
+  "detection": {
+   "label": "Detection & security operations",
+   "family": "security",
+   "count": 116,
+   "ai_x_security": 10,
+   "clearance_required": 5,
+   "levels": {
+    "senior": 31,
+    "director": 5,
+    "principal": 12,
+    "lead": 8,
+    "manager": 19,
+    "executive": 3,
+    "staff": 7,
+    "unknown": 31
+   },
+   "salary_disclosed": 80,
+   "salary_median": 185000,
+   "top_employers": [
+    [
+     "Huntress Labs",
+     6
+    ],
+    [
+     "SentinelOne",
+     6
+    ],
+    [
+     "Palo Alto Networks",
+     5
+    ],
+    [
+     "Crowdstrike",
+     5
+    ],
+    [
+     "NBCUniversal",
+     4
+    ],
+    [
+     "Mercor",
+     4
+    ]
+   ]
+  },
+  "intel": {
+   "label": "Threat intelligence & research",
+   "family": "security",
+   "count": 113,
+   "ai_x_security": 8,
+   "clearance_required": 8,
+   "levels": {
+    "senior": 32,
+    "unknown": 44,
+    "principal": 11,
+    "manager": 15,
+    "executive": 1,
+    "lead": 4,
+    "staff": 4,
+    "director": 2
+   },
+   "salary_disclosed": 71,
+   "salary_median": 180000,
+   "top_employers": [
+    [
+     "Palo Alto Networks",
+     7
+    ],
+    [
+     "OpenAI",
+     7
+    ],
+    [
+     "Mercor",
+     5
+    ],
+    [
+     "NBCUniversal",
+     4
+    ],
+    [
+     "At-Bay",
+     4
+    ],
+    [
+     "Wiz, Inc.",
+     4
+    ]
+   ]
+  },
+  "ai-governance": {
+   "label": "AI governance, risk & policy",
+   "family": "ai",
+   "count": 38,
+   "ai_x_security": 11,
+   "clearance_required": 1,
+   "levels": {
+    "executive": 5,
+    "lead": 2,
+    "staff": 2,
+    "unknown": 11,
+    "director": 5,
+    "principal": 4,
+    "senior": 5,
+    "manager": 4
+   },
+   "salary_disclosed": 29,
+   "salary_median": 190000,
+   "top_employers": [
+    [
+     "Crowdstrike",
+     5
+    ],
+    [
+     "Lifelancer",
+     2
+    ],
+    [
+     "Biogen",
+     1
+    ],
+    [
+     "Abnormal Security",
+     1
+    ],
+    [
+     "Humana",
+     1
+    ],
+    [
+     "Datavant",
+     1
+    ]
+   ]
+  },
+  "offensive": {
+   "label": "Offensive security",
+   "family": "security",
+   "count": 105,
+   "ai_x_security": 31,
+   "clearance_required": 3,
+   "levels": {
+    "senior": 27,
+    "unknown": 45,
+    "lead": 9,
+    "principal": 4,
+    "director": 4,
+    "staff": 7,
+    "manager": 6,
+    "executive": 3
+   },
+   "salary_disclosed": 64,
+   "salary_median": 174720,
+   "top_employers": [
+    [
+     "Mercor",
+     19
+    ],
+    [
+     "OpenAI",
+     8
+    ],
+    [
+     "Alignerr",
+     5
+    ],
+    [
+     "STN Incorporated",
+     3
+    ],
+    [
+     "Agile Defense",
+     3
+    ],
+    [
+     "Anthropic",
+     3
+    ]
+   ]
+  },
+  "leadership": {
+   "label": "Security leadership & architecture",
+   "family": "security",
+   "count": 142,
+   "ai_x_security": 16,
+   "clearance_required": 6,
+   "levels": {
+    "executive": 12,
+    "lead": 16,
+    "staff": 13,
+    "unknown": 45,
+    "senior": 27,
+    "principal": 5,
+    "director": 8,
+    "manager": 16
+   },
+   "salary_disclosed": 92,
+   "salary_median": 210300,
+   "top_employers": [
+    [
+     "OpenAI",
+     8
+    ],
+    [
+     "Anthropic",
+     5
+    ],
+    [
+     "Chainguard",
+     4
+    ],
+    [
+     "Mercor",
+     4
+    ],
+    [
+     "Alignerr",
+     4
+    ],
+    [
+     "Accenture",
+     3
+    ]
+   ]
+  },
+  "applied-ai": {
+   "label": "Applied AI & AI engineering",
+   "family": "ai",
+   "count": 145,
+   "ai_x_security": 31,
+   "clearance_required": 7,
+   "levels": {
+    "executive": 4,
+    "senior": 25,
+    "lead": 21,
+    "staff": 14,
+    "unknown": 56,
+    "principal": 6,
+    "director": 7,
+    "manager": 12
+   },
+   "salary_disclosed": 72,
+   "salary_median": 232690,
+   "top_employers": [
+    [
+     "OpenAI",
+     41
+    ],
+    [
+     "Anthropic",
+     7
+    ],
+    [
+     "SentinelOne",
+     5
+    ],
+    [
+     "ClickUp",
+     4
+    ],
+    [
+     "Cantina Labs",
+     4
+    ],
+    [
+     "NVIDIA",
+     3
+    ]
+   ]
+  }
+ },
+ "sources": {
+  "himalayas": 234,
+  "greenhouse": 39,
+  "jobicy": 27,
+  "ashby": 64,
+  "remoteok": 1,
+  "workable": 1
+ },
+ "codebook": [
+  {
+   "id": "ai-security",
+   "code": "AIS",
+   "label": "AI security",
+   "family": "ai",
+   "weight": 1.0,
+   "definition": "Securing AI systems and using security craft on models, agents and the pipelines around them.",
+   "include": "Title names AI, ML, LLM or GenAI security, AI red teaming, adversarial ML, model or agent security, or prompt injection.",
+   "exclude": "Generic security roles that only mention AI tooling in the description.",
+   "series": []
+  },
+  {
+   "id": "dfir",
+   "code": "IR",
+   "label": "DFIR & incident response",
+   "family": "security",
+   "weight": 1.0,
+   "definition": "Incident response, digital forensics, threat hunting and malware analysis.",
+   "include": "Title names DFIR, incident response, forensics, threat hunting, CSIRT, compromise assessment, malware analysis or reverse engineering.",
+   "exclude": "Physical security and fraud-only investigations.",
+   "series": []
+  },
+  {
+   "id": "detection",
+   "code": "DET",
+   "label": "Detection & security operations",
+   "family": "security",
+   "weight": 0.9,
+   "definition": "Detection engineering and the security operations that run on it.",
+   "include": "Title names detection engineering, SOC, security operations, MDR, EDR, XDR, SIEM, SOAR, blue or purple team.",
+   "exclude": "Tier 1 and 2 SOC seats (filtered by level).",
+   "series": []
+  },
+  {
+   "id": "intel",
+   "code": "CTI",
+   "label": "Threat intelligence & research",
+   "family": "security",
+   "weight": 0.9,
+   "definition": "Threat intelligence and security research.",
+   "include": "Title names threat intelligence or research, CTI, security or vulnerability research, adversary research or OSINT.",
+   "exclude": "Business and market intelligence.",
+   "series": [
+    "0132"
+   ]
+  },
+  {
+   "id": "ai-governance",
+   "code": "GOV",
+   "label": "AI governance, risk & policy",
+   "family": "ai",
+   "weight": 0.9,
+   "definition": "Governing AI: risk, policy, assurance, compliance and the executive seats that own it.",
+   "include": "Title names AI governance, responsible AI, AI risk, policy, ethics, assurance, compliance or audit, model risk, or a Chief AI Officer.",
+   "exclude": "Data governance roles with no AI remit.",
+   "series": []
+  },
+  {
+   "id": "offensive",
+   "code": "OFF",
+   "label": "Offensive security",
+   "family": "security",
+   "weight": 0.75,
+   "definition": "Red teaming and penetration testing.",
+   "include": "Title names red team, penetration testing, offensive security, ethical hacking or exploit development.",
+   "exclude": "Nothing beyond the global exclusions.",
+   "series": []
+  },
+  {
+   "id": "leadership",
+   "code": "LDR",
+   "label": "Security leadership & architecture",
+   "family": "security",
+   "weight": 0.8,
+   "definition": "Security leadership, architecture, engineering and program roles.",
+   "include": "Title names a CISO or vCISO, head or director of security, a security architect, engineer, manager or program role, or information or cyber security.",
+   "exclude": "Physical and loss-prevention security; security guards and officers.",
+   "series": [
+    "2210",
+    "0080"
+   ]
+  },
+  {
+   "id": "applied-ai",
+   "code": "AIE",
+   "label": "Applied AI & AI engineering",
+   "family": "ai",
+   "weight": 0.65,
+   "definition": "Building with AI: AI engineering, agents, GenAI and applied ML.",
+   "include": "Title names an AI engineer, architect, strategist or researcher, generative AI, LLM engineering, agentic systems, applied AI or ML engineering.",
+   "exclude": "AI sales, annotation and data-labelling gigs (those live under Paid expert work).",
+   "series": [
+    "1550"
+   ]
+  }
+ ],
+ "attribution": {
+  "usajobs": "USAJOBS, U.S. Office of Personnel Management",
+  "adzuna": "Jobs by Adzuna",
+  "themuse": "The Muse",
+  "himalayas": "Himalayas",
+  "remotive": "Remotive",
+  "remoteok": "Remote OK",
+  "jobicy": "Jobicy",
+  "jooble": "Jooble"
+ },
+ "settings": {
+  "salary_floor": 125000
+ }
+}

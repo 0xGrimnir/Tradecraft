@@ -1,0 +1,6930 @@
+[
+ {
+  "kind": "call",
+  "title": "Black Hat USA 2027 Briefings: call for papers",
+  "host": "Black Hat",
+  "url": "https://www.blackhat.com/call-for-papers.html",
+  "source": "curated",
+  "location": "Las Vegas, NV (Mandalay Bay)",
+  "mode": "in person",
+  "opens": "2027-02-01",
+  "deadline": "",
+  "deadline_note": "Opens February 2027 and closes March 2027; exact dates TBA. Briefings are Aug 4\u20135, 2027; notifications in May.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The highest-visibility practitioner stage in the field. The review board weighs novel research, a working demo and a clear takeaway; Black Hat runs a dedicated AI track.",
+  "action": "Draft the abstract now: an AI-assisted DFIR or agent-security finding with a tool release behind it.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "talk",
+  "reach": 3,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "4ae137f430e33879",
+  "standing": 86,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 18,
+   "reach": 15,
+   "fit": 19,
+   "ease": 4
+  },
+  "why": [
+   "flagship venue",
+   "credit: talk",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "not-open-yet",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "byline",
+  "title": "Lawfare: pitch an article",
+  "host": "Lawfare",
+  "url": "https://www.lawfaremedia.org/about/editorial-guidelines",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling pitches",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The national-security law and policy outlet read in Washington. Cyber and AI policy pieces by practitioners run regularly.",
+  "action": "Pitch a short piece on accountability when AI agents act during incident response.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "byline",
+  "reach": 3,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "6459cb1c9bd051a2",
+  "standing": 84,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 16,
+   "reach": 15,
+   "fit": 17,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: byline",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "byline",
+  "title": "Bulletin of the Atomic Scientists: write for the Bulletin",
+  "host": "Bulletin of the Atomic Scientists",
+  "url": "https://thebulletin.org/write-bulletin",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Covers disruptive technologies, including AI risk, for a broad policy audience.",
+  "action": "Pitch an AI-and-cyber-risk essay aimed at non-specialists.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "byline",
+  "reach": 3,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "f1229e6609c25f7a",
+  "standing": 84,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 16,
+   "reach": 15,
+   "fit": 17,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: byline",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "teach",
+  "title": "O'Reilly: author or live-training instructor",
+  "host": "O'Reilly Media",
+  "url": "https://www.oreilly.com/work-with-us.html",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling proposals",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Royalties or per-course fees",
+  "eligibility": "",
+  "summary": "Live online courses and books under the O'Reilly name; a short course on AI-assisted incident response is a credible first proposal.",
+  "action": "Propose a three-hour live course: AI agents in the SOC, safely.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "byline",
+  "reach": 3,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "920c9913f930d01a",
+  "standing": 84,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 16,
+   "reach": 15,
+   "fit": 19,
+   "ease": 4
+  },
+  "why": [
+   "flagship venue",
+   "credit: byline",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "grant",
+  "title": "OpenAI Cybersecurity Grant Program",
+  "host": "OpenAI",
+  "url": "https://openai.com/form/cybersecurity-grant-program",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Proposals accepted on a rolling basis; no closing date posted",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Funds research on AI and cyber defense: prompt-injection defenses, misconfiguration detection, secure inference, autonomous defense agents. Past grantees include an individual.",
+  "action": "Submit a short proposal for an AI-assisted DFIR triage tool released as open source.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "grant",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "ab51d200d35548b5",
+  "standing": 83,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 16,
+   "reach": 9,
+   "fit": 19,
+   "ease": 9
+  },
+  "why": [
+   "flagship venue",
+   "credit: grant",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "funding"
+ },
+ {
+  "kind": "call",
+  "title": "SANS DFIR Summit 2027",
+  "host": "SANS Institute",
+  "url": "https://www.sans.org/cyber-security-training-events/digital-forensics-summit-2027",
+  "source": "curated",
+  "location": "See event page",
+  "mode": "hybrid",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "The call for presentations isn't open yet; the CFP page says closed. Watch it.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The DFIR community's summit. A talk here puts you in front of the people who hire and cite DFIR practitioners.",
+  "action": "Watch sans.org/mlp/dfir-summit-cfp; have an AI-in-casework abstract ready.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "security",
+   "dfir",
+   "ai"
+  ],
+  "id": "313dc07f9a76c52f",
+  "standing": 83,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 18,
+   "reach": 9,
+   "fit": 19,
+   "ease": 7
+  },
+  "why": [
+   "flagship venue",
+   "credit: talk",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "DFC Americas 2027 (formerly DFRWS USA): papers, presentations, workshops",
+  "host": "DFRWS",
+  "url": "https://easychair.org/cfp/dfc-americas-2027",
+  "source": "curated",
+  "location": "Vancouver, Canada (SFU Harbour Centre)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-11",
+  "deadline_note": "All submission types due Jan 11, 2027 (AoE). Conference July 19\u201323, 2027.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The digital forensics research conference. Takes full papers, ~500-word presentation or demo proposals, and 2\u20134 hour workshops. Topics include LLMs in forensics and the forensics of AI systems; accepted papers publish in Forensic Science International: Digital Investigation.",
+  "action": "Submit a 500-word practitioner presentation on AI in DFIR casework, or a workshop built on your BEC kit.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "48f59dbe572fb8a0",
+  "standing": 82,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 20,
+   "reach": 9,
+   "fit": 19,
+   "ease": 4
+  },
+  "why": [
+   "flagship venue",
+   "credit: paper",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "board",
+  "title": "OWASP Global Board of Directors",
+  "host": "OWASP Foundation",
+  "url": "https://owasp.org/board/elections/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Annual election; in 2026 self-nominations ran Aug 14\u201331 and voting Oct 15\u201330. Candidates need 12 months of individual membership by Membership Day (Sept 30) plus volunteer contribution.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Three seats a year, two-year terms. A real board seat in the AppSec world, won by members who have contributed.",
+  "action": "Join OWASP and start contributing now (GenAI project); membership must be 12 months old by Sept 30 of the election year.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "committee",
+  "tier": 1,
+  "credit": "title",
+  "reach": 2,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "ai",
+   "governance"
+  ],
+  "id": "d7dc6348099b3137",
+  "standing": 81,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 20,
+   "reach": 9,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "flagship venue",
+   "credit: title",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "contribute",
+  "title": "MITRE ATT&CK: contribute a technique, procedure or detection",
+  "host": "MITRE",
+  "url": "https://attack.mitre.org/resources/engage-with-attack/contribute/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling; ATT&CK releases twice a year",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Accepted contributions are credited by name on the technique page, read by every SOC in the world. Your MSSP vantage point (many tenants, real intrusions) is exactly what the team asks for.",
+  "action": "Send a sanitized procedure example or a new sub-technique from a recent case.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "named credit",
+  "reach": 3,
+  "effort": "days",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "3c005da8cc3ffa6a",
+  "standing": 81,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 14,
+   "reach": 15,
+   "fit": 13,
+   "ease": 9
+  },
+  "why": [
+   "flagship venue",
+   "credit: named credit",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "call",
+  "title": "DEF CON 35: call for papers and village talks",
+  "host": "DEF CON",
+  "url": "https://defcon.org/",
+  "source": "curated",
+  "location": "Las Vegas, NV",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Not open yet. Watch defcon.org; villages (AI Village, Blue Team, DFIR-adjacent) run their own calls on their own dates.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Main stage or a village talk. Villages are the realistic first DEF CON slot and carry real weight with practitioners.",
+  "action": "Pick a village (AI Village fits AI \u00d7 security) and follow its call.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "talk",
+  "reach": 3,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "cca97e3a596a1ba0",
+  "standing": 81,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 18,
+   "reach": 15,
+   "fit": 14,
+   "ease": 4
+  },
+  "why": [
+   "flagship venue",
+   "credit: talk",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "journal",
+  "title": "Journal of Cybersecurity (Oxford)",
+  "host": "Oxford University Press",
+  "url": "https://academic.oup.com/cybersecurity",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling submissions; open access",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Interdisciplinary: policy, economics, law and technical work. The natural home for power-and-governance arguments about AI in security.",
+  "action": "Pitch a policy-facing paper on AI agents in incident response.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "doi",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "9cf4f6f4e17357a0",
+  "standing": 80,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 20,
+   "reach": 9,
+   "fit": 17,
+   "ease": 4
+  },
+  "why": [
+   "flagship venue",
+   "credit: doi",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "contribute",
+  "title": "SANS Internet Storm Center: become a handler",
+  "host": "SANS Internet Storm Center",
+  "url": "https://isc.sans.edu/handlerroadmap",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling; the roadmap starts with guest diaries",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Handlers write the ISC daily diaries read across the industry. The path runs through published guest diaries and community contribution.",
+  "action": "Write a guest diary on something odd from your SOC this month.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "byline",
+  "reach": 3,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "963818a03cb3da42",
+  "standing": 79,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 16,
+   "reach": 15,
+   "fit": 13,
+   "ease": 5
+  },
+  "why": [
+   "flagship venue",
+   "credit: byline",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "program",
+  "title": "Anthropic Fellows Program: AI safety and security tracks",
+  "host": "Anthropic",
+  "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026",
+  "source": "curated",
+  "location": "See posting",
+  "mode": "",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling applications by cohort; the January cohort's cutoff was Oct 18.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Four months of full-time empirical research with Anthropic mentors and about $15k a month in compute, usually ending in a public paper. The security track covers AI-enabled cyberattacks and fast defenses against new jailbreaks.",
+  "action": "Full-time for four months, so it needs leave or a gap; keep it as a reach option.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "fellowship",
+  "reach": 3,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "49da05139477e65c",
+  "standing": 79,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 18,
+   "reach": 15,
+   "fit": 14,
+   "ease": 2
+  },
+  "why": [
+   "flagship venue",
+   "credit: fellowship",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "funding"
+ },
+ {
+  "kind": "byline",
+  "title": "Dark Reading: submit a column",
+  "host": "Dark Reading",
+  "url": "https://www.darkreading.com/cyberattacks-data-breaches/how-to-submit-a-column-to-dark-reading",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling; vendor-neutral practitioner commentary only",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The largest security trade outlet's commentary section. No product pitches; practitioner perspective gets picked.",
+  "action": "Submit 800 words on what AI changes in MSSP incident response, vendor-neutral.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "byline",
+  "reach": 3,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "71fa5f53f9a8e0b2",
+  "standing": 79,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 16,
+   "reach": 15,
+   "fit": 19,
+   "ease": 9
+  },
+  "why": [
+   "credit: byline",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "journal",
+  "title": "IEEE Security & Privacy magazine",
+  "host": "IEEE Computer Society",
+  "url": "https://www.computer.org/csdl/magazine/sp",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling submissions plus themed special-issue calls",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Magazine-length, practitioner-readable, IEEE DOI. Special issues on AI security recur.",
+  "action": "Check the open special-issue calls; propose a column-length piece.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "doi",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "4d7c89ab1b300578",
+  "standing": 79,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 20,
+   "reach": 9,
+   "fit": 14,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: doi",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "board",
+  "title": "Nurole: board and advisory roles",
+  "host": "Nurole",
+  "url": "https://www.nurole.com",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling listings",
+  "starts": "",
+  "ends": "",
+  "cost": "Free for candidates",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Board-search platform listing non-executive, trustee and advisory roles, with technology and cyber seats among them.",
+  "action": "Build a profile and set alerts for technology and cyber advisory roles.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "startup",
+  "tier": 2,
+  "credit": "title",
+  "reach": 2,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security",
+   "governance"
+  ],
+  "id": "eff82fb51a5dac2e",
+  "standing": 78,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 17,
+   "ease": 12
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "contribute",
+  "title": "OWASP GenAI Security Project: working groups",
+  "host": "OWASP Foundation",
+  "url": "https://genai.owasp.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Open to join any time",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Home of the Top 10 for LLM Applications and the agentic-AI threat guidance. Contributors are named in the published documents.",
+  "action": "Join the Slack, pick a working group (agentic security or incident response) and own a section.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "named credit",
+  "reach": 3,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "17ae0c4b9420f12d",
+  "standing": 78,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 14,
+   "reach": 15,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "flagship venue",
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "byline",
+  "title": "War on the Rocks: Cogs of War (technology and defense)",
+  "host": "War on the Rocks",
+  "url": "https://warontherocks.com/guidelines/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling pitches",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Defense and national-security readership; Cogs of War covers technology. Respected in the circles a policy doctorate leads toward.",
+  "action": "Pitch an AI-enabled cyber operations piece from the defender's chair.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "byline",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "81455b11d0323497",
+  "standing": 78,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 16,
+   "reach": 9,
+   "fit": 17,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: byline",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "byline",
+  "title": "Just Security: submissions",
+  "host": "Just Security",
+  "url": "https://justsecurity.org/submissions-style-guide",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Law and policy outlet at NYU Law; publishes cyber and AI governance analysis.",
+  "action": "Pitch alongside or after a Lawfare piece, not the same piece.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "byline",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "5d2153f51ec2a6c6",
+  "standing": 78,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 16,
+   "reach": 9,
+   "fit": 17,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: byline",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "journal",
+  "title": "ACM Digital Threats: Research and Practice (DTRAP), including Field Notes",
+  "host": "ACM",
+  "url": "https://dtrap-blog.acm.org/2019/03/29/field-notes-rapid-communications-in-the-dtrap-journal/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling submissions",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "ACM's journal built for practitioners. Field Notes are short rapid communications on what defenders are seeing; full papers bridge research and practice. ACM DOI.",
+  "action": "Turn a sanitized case pattern from MSSP work into a Field Note.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "doi",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "a64e9b86cf66deac",
+  "standing": 78,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 20,
+   "reach": 9,
+   "fit": 13,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: doi",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "bounty",
+  "title": "Microsoft AI bounty program (Copilot and AI services)",
+  "host": "Microsoft Security Response Center",
+  "url": "https://www.microsoft.com/en-us/msrc/bounty",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Ongoing",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Varies by severity; see program terms",
+  "eligibility": "",
+  "summary": "MSRC bounties include Microsoft's AI products. MSRC credits researchers in advisories and runs a public leaderboard.",
+  "action": "Pick the AI program from the MSRC bounty list and read its scope.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "cve",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "156ba40b855a4497",
+  "standing": 77,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 18,
+   "reach": 9,
+   "fit": 14,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: cve",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "contribute",
+  "title": "MITRE ATLAS: case studies and techniques for attacks on AI systems",
+  "host": "MITRE",
+  "url": "https://atlas.mitre.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The ATT&CK-style knowledge base for adversarial AI. Contributors are credited on case studies; the data lives on GitHub (also tracked in the issues feed).",
+  "action": "Write up an observed or researched attack on an AI-enabled system as a case study.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "named credit",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "b27520d7b8675a44",
+  "standing": 76,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 14,
+   "reach": 9,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "flagship venue",
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "journal",
+  "title": "Forensic Science International: Digital Investigation",
+  "host": "Elsevier / DFRWS",
+  "url": "https://www.sciencedirect.com/journal/forensic-science-international-digital-investigation",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling submissions",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The digital forensics journal of record; also publishes the DFRWS/DFC proceedings.",
+  "action": "Submit a technical note on an artifact or method you use in casework.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "doi",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "0a87353ad1340de9",
+  "standing": 76,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 20,
+   "reach": 9,
+   "fit": 13,
+   "ease": 4
+  },
+  "why": [
+   "flagship venue",
+   "credit: doi",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "comment",
+  "title": "Addressing Remote Access to Advanced Semiconductors",
+  "host": "Commerce Department, Industry and Security Bureau",
+  "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+  "source": "federalregister",
+  "location": "United States",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-19",
+  "deadline_note": "Comments close (Rule)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remotely supply significa",
+  "action": "File a comment on Regulations.gov; signed comments are public and citable.",
+  "attribution": "FederalRegister.gov",
+  "checked": "",
+  "board_type": "",
+  "tier": 1,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "policy",
+   "security"
+  ],
+  "id": "b4b7dd4d670062aa",
+  "standing": 75,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 10,
+   "reach": 9,
+   "fit": 17,
+   "ease": 9
+  },
+  "why": [
+   "flagship venue",
+   "credit: public record",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "call",
+  "title": "USENIX SAIS '27: Conference on Secure Agentic-AI Systems",
+  "host": "USENIX",
+  "url": "https://www.usenix.org/node/326600",
+  "source": "curated",
+  "location": "Santa Clara, CA",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-02-04",
+  "deadline_note": "Papers due Feb 4, 2027 (AoE). Conference June 7\u20138, 2027.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "A new USENIX venue squarely on agent security: prompt injection, tool-integration supply chain, containment of cyber-capable agents, red-teaming, and negative results. 13-page main body.",
+  "action": "Write up an agent-security finding with a reproducible harness; negative results count here.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "e2c8ff090bf1f7f1",
+  "standing": 75,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 20,
+   "reach": 9,
+   "fit": 14,
+   "ease": 2
+  },
+  "why": [
+   "flagship venue",
+   "credit: paper",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "board",
+  "title": "Coalition for Secure AI (CoSAI): workstreams",
+  "host": "OASIS Open",
+  "url": "https://www.coalitionforsecureai.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Open participation through OASIS",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Industry standards work on AI supply chain, defender preparedness and agentic AI. Contributors are credited in published papers.",
+  "action": "Join the defender-preparedness workstream; that's your MSSP lane.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "committee",
+  "tier": 1,
+  "credit": "named credit",
+  "reach": 2,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "governance"
+  ],
+  "id": "773b3a25dd12ee83",
+  "standing": 75,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 14,
+   "reach": 9,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "flagship venue",
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "comment",
+  "title": "NIST CSRC: drafts open for public comment",
+  "host": "NIST Computer Security Resource Center",
+  "url": "https://csrc.nist.gov/publications/drafts-open-for-comments",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Standing list; each draft has its own deadline",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "NIST drafts (SPs, IRs, the Cyber AI Profile) take public comment; comments are published with your name. Federal Register notices on AI and cyber also appear in this desk automatically.",
+  "action": "Check monthly; comment on anything touching AI, incident response or post-quantum migration.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "837a51945b623cef",
+  "standing": 75,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 10,
+   "reach": 9,
+   "fit": 17,
+   "ease": 9
+  },
+  "why": [
+   "flagship venue",
+   "credit: public record",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "board",
+  "title": "TechPoint Mira Awards: category judge",
+  "host": "TechPoint",
+  "url": "https://techpoint.org/mira-judges/mira-awards-judges/",
+  "source": "curated",
+  "location": "Indianapolis, IN",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Live judging Feb 10\u201311, 2027; winners Apr 23, 2027",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Indiana's tech awards. Judges are senior leaders and subject-matter experts; the page doesn't describe an application, so ask.",
+  "action": "Email mikela@techpoint.org offering to judge an AI or security category.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "committee",
+  "tier": 2,
+  "credit": "title",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security",
+   "local"
+  ],
+  "id": "4c09e7085b23fbc0",
+  "standing": 74,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 18,
+   "ease": 7
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "bounty",
+  "title": "Google AI Vulnerability Reward Program",
+  "host": "Google Bug Hunters",
+  "url": "https://bughunters.google.com",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Ongoing (launched October 2025)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Up to about $30,000 for top-tier AI findings",
+  "eligibility": "",
+  "summary": "Covers rogue actions, data exfiltration and other security impact in Google's AI products, separate from content-only jailbreaks. Google publishes researcher credit.",
+  "action": "Read the AI VRP rules on Bug Hunters; target agentic features with tool access.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "prize",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "8075570f0cc6858d",
+  "standing": 73,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 14,
+   "reach": 9,
+   "fit": 14,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: prize",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "bounty",
+  "title": "OpenAI bug bounty (Bugcrowd)",
+  "host": "OpenAI",
+  "url": "https://bugcrowd.com/openai",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Ongoing",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Varies by severity",
+  "eligibility": "",
+  "summary": "Security vulnerabilities in OpenAI's products and infrastructure. Model-behaviour jailbreaks are generally out of scope here.",
+  "action": "Focus on plugin, tool and connector surfaces.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "prize",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "3b747ee5876fd83e",
+  "standing": 73,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 14,
+   "reach": 9,
+   "fit": 14,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: prize",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "bounty",
+  "title": "Meta bug bounty (including Llama and Meta AI)",
+  "host": "Meta",
+  "url": "https://bugbounty.meta.com",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Ongoing",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Varies by severity",
+  "eligibility": "",
+  "summary": "Meta's program covers AI products and the Llama stack, with a public hall of fame.",
+  "action": "Read the AI-specific scope before testing.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "prize",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "ef7fb2bfa4d14c2d",
+  "standing": 73,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 14,
+   "reach": 9,
+   "fit": 14,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: prize",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "media",
+  "title": "HARO (Help a Reporter Out), relaunched",
+  "host": "Featured",
+  "url": "https://www.helpareporter.com",
+  "source": "curated",
+  "location": "Email",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Daily email digests",
+  "starts": "",
+  "ends": "",
+  "cost": "Free",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The original source-request newsletter, now run by Featured. Free for sources; reply to queries by email.",
+  "action": "Sign up as a source and filter to Technology and Business; answer within hours.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "quote",
+  "reach": 3,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "ba9a853a707b146d",
+  "standing": 73,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 12,
+   "reach": 15,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: quote",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "media",
+  "title": "Qwoted: verified journalists, expert requests",
+  "host": "Qwoted",
+  "url": "https://www.qwoted.com",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling requests",
+  "starts": "",
+  "ends": "",
+  "cost": "Free tier with a monthly pitch limit",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The most-used HARO successor among tech reporters. Journalists are verified before they can post.",
+  "action": "Create an expert profile listing DFIR, AI security and MSSP operations.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "quote",
+  "reach": 3,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "6e997c91a491a5c6",
+  "standing": 73,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 12,
+   "reach": 15,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: quote",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "contribute",
+  "title": "AI Incident Database: submit and edit incidents",
+  "host": "Responsible AI Collaborative",
+  "url": "https://incidentdatabase.ai",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The reference record of AI harms, cited by researchers and policymakers. Submissions are credited; editors are named.",
+  "action": "Submit AI-enabled intrusion and fraud incidents you see covered in the press.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 2,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "f443450584d6dbfd",
+  "standing": 72,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 9,
+   "fit": 17,
+   "ease": 12
+  },
+  "why": [
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "program",
+  "title": "Apart Research sprints and hackathons",
+  "host": "Apart Research",
+  "url": "https://www.apartresearch.com",
+  "source": "curated",
+  "location": "Online and local nodes",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Recurring weekend events; check the events list",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Weekend research sprints on AI security, control and evaluation. Teams publish short reports, and strong ones get developed into papers.",
+  "action": "Join the next AI security sprint; it fits a 4\u00d710 schedule.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "d38edb7aed0f62c5",
+  "standing": 72,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: paper",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "funding"
+ },
+ {
+  "kind": "teach",
+  "title": "LinkedIn Learning: instructor",
+  "host": "LinkedIn Learning",
+  "url": "https://learning.linkedin.com/instructors",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Paid per course",
+  "eligibility": "",
+  "summary": "Recorded courses that show up on your LinkedIn profile and in front of hiring managers.",
+  "action": "Pitch a short course on AI governance for security teams.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "byline",
+  "reach": 3,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "security",
+   "governance"
+  ],
+  "id": "18cdf833374a712e",
+  "standing": 72,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 16,
+   "reach": 15,
+   "fit": 17,
+   "ease": 4
+  },
+  "why": [
+   "credit: byline",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "journal",
+  "title": "arXiv (cs.CR, cs.CY, cs.AI): preprints with a DOI",
+  "host": "arXiv",
+  "url": "https://info.arxiv.org/help/endorsement.html",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling; first-time submitters in a category need an endorsement",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Posting a preprint gets your work dated, citable and indexed by Google Scholar. arXiv now assigns DataCite DOIs.",
+  "action": "Line up an endorser in cs.CR from your network before your first paper is ready.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "doi",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "4bd292307e4b213a",
+  "standing": 72,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: doi",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "byline",
+  "title": "Cybersecurity Dive: submit an opinion piece",
+  "host": "Cybersecurity Dive",
+  "url": "https://www.cybersecuritydive.com/opinion/submit-opinion/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Read by security leaders and CISOs; opinion pieces carry your byline and title.",
+  "action": "Pitch a leadership-angle piece on governing AI in the SOC.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "byline",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security",
+   "governance"
+  ],
+  "id": "70afad917ae5fcec",
+  "standing": 71,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 16,
+   "reach": 9,
+   "fit": 17,
+   "ease": 9
+  },
+  "why": [
+   "credit: byline",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "call",
+  "title": "ISC2 Security Congress 2027: call for presentations",
+  "host": "ISC2",
+  "url": "https://www.isc2.org/insights",
+  "source": "curated",
+  "location": "See ISC2",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Not open yet. The 2025 and 2026 calls opened in February; watch ISC2 Insights.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "ISC2's annual conference. Fits your ISC2 AI Security pilot and an AI-governance or AI-in-the-SOC talk.",
+  "action": "Watch for the February call; pair a talk with your AI Security credential.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security",
+   "governance"
+  ],
+  "id": "61098fd88db42636",
+  "standing": 71,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 18,
+   "reach": 9,
+   "fit": 17,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "program",
+  "title": "SPAR Spring 2027: part-time remote AI safety research",
+  "host": "Supervised Program for Alignment Research",
+  "url": "https://sparai.org/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "2026-12-16",
+  "deadline": "2027-01-13",
+  "deadline_note": "Fellow applications Dec 16 \u2013 Jan 13 (AoE); decisions Feb 1; projects Feb 8 \u2013 May 10; Demo Day May 15.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Mentored research projects at 5\u201340 hours a week, fully virtual, open to professionals. Streams cover technical AI safety and AI policy; projects end in a write-up or paper.",
+  "action": "Apply Dec 16; pick a project at the security/safety boundary. Mentor slots for later rounds reopen mid-year.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "cefdb062e41d7140",
+  "standing": 70,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 17,
+   "ease": 4
+  },
+  "why": [
+   "credit: paper",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "not-open-yet",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "funding"
+ },
+ {
+  "kind": "bounty",
+  "title": "Report open-source AI-stack vulnerabilities through GitHub private reporting",
+  "host": "GitHub Security Advisories",
+  "url": "https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Ongoing",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Most AI frameworks accept private reports on GitHub; maintainers request the CVE and credit you in the advisory. The Research leads list on this site shows the bug classes landing right now.",
+  "action": "Take one lead from this week's list and hunt the same pattern in a sibling project.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "cve",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "a488f6b09e3c85b1",
+  "standing": 70,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 18,
+   "reach": 9,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "comment",
+  "title": "Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Cybersecurity and Infrastructure Security Agency Vulnerability Assessments",
+  "host": "Homeland Security Department",
+  "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24442/information-collection-activities-submission-to-the-office-of-management-and-budget-for-review-and",
+  "source": "federalregister",
+  "location": "United States",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-04",
+  "deadline_note": "Comments close (Notice)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The Infrastructure Security Division (ISD), an office within Cybersecurity and Infrastructure Security Agency (CISA) submits the following information collection request) to the Office of Management and Budget for review and clearance. CISA previously published this information collection request in the Federal Register on July 11, 2026, for a 60-day public comment period. Three comments were received CISA. The purpo",
+  "action": "File a comment on Regulations.gov; signed comments are public and citable.",
+  "attribution": "FederalRegister.gov",
+  "checked": "",
+  "board_type": "",
+  "tier": 1,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "policy",
+   "security"
+  ],
+  "id": "0df4cdb805a5cebb",
+  "standing": 69,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 10,
+   "reach": 9,
+   "fit": 11,
+   "ease": 9
+  },
+  "why": [
+   "flagship venue",
+   "credit: public record"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "call",
+  "title": "CCS 2027: ACM Conference on Computer and Communications Security",
+  "host": "ACM Conference on Computer and Communications Security",
+  "url": "https://www.sigsac.org/ccs/CCS2027/",
+  "source": "sec-deadlines",
+  "location": "Atlanta, GA, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-01-15",
+  "deadline_note": "Paper deadline (AoE); Based on draft CFP. Abstract registration required (Jan. 11 for cycle1, Apr. 12 for cycle 2).",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: October 11-15, Atlanta, GA, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 1,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "c16fc197ca31b126",
+  "standing": 69,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "flagship venue",
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "USENIX Security 2027: USENIX Security Symposium",
+  "host": "USENIX Security Symposium",
+  "url": "https://www.usenix.org/conference/usenixsecurity27",
+  "source": "sec-deadlines",
+  "location": "Denver, CO, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-01-26",
+  "deadline_note": "Paper deadline (AoE); Abstract registration required (1 week before deadline AoE).",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: August 11-13, Denver, CO, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 1,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "3045a48fc767e37e",
+  "standing": 69,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "flagship venue",
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "comment",
+  "title": "Agency Information Collection Activities; Extension; Medical Records Privacy Act Release Form",
+  "host": "Homeland Security Department, U.S. Customs and Border Protection",
+  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24767/agency-information-collection-activities-extension-medical-records-privacy-act-release-form",
+  "source": "federalregister",
+  "location": "United States",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-05",
+  "deadline_note": "Comments close (Notice)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The Department of Homeland Security, U.S. Customs and Border Protection (CBP) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). The information collection is published in the Federal Register to obtain comments from the public and affected agencies.",
+  "action": "File a comment on Regulations.gov; signed comments are public and citable.",
+  "attribution": "FederalRegister.gov",
+  "checked": "",
+  "board_type": "",
+  "tier": 1,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "policy",
+   "security"
+  ],
+  "id": "ea4b27a6d5c9ca72",
+  "standing": 69,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 10,
+   "reach": 9,
+   "fit": 11,
+   "ease": 9
+  },
+  "why": [
+   "flagship venue",
+   "credit: public record"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "board",
+  "title": "Conference program committees and artifact evaluation",
+  "host": "USENIX, ACSAC, DFRWS/DFC",
+  "url": "https://www.usenix.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Calls for artifact-evaluation volunteers usually open early in the conference year; DFRWS/DFC recruits reviewers through its organizers",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Program-committee and artifact-evaluation seats are named on the conference site and count as service on an academic CV.",
+  "action": "Self-nominate for USENIX Security artifact evaluation; ask DFC organizers about reviewing.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "committee",
+  "tier": 2,
+  "credit": "title",
+  "reach": 1,
+  "effort": "weeks",
+  "tags": [
+   "security",
+   "dfir",
+   "ai"
+  ],
+  "id": "1ad298736f4bc680",
+  "standing": 69,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 4,
+   "fit": 19,
+   "ease": 6
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "contribute",
+  "title": "OWASP AI Exchange",
+  "host": "OWASP Foundation",
+  "url": "https://owaspai.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Open contributions",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Open AI-security guidance feeding international standards work. Contributors are listed on the site.",
+  "action": "Propose an addition on detection and response for AI systems.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security",
+   "governance"
+  ],
+  "id": "e7c0c2705b1a5293",
+  "standing": 69,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 9,
+   "fit": 17,
+   "ease": 9
+  },
+  "why": [
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "board",
+  "title": "Techstars mentor network",
+  "host": "Techstars",
+  "url": "https://www.techstars.com",
+  "source": "curated",
+  "location": "Remote and program cities",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Mentors are listed by program; advisory equity offers commonly come from founders met there. Security-focused programs exist.",
+  "action": "Apply to mentor a program with AI or security startups.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "startup",
+  "tier": 2,
+  "credit": "title",
+  "reach": 2,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "ebffc627e19c48dc",
+  "standing": 68,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "board",
+  "title": "BoardProspects: board and advisory listings",
+  "host": "BoardProspects",
+  "url": "https://www.boardprospects.com",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling listings",
+  "starts": "",
+  "ends": "",
+  "cost": "Free profile; paid tiers",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Board-matching network with advisory, private and nonprofit roles.",
+  "action": "Create a profile positioned on AI governance and cyber-risk oversight.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "startup",
+  "tier": 3,
+  "credit": "title",
+  "reach": 2,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security",
+   "governance"
+  ],
+  "id": "da40aa42cc5cf9c4",
+  "standing": 68,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 17,
+   "ease": 12
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "byline",
+  "title": "ISC2 Insights: member contributor",
+  "host": "ISC2",
+  "url": "https://www.isc2.org/volunteer/volunteer-opportunities/insights-contributor",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Year-round",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Articles and short expert answers for ISC2's member publication. Open to members, associates and candidates; 1 Group A CPE per hour of work once published.",
+  "action": "Register interest through the ISC2 volunteer form; send an article idea to insights@isc2.org.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "byline",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "a28949e45c84b789",
+  "standing": 68,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 16,
+   "reach": 9,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: byline",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "call",
+  "title": "SANS AI Cybersecurity Summit 2027",
+  "host": "SANS Institute",
+  "url": "https://www.sans.org/cyber-security-training-events/ai-summit-spring-2027",
+  "source": "curated",
+  "location": "Denver, CO and online",
+  "mode": "hybrid",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Summit Apr 27\u201328, 2027. The event page doesn't post a speaker deadline; SANS takes proposals through its speak-at-a-summit page.",
+  "starts": "2027-04-27",
+  "ends": "2027-04-28",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "SANS summit talks are 30 minutes, practitioner-first and recorded; the audience is the defenders you want to know your name.",
+  "action": "Send a proposal through SANS's speak-at-a-summit form and ask the summit chair about timing.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "c8ff3201b7cfd192",
+  "standing": 68,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 18,
+   "reach": 9,
+   "fit": 14,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "[un]prompted: the AI security practitioner conference",
+  "host": "[un]prompted",
+  "url": "https://unpromptedcon.org",
+  "source": "curated",
+  "location": "San Francisco, CA and other editions",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "The March 2026 call closed Jan 29, 2026; the next edition's call isn't posted. Watch the site and Sessionize.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Practitioner-only AI security talks: attacking and building secure AI, AI for offense and defense, governance reality. 20-minute talks and 10-minute lightning slots.",
+  "action": "Watch for the next call; a lightning talk on AI in an MSSP SOC is an easy first slot.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "091e0986f0f284f8",
+  "standing": 68,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 18,
+   "reach": 9,
+   "fit": 14,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "credential",
+  "title": "ISC2 AI Security pilot exam: sit it by Jan 24, 2027",
+  "host": "ISC2",
+  "url": "https://www.isc2.org",
+  "source": "curated",
+  "location": "Online or test center",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-24",
+  "deadline_note": "Your pilot window closes Jan 24, 2027",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "You're one of the pilot candidates for ISC2's new AI Security exam. Passing early makes you one of the first holders, which is a line for bios, talks and board slates.",
+  "action": "Book the seat now; schedule study blocks on your off days.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "certificate",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "0da58f58a0e1588b",
+  "standing": 67,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 8,
+   "reach": 9,
+   "fit": 14,
+   "ease": 6
+  },
+  "why": [
+   "flagship venue",
+   "credit: certificate",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "board",
+  "title": "Indiana Executive Council on Cybersecurity: advisory member",
+  "host": "State of Indiana (IDHS, IOT, ISP, Indiana National Guard)",
+  "url": "https://www.in.gov/cybersecurity/executive-council/index",
+  "source": "curated",
+  "location": "Indiana",
+  "mode": "hybrid",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Membership lists are voted in periodically (the latest in April 2026)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "35 members and more than 250 advisory members across government, industry, research and academia. An advisory seat puts you on the state's cyber committees.",
+  "action": "Contact David Ayers (IOT communications, dayers@iot.in.gov) about advisory membership and which committee needs DFIR and AI expertise.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "committee",
+  "tier": 2,
+  "credit": "title",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "ai",
+   "local",
+   "policy"
+  ],
+  "id": "6404da5921a20d43",
+  "standing": 67,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 4,
+   "fit": 20,
+   "ease": 3
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "comment",
+  "title": "NIST NCCoE Cyber AI Profile: community of interest",
+  "host": "NIST NCCoE",
+  "url": "https://www.nccoe.nist.gov/news-insights/participate-development-new-cyber-ai-profile",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Open sign-up; working sessions ran through 2026",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The CSF profile for AI-related cyber risk. Community-of-interest members get drafts and working-session invites and can shape the text.",
+  "action": "Join the community of interest by email or the sign-up form.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 1,
+  "credit": "network",
+  "reach": 2,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy",
+   "governance"
+  ],
+  "id": "a8d2ca0ce6bd5131",
+  "standing": 67,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 6,
+   "reach": 9,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "flagship venue",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "teach",
+  "title": "ISACA: write exam questions",
+  "host": "ISACA",
+  "url": "https://www.isaca.org/credentialing/write-an-exam-question",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Item writers draft questions for ISACA certifications, including its AI credentials, and earn CPEs.",
+  "action": "Submit items in the AI governance and incident-response domains.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security",
+   "governance"
+  ],
+  "id": "008ecf48302968fb",
+  "standing": 67,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 4,
+   "fit": 17,
+   "ease": 12
+  },
+  "why": [
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "bounty",
+  "title": "0DIN: GenAI bug bounty (model and prompt-injection findings)",
+  "host": "0DIN (Mozilla)",
+  "url": "https://0din.ai/policy",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Ongoing; policy updated Oct 2, 2026",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$500 \u2013 $15,000 per finding",
+  "eligibility": "",
+  "summary": "Pays for guardrail jailbreaks, prompt extraction, content manipulation and weight disclosure in widely used models, and for prompt-injection chains that lead to read, write or execute violations in applications. US researchers need a W-9.",
+  "action": "Start with a prompt-injection-to-action chain in an agentic app.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "prize",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "78e4b30bed60a71f",
+  "standing": 66,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 9,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: prize",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "competition",
+  "title": "Gray Swan Arena: AI agent red-teaming challenges",
+  "host": "Gray Swan AI",
+  "url": "https://app.grayswan.ai/arena/about",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling challenges",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Prize pools (Arena 2.0 launched with $300,000)",
+  "eligibility": "",
+  "summary": "Public jailbreak and agent-attack competitions run with model labs and government evaluators; leaderboard placings are public and results feed published research.",
+  "action": "Enter the current agent red-teaming challenge.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "prize",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "3f27fd044418ec85",
+  "standing": 66,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 9,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: prize",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "journal",
+  "title": "AI and Ethics (Springer)",
+  "host": "Springer Nature",
+  "url": "https://link.springer.com/journal/43681",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling submissions",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Governance, accountability and the social effects of AI. Takes opinion pieces as well as research.",
+  "action": "Submit an opinion piece on accountability for agentic AI in security operations.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "doi",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "governance",
+   "policy"
+  ],
+  "id": "75264c9130557e5d",
+  "standing": 66,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 11,
+   "ease": 6
+  },
+  "why": [
+   "credit: doi"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "board",
+  "title": "Elevate Ventures: Indiana startup mentor and advisor network",
+  "host": "Elevate Ventures",
+  "url": "https://elevateventures.com",
+  "source": "curated",
+  "location": "Indiana",
+  "mode": "hybrid",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Indiana's main early-stage investor works with a bench of entrepreneurs-in-residence and mentors; founders it backs need security and AI advisors.",
+  "action": "Ask the Indianapolis team how they bring in technical advisors for portfolio companies.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "startup",
+  "tier": 2,
+  "credit": "title",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "local"
+  ],
+  "id": "6e932744d2dd8705",
+  "standing": 65,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 4,
+   "fit": 18,
+   "ease": 3
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "contribute",
+  "title": "Cloud Security Alliance AI Safety Initiative: working groups",
+  "host": "Cloud Security Alliance",
+  "url": "https://cloudsecurityalliance.org/ai-safety-initiative",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Open to volunteers",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Volunteer-written guidance on AI security and governance. Contributors are listed on each publication.",
+  "action": "Join a working group; ask to co-author the next paper's incident-response section.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 2,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "governance"
+  ],
+  "id": "e3eace69256402d8",
+  "standing": 65,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 9,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "competition",
+  "title": "SANS Holiday Hack Challenge",
+  "host": "SANS Institute / Counter Hack",
+  "url": "https://www.sans.org/mlp/holiday-hack-challenge-2024/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Runs each December into early January; check the current year's page for the report deadline",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Free, story-driven challenge set. Report write-ups are judged and winners are named publicly.",
+  "action": "Play over the holidays; submit a polished report.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "prize",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "2dcc7e9d84bfc522",
+  "standing": 65,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 9,
+   "fit": 13,
+   "ease": 9
+  },
+  "why": [
+   "credit: prize",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "board",
+  "title": "ISACA Board of Directors and chapter boards",
+  "host": "ISACA",
+  "url": "https://www.isaca.org/why-isaca/leadership-and-governance/board-of-directors/nominations",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Nominations for 2026\u201327 are closed; chapter boards (Central Indiana) elect locally",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The international board is a long-run target; a Central Indiana chapter board seat is reachable within a year.",
+  "action": "Start with the Central Indiana chapter: volunteer, then stand for its board.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "committee",
+  "tier": 2,
+  "credit": "title",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "governance",
+   "local"
+  ],
+  "id": "25eff7ba3fd84b7e",
+  "standing": 64,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 4,
+   "fit": 15,
+   "ease": 5
+  },
+  "why": [
+   "credit: title",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "teach",
+  "title": "ISC2 volunteer opportunities (exam development, content, events)",
+  "host": "ISC2",
+  "url": "https://www.isc2.org/volunteer",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "ISC2 recruits volunteers for exam development, content and events; volunteering earns CPEs. As an AI Security pilot candidate you're a natural fit for that exam's later item-writing.",
+  "action": "Register through the volunteer form and flag AI Security exam development.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "9108711ddf7724d9",
+  "standing": 64,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 4,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "grant",
+  "title": "Long-Term Future Fund",
+  "host": "EA Funds",
+  "url": "https://funds.effectivealtruism.org/funds/far-future",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling applications",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Grants to individuals for AI safety work, including security of AI systems. Small, fast grants for a defined project or time buy-out.",
+  "action": "Apply for a defined project with a public output (paper, tool, dataset).",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "grant",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "1eac80048270a5d5",
+  "standing": 63,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 16,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: grant",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "funding"
+ },
+ {
+  "kind": "grant",
+  "title": "GitHub Secure Open Source Fund",
+  "host": "GitHub",
+  "url": "https://github.com/open-source/github-secure-open-source-fund",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Cohort-based; check the page for the next intake",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Funding plus a security cohort for maintainers of widely used open-source projects. Needs adoption first.",
+  "action": "Revisit once one of your tools has real downstream users.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "grant",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "15a4985bdc8ce9b9",
+  "standing": 62,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 16,
+   "reach": 9,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: grant"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "funding"
+ },
+ {
+  "kind": "byline",
+  "title": "Tech Policy Press: contributor pitches",
+  "host": "Tech Policy Press",
+  "url": "https://www.techpolicy.press/contributor-guidelines/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling pitches, plus themed calls for contributions",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Power, platforms and AI governance. Fits your power-and-influence framing.",
+  "action": "Pitch an analysis of who holds power when MSSPs automate response with AI.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "byline",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "policy",
+   "governance"
+  ],
+  "id": "5c4948ccad53b649",
+  "standing": 62,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 16,
+   "reach": 9,
+   "fit": 11,
+   "ease": 6
+  },
+  "why": [
+   "credit: byline"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "board",
+  "title": "Get on Board (Leadership Indianapolis)",
+  "host": "Leadership Indianapolis",
+  "url": "https://www.leadershipindianapolis.org",
+  "source": "curated",
+  "location": "Indianapolis, IN",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Annual event each June (2026 edition presented by AES Indiana); watch for 2027 registration",
+  "starts": "",
+  "ends": "",
+  "cost": "Free to attend; optional prep workshops",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Indianapolis's board-matching fair: local nonprofits recruiting board, committee and volunteer members in one room.",
+  "action": "Register in spring; target nonprofits that need technology and cyber-risk oversight.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "nonprofit",
+  "tier": 2,
+  "credit": "title",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "local",
+   "governance"
+  ],
+  "id": "db035d6f9e23ffaa",
+  "standing": 61,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 4,
+   "fit": 7,
+   "ease": 10
+  },
+  "why": [
+   "credit: title",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "board",
+  "title": "NACD: membership and the Directorship Certification",
+  "host": "National Association of Corporate Directors",
+  "url": "https://nacdonline.org/nacd-credentials",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "Paid",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The credential nominating committees recognize. NACD also runs a CERT Certificate in Cyber-Risk Oversight, made for technical people heading to boards.",
+  "action": "Start with the Cyber-Risk Oversight certificate; it's the shortest path to board-ready language.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "corporate",
+  "tier": 1,
+  "credit": "certificate",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "security",
+   "governance"
+  ],
+  "id": "9ba71e8d443dcf4a",
+  "standing": 61,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 8,
+   "reach": 9,
+   "fit": 11,
+   "ease": 3
+  },
+  "why": [
+   "flagship venue",
+   "credit: certificate"
+  ],
+  "flags": [
+   "rolling",
+   "costs-money",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "grant",
+  "title": "Manifund: public project funding for AI safety",
+  "host": "Manifund",
+  "url": "https://manifund.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling; projects are posted publicly for regrantors",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Post a project publicly; regrantors can fund it. The public page itself is visibility.",
+  "action": "Post a scoped AI-security project with milestones.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "grant",
+  "reach": 2,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "a48fd83e9a375782",
+  "standing": 61,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 16,
+   "reach": 9,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: grant",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "funding"
+ },
+ {
+  "kind": "byline",
+  "title": "Homeland Security Today: contributed articles",
+  "host": "HSToday",
+  "url": "https://www.hstoday.us/submission-guidelines/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Read across the homeland-security community; takes practitioner analysis.",
+  "action": "Submit a piece on AI-enabled threats to state and local government.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "byline",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "686a0dc0aa2f8fe6",
+  "standing": 61,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 16,
+   "reach": 9,
+   "fit": 17,
+   "ease": 9
+  },
+  "why": [
+   "credit: byline",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "contribute",
+  "title": "NVIDIA/garak: extra encodings",
+  "host": "garak (LLM vulnerability scanner)",
+  "url": "https://github.com/NVIDIA/garak/issues/152",
+  "source": "github-issues",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Open issue \u00b7 good first issue",
+  "starts": "2023-06-19",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "add to `encoding` probe: * [x] probe.encoding: zalgo * [ ] probe.encoding: utf (qaz.wtf)",
+  "action": "Comment to claim it, then open a pull request; merged work lists you as a contributor.",
+  "attribution": "GitHub",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "38aac14974179f22",
+  "standing": 61,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "comment",
+  "title": "Cybersecurity Labeling for Internet of Things",
+  "host": "Federal Communications Commission",
+  "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23812/cybersecurity-labeling-for-internet-of-things",
+  "source": "federalregister",
+  "location": "United States",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-07",
+  "deadline_note": "Comments close (Proposed Rule)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "In this document, the Public Safety and Homeland Security Bureau (Bureau) of the Federal Communications Commission (Commission or FCC) seeks comment on recommendations for the U.S. Cyber Trust Mark (USCTM) program, a voluntary cybersecurity labeling program for wireless consumer Internet of Things (IoT) products. The Bureau seeks comment on the design and placement of the FCC IoT Label, display of product registry in",
+  "action": "File a comment as the notice directs; signed comments are public and citable.",
+  "attribution": "FederalRegister.gov",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "policy",
+   "security"
+  ],
+  "id": "e0095d09df7dc6e4",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 10,
+   "reach": 9,
+   "fit": 11,
+   "ease": 9
+  },
+  "why": [
+   "credit: public record"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "comment",
+  "title": "Privacy Act of 1974; System of Records",
+  "host": "National Credit Union Administration",
+  "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records",
+  "source": "federalregister",
+  "location": "United States",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-08",
+  "deadline_note": "Comments close (Notice)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Pursuant to the Privacy Act of 1974, as amended, the National Credit Union Administration (NCUA) proposes to create a Privacy Act system of records, NCUA-30, Prospective Permitted Payment Stablecoin Issuer (PPSI) Officials System. The Prospective PPSI Officials System will maintain information collected for the purpose of fulfilling NCUA's obligations under the \"Guiding and Establishing National Innovation for U.S. S",
+  "action": "File a comment on Regulations.gov; signed comments are public and citable.",
+  "attribution": "FederalRegister.gov",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "policy",
+   "security"
+  ],
+  "id": "cdb6cb601e7b45f8",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 10,
+   "reach": 9,
+   "fit": 11,
+   "ease": 9
+  },
+  "why": [
+   "credit: public record"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "comment",
+  "title": "Privacy Act of 1974; Matching Program",
+  "host": "Treasury Department",
+  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25221/privacy-act-of-1974-matching-program",
+  "source": "federalregister",
+  "location": "United States",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-11",
+  "deadline_note": "Comments close (Notice)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "In accordance with the Privacy Act of 1974, as amended, and Office of Management and Budget Circular No. A-108, the Department of the Treasury gives notice of a new internal matching program. Treasury will conduct a computer matching program involving records maintained in Treasury and government-wide systems of records to evaluate employee compliance with Treasury in-office work requirements and related work- locati",
+  "action": "File a comment as the notice directs; signed comments are public and citable.",
+  "attribution": "FederalRegister.gov",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "policy",
+   "security"
+  ],
+  "id": "507c417e1fb8ac98",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 10,
+   "reach": 9,
+   "fit": 11,
+   "ease": 9
+  },
+  "why": [
+   "credit: public record"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "credit"
+ },
+ {
+  "kind": "call",
+  "title": "ASE 2027: IEEE/ACM Automated Software Engineering",
+  "host": "IEEE/ACM Automated Software Engineering",
+  "url": "https://conf.researchr.org/home/ase-2027",
+  "source": "sec-deadlines",
+  "location": "El Paso, Texas, United States",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-03-10",
+  "deadline_note": "Paper deadline (AoE)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: October 24 - 28, El Paso, Texas, United States.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "b59d05d8d1f35550",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "ICSE 2028: IEEE/ACM International Conference on Software Engineering",
+  "host": "IEEE/ACM International Conference on Software Engineering",
+  "url": "https://conf.researchr.org/home/icse-2028",
+  "source": "sec-deadlines",
+  "location": "Hawaii, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-07-01",
+  "deadline_note": "Paper deadline (AoE); Abstract registration required (1 week before deadline AoE).",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: April 29 - May 7, Hawaii, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "ed4735cb23d99950",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Local chapter talks: ISACA Central Indiana",
+  "host": "ISACA Central Indiana Chapter",
+  "url": "https://engage.isaca.org/centralindianachapter/aboutchapter/about",
+  "source": "curated",
+  "location": "Indianapolis, IN",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Chapter meetings need speakers all year and grant CPEs to attendees. A low-effort way to be the person Indianapolis security leaders have heard speak on AI.",
+  "action": "Email the chapter's programs lead with two talk titles.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security",
+   "local",
+   "governance"
+  ],
+  "id": "904f64753562bc12",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 20,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk",
+   "AI \u00d7 security",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "journal",
+  "title": "Zenodo: DOIs for software releases and datasets",
+  "host": "CERN / OpenAIRE",
+  "url": "https://zenodo.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Link a GitHub repo and every release gets a DOI tied to your ORCID. Your tools (Chronicor, PostCurve, the BEC kit, NemesIIS) become citable.",
+  "action": "Turn on the GitHub\u2013Zenodo integration for your public tool repos.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "doi",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "18a564db54940d84",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 4,
+   "fit": 13,
+   "ease": 12
+  },
+  "why": [
+   "credit: doi",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "grant",
+  "title": "NLnet open call (Restack, CodeSupply and open call)",
+  "host": "NLnet Foundation",
+  "url": "https://nlnet.nl/propose/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-03",
+  "deadline_note": "Next deadline Jan 3, 2027, 12:00 CET",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "\u20ac5k\u2013\u20ac50k first grants for open-source technical work, open to individuals. EU-backed funds want a European dimension; non-EU applicants must explain theirs.",
+  "action": "Only if a tool has European users or partners; otherwise skip.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "grant",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "80c8eab0eef35116",
+  "standing": 57,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 16,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: grant"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "funding"
+ },
+ {
+  "kind": "board",
+  "title": "AdvisoryCloud: paid advisory-board marketplace",
+  "host": "AdvisoryCloud",
+  "url": "https://www.advisorycloud.com",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "Paid membership",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Companies post advisory-board seats; advisors pay a membership to be matched. Weigh the fee against warmer routes like accelerators.",
+  "action": "Optional. Try the free routes first.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "startup",
+  "tier": 3,
+  "credit": "title",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "a5864ae06abfc3f0",
+  "standing": 57,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "costs-money",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "board",
+  "title": "Digital Directors Network: Qualified Technology Expert (QTE)",
+  "host": "Digital Directors Network",
+  "url": "https://www.digitaldirectors.network",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "Paid",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Board-readiness training and credential for technology and cyber executives, aimed at the cyber-expert seats SEC disclosure rules made boards think about.",
+  "action": "Compare its curriculum with NACD's before paying for either.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "corporate",
+  "tier": 2,
+  "credit": "certificate",
+  "reach": 2,
+  "effort": "weeks",
+  "tags": [
+   "security",
+   "ai",
+   "governance"
+  ],
+  "id": "3bff296f3bc9ff1d",
+  "standing": 57,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 8,
+   "reach": 9,
+   "fit": 17,
+   "ease": 3
+  },
+  "why": [
+   "credit: certificate",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "costs-money",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "media",
+  "title": "Featured: expert Q&A placed in publications",
+  "host": "Featured",
+  "url": "https://featured.com",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling questions",
+  "starts": "",
+  "ends": "",
+  "cost": "Free tier; paid plans for volume",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Answer published questions; editors pick answers for articles on partner sites.",
+  "action": "Build a profile; answer two AI-security questions a week.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "quote",
+  "reach": 2,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "9a3afe763eff72ac",
+  "standing": 57,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 12,
+   "reach": 9,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: quote",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "media",
+  "title": "MentionMatch (formerly Help a B2B Writer)",
+  "host": "MentionMatch",
+  "url": "https://helpab2bwriter.com",
+  "source": "curated",
+  "location": "Email",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Matching requests by email",
+  "starts": "",
+  "ends": "",
+  "cost": "Free",
+  "pay": "",
+  "eligibility": "",
+  "summary": "B2B and trade-press writers looking for practitioner sources; strong for security trade coverage.",
+  "action": "Register as a source in Cybersecurity and AI.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "quote",
+  "reach": 2,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "636433f7cb01cd76",
+  "standing": 57,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 12,
+   "reach": 9,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: quote",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "media",
+  "title": "SourceBottle",
+  "host": "SourceBottle",
+  "url": "https://www.sourcebottle.com",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling call-outs",
+  "starts": "",
+  "ends": "",
+  "cost": "Free for sources",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Journalist and blogger call-outs; lower volume than Qwoted but less crowded.",
+  "action": "Subscribe to US Technology call-outs.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "quote",
+  "reach": 2,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "65f05f824464bd57",
+  "standing": 57,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 12,
+   "reach": 9,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: quote",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "call",
+  "title": "SPAIML 2027: 2nd International Workshop on Security and Privacy-Preserving AI/ML",
+  "host": "2nd International Workshop on Security and Privacy-Preserving AI/ML",
+  "url": "https://spaiml.com/2027",
+  "source": "sec-deadlines",
+  "location": "Washington, D.C., USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2026-12-13",
+  "deadline_note": "Paper deadline (AoE); In conjunction with ACM TRUST 2027.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: March 7-9, Washington, D.C., USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "2f42b750dd7e3390",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 14,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "SAIS 2027: USENIX Conference on Secure Agentic-AI Systems",
+  "host": "USENIX Conference on Secure Agentic-AI Systems",
+  "url": "https://www.usenix.org/conference/sais27",
+  "source": "sec-deadlines",
+  "location": "Santa Clara, CA, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-02-04",
+  "deadline_note": "Paper deadline (AoE)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: June 7\u20138, Santa Clara, CA, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "553e14481e43dfa0",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 14,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "board",
+  "title": "gener8tor Indianapolis: mentor for accelerator cohorts",
+  "host": "gener8tor",
+  "url": "https://www.gener8tor.com",
+  "source": "curated",
+  "location": "Indianapolis, IN",
+  "mode": "hybrid",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling; cohorts run through the year",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Accelerator mentors meet founders during each cohort; the advisory-board asks usually start there.",
+  "action": "Offer office hours on security and AI to the next Indianapolis cohort.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "startup",
+  "tier": 3,
+  "credit": "title",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "local"
+  ],
+  "id": "6e935d214009f01b",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 4,
+   "fit": 18,
+   "ease": 3
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "byline",
+  "title": "AI Policy Bulletin: pitch an article",
+  "host": "AI Policy Bulletin",
+  "url": "https://docs.google.com/forms/d/e/1FAIpQLSdon16gv6BYoxNytgDSF9MrlZ6FWnSGVU8qwIG2SW0QzKfHZw/viewform",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling pitch form",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Short AI-policy pieces for a policy audience.",
+  "action": "Pitch a short practitioner view on AI security standards.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "byline",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "policy"
+  ],
+  "id": "0fe4567ca162becf",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 16,
+   "reach": 9,
+   "fit": 11,
+   "ease": 9
+  },
+  "why": [
+   "credit: byline"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "press"
+ },
+ {
+  "kind": "lead",
+  "title": "vllm: vLLM: Phi-4 multimodal audio encoder materializes and retains full attention matrices: a single max-length audio OOM-crashes the vLLM engine",
+  "host": "vllm \u00b7 CVE-2026-115913 \u00b7 medium",
+  "url": "https://github.com/advisories/GHSA-8397-8qf6-f2gm",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-10-28",
+  "starts": "2026-10-28",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "### Summary The Phi-4 multimodal audio encoder (`phi4mm_audio.py` / `phi4mm_utils.py`) runs its conformer attention in **eager mode by default**: the official HF config of `microsoft/Phi-4-multimodal-instruct` does not set `use_pt_scaled_dot_product_attention`, so the default `False` applies (`phi4mm_audio.py:166`, `:876`; `phi4mm_utils.py:1669`). The eager ",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "b17c24ceeea49eda",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
+  "title": "mlflow: MLflow vulnerable to arbitrary file read on unauthenticated servers via prompt model version source",
+  "host": "mlflow \u00b7 CVE-2026-116690 \u00b7 high",
+  "url": "https://github.com/advisories/GHSA-m65p-9j7q-6w33",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-10-27",
+  "starts": "2026-10-27",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "### Summary On MLflow tracking servers running without authentication, which is the default for mlflow server, a remote attacker can read arbitrary files from the server\u2019s filesystem by creating a model version tagged as a prompt whose source is a schemeless local path. The fix for CVE-2026-2614 in 3.10.0 added a prompt-specific branch to the `CreateModelVer",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "a188364331be66a3",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
+  "title": "ray: Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+  "host": "ray \u00b7 CVE-2026-126195 \u00b7 high",
+  "url": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-12-09",
+  "starts": "2026-12-09",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "### Summary Ray is a distributed computing framework for AI and Python workloads. In Ray versions prior to 2.57.0, the `NumpyDatasource` used by the public `ray.data.read_numpy()` API calls `numpy.load()` with `allow_pickle=True` unconditionally on file contents, causing Python pickle streams embedded in object-dtype `.npy` files to be deserialized and execu",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "643ea2b63f6adb32",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
+  "title": "open-webui: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
+  "host": "open-webui \u00b7 CVE-2026-140117 \u00b7 medium",
+  "url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-12-10",
+  "starts": "2026-12-10",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "## Summary Open WebUI performed state-changing actions from URL query parameters as soon as a page loaded. A signed-in user who opened a link from another site had a note created in their account, or an attacker-chosen prompt submitted as them, without any further interaction. The missing control was confirmation: nothing separated a deep link the user chose",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "aab7643af08ad112",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
+  "title": "litellm: LiteLLM: internal_user_viewer arbitrary local file read via `vertex_ai_credentials`",
+  "host": "litellm \u00b7 GHSA-g5ff-637f-6q2m \u00b7 high",
+  "url": "https://github.com/advisories/GHSA-g5ff-637f-6q2m",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-10-27",
+  "starts": "2026-10-27",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "## Summary An authenticated LiteLLM proxy user could read arbitrary local files from the proxy runtime by sending a crafted `vertex_ai_credentials` value to `/utils/transform_request`. The request-body safety blocklist rejected `vertex_credentials` but missed its alias `vertex_ai_credentials`, which let the value reach the Vertex AI credential loader and tri",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "3ab0f9c86759301a",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
+  "title": "onnx: ONNX: Out-of-bounds read in ConvTranspose shape inference via undersized weight rank",
+  "host": "onnx \u00b7 CVE-2026-115920 \u00b7 medium",
+  "url": "https://github.com/advisories/GHSA-6pwm-x34p-fvj2",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-10-28",
+  "starts": "2026-10-28",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "## Summary ONNX ConvTranspose shape inference performed an out-of-bounds read when the weight tensor had fewer than three dimensions and the model did not provide a `kernel_shape` attribute. The inference function derived an empty `effective_kernel_shape` vector from the undersized weight tensor, then indexed that vector once for each spatial dimension of th",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "752e36f570528d4b",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
+  "title": "mcp: Model Context Protocol Python SDK: OAuth client could send credentials to an authorization server chosen by the MCP server",
+  "host": "mcp \u00b7 CVE-2026-115563 \u00b7 high",
+  "url": "https://github.com/advisories/GHSA-qx49-fqc8-xw99",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-11-19",
+  "starts": "2026-11-19",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "### Summary In affected versions, the SDK's OAuth client support (`mcp.client.auth`) let the MCP server a client connected to decide where the client's OAuth credentials were sent: - the authorization server metadata `issuer` was not validated on every discovery path, and - stored or pre-provisioned client credentials were not bound to the authorization serv",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "2ffe087845abaca1",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
+  "title": "@modelcontextprotocol/sdk: MCP TypeScript SDK: HTTP server transports and handlers did not limit request body size or JSON-RPC batch length",
+  "host": "@modelcontextprotocol/sdk \u00b7 GHSA-f897-62hf-6gxq \u00b7 high",
+  "url": "https://github.com/advisories/GHSA-f897-62hf-6gxq",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-10-27",
+  "starts": "2026-10-27",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "### Summary In affected versions, MCP servers reachable over HTTP put no limit on the size of a POST body or on the number of messages in a JSON-RPC batch. Large requests could exhaust the server's memory, and one long batch could block it from serving anyone else. No credentials were needed, unless your application authenticates requests before they reach t",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "9cb5aa50672f67e9",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "call",
+  "title": "NODES AI Online 2027: call for papers",
+  "host": "NODES AI Online 2027",
+  "url": "https://neo4j.com/nodes-ai/",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-19",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-15",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://neo4j.com/nodes-ai/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "27fafd4a67911288",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "AI & Copilot Summit 01.-02. Juni 2027: call for papers",
+  "host": "AI & Copilot Summit 01.-02. Juni 2027",
+  "url": "https://sessionize.com/ai-copilot-summit-01-02-juni-2027",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-21",
+  "deadline_note": "CFP closes",
+  "starts": "2027-06-01",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://events.m365-summits.de/AICopilotSummit0102Juni2027",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "ecec5f3ec67902fa",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era: call for papers",
+  "host": "ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era",
+  "url": "https://sessionize.com/acm-ieee-wie-twin-cities/",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-31",
+  "deadline_note": "CFP closes",
+  "starts": "2026-12-31",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://twincities-techhub.lovable.app/about",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "e383aa7db9e359e5",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Azure AI Connect Online 2027: call for papers",
+  "host": "Azure AI Connect Online 2027",
+  "url": "https://sessionize.com/azure-ai-connect-2027/",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "CFP closes",
+  "starts": "2027-03-02",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.ai-athens.gr",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "b6f76121c65ed8bf",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "ISDFS 2027: International Symposium on Digital Forensics and Security",
+  "host": "International Symposium on Digital Forensics and Security",
+  "url": "https://www.isdfs.org/2027/",
+  "source": "sec-deadlines",
+  "location": "San Jose, CA, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-01-31",
+  "deadline_note": "Paper deadline (AoE)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: March 25-26, San Jose, CA, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "dfir",
+   "security"
+  ],
+  "id": "4f77c70c3c97ac12",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 13,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper",
+   "DFIR"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "board",
+  "title": "Private Directors Association: found an Indianapolis chapter",
+  "host": "Private Directors Association",
+  "url": "https://privatedirectors.org/chapters",
+  "source": "curated",
+  "location": "Indianapolis, IN (no chapter yet; nearest are Chicago and Cincinnati)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "PDA invites people in uncovered areas to help form a chapter",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "PDA connects directors of private companies, which is where first paid seats usually come from. Indiana has no chapter; founding one makes you the organizer every local director meets.",
+  "action": "Email PDA through its chapters page about forming an Indianapolis chapter.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "corporate",
+  "tier": 2,
+  "credit": "title",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "governance",
+   "local"
+  ],
+  "id": "4171d2cc835a6e46",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 4,
+   "fit": 7,
+   "ease": 3
+  },
+  "why": [
+   "credit: title",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "journal",
+  "title": "Rogue Scholar: DOIs for your blog posts",
+  "host": "Rogue Scholar",
+  "url": "https://rogue-scholar.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Registers DOIs for posts on science blogs and archives them, so Medium-style essays become citable records tied to your ORCID.",
+  "action": "Register your blog; your three AI-personality essays are the first DOIs.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "doi",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "ai"
+  ],
+  "id": "9626fae0b536bf41",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 4,
+   "fit": 8,
+   "ease": 12
+  },
+  "why": [
+   "credit: doi"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Visual Studio Live! & Artificial Intelligence Live! 2027: call for papers",
+  "host": "Visual Studio Live! & Artificial Intelligence Live! 2027",
+  "url": "https://sessionize.com/VSLAILMSHQ27/",
+  "source": "developers.events",
+  "location": "Redmond, WA (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-14",
+  "deadline_note": "CFP closes",
+  "starts": "2027-08-02",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://vslive.com/events/microsofthq-2027/home.aspx",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "a0fdb0612d0b0409",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "TechMentor & Cybersecurity Live 2027: call for papers",
+  "host": "TechMentor & Cybersecurity Live 2027",
+  "url": "https://sessionize.com/TMCLMSHQ27/",
+  "source": "developers.events",
+  "location": "Redmond, WA (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-14",
+  "deadline_note": "CFP closes",
+  "starts": "2027-08-09",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://techmentorevents.com/events/microsofthq-2027/home.aspx",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "5bce08e8ebd5cd50",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "SunSecCon: call for speakers",
+  "host": "SunSecCon",
+  "url": "https://www.sunseccon.org/2027/cfp",
+  "source": "confs.tech",
+  "location": "Pasadena, CA, U.S.A.",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-15",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-01",
+  "ends": "2027-04-02",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Conference 2027-04-01 in Pasadena, CA, U.S.A.. Site: https://www.sunseccon.org/2027",
+  "action": "Submit a talk abstract.",
+  "attribution": "confs.tech",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "dfc1d18b2bccc409",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Arc of AI 2027: call for papers",
+  "host": "Arc of AI 2027",
+  "url": "https://www.arcofai.com/cfp",
+  "source": "developers.events",
+  "location": "Austin, TX (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-18",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-19",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.arcofai.com/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "e1fba1c60cb528cc",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "AI Context New York 2027: call for papers",
+  "host": "AI Context New York 2027",
+  "url": "https://sessionize.com/ai-context-ny-co/",
+  "source": "developers.events",
+  "location": "New York, NY (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-04",
+  "deadline_note": "CFP closes",
+  "starts": "2027-03-16",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.aicontextseries.com/new-york",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "dda0b7ec0877c4ce",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Southwest Food Security and Technology Summit 2027: call for papers",
+  "host": "Southwest Food Security and Technology Summit 2027",
+  "url": "https://sessionize.com/southwest-food-security-and-technology-s/",
+  "source": "developers.events",
+  "location": "Las Cruces, NM (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-15",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-13",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://swnomsec.org",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "965bc41ed433e10d",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Optimized AI Conference 2027: call for papers",
+  "host": "Optimized AI Conference 2027",
+  "url": "https://sessionize.com/OAIConference-2027/",
+  "source": "developers.events",
+  "location": "Atlanta, GA (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-02-28",
+  "deadline_note": "CFP closes",
+  "starts": "2027-03-31",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.oaiconference.com/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "a22bb65e13961987",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Genesys AI 2027: call for papers",
+  "host": "Genesys AI 2027",
+  "url": "https://sessionize.com/genesys-ai/",
+  "source": "developers.events",
+  "location": "Chicago, IL (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-03-31",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-21",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://luma.com/uuand2iz",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "2d609f7a986a1037",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "program",
+  "title": "AI Safety Camp (next edition)",
+  "host": "AI Safety Camp",
+  "url": "https://www.lesswrong.com/posts/PvnACayHxr9FEmTfF/project-lead-applications-for-ai-safety-camp-2027-are-open",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "The 2027 edition runs Jan\u2013Apr with teams already forming; project-lead applications for the next edition open in the autumn.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Part-time remote research teams over three months, ending in an online conference. Leading a project is the higher-standing role.",
+  "action": "Plan to propose a project as a lead in the next autumn window.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 1,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "8cba503a743a0ebc",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 4,
+   "fit": 14,
+   "ease": 4
+  },
+  "why": [
+   "credit: paper",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "funding"
+ },
+ {
+  "kind": "board",
+  "title": "Idealist: board openings in Indianapolis",
+  "host": "Idealist",
+  "url": "https://www.idealist.org/en/volunteer?q=board&locationString=Indianapolis%2C%20IN",
+  "source": "curated",
+  "location": "Indianapolis, IN",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling listings",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Indianapolis nonprofits post board and board-committee openings here (for example, GiGi's Playhouse Indianapolis's board of managers).",
+  "action": "Save the search; a technology or finance committee seat is the usual first step to a board seat.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "nonprofit",
+  "tier": 3,
+  "credit": "title",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "local",
+   "governance"
+  ],
+  "id": "0a1e6f92ddc620ee",
+  "standing": 51,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 4,
+   "fit": 7,
+   "ease": 10
+  },
+  "why": [
+   "credit: title",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "board",
+  "title": "CyberPeace Builders: volunteer security for NGOs",
+  "host": "CyberPeace Institute",
+  "url": "https://cyberpeaceinstitute.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling volunteer intake",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Corporate and individual volunteers help humanitarian NGOs with security. Closest existing match to the volunteer nonprofit-security group you've considered starting.",
+  "action": "Volunteer for a cycle before deciding whether to found your own group.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "nonprofit",
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security"
+  ],
+  "id": "58c6ddcc468b5404",
+  "standing": 51,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "competition",
+  "title": "huntr AI security challenges",
+  "host": "huntr",
+  "url": "https://huntr.com/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling challenges; one ('Lockdown') was running in December 2026",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Prize pools (recent challenges $15,000)",
+  "eligibility": "",
+  "summary": "Time-boxed AI/ML security challenges with cash prizes for top finishers.",
+  "action": "Enter the open challenge; post a write-up after it closes.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "prize",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "66f13ec97fd10389",
+  "standing": 51,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: prize",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "call",
+  "title": "VehicleSec 2027: USENIX Symposium on Vehicle Security and Privacy",
+  "host": "USENIX Symposium on Vehicle Security and Privacy",
+  "url": "https://www.usenix.org/conference/vehiclesec27",
+  "source": "sec-deadlines",
+  "location": "Denver, CO, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2026-12-15",
+  "deadline_note": "Paper deadline (AoE); Co-located with USENIX Security 2027",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: August 9-10, Denver, CO, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "f660b3816b6c975e",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "WOOT 2027: USENIX WOOT Conference on Offensive Technologies",
+  "host": "USENIX WOOT Conference on Offensive Technologies",
+  "url": "https://www.usenix.org/conference/woot27/call-for-papers",
+  "source": "sec-deadlines",
+  "location": "Denver, CO, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2026-12-17",
+  "deadline_note": "Paper deadline (AoE); Co-located with USENIX Security",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: August 9\u201310, Denver, CO, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "1018687cd5081d1c",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "USEC 2027: Workshop on Usable Security and Privacy",
+  "host": "Workshop on Usable Security and Privacy",
+  "url": "https://usablesec.github.io/usec27/cfp.html",
+  "source": "sec-deadlines",
+  "location": "Montreal, Canada",
+  "mode": "",
+  "opens": "",
+  "deadline": "2026-12-18",
+  "deadline_note": "Paper deadline (AoE); Co-located with IEEE S&P",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: May 20, Montreal, Canada.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "16b40dcd5a6168c7",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "ACM SaT-CPS 2027: ACM Workshop on Secure and Trustworthy Cyber Physical Systems",
+  "host": "ACM Workshop on Secure and Trustworthy Cyber Physical Systems",
+  "url": "https://sites.google.com/view/sat-cps2027",
+  "source": "sec-deadlines",
+  "location": "Fort Collins, CO, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Paper deadline (AoE); Co-Located with ACM Conference on Data and Application Security and Privacy (CODASPY).",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: June 14, Fort Collins, CO, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "624f70c070c15ba8",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "SAC 2027: Selected Areas in Cryptography",
+  "host": "Selected Areas in Cryptography",
+  "url": "https://sacworkshop.org/SAC27/",
+  "source": "sec-deadlines",
+  "location": "Victoria, British Columbia, Canada",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-02-08",
+  "deadline_note": "Paper deadline (AoE)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: August 23-27, Victoria, British Columbia, Canada.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "b93457955e25a717",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "PrivaCI 2027: The Annual Symposium on Applications of Contextual Integrity",
+  "host": "The Annual Symposium on Applications of Contextual Integrity",
+  "url": "https://privaci.info/symposium/2027/cfp.html",
+  "source": "sec-deadlines",
+  "location": "Quebec City, Canada",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-03-05",
+  "deadline_note": "Paper deadline (AoE)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: June 10-11, Quebec City, Canada.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "606fa7052b4fa212",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "IMC 2027: ACM Internet Measurement Conference",
+  "host": "ACM Internet Measurement Conference",
+  "url": "https://conferences.sigcomm.org/imc/2027/",
+  "source": "sec-deadlines",
+  "location": "Atlanta, GA, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-04-07",
+  "deadline_note": "Paper deadline (AoE); Abstract registration required (1 week before deadline AoE).",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: October 25-29, Atlanta, GA, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "b84bb77cec86658f",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "MarCaS 2027: IEEE LCN Special Track on Maritime Communication and Security",
+  "host": "IEEE LCN Special Track on Maritime Communication and Security",
+  "url": "https://www.lcn-marcas.org",
+  "source": "sec-deadlines",
+  "location": "Daytona Beach, FL, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-05-02",
+  "deadline_note": "Paper deadline (AoE); In conjunction with IEEE LCN 2027. Paper registration required (1 week before deadline AoE).",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: October 18-21, Daytona Beach, FL, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "738318537e9dfc09",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "board",
+  "title": "BoardnetUSA: nonprofit board matching",
+  "host": "BoardnetUSA",
+  "url": "https://www.boardnetusa.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "Free for candidates",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Matches candidates with nonprofit boards nationally.",
+  "action": "Create a profile with cyber-risk and AI governance as your board skills.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "nonprofit",
+  "tier": 3,
+  "credit": "title",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "governance"
+  ],
+  "id": "698e8839f648eb1a",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 4,
+   "fit": 3,
+   "ease": 12
+  },
+  "why": [
+   "credit: title"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "board",
+  "title": "Catchafire: skills-based volunteering and board matching",
+  "host": "Catchafire",
+  "url": "https://www.catchafire.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "Free for volunteers",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Nonprofits post defined projects (security assessments, IT policy) and board roles. A finished project is often how a board invitation starts; it also fits your idea of volunteer security for nonprofits.",
+  "action": "Take one security-assessment project for an Indianapolis nonprofit.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "nonprofit",
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security",
+   "local"
+  ],
+  "id": "7e3beae644fd4f72",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 12,
+   "ease": 9
+  },
+  "why": [
+   "credit: named credit",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "competition",
+  "title": "Dreadnode Crucible: AI red-team challenges",
+  "host": "Dreadnode",
+  "url": "https://platform.dreadnode.io/crucible",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Always open",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Hands-on ML and LLM attack challenges; good practice before a bounty.",
+  "action": "Work through the prompt-injection and model-extraction tracks.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "fb4885c1f8689df6",
+  "standing": 48,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 8,
+   "reach": 4,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: ranking",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "credential",
+  "title": "BlueDot Impact: free AI safety and governance courses",
+  "host": "BlueDot Impact",
+  "url": "https://bluedot.org",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Cohorts start through the year",
+  "starts": "",
+  "ends": "",
+  "cost": "Free",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Cohort-based courses on AI governance and technical AI safety; graduates join a network that feeds fellowships and policy roles.",
+  "action": "Take the AGI strategy or governance course; facilitate a later cohort.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 2,
+  "credit": "network",
+  "reach": 1,
+  "effort": "weeks",
+  "tags": [
+   "ai",
+   "governance",
+   "policy"
+  ],
+  "id": "c081e7622c4492fa",
+  "standing": 47,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 6,
+   "reach": 4,
+   "fit": 11,
+   "ease": 6
+  },
+  "why": [],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Expert networks: GLG",
+  "host": "GLG",
+  "url": "https://glginsights.com/network-member-recruitment/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Hourly consultation fees",
+  "eligibility": "",
+  "summary": "Investors and consultancies pay for hour-long calls with practitioners. MSSP, MDR and AI-security operations knowledge is in demand. Check Clearwater's outside-work and confidentiality rules first.",
+  "action": "Join as a network member; describe yourself by function, not employer secrets.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "b9627e514af05fce",
+  "standing": 46,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "call",
+  "title": "BSides San Diego 2027: call for papers",
+  "host": "BSides San Diego 2027",
+  "url": "https://sessionize.com/bsides-san-diego-2027/",
+  "source": "developers.events",
+  "location": "San Diego, CA (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-20",
+  "deadline_note": "CFP closes",
+  "starts": "2027-03-27",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.bsidessd.org/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "934f2f98f45c2ff6",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "BSidesSF 2027: call for papers",
+  "host": "BSidesSF 2027",
+  "url": "https://pretalx.com/bsidessf-2027/cfp",
+  "source": "developers.events",
+  "location": "San Francisco, CA (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-20",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-03",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.bsidessf.org/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "fb32134d12b8138d",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "BSides Rocket City 2027: call for papers",
+  "host": "BSides Rocket City 2027",
+  "url": "https://sessionize.com/bsides-rocket-city2007/",
+  "source": "developers.events",
+  "location": "Huntsville, AL (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-31",
+  "deadline_note": "CFP closes",
+  "starts": "2027-03-20",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://bsidesrocketcity.org/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "1a3f3c52b9409988",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "BSidesOK 2027: call for papers",
+  "host": "BSidesOK 2027",
+  "url": "https://sessionize.com/bsidesok-2027/",
+  "source": "developers.events",
+  "location": "Glenpool, OK (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2026-12-31",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-05",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://sessionize.com/bsidesok-2027/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "0663d7d0aa37e86d",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "OWASP BASC 2027: call for papers",
+  "host": "OWASP BASC 2027",
+  "url": "https://sessionize.com/owasp-basc-2027/",
+  "source": "developers.events",
+  "location": "Boston, MA (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-15",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-03",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://basconf.org/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "972b6417c71284d2",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "BsidesSGF 2027: call for papers",
+  "host": "BsidesSGF 2027",
+  "url": "https://sessionize.com/sgf-bsides/",
+  "source": "developers.events",
+  "location": "Springfield, IL (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-31",
+  "deadline_note": "CFP closes",
+  "starts": "2027-03-30",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://bsidessgf.com/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "1b8b794f6e5364b0",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "BSidesCharm 2027: call for papers",
+  "host": "BSidesCharm 2027",
+  "url": "https://pretalx.com/bsidescharm2027/submit/",
+  "source": "developers.events",
+  "location": "Baltimore, MD (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-31",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-23",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://bsidescharm.org/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "7e49c1ac3b6b2b17",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "BSidesCharm2027: call for papers",
+  "host": "BSidesCharm2027",
+  "url": "https://pretalx.com/bsidescharm2027/cfp",
+  "source": "developers.events",
+  "location": "Baltimore, MD (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-31",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-24",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://bsidescharm.org/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "9c8a2079b34add12",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "BSidesSLC 2027: call for papers",
+  "host": "BSidesSLC 2027",
+  "url": "https://sessionize.com/bsidesslc-2027/",
+  "source": "developers.events",
+  "location": "Sandy, UT (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-02-05",
+  "deadline_note": "CFP closes",
+  "starts": "2027-05-06",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.bsidesslc.org/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "5d8d2bad26901c8b",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "paid",
+  "title": "Mercor: cybersecurity expert work for AI labs",
+  "host": "Mercor",
+  "url": "https://work.mercor.com",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling project listings (SOC, incident response, detection, offensive research)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "Hourly; varies by project",
+  "eligibility": "",
+  "summary": "AI labs hire practitioners to write and grade security tasks and to give paid expert interviews. Fits the AI side-income goal without a long commitment.",
+  "action": "Apply to the incident-response or detection listings.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "5803d2cb6b3277c2",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 19,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "DFIR",
+   "paid"
+  ],
+  "flags": [
+   "rolling",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "teach",
+  "title": "Cybersecurity Instructor (Ethical Hacking, SOC, Web Pentesting, AI Security)",
+  "host": "Educate 360",
+  "url": "https://himalayas.app/companies/educate-360/jobs/cybersecurity-instructor-ethical-hacking-soc-web-pentesting-ai-security",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-31",
+  "deadline_note": "Posted 2026-12-02",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Classification: Contract Location: Remote (Live Online or In-Person Training) Contract Type: Part-time / Per-Course About Educate 360 Educate 360 is a family of specialized brands with a joint mission: to help individuals and organizations gain the skills needed to thrive in today\u2019s technology-led and innovative-driven economy. Educate 360 develops integrate",
+  "action": "Apply with a short teaching or advisory statement and your CV.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "60c5acdd8373a378",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "board",
+  "title": "Diligent Institute: Cyber Risk & Strategy Certification",
+  "host": "Diligent Institute",
+  "url": "https://diligent.com/solutions/cyber-risk-strategy-leadership-certification",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "Paid",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Directors' certification in cyber-risk oversight from the board-software company.",
+  "action": "Third choice after NACD and DDN.",
+  "attribution": "",
+  "checked": "2026-12-10",
+  "board_type": "corporate",
+  "tier": 3,
+  "credit": "certificate",
+  "reach": 1,
+  "effort": "weeks",
+  "tags": [
+   "security",
+   "governance"
+  ],
+  "id": "ca0dd915301b219a",
+  "standing": 36,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 8,
+   "reach": 4,
+   "fit": 11,
+   "ease": 3
+  },
+  "why": [
+   "credit: certificate"
+  ],
+  "flags": [
+   "rolling",
+   "costs-money",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "boards"
+ },
+ {
+  "kind": "teach",
+  "title": "Course Instructor Position \u2013 Online Master's Degree in Artificial Intelligence",
+  "host": "DigiPen Institute of Technology",
+  "url": "https://himalayas.app/companies/digipen-institute-of-technology/jobs/course-instructor-position-online-master-s-degree-in-artificial-intelligence-9111717509",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Located in Redmond, Washington, DigiPen Institute of Technology is a private college that offers undergraduate degree programs in Computer Science, Game Design, Digital Audio and Music, and Digital Art and Animation, as well as Master\u2019s degree programs in Computer Science and Digital Art. DigiPen Institute of Technology has been ranked one of the top 5 game ",
+  "action": "Apply with a short teaching or advisory statement and your CV.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "121b171cee2caa4f",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ }
+]
