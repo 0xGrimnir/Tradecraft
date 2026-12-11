@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-11T13:55:23+00:00",
- "total": 329,
- "ai_x_security": 34,
+ "generated_at": "2026-12-11T14:03:55+00:00",
+ "total": 273,
+ "ai_x_security": 28,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 84,
-   "ai_x_security": 29,
+   "count": 66,
+   "ai_x_security": 26,
    "clearance_required": 4,
    "levels": {
     "executive": 4,
     "senior": 18,
-    "lead": 11,
-    "staff": 8,
-    "unknown": 34,
+    "lead": 8,
+    "staff": 7,
+    "unknown": 20,
     "principal": 5,
     "director": 3,
     "manager": 1
@@ -22,10 +22,6 @@
    "salary_disclosed": 46,
    "salary_median": 219000,
    "top_employers": [
-    [
-     "OpenAI",
-     18
-    ],
     [
      "Anthropic",
      4
@@ -36,6 +32,10 @@
     ],
     [
      "SentinelOne",
+     3
+    ],
+    [
+     "OpenAI",
      3
     ],
     [
@@ -51,14 +51,14 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 132,
-   "ai_x_security": 7,
-   "clearance_required": 4,
+   "count": 127,
+   "ai_x_security": 4,
+   "clearance_required": 3,
    "levels": {
-    "unknown": 37,
+    "unknown": 34,
     "director": 7,
-    "principal": 10,
-    "lead": 18,
+    "principal": 9,
+    "lead": 17,
     "staff": 6,
     "manager": 19,
     "executive": 7,
@@ -70,10 +70,6 @@
     [
      "Palo Alto Networks",
      6
-    ],
-    [
-     "OpenAI",
-     5
     ],
     [
      "NBCUniversal",
@@ -90,24 +86,28 @@
     [
      "Anthropic",
      4
+    ],
+    [
+     "Dragonfli Group",
+     4
     ]
    ]
   },
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 109,
-   "ai_x_security": 9,
-   "clearance_required": 5,
+   "count": 105,
+   "ai_x_security": 7,
+   "clearance_required": 4,
    "levels": {
     "senior": 30,
     "director": 5,
-    "principal": 12,
-    "lead": 7,
+    "principal": 11,
+    "lead": 6,
     "manager": 18,
     "executive": 3,
     "staff": 6,
-    "unknown": 28
+    "unknown": 26
    },
    "salary_disclosed": 78,
    "salary_median": 185000,
@@ -121,36 +121,36 @@
      5
     ],
     [
-     "Huntress Labs",
+     "Crowdstrike",
      5
     ],
     [
-     "Crowdstrike",
-     5
+     "Huntress Labs",
+     4
     ],
     [
      "NBCUniversal",
      4
     ],
     [
-     "OpenAI",
-     4
+     "Arctic Wolf",
+     3
     ]
    ]
   },
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 103,
-   "ai_x_security": 5,
+   "count": 93,
+   "ai_x_security": 3,
    "clearance_required": 8,
    "levels": {
     "senior": 29,
-    "unknown": 38,
-    "principal": 11,
+    "unknown": 30,
+    "principal": 10,
     "manager": 15,
     "executive": 1,
-    "lead": 4,
+    "lead": 3,
     "staff": 3,
     "director": 2
    },
@@ -162,10 +162,6 @@
      7
     ],
     [
-     "OpenAI",
-     7
-    ],
-    [
      "NBCUniversal",
      4
     ],
@@ -174,11 +170,15 @@
      4
     ],
     [
-     "Wiz, Inc.",
-     4
+     "Arctic Wolf",
+     3
     ],
     [
-     "Arctic Wolf",
+     "Crowdstrike",
+     3
+    ],
+    [
+     "GuidePoint Security LLC",
      3
     ]
    ]
@@ -186,18 +186,18 @@
   "ai-governance": {
    "label": "AI governance, risk & policy",
    "family": "ai",
-   "count": 38,
-   "ai_x_security": 10,
+   "count": 36,
+   "ai_x_security": 9,
    "clearance_required": 1,
    "levels": {
     "executive": 5,
     "lead": 2,
-    "staff": 2,
+    "staff": 1,
     "unknown": 10,
     "director": 5,
     "principal": 4,
     "senior": 6,
-    "manager": 4
+    "manager": 3
    },
    "salary_disclosed": 29,
    "salary_median": 175000,
@@ -231,14 +231,14 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 78,
-   "ai_x_security": 12,
-   "clearance_required": 3,
+   "count": 68,
+   "ai_x_security": 10,
+   "clearance_required": 2,
    "levels": {
     "senior": 17,
-    "unknown": 31,
-    "lead": 7,
-    "principal": 4,
+    "unknown": 23,
+    "lead": 6,
+    "principal": 3,
     "director": 4,
     "staff": 6,
     "manager": 6,
@@ -247,10 +247,6 @@
    "salary_disclosed": 46,
    "salary_median": 195400,
    "top_employers": [
-    [
-     "OpenAI",
-     8
-    ],
     [
      "STN Incorporated",
      3
@@ -270,32 +266,32 @@
     [
      "Lockheed Martin Corporation",
      2
+    ],
+    [
+     "Crowdstrike",
+     2
     ]
    ]
   },
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 132,
-   "ai_x_security": 15,
+   "count": 124,
+   "ai_x_security": 14,
    "clearance_required": 6,
    "levels": {
     "executive": 13,
     "lead": 15,
     "staff": 13,
-    "unknown": 41,
+    "unknown": 35,
     "senior": 24,
     "principal": 5,
     "director": 8,
-    "manager": 13
+    "manager": 11
    },
    "salary_disclosed": 91,
    "salary_median": 210600,
    "top_employers": [
-    [
-     "OpenAI",
-     7
-    ],
     [
      "Anthropic",
      5
@@ -309,11 +305,15 @@
      3
     ],
     [
-     "Wiz, Inc.",
-     3
+     "Coalition",
+     2
     ],
     [
-     "Coalition",
+     "SentinelOne",
+     2
+    ],
+    [
+     "OpenAI",
      2
     ]
    ]
@@ -321,26 +321,22 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 136,
-   "ai_x_security": 28,
-   "clearance_required": 7,
+   "count": 96,
+   "ai_x_security": 24,
+   "clearance_required": 4,
    "levels": {
     "executive": 4,
     "senior": 22,
-    "lead": 20,
-    "staff": 13,
-    "unknown": 52,
+    "lead": 11,
+    "staff": 12,
+    "unknown": 32,
     "principal": 6,
     "director": 7,
-    "manager": 12
+    "manager": 2
    },
-   "salary_disclosed": 68,
-   "salary_median": 233762,
+   "salary_disclosed": 67,
+   "salary_median": 233400,
    "top_employers": [
-    [
-     "OpenAI",
-     39
-    ],
     [
      "Anthropic",
      7
@@ -360,15 +356,19 @@
     [
      "NVIDIA",
      3
+    ],
+    [
+     "Bishop Fox",
+     3
     ]
    ]
   }
  },
  "sources": {
   "himalayas": 202,
-  "greenhouse": 38,
+  "greenhouse": 35,
   "jobicy": 27,
-  "ashby": 60,
+  "ashby": 7,
   "remoteok": 1,
   "workable": 1
  },

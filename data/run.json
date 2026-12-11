@@ -1,9 +1,9 @@
 {
- "ran_at": "2026-12-11T13:52:11+00:00",
+ "ran_at": "2026-12-11T14:00:43+00:00",
  "jobs": {
   "fetched": 6342,
-  "in_scope": 495,
-  "unique": 329,
+  "in_scope": 422,
+  "unique": 273,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
@@ -42,8 +42,8 @@
   }
  },
  "ops": {
-  "kept": 195,
-  "fetched": 289,
+  "kept": 160,
+  "fetched": 215,
   "sources": {
    "sec-deadlines": "ok 44",
    "ai-deadlines": "ok 0",
@@ -57,7 +57,7 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 92"
+   "job-feeds (teaching, advisory)": "ok 18"
   },
   "curated_problems": []
  },
