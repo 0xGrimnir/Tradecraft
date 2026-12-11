@@ -1,94 +1,94 @@
 {
- "generated_at": "2026-12-11T14:03:55+00:00",
- "total": 273,
- "ai_x_security": 28,
+ "generated_at": "2026-12-11T17:03:59+00:00",
+ "total": 1355,
+ "ai_x_security": 98,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 66,
-   "ai_x_security": 26,
-   "clearance_required": 4,
+   "count": 346,
+   "ai_x_security": 92,
+   "clearance_required": 14,
    "levels": {
-    "executive": 4,
-    "senior": 18,
-    "lead": 8,
-    "staff": 7,
-    "unknown": 20,
-    "principal": 5,
-    "director": 3,
-    "manager": 1
+    "principal": 32,
+    "director": 14,
+    "executive": 6,
+    "lead": 48,
+    "staff": 35,
+    "manager": 9,
+    "senior": 95,
+    "unknown": 107
    },
-   "salary_disclosed": 46,
-   "salary_median": 219000,
+   "salary_disclosed": 233,
+   "salary_median": 214000,
    "top_employers": [
     [
-     "Anthropic",
-     4
-    ],
-    [
      "NVIDIA",
-     3
+     10
     ],
     [
-     "SentinelOne",
-     3
+     "Zscaler",
+     5
     ],
     [
-     "OpenAI",
-     3
-    ],
-    [
-     "Bishop Fox",
-     3
+     "Reddit",
+     5
     ],
     [
      "Lockheed Martin Corporation",
-     2
+     5
+    ],
+    [
+     "SentinelOne",
+     5
+    ],
+    [
+     "Walmart - Internal",
+     4
     ]
    ]
   },
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 127,
-   "ai_x_security": 4,
-   "clearance_required": 3,
+   "count": 447,
+   "ai_x_security": 16,
+   "clearance_required": 18,
    "levels": {
-    "unknown": 34,
-    "director": 7,
-    "principal": 9,
-    "lead": 17,
-    "staff": 6,
-    "manager": 19,
-    "executive": 7,
-    "senior": 28
+    "lead": 51,
+    "staff": 25,
+    "senior": 114,
+    "unknown": 133,
+    "director": 33,
+    "principal": 29,
+    "manager": 51,
+    "executive": 11
    },
-   "salary_disclosed": 87,
-   "salary_median": 190000,
+   "salary_disclosed": 293,
+   "salary_median": 193000,
    "top_employers": [
+    [
+     "Crowdstrike",
+     8
+    ],
     [
      "Palo Alto Networks",
      6
     ],
     [
-     "NBCUniversal",
-     4
-    ],
-    [
      "GuidePoint Security LLC",
-     4
+     6
     ],
     [
-     "At-Bay",
-     4
+     "Peraton",
+     5
     ],
     [
-     "Anthropic",
-     4
+     "True Zero Technologies",
+     5
     ],
     [
-     "Dragonfli Group",
+     "NBCUniversal",
      4
     ]
    ]
@@ -96,280 +96,279 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 105,
-   "ai_x_security": 7,
-   "clearance_required": 4,
+   "count": 346,
+   "ai_x_security": 23,
+   "clearance_required": 13,
    "levels": {
-    "senior": 30,
-    "director": 5,
-    "principal": 11,
-    "lead": 6,
-    "manager": 18,
-    "executive": 3,
-    "staff": 6,
-    "unknown": 26
+    "principal": 31,
+    "director": 21,
+    "staff": 18,
+    "senior": 100,
+    "unknown": 101,
+    "lead": 28,
+    "manager": 41,
+    "executive": 6
    },
-   "salary_disclosed": 78,
-   "salary_median": 185000,
+   "salary_disclosed": 236,
+   "salary_median": 186125,
    "top_employers": [
     [
-     "SentinelOne",
-     6
+     "Crowdstrike",
+     15
+    ],
+    [
+     "GuidePoint Security LLC",
+     8
     ],
     [
      "Palo Alto Networks",
+     7
+    ],
+    [
+     "SentinelOne",
+     7
+    ],
+    [
+     "AHEAD",
      5
     ],
     [
-     "Crowdstrike",
+     "Zscaler",
      5
-    ],
-    [
-     "Huntress Labs",
-     4
-    ],
-    [
-     "NBCUniversal",
-     4
-    ],
-    [
-     "Arctic Wolf",
-     3
     ]
    ]
   },
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 93,
-   "ai_x_security": 3,
-   "clearance_required": 8,
+   "count": 268,
+   "ai_x_security": 14,
+   "clearance_required": 21,
    "levels": {
-    "senior": 29,
-    "unknown": 30,
-    "principal": 10,
-    "manager": 15,
-    "executive": 1,
-    "lead": 3,
-    "staff": 3,
-    "director": 2
+    "principal": 25,
+    "staff": 14,
+    "director": 16,
+    "manager": 27,
+    "senior": 75,
+    "unknown": 88,
+    "lead": 20,
+    "executive": 3
    },
-   "salary_disclosed": 67,
-   "salary_median": 180000,
+   "salary_disclosed": 180,
+   "salary_median": 182000,
    "top_employers": [
     [
      "Palo Alto Networks",
-     7
+     9
     ],
     [
      "NBCUniversal",
-     4
-    ],
-    [
-     "At-Bay",
-     4
-    ],
-    [
-     "Arctic Wolf",
-     3
+     5
     ],
     [
      "Crowdstrike",
-     3
+     5
     ],
     [
      "GuidePoint Security LLC",
-     3
+     5
+    ],
+    [
+     "Arctic Wolf",
+     4
+    ],
+    [
+     "Zscaler",
+     4
     ]
    ]
   },
   "ai-governance": {
    "label": "AI governance, risk & policy",
    "family": "ai",
-   "count": 36,
-   "ai_x_security": 9,
-   "clearance_required": 1,
+   "count": 181,
+   "ai_x_security": 37,
+   "clearance_required": 5,
    "levels": {
+    "principal": 24,
     "executive": 5,
-    "lead": 2,
-    "staff": 1,
-    "unknown": 10,
-    "director": 5,
-    "principal": 4,
-    "senior": 6,
-    "manager": 3
+    "director": 19,
+    "lead": 22,
+    "manager": 20,
+    "senior": 41,
+    "staff": 5,
+    "unknown": 45
    },
-   "salary_disclosed": 29,
-   "salary_median": 175000,
+   "salary_disclosed": 133,
+   "salary_median": 200000,
    "top_employers": [
     [
      "Crowdstrike",
-     5
+     15
     ],
     [
-     "Biogen",
-     1
+     "Blackbaud",
+     6
     ],
     [
-     "Abnormal Security",
-     1
+     "Accenture",
+     4
+    ],
+    [
+     "AHEAD",
+     3
+    ],
+    [
+     "DXC Technology",
+     2
     ],
     [
      "Humana",
-     1
-    ],
-    [
-     "Datavant",
-     1
-    ],
-    [
-     "Veracode",
-     1
+     2
     ]
    ]
   },
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 68,
-   "ai_x_security": 10,
-   "clearance_required": 2,
+   "count": 243,
+   "ai_x_security": 27,
+   "clearance_required": 22,
    "levels": {
-    "senior": 17,
-    "unknown": 23,
-    "lead": 6,
-    "principal": 3,
-    "director": 4,
-    "staff": 6,
-    "manager": 6,
-    "executive": 3
+    "principal": 18,
+    "lead": 20,
+    "staff": 17,
+    "senior": 76,
+    "unknown": 84,
+    "director": 11,
+    "manager": 13,
+    "executive": 4
    },
-   "salary_disclosed": 46,
-   "salary_median": 195400,
+   "salary_disclosed": 161,
+   "salary_median": 187500,
    "top_employers": [
     [
      "STN Incorporated",
-     3
+     5
     ],
     [
-     "Agile Defense",
-     3
+     "CACI International Inc",
+     5
     ],
     [
-     "Anthropic",
-     3
+     "NVIDIA",
+     4
     ],
     [
      "Bishop Fox",
-     3
-    ],
-    [
-     "Lockheed Martin Corporation",
-     2
+     4
     ],
     [
      "Crowdstrike",
-     2
+     3
+    ],
+    [
+     "Coalfire",
+     3
     ]
    ]
   },
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 124,
-   "ai_x_security": 14,
-   "clearance_required": 6,
+   "count": 757,
+   "ai_x_security": 49,
+   "clearance_required": 46,
    "levels": {
-    "executive": 13,
-    "lead": 15,
-    "staff": 13,
-    "unknown": 35,
-    "senior": 24,
-    "principal": 5,
-    "director": 8,
-    "manager": 11
+    "principal": 49,
+    "director": 52,
+    "executive": 19,
+    "lead": 93,
+    "staff": 48,
+    "manager": 66,
+    "senior": 182,
+    "unknown": 248
    },
-   "salary_disclosed": 91,
-   "salary_median": 210600,
+   "salary_disclosed": 493,
+   "salary_median": 195300,
    "top_employers": [
     [
-     "Anthropic",
-     5
-    ],
-    [
-     "Chainguard",
-     4
-    ],
-    [
      "Accenture",
-     3
+     12
     ],
     [
-     "Coalition",
-     2
+     "GuidePoint Security LLC",
+     10
     ],
     [
-     "SentinelOne",
-     2
+     "Walmart - Internal",
+     9
     ],
     [
-     "OpenAI",
-     2
+     "Peraton",
+     8
+    ],
+    [
+     "NVIDIA",
+     6
+    ],
+    [
+     "Dropbox",
+     5
     ]
    ]
   },
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 96,
-   "ai_x_security": 24,
-   "clearance_required": 4,
+   "count": 488,
+   "ai_x_security": 68,
+   "clearance_required": 20,
    "levels": {
-    "executive": 4,
-    "senior": 22,
-    "lead": 11,
-    "staff": 12,
-    "unknown": 32,
-    "principal": 6,
-    "director": 7,
-    "manager": 2
+    "principal": 48,
+    "director": 21,
+    "executive": 7,
+    "lead": 63,
+    "staff": 53,
+    "manager": 17,
+    "senior": 126,
+    "unknown": 153
    },
-   "salary_disclosed": 67,
-   "salary_median": 233400,
+   "salary_disclosed": 327,
+   "salary_median": 218900,
    "top_employers": [
+    [
+     "NVIDIA",
+     10
+    ],
+    [
+     "Bask Health",
+     10
+    ],
+    [
+     "Reddit",
+     7
+    ],
+    [
+     "Lockheed Martin Corporation",
+     7
+    ],
     [
      "Anthropic",
      7
     ],
     [
      "SentinelOne",
-     5
-    ],
-    [
-     "ClickUp",
-     4
-    ],
-    [
-     "Cantina Labs",
-     4
-    ],
-    [
-     "NVIDIA",
-     3
-    ],
-    [
-     "Bishop Fox",
-     3
+     6
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 202,
+  "himalayas": 1279,
   "greenhouse": 35,
-  "jobicy": 27,
+  "jobicy": 33,
   "ashby": 7,
-  "remoteok": 1,
   "workable": 1
  },
  "codebook": [

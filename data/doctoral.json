@@ -56,8 +56,17 @@
     "https://www.online.msstate.edu/phcse"
    ],
    "checked": "2026-12-05",
-   "changes": [],
-   "last_changed": ""
+   "changes": [
+    {
+     "url": "https://www.online.msstate.edu/phcse",
+     "changed_on": "2026-12-11T16:42:18+00:00",
+     "added": [
+      "Contact Us Tyranni Outlaw Online Enrollment Services Coordinator General Program Questions Assistance with Admissions Process & Requirements to283@msstate.edu 662-325-8545 Anusha Rijal Retention & Engagement Coach Current Student Inquires Academic & Support Services Assistance a.",
+      "Jankun-Kelly Computer Science and Engineering Graduate Coordinator tjk@cse.msstate.edu 662-325-7504 Olivia Lane Engineering Online Education Coordinator olane@bagley.msstate.edu 662-325-3786 Department of Computer Science and Engineering See department page Frequently Asked Quest"
+     ]
+    }
+   ],
+   "last_changed": "2026-12-11T16:42:18+00:00"
   },
   {
    "school": "Nova Southeastern University",
@@ -197,5 +206,5 @@
   }
  ],
  "brief": {},
- "checked_at": "2026-12-11T14:00:43+00:00"
+ "checked_at": "2026-12-11T16:42:18+00:00"
 }
