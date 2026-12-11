@@ -41,14 +41,15 @@ def from_jobs(rows: list[dict]) -> list[Opportunity]:
     for j in rows:
         title = j.get("title", "")
         board = re.search(r"advisory board|board (member|director|of directors)|\badvisor\b", title, re.I)
-        kind = "board" if board else "teach"
+        kind = "paid" if j.get("gig") else ("board" if board else "teach")
         out.append(Opportunity(
             kind=kind, title=title, host=j.get("company", ""), url=j.get("url", ""), source=f"jobs:{j.get('source')}",
             location=j.get("location", ""), mode="remote" if j.get("work_mode") == "remote" else "",
             deadline=(j.get("closes_at") or "")[:10], deadline_note="Posted " + (j.get("posted_at") or "")[:10],
             pay=j.get("pay", ""), summary=(j.get("description") or "")[:360],
-            action="Apply with a short teaching or advisory statement and your CV.",
-            attribution=j.get("attribution", ""), board_type="startup" if board else "",
+            action=("Apply; these are short paid projects writing or grading security tasks for AI labs." if j.get("gig")
+                    else "Apply with a short teaching or advisory statement and your CV."),
+            attribution=j.get("attribution", ""), board_type="startup" if board and not j.get("gig") else "",
             tier=3, credit="title" if board else "pay", reach=1, effort="ongoing",
             tags=feeds.tags_for(f"{title} {j.get('description', '')[:600]}")))
     return out

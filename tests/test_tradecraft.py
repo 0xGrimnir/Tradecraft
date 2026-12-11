@@ -90,6 +90,8 @@ class Gating(unittest.TestCase):
         self.assertIsNone(pipeline.enrich(job("Detection Engineer II"), CFG))
         self.assertIsNone(pipeline.enrich(job("Junior SOC Analyst"), CFG))
         self.assertIsNone(pipeline.enrich(job("Senior Detection Engineer ", work_mode="onsite", location="Austin, TX"), CFG))
+        self.assertIsNone(pipeline.enrich(job("AI Red Team Specialist", company="Mercor"), CFG))
+        self.assertIsNone(pipeline.enrich(job("Senior Applied AI Architect (Brazil)"), CFG))
         unstated = pipeline.enrich(job("AI Red Team Engineer"), CFG)
         self.assertEqual(unstated.seniority, "unknown")
 
@@ -129,6 +131,7 @@ class Feeds(unittest.TestCase):
         rows = [{"name": "CCS", "year": 2027, "description": "ACM Conference on Computer and Communications Security",
                  "link": "https://x", "deadline": ["2027-01-15 23:59", "2027-04-19 23:59"], "place": "Atlanta, GA, USA",
                  "tags": ["SEC", "TOP4"]},
+                {"name": "ASE", "year": 2027, "deadline": ["2027-03-10 23:59"], "place": "x", "tags": ["SE", "CONF"]},
                 {"name": "Old", "year": 2026, "deadline": ["2026-01-01 23:59"], "place": "x"}]
         got = feeds.parse_sec_deadlines(rows, TODAY)
         self.assertEqual(len(got), 1)
@@ -179,7 +182,8 @@ class Feeds(unittest.TestCase):
              "agencies": [{"name": "National Institute of Standards and Technology"}], "regulations_dot_gov_url": "https://r"},
             {"title": "Fisheries of the Exclusive Economic Zone", "abstract": "Quota.", "comments_close_on": "2027-01-20",
              "html_url": "https://fr/2", "agencies": [{"name": "NOAA"}]},
-            {"title": "Cybersecurity Incident Reporting", "comments_close_on": "2026-11-01", "html_url": "https://fr/3"}]}
+            {"title": "Cybersecurity Incident Reporting", "comments_close_on": "2026-11-01", "html_url": "https://fr/3"},
+            {"title": "Privacy Act of 1974; System of Records", "abstract": "cyber cyber", "comments_close_on": "2027-01-20", "html_url": "https://fr/4"}]}
         got = feeds.parse_federal_register(payload, TODAY)
         self.assertEqual([o.url for o in got], ["https://fr/1"])
         self.assertEqual((got[0].tier, got[0].kind), (1, "comment"))

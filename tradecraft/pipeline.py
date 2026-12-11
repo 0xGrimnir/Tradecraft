@@ -24,8 +24,8 @@ from .net import FetchError
 from .ops import collect as ops_collect
 from .ops.feeds import SEC_AI
 from .sources import apis, ats
-from .taxonomy import (INDY_METRO, LANE_BY_ID, PROFILE_TERMS, STAFFING_FIRMS, STAFFING_PHRASES, classify, codebook,
-                       is_ai_x_security)
+from .taxonomy import (AI_GIG_FIRMS, COUNTRY_IN_TITLE, INDY_METRO, LANE_BY_ID, PROFILE_TERMS, STAFFING_FIRMS,
+                       STAFFING_PHRASES, classify, codebook, is_ai_x_security)
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = {
@@ -37,6 +37,7 @@ PRIORITY = {"greenhouse": 0, "lever": 0, "ashby": 0, "smartrecruiters": 0, "work
             "usajobs": 1, "himalayas": 3, "remotive": 4, "jobicy": 5, "remoteok": 6, "adzuna": 7, "jooble": 8}
 LEVEL_PTS = {"executive": 12, "director": 12, "principal": 12, "staff": 10, "lead": 10, "manager": 9,
              "senior": 8, "unknown": 3}
+_EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]")
 _CITY_ST = re.compile(r"([A-Za-z .'-]+),\s*([A-Z]{2})\b")
 _NOT_US = re.compile(r"\b(EMEA|Europe|EU only|UK only|United Kingdom|Canada only|LATAM|APAC|India|Philippines|"
                      r"Germany|Poland|Brazil|Mexico|Australia|Singapore|Israel)\b", re.I)
@@ -51,6 +52,9 @@ def now() -> datetime:
 def enrich(job: Job, cfg: dict) -> Job | None:
     prof = cfg.get("profile", {})
     if job.closes_at and job.closes_at < now().isoformat():
+        return None
+    job.title = _EMOJI.sub("", job.title).strip(" -|·")
+    if AI_GIG_FIRMS.search(job.company) or COUNTRY_IN_TITLE.search(job.title):
         return None
     job.lanes = classify(job.title, job.description, job.usajobs_series or None)
     if not job.lanes:
@@ -221,7 +225,7 @@ def side_row(j: Job) -> dict:
     if j.salary_min:
         pay = f"${j.salary_min:,.0f}" + (f"–${j.salary_max:,.0f}" if j.salary_max and j.salary_max != j.salary_min else "") \
               + (" an hour" if j.salary_period == "hour" else " a year" if j.salary_period == "year" else "")
-    return {"title": j.title, "company": j.company, "url": j.url, "source": j.source, "location": j.location,
+    return {"title": _EMOJI.sub("", j.title).strip(), "company": j.company, "gig": bool(AI_GIG_FIRMS.search(j.company)), "url": j.url, "source": j.source, "location": j.location,
             "work_mode": "remote", "closes_at": j.closes_at, "posted_at": j.posted_at, "pay": pay,
             "description": j.description[:800], "attribution": j.attribution}
 
@@ -249,8 +253,8 @@ def run_jobs(cfg: dict, out: Path, only: set[str] | None, today: datetime) -> di
                 status[label] = f"ok {len(batch)}"
             except Exception as e:
                 status[label] = f"error: {e}"
-    side = [side_row(j) for j in raw if SIDE_TITLE.search(j.title) and SEC_AI.search(j.title)
-            and infer_work_mode(j.title, j.location, j.description, j.work_mode) == "remote"]
+    side = [side_row(j) for j in raw if (AI_GIG_FIRMS.search(j.company) or SIDE_TITLE.search(j.title))
+            and SEC_AI.search(j.title) and infer_work_mode(j.title, j.location, j.description, j.work_mode) == "remote"]
     (out / "_side.json").write_text(json.dumps(side))
     kept = [j for j in (enrich(j, cfg) for j in raw) if j]
     jobs = deduplicate(kept)

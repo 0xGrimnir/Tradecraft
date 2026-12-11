@@ -4,6 +4,8 @@
 # Employer boards read straight from their applicant tracking system. A slug that
 # doesn't resolve shows as an error in data/run.json and can be removed.
 # `python -m tradecraft.add <careers url> "Name"` prints a block to paste here.
+# Boards that returned 404 on 11 Dec 2026 were removed (CrowdStrike, Rapid7, Arctic Wolf and others
+# use Workday or private boards with no public postings endpoint).
 employers = [
   # AI labs and AI security
   { ats = "greenhouse", slug = "anthropic", name = "Anthropic" },
@@ -11,54 +13,29 @@ employers = [
   { ats = "ashby", slug = "cohere", name = "Cohere" },
   { ats = "greenhouse", slug = "scaleai", name = "Scale AI" },
   { ats = "ashby", slug = "lakera.ai", name = "Lakera" },
-  { ats = "ashby", slug = "haizelabs", name = "Haize Labs" },
-  { ats = "ashby", slug = "grayswan", name = "Gray Swan AI" },
-  { ats = "ashby", slug = "dreadnode", name = "Dreadnode" },
-  { ats = "ashby", slug = "xbow", name = "XBOW" },
   { ats = "greenhouse", slug = "hiddenlayer", name = "HiddenLayer" },
-  { ats = "ashby", slug = "protectai", name = "Protect AI" },
-  { ats = "ashby", slug = "noma-security", name = "Noma Security" },
-  { ats = "ashby", slug = "pillar-security", name = "Pillar Security" },
-  { ats = "ashby", slug = "metr", name = "METR" },
-  { ats = "ashby", slug = "apollo-research", name = "Apollo Research" },
   { ats = "lever", slug = "palantir", name = "Palantir" },
   { ats = "workable", slug = "huggingface", name = "Hugging Face" },
   # MDR, DFIR, detection and threat intel
   { ats = "greenhouse", slug = "sentinellabs", name = "SentinelOne" },
-  { ats = "greenhouse", slug = "sentinelone", name = "SentinelOne" },
   { ats = "greenhouse", slug = "huntress", name = "Huntress" },
-  { ats = "lever", slug = "huntress", name = "Huntress" },
-  { ats = "greenhouse", slug = "redcanary", name = "Red Canary" },
   { ats = "greenhouse", slug = "expel", name = "Expel" },
-  { ats = "greenhouse", slug = "arcticwolfnetworks", name = "Arctic Wolf" },
   { ats = "greenhouse", slug = "recordedfuture", name = "Recorded Future" },
-  { ats = "greenhouse", slug = "blackpointcyber", name = "Blackpoint Cyber" },
-  { ats = "greenhouse", slug = "binarydefense", name = "Binary Defense" },
   { ats = "greenhouse", slug = "coalition", name = "Coalition" },
   { ats = "greenhouse", slug = "atbay", name = "At-Bay" },
   { ats = "greenhouse", slug = "tines", name = "Tines" },
-  { ats = "ashby", slug = "torq", name = "Torq" },
-  { ats = "ashby", slug = "dropzoneai", name = "Dropzone AI" },
-  { ats = "greenhouse", slug = "abnormalsecurity", name = "Abnormal Security" },
   { ats = "greenhouse", slug = "wizinc", name = "Wiz" },
   { ats = "greenhouse", slug = "cloudflare", name = "Cloudflare" },
   { ats = "greenhouse", slug = "datadog", name = "Datadog" },
   { ats = "greenhouse", slug = "okta", name = "Okta" },
   { ats = "greenhouse", slug = "elastic", name = "Elastic" },
-  { ats = "greenhouse", slug = "rapid7", name = "Rapid7" },
-  { ats = "greenhouse", slug = "1password", name = "1Password" },
   { ats = "greenhouse", slug = "chainguard", name = "Chainguard" },
   { ats = "ashby", slug = "semgrep", name = "Semgrep" },
   { ats = "ashby", slug = "socket", name = "Socket" },
   { ats = "ashby", slug = "vanta", name = "Vanta" },
-  { ats = "greenhouse", slug = "hackerone", name = "HackerOne" },
   { ats = "greenhouse", slug = "bugcrowd", name = "Bugcrowd" },
-  { ats = "greenhouse", slug = "trailofbits", name = "Trail of Bits" },
   { ats = "greenhouse", slug = "bishopfox", name = "Bishop Fox" },
   { ats = "greenhouse", slug = "specterops", name = "SpecterOps" },
-  { ats = "greenhouse", slug = "horizon3ai", name = "Horizon3.ai" },
-  { ats = "greenhouse", slug = "snyk", name = "Snyk" },
-  { ats = "greenhouse", slug = "crowdstrike", name = "CrowdStrike" },
 ]
 
 [home]

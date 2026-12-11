@@ -122,6 +122,7 @@ EXCLUDE_TITLE = _rx(
     r"customer success|recruiter|recruiting|talent|marketing|copywriter|content writer|social media)\b",
     r"\b(data (annotator|labell?er)|ai trainer|ai tutor|annotation|rater|evaluator)\b",
     r"\b(teacher|instructor|professor|lecturer|tutor)\b",
+    r"\b(product manager|product marketing|product designer|ux designer|graphic designer)\b",
     r"\b(nurse|physician|pharmac|therap|clinic)\w*\b",
     r"\b(intern|internship|apprentice|co-?op)\b",
     r"\bcommission only\b",
@@ -134,8 +135,14 @@ STAFFING_FIRMS = _rx(
     r"\bhays\b", r"cynet", r"tandym", r"cybercoders", r"collabera", r"judge group", r"\byoh\b", r"lancesoft",
     r"pyramid consulting", r"mindlance", r"diverse lynx", r"system one", r"akkodis", r"russell tobin",
     r"bcforward", r"sunrise systems", r"genuine talent", r"aston carter", r"rose international",
-    r"spectraforce", r"net2source", r"jobot", r"motion recruitment", r"dice", r"crossover", r"turing",
+    r"spectraforce", r"net2source", r"jobot", r"lifelancer", r"motion recruitment", r"dice", r"crossover", r"turing",
 )
+# Marketplaces that hire practitioners to write and grade AI training data. Their
+# postings are side work, not a next job: they go to the desk as paid expert work.
+AI_GIG_FIRMS = _rx(r"\bmercor\b", r"alignerr", r"outlier", r"xperteez", r"data ?annotation", r"\binvisible technologies\b",
+                   r"\bsurge ?ai\b", r"\bmicro1\b", r"\bturing\b", r"\bhandshake ai\b", r"\bsnorkel\b", r"\bscale ai.*(contributor|remotasks)")
+COUNTRY_IN_TITLE = re.compile(r"\b(Brazil|Mexico|India|Canada|UK|United Kingdom|Germany|France|Poland|Ireland|Japan|Singapore|"
+                              r"Australia|Israel|Spain|Netherlands|LATAM|EMEA|APAC|Philippines|Argentina|Colombia)\b")
 STAFFING_PHRASES = _rx(r"on behalf of (our|a) client", r"our client,? a", r"\bw2 contract\b",
                        r"contract[- ]to[- ]hire", r"\bc2h\b")
 

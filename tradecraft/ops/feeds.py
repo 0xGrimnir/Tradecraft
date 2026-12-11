@@ -76,8 +76,10 @@ def parse_sec_deadlines(rows: list, today: str) -> list[Opportunity]:
         future = sorted(d for d in (_iso_date(x) for x in dls) if d and d >= today)
         if not future:
             continue
-        tags_raw = c.get("tags") or []
-        tier = 1 if "TOP4" in tags_raw else (2 if "ASTAR" in tags_raw or "ASTAR" in str(tags_raw) else 3)
+        tags_raw = [str(t) for t in (c.get("tags") or [])]
+        if not {"SEC", "PRIV", "CRYPTO"} & set(tags_raw):
+            continue                                 # software-engineering and other venues in the same file
+        tier = 1 if "TOP4" in tags_raw else (2 if {"ASTAR", "CORE-A"} & set(tags_raw) else 3)
         name = f"{c.get('name', '')} {c.get('year', '')}".strip()
         text = f"{c.get('name', '')} {c.get('description', '')}"
         t = sorted(set(["security"] + tags_for(text)))
@@ -216,7 +218,7 @@ def fetch_dev_events(cfg: dict) -> list[Opportunity]:
 
 def parse_ctftime(rows: list, min_weight: float, limit: int) -> list[Opportunity]:
     out = []
-    for e in rows or []:
+    for e in sorted(rows or [], key=lambda e: -float(e.get("weight") or 0)):
         if e.get("onsite") or (e.get("restrictions") or "Open") != "Open":
             continue
         if float(e.get("weight") or 0) < min_weight:
@@ -231,7 +233,6 @@ def parse_ctftime(rows: list, min_weight: float, limit: int) -> list[Opportunity
             action="Enter solo or with a team; publish a write-up afterwards.",
             attribution=f"CTFtime ({e.get('ctftime_url', '')})", tier=2 if float(e.get("weight") or 0) >= 50 else 3,
             credit="ranking", reach=1, effort="days", tags=["security"]))
-    out.sort(key=lambda o: -float(re.search(r"weight ([\d.]+)", o.summary).group(1)))
     return out[:limit]
 
 
@@ -280,6 +281,10 @@ FR_TOPIC = re.compile(r"artificial intelligence|\bAI\b|machine learning|cyber|in
                       r"post-quantum|critical infrastructure|incident report|privacy|data broker|algorithm", re.I)
 
 
+FR_NOISE = re.compile(r"information collection|paperwork reduction|privacy act of 1974|system of records|matching program|"
+                      r"sunshine act|meeting notice|charter renewal", re.I)
+
+
 def parse_federal_register(payload: dict, today: str) -> list[Opportunity]:
     out = []
     for d in payload.get("results") or []:
@@ -287,6 +292,8 @@ def parse_federal_register(payload: dict, today: str) -> list[Opportunity]:
         if not close or close < today:
             continue
         text = f"{d.get('title', '')} {d.get('abstract') or ''}"
+        if FR_NOISE.search(d.get("title", "")):
+            continue
         if not FR_TOPIC.search(d.get("title", "")) and len(FR_TOPIC.findall(d.get("abstract") or "")) < 2:
             continue
         agencies = ", ".join(a.get("name", "") for a in d.get("agencies") or [] if a.get("name"))
@@ -449,17 +456,21 @@ def parse_mastodon(rows: list, instance: str, today: str, max_age: int = 7) -> l
 
 
 def fetch_mastodon(cfg: dict) -> list[Opportunity]:
-    out, seen = [], set()
+    out, seen, errors, ok = [], set(), [], 0
     for inst in cfg["press"]["mastodon_instances"]:
         for tag in cfg["press"]["hashtags"]:
             try:
                 rows = get_json(f"https://{inst}/api/v1/timelines/tag/{tag}", {"limit": 40})
-            except FetchError:
+                ok += 1
+            except FetchError as e:
+                errors.append(str(e))
                 continue
             for o in parse_mastodon(rows, inst, _today()):
                 if o.url not in seen:
                     seen.add(o.url)
                     out.append(o)
+    if not ok and errors:
+        raise FetchError(f"mastodon: every timeline failed ({errors[0]})")
     return out
 
 
