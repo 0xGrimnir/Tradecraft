@@ -1,33 +1,29 @@
 {
- "generated_at": "2026-12-11T13:04:19+00:00",
- "total": 366,
- "ai_x_security": 56,
+ "generated_at": "2026-12-11T13:55:23+00:00",
+ "total": 329,
+ "ai_x_security": 34,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 110,
-   "ai_x_security": 50,
+   "count": 84,
+   "ai_x_security": 29,
    "clearance_required": 4,
    "levels": {
     "executive": 4,
-    "senior": 29,
-    "lead": 12,
-    "staff": 9,
-    "unknown": 46,
+    "senior": 18,
+    "lead": 11,
+    "staff": 8,
+    "unknown": 34,
     "principal": 5,
     "director": 3,
-    "manager": 2
+    "manager": 1
    },
-   "salary_disclosed": 65,
-   "salary_median": 187200,
+   "salary_disclosed": 46,
+   "salary_median": 219000,
    "top_employers": [
     [
      "OpenAI",
-     19
-    ],
-    [
-     "Mercor",
      18
     ],
     [
@@ -43,37 +39,37 @@
      3
     ],
     [
-     "Alignerr",
+     "Bishop Fox",
      3
+    ],
+    [
+     "Lockheed Martin Corporation",
+     2
     ]
    ]
   },
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 139,
-   "ai_x_security": 9,
+   "count": 132,
+   "ai_x_security": 7,
    "clearance_required": 4,
    "levels": {
-    "unknown": 42,
+    "unknown": 37,
     "director": 7,
     "principal": 10,
-    "lead": 19,
+    "lead": 18,
     "staff": 6,
-    "manager": 20,
-    "executive": 6,
-    "senior": 29
+    "manager": 19,
+    "executive": 7,
+    "senior": 28
    },
-   "salary_disclosed": 88,
-   "salary_median": 189600,
+   "salary_disclosed": 87,
+   "salary_median": 190000,
    "top_employers": [
     [
      "Palo Alto Networks",
      6
-    ],
-    [
-     "Mercor",
-     5
     ],
     [
      "OpenAI",
@@ -90,38 +86,42 @@
     [
      "At-Bay",
      4
+    ],
+    [
+     "Anthropic",
+     4
     ]
    ]
   },
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 116,
-   "ai_x_security": 10,
+   "count": 109,
+   "ai_x_security": 9,
    "clearance_required": 5,
    "levels": {
-    "senior": 31,
+    "senior": 30,
     "director": 5,
     "principal": 12,
-    "lead": 8,
-    "manager": 19,
+    "lead": 7,
+    "manager": 18,
     "executive": 3,
-    "staff": 7,
-    "unknown": 31
+    "staff": 6,
+    "unknown": 28
    },
-   "salary_disclosed": 80,
+   "salary_disclosed": 78,
    "salary_median": 185000,
    "top_employers": [
-    [
-     "Huntress Labs",
-     6
-    ],
     [
      "SentinelOne",
      6
     ],
     [
      "Palo Alto Networks",
+     5
+    ],
+    [
+     "Huntress Labs",
      5
     ],
     [
@@ -133,7 +133,7 @@
      4
     ],
     [
-     "Mercor",
+     "OpenAI",
      4
     ]
    ]
@@ -141,20 +141,20 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 113,
-   "ai_x_security": 8,
+   "count": 103,
+   "ai_x_security": 5,
    "clearance_required": 8,
    "levels": {
-    "senior": 32,
-    "unknown": 44,
+    "senior": 29,
+    "unknown": 38,
     "principal": 11,
     "manager": 15,
     "executive": 1,
     "lead": 4,
-    "staff": 4,
+    "staff": 3,
     "director": 2
    },
-   "salary_disclosed": 71,
+   "salary_disclosed": 67,
    "salary_median": 180000,
    "top_employers": [
     [
@@ -164,10 +164,6 @@
     [
      "OpenAI",
      7
-    ],
-    [
-     "Mercor",
-     5
     ],
     [
      "NBCUniversal",
@@ -180,6 +176,10 @@
     [
      "Wiz, Inc.",
      4
+    ],
+    [
+     "Arctic Wolf",
+     3
     ]
    ]
   },
@@ -187,28 +187,24 @@
    "label": "AI governance, risk & policy",
    "family": "ai",
    "count": 38,
-   "ai_x_security": 11,
+   "ai_x_security": 10,
    "clearance_required": 1,
    "levels": {
     "executive": 5,
     "lead": 2,
     "staff": 2,
-    "unknown": 11,
+    "unknown": 10,
     "director": 5,
     "principal": 4,
-    "senior": 5,
+    "senior": 6,
     "manager": 4
    },
    "salary_disclosed": 29,
-   "salary_median": 190000,
+   "salary_median": 175000,
    "top_employers": [
     [
      "Crowdstrike",
      5
-    ],
-    [
-     "Lifelancer",
-     2
     ],
     [
      "Biogen",
@@ -225,39 +221,35 @@
     [
      "Datavant",
      1
+    ],
+    [
+     "Veracode",
+     1
     ]
    ]
   },
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 105,
-   "ai_x_security": 31,
+   "count": 78,
+   "ai_x_security": 12,
    "clearance_required": 3,
    "levels": {
-    "senior": 27,
-    "unknown": 45,
-    "lead": 9,
+    "senior": 17,
+    "unknown": 31,
+    "lead": 7,
     "principal": 4,
     "director": 4,
-    "staff": 7,
+    "staff": 6,
     "manager": 6,
     "executive": 3
    },
-   "salary_disclosed": 64,
-   "salary_median": 174720,
+   "salary_disclosed": 46,
+   "salary_median": 195400,
    "top_employers": [
-    [
-     "Mercor",
-     19
-    ],
     [
      "OpenAI",
      8
-    ],
-    [
-     "Alignerr",
-     5
     ],
     [
      "STN Incorporated",
@@ -270,31 +262,39 @@
     [
      "Anthropic",
      3
+    ],
+    [
+     "Bishop Fox",
+     3
+    ],
+    [
+     "Lockheed Martin Corporation",
+     2
     ]
    ]
   },
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 142,
-   "ai_x_security": 16,
+   "count": 132,
+   "ai_x_security": 15,
    "clearance_required": 6,
    "levels": {
-    "executive": 12,
-    "lead": 16,
+    "executive": 13,
+    "lead": 15,
     "staff": 13,
-    "unknown": 45,
-    "senior": 27,
+    "unknown": 41,
+    "senior": 24,
     "principal": 5,
     "director": 8,
-    "manager": 16
+    "manager": 13
    },
-   "salary_disclosed": 92,
-   "salary_median": 210300,
+   "salary_disclosed": 91,
+   "salary_median": 210600,
    "top_employers": [
     [
      "OpenAI",
-     8
+     7
     ],
     [
      "Anthropic",
@@ -305,41 +305,41 @@
      4
     ],
     [
-     "Mercor",
-     4
-    ],
-    [
-     "Alignerr",
-     4
-    ],
-    [
      "Accenture",
      3
+    ],
+    [
+     "Wiz, Inc.",
+     3
+    ],
+    [
+     "Coalition",
+     2
     ]
    ]
   },
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 145,
-   "ai_x_security": 31,
+   "count": 136,
+   "ai_x_security": 28,
    "clearance_required": 7,
    "levels": {
     "executive": 4,
-    "senior": 25,
-    "lead": 21,
-    "staff": 14,
-    "unknown": 56,
+    "senior": 22,
+    "lead": 20,
+    "staff": 13,
+    "unknown": 52,
     "principal": 6,
     "director": 7,
     "manager": 12
    },
-   "salary_disclosed": 72,
-   "salary_median": 232690,
+   "salary_disclosed": 68,
+   "salary_median": 233762,
    "top_employers": [
     [
      "OpenAI",
-     41
+     39
     ],
     [
      "Anthropic",
@@ -365,10 +365,10 @@
   }
  },
  "sources": {
-  "himalayas": 234,
-  "greenhouse": 39,
+  "himalayas": 202,
+  "greenhouse": 38,
   "jobicy": 27,
-  "ashby": 64,
+  "ashby": 60,
   "remoteok": 1,
   "workable": 1
  },

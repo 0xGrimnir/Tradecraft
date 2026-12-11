@@ -1222,7 +1222,7 @@
   "kind": "call",
   "title": "USENIX SAIS '27: Conference on Secure Agentic-AI Systems",
   "host": "USENIX",
-  "url": "https://www.usenix.org/node/326600",
+  "url": "https://www.usenix.org/conference/sais27",
   "source": "curated",
   "location": "Santa Clara, CA",
   "mode": "in person",
@@ -1247,7 +1247,7 @@
    "ai",
    "security"
   ],
-  "id": "e2c8ff090bf1f7f1",
+  "id": "50bacfd248fb39a7",
   "standing": 75,
   "standing_parts": {
    "prestige": 30,
@@ -1264,7 +1264,7 @@
   "flags": [
    "new-today"
   ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
+  "first_seen": "2026-12-11T13:52:11+00:00",
   "section": "stage"
  },
  {
@@ -2074,54 +2074,6 @@
   "section": "findings"
  },
  {
-  "kind": "comment",
-  "title": "Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Cybersecurity and Infrastructure Security Agency Vulnerability Assessments",
-  "host": "Homeland Security Department",
-  "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24442/information-collection-activities-submission-to-the-office-of-management-and-budget-for-review-and",
-  "source": "federalregister",
-  "location": "United States",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-04",
-  "deadline_note": "Comments close (Notice)",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "The Infrastructure Security Division (ISD), an office within Cybersecurity and Infrastructure Security Agency (CISA) submits the following information collection request) to the Office of Management and Budget for review and clearance. CISA previously published this information collection request in the Federal Register on July 11, 2026, for a 60-day public comment period. Three comments were received CISA. The purpo",
-  "action": "File a comment on Regulations.gov; signed comments are public and citable.",
-  "attribution": "FederalRegister.gov",
-  "checked": "",
-  "board_type": "",
-  "tier": 1,
-  "credit": "public record",
-  "reach": 2,
-  "effort": "days",
-  "tags": [
-   "policy",
-   "security"
-  ],
-  "id": "0df4cdb805a5cebb",
-  "standing": 69,
-  "standing_parts": {
-   "prestige": 30,
-   "credit": 10,
-   "reach": 9,
-   "fit": 11,
-   "ease": 9
-  },
-  "why": [
-   "flagship venue",
-   "credit: public record"
-  ],
-  "flags": [
-   "new-today"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "credit"
- },
- {
   "kind": "call",
   "title": "CCS 2027: ACM Conference on Computer and Communications Security",
   "host": "ACM Conference on Computer and Communications Security",
@@ -2214,54 +2166,6 @@
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
- },
- {
-  "kind": "comment",
-  "title": "Agency Information Collection Activities; Extension; Medical Records Privacy Act Release Form",
-  "host": "Homeland Security Department, U.S. Customs and Border Protection",
-  "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24767/agency-information-collection-activities-extension-medical-records-privacy-act-release-form",
-  "source": "federalregister",
-  "location": "United States",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-05",
-  "deadline_note": "Comments close (Notice)",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "The Department of Homeland Security, U.S. Customs and Border Protection (CBP) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). The information collection is published in the Federal Register to obtain comments from the public and affected agencies.",
-  "action": "File a comment on Regulations.gov; signed comments are public and citable.",
-  "attribution": "FederalRegister.gov",
-  "checked": "",
-  "board_type": "",
-  "tier": 1,
-  "credit": "public record",
-  "reach": 2,
-  "effort": "days",
-  "tags": [
-   "policy",
-   "security"
-  ],
-  "id": "ea4b27a6d5c9ca72",
-  "standing": 69,
-  "standing_parts": {
-   "prestige": 30,
-   "credit": 10,
-   "reach": 9,
-   "fit": 11,
-   "ease": 9
-  },
-  "why": [
-   "flagship venue",
-   "credit: public record"
-  ],
-  "flags": [
-   "new-today"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "credit"
  },
  {
   "kind": "board",
@@ -3605,6 +3509,54 @@
   "section": "credit"
  },
  {
+  "kind": "call",
+  "title": "ASIA CCS 2027: ACM Asia Conference on Computer and Communications Security",
+  "host": "ACM Asia Conference on Computer and Communications Security",
+  "url": "https://asiaccs2027.cityu.edu.mo/home/index.html",
+  "source": "sec-deadlines",
+  "location": "Macau",
+  "mode": "",
+  "opens": "",
+  "deadline": "2026-12-11",
+  "deadline_note": "Paper deadline (AoE)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: July 12-16, Macau.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "22c2d09a2db46295",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "abroad",
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "stage"
+ },
+ {
   "kind": "comment",
   "title": "Cybersecurity Labeling for Internet of Things",
   "host": "Federal Communications Commission",
@@ -3652,98 +3604,192 @@
   "section": "credit"
  },
  {
-  "kind": "comment",
-  "title": "Privacy Act of 1974; System of Records",
-  "host": "National Credit Union Administration",
-  "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records",
-  "source": "federalregister",
-  "location": "United States",
-  "mode": "remote",
+  "kind": "call",
+  "title": "ESORICS 2027: European Symposium on Research in Computer Security",
+  "host": "European Symposium on Research in Computer Security",
+  "url": "https://www.esorics2027.org/call-for/papers",
+  "source": "sec-deadlines",
+  "location": "Vienna, Austria",
+  "mode": "",
   "opens": "",
   "deadline": "2027-01-08",
-  "deadline_note": "Comments close (Notice)",
+  "deadline_note": "Paper deadline (AoE)",
   "starts": "",
   "ends": "",
   "cost": "",
   "pay": "",
   "eligibility": "",
-  "summary": "Pursuant to the Privacy Act of 1974, as amended, the National Credit Union Administration (NCUA) proposes to create a Privacy Act system of records, NCUA-30, Prospective Permitted Payment Stablecoin Issuer (PPSI) Officials System. The Prospective PPSI Officials System will maintain information collected for the purpose of fulfilling NCUA's obligations under the \"Guiding and Establishing National Innovation for U.S. S",
-  "action": "File a comment on Regulations.gov; signed comments are public and citable.",
-  "attribution": "FederalRegister.gov",
+  "summary": "Academic security venue. Event: September 13-17, Vienna, Austria.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
   "checked": "",
   "board_type": "",
   "tier": 2,
-  "credit": "public record",
+  "credit": "paper",
   "reach": 2,
-  "effort": "days",
+  "effort": "months",
   "tags": [
-   "policy",
    "security"
   ],
-  "id": "cdb6cb601e7b45f8",
+  "id": "e69025780cf14058",
   "standing": 59,
   "standing_parts": {
    "prestige": 20,
-   "credit": 10,
+   "credit": 20,
    "reach": 9,
-   "fit": 11,
-   "ease": 9
+   "fit": 8,
+   "ease": 2
   },
   "why": [
-   "credit: public record"
+   "credit: paper"
   ],
   "flags": [
+   "abroad",
    "new-today"
   ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "credit"
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "stage"
  },
  {
-  "kind": "comment",
-  "title": "Privacy Act of 1974; Matching Program",
-  "host": "Treasury Department",
-  "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25221/privacy-act-of-1974-matching-program",
-  "source": "federalregister",
-  "location": "United States",
-  "mode": "remote",
+  "kind": "call",
+  "title": "ISSTA 2027: ACM SIGSOFT International Symposium on Software Testing and Analysis",
+  "host": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
+  "url": "https://conf.researchr.org/home/issta-2027",
+  "source": "sec-deadlines",
+  "location": "Singapore",
+  "mode": "",
   "opens": "",
   "deadline": "2027-01-11",
-  "deadline_note": "Comments close (Notice)",
+  "deadline_note": "Paper deadline (AoE); Mandatory abstract submission deadline January 8, 2027 (AoE).",
   "starts": "",
   "ends": "",
   "cost": "",
   "pay": "",
   "eligibility": "",
-  "summary": "In accordance with the Privacy Act of 1974, as amended, and Office of Management and Budget Circular No. A-108, the Department of the Treasury gives notice of a new internal matching program. Treasury will conduct a computer matching program involving records maintained in Treasury and government-wide systems of records to evaluate employee compliance with Treasury in-office work requirements and related work- locati",
-  "action": "File a comment as the notice directs; signed comments are public and citable.",
-  "attribution": "FederalRegister.gov",
+  "summary": "Academic security venue. Event: September 7 - 10, Singapore.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
   "checked": "",
   "board_type": "",
   "tier": 2,
-  "credit": "public record",
+  "credit": "paper",
   "reach": 2,
-  "effort": "days",
+  "effort": "months",
   "tags": [
-   "policy",
    "security"
   ],
-  "id": "507c417e1fb8ac98",
+  "id": "b158a6ce3565e158",
   "standing": 59,
   "standing_parts": {
    "prestige": 20,
-   "credit": 10,
+   "credit": 20,
    "reach": 9,
-   "fit": 11,
-   "ease": 9
+   "fit": 8,
+   "ease": 2
   },
   "why": [
-   "credit: public record"
+   "credit: paper"
   ],
   "flags": [
+   "abroad",
    "new-today"
   ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "credit"
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "ATC 2027: ACM SIGOPS Annual Technical Conference",
+  "host": "ACM SIGOPS Annual Technical Conference",
+  "url": "https://atc.sigops.org/2027/",
+  "source": "sec-deadlines",
+  "location": "Rennes, France",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-01-19",
+  "deadline_note": "Paper deadline (AoE)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: June 28 - July 1, Rennes, France.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "e552a50ac03ce0bb",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "abroad",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "CSF 2027: IEEE Computer Security Foundations Symposium",
+  "host": "IEEE Computer Security Foundations Symposium",
+  "url": "https://www.ieee-security.org/TC/CSF2027/",
+  "source": "sec-deadlines",
+  "location": "Tokyo, Japan",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-01-28",
+  "deadline_note": "Paper deadline (AoE)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: September 13-17, Tokyo, Japan.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "b0b68e14d97b0f62",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "abroad",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "stage"
  },
  {
   "kind": "call",
@@ -3774,6 +3820,52 @@
    "security"
   ],
   "id": "b59d05d8d1f35550",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "IMC 2027: ACM Internet Measurement Conference",
+  "host": "ACM Internet Measurement Conference",
+  "url": "https://conferences.sigcomm.org/imc/2027/",
+  "source": "sec-deadlines",
+  "location": "Atlanta, GA, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-04-07",
+  "deadline_note": "Paper deadline (AoE); Abstract registration required (1 week before deadline AoE).",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: October 25-29, Atlanta, GA, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "b84bb77cec86658f",
   "standing": 59,
   "standing_parts": {
    "prestige": 20,
@@ -4276,54 +4368,6 @@
   ],
   "flags": [
    "closing-soon",
-   "new-today"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "stage"
- },
- {
-  "kind": "call",
-  "title": "SAIS 2027: USENIX Conference on Secure Agentic-AI Systems",
-  "host": "USENIX Conference on Secure Agentic-AI Systems",
-  "url": "https://www.usenix.org/conference/sais27",
-  "source": "sec-deadlines",
-  "location": "Santa Clara, CA, USA",
-  "mode": "",
-  "opens": "",
-  "deadline": "2027-02-04",
-  "deadline_note": "Paper deadline (AoE)",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Academic security venue. Event: June 7\u20138, Santa Clara, CA, USA.",
-  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
-  "attribution": "sec-deadlines.github.io",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "paper",
-  "reach": 2,
-  "effort": "months",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "553e14481e43dfa0",
-  "standing": 55,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 20,
-   "reach": 9,
-   "fit": 14,
-   "ease": 2
-  },
-  "why": [
-   "credit: paper",
-   "AI \u00d7 security"
-  ],
-  "flags": [
    "new-today"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
@@ -5860,6 +5904,145 @@
   "section": "stage"
  },
  {
+  "kind": "competition",
+  "title": "BackdoorCTF 2026 (Jeopardy)",
+  "host": "InfoSecIITR",
+  "url": "https://backdoor.infoseciitr.in/",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-19",
+  "deadline_note": "Starts (register before)",
+  "starts": "2026-12-19",
+  "ends": "2026-12-20",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 77.38. BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Diamond Spons",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3472/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "e3763069987c9e0c",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "competition",
+  "title": "ASIS CTF Finals 2026 (Jeopardy)",
+  "host": "ASIS",
+  "url": "https://asisctf.com/",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-27",
+  "deadline_note": "Starts (register before)",
+  "starts": "2026-12-27",
+  "ends": "2026-12-28",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 99.38. ASIS CTF Finals 2026",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3062/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "2868045e5dca8fc4",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "competition",
+  "title": "UofTCTF 2027 (Jeopardy)",
+  "host": "UofTCTF",
+  "url": "https://ctf.uoftctf.org/",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-09",
+  "deadline_note": "Starts (register before)",
+  "starts": "2027-01-09",
+  "ends": "2027-01-11",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 50.0. UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year\u2019s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopa",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3508/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "f93df9041af98ff9",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "findings"
+ },
+ {
   "kind": "call",
   "title": "ACM SaT-CPS 2027: ACM Workshop on Secure and Trustworthy Cyber Physical Systems",
   "host": "ACM Workshop on Secure and Trustworthy Cyber Physical Systems",
@@ -5980,52 +6163,6 @@
    "security"
   ],
   "id": "606fa7052b4fa212",
-  "standing": 49,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 20,
-   "reach": 9,
-   "fit": 8,
-   "ease": 2
-  },
-  "why": [
-   "credit: paper"
-  ],
-  "flags": [
-   "new-today"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "stage"
- },
- {
-  "kind": "call",
-  "title": "IMC 2027: ACM Internet Measurement Conference",
-  "host": "ACM Internet Measurement Conference",
-  "url": "https://conferences.sigcomm.org/imc/2027/",
-  "source": "sec-deadlines",
-  "location": "Atlanta, GA, USA",
-  "mode": "",
-  "opens": "",
-  "deadline": "2027-04-07",
-  "deadline_note": "Paper deadline (AoE); Abstract registration required (1 week before deadline AoE).",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Academic security venue. Event: October 25-29, Atlanta, GA, USA.",
-  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
-  "attribution": "sec-deadlines.github.io",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "paper",
-  "reach": 2,
-  "effort": "months",
-  "tags": [
-   "security"
-  ],
-  "id": "b84bb77cec86658f",
   "standing": 49,
   "standing_parts": {
    "prestige": 10,
@@ -6333,6 +6470,57 @@
   "section": "side"
  },
  {
+  "kind": "paid",
+  "title": "Information Security Analyst",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/information-security-analyst",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-13",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Cybersecurity Expert Type: Contract Compensation: $1,750\u2013$2,150 total Location: Remote Role Responsibili",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "c46a7a9e16a4c787",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 19,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
   "kind": "call",
   "title": "BSides San Diego 2027: call for papers",
   "host": "BSides San Diego 2027",
@@ -6421,6 +6609,56 @@
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
+ },
+ {
+  "kind": "paid",
+  "title": "Cybersecurity Specialist - AI Systems",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/cybersecurity-specialist-ai-systems-7781685626",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-29",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Cybersecurity Expert Type: Contract Compensation: $1,750\u2013$2,150 total Location: Remote Role Responsibili",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "847ad8a4c9ff92ab",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 19,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
  },
  {
   "kind": "call",
@@ -6555,6 +6793,56 @@
   "section": "stage"
  },
  {
+  "kind": "paid",
+  "title": "Cyber Security Analyst | Upto $2150 Part-time",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time-2348103029",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-26",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Cybersecurity Expert Type: Contract Compensation: $1,750\u2013$2,150 total Location: Remote Role Responsibili",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "9065614c5db04bba",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 19,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
   "kind": "call",
   "title": "BsidesSGF 2027: call for papers",
   "host": "BsidesSGF 2027",
@@ -6687,6 +6975,108 @@
   "section": "stage"
  },
  {
+  "kind": "paid",
+  "title": "Cybersecurity Defense Expert",
+  "host": "Alignerr",
+  "url": "https://himalayas.app/companies/alignerr/jobs/cybersecurity-defense-expert",
+  "source": "jobs:himalayas",
+  "location": "Remote (Australia, Brazil, Canada, Germany, India, Netherlands, Poland, Singapore, United Kingdom, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Posted 2026-12-03",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Cybersecurity Defense Expert (AI Training) About the Role What if your cybersecurity knowledge could directly shape how AI understands, detects, and responds to the threats facing millions of organizations worldwide? We're looking for Cybersecurity Defense Experts to evaluate, stress-test, and improve AI-generated security content \u2014 from threat analysis and ",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "6f8877fe1baa2772",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 19,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Incident Response Analyst - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/incident-response-analyst-ai-trainer-603969743",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-04",
+  "deadline_note": "Posted 2026-12-06",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$125\u2013$175 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Cybersecurity Practitioner: Paid Expert Interviews (SOC, Incident Response, Detection, AppSec) Type: Con",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "c101c9ff85732056",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 19,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "DFIR",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
   "kind": "call",
   "title": "BSidesSLC 2027: call for papers",
   "host": "BSidesSLC 2027",
@@ -6784,6 +7174,261 @@
   "section": "side"
  },
  {
+  "kind": "paid",
+  "title": "AI Jailbreak & Prompt-Injection Security Expert, Remote- Contract",
+  "host": "Xperteez Technology",
+  "url": "https://himalayas.app/companies/xperteez-technology/jobs/ai-jailbreak-prompt-injection-security-expert-remote-contract",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-29",
+  "deadline_note": "Posted 2026-11-28",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$50\u2013$90 an hour",
+  "eligibility": "",
+  "summary": "Role Title: AI Jailbreak & Prompt-Injection Security Expert Role Type: Contract Location: Remote Required Skills: Ethical Jailbreaks LLM Red Teaming Prompt Injection Tool-Use Abuse In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world inp",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "079b26dcfbcb7757",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Practitioner - Fully Remote | Upto $70/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-practitioner-fully-remote-upto-70-hr-5677165679",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$60\u2013$70 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Practitioner Type: Contract Compensation: $60\u2013$70/hour Location: Remote Role Responsibilities ",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "44c6ee7ca0e1a300",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Nuclear Safeguards Expert - Red Team - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/nuclear-safeguards-expert-red-team-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$65\u2013$75 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Nuclear Engineering & Safeguards Experts for Red Team Type: Contract Compensation: $65\u2013$75/hour Location",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "7f1ef10c86f59b08",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Energetic Materials Expert - Redteaming - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/energetic-materials-expert-redteaming-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$65\u2013$75 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Energetic Materials Expert for Redteaming Type: Contract Compensation: $65\u2013$75/hour Location: Remote Rol",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "396f2a0a590fce7e",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Chemistry Specialist - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/chemistry-specialist-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$65\u2013$75 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Chemicals Safety for Redteaming Type: Contract Compensation: $65\u2013$75/hour Location: Remote Role Responsi",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "31eebb40d4764090",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
   "kind": "teach",
   "title": "Cybersecurity Instructor (Ethical Hacking, SOC, Web Pentesting, AI Security)",
   "host": "Educate 360",
@@ -6830,6 +7475,1636 @@
    "new-today"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Chemical Safety Expert - Redteaming",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/chemical-safety-expert-redteaming",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-31",
+  "deadline_note": "Posted 2026-12-02",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$65\u2013$75 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Chemicals Safety for Redteaming Type: Contract Compensation: $65\u2013$75/hour Location: Remote Role Responsi",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "426f6a144e23346c",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "OpenClaw Security Expert & Power User",
+  "host": "Alignerr",
+  "url": "https://himalayas.app/companies/alignerr/jobs/openclaw-security-expert-power-user",
+  "source": "jobs:himalayas",
+  "location": "Remote (Australia, Brazil, Canada, Poland, Spain, United Kingdom, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Posted 2026-12-03",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "OpenClaw Security Expert & Power User About the Role If you've ever looked at a system and instinctively thought about how to break it \u2014 this role was built for you. We're looking for security-minded professionals to stress-test AI systems built on the OpenClaw platform. You'll conduct real red-teaming exercises, craft adversarial prompts, and deliver expert",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "3b3e5dbba8c14dfa",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Specialist - Evaluation Expert",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-evaluation-expert-3600552782",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-06",
+  "deadline_note": "Posted 2026-12-08",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$60\u2013$70 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Practitioner Type: Contract Compensation: $60\u2013$70/hour Location: Remote Role Responsibilities ",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "11e6fb626157ae33",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Specialist - Remote | Upto $84/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-remote-upto-84-hr-9803810083",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-06",
+  "deadline_note": "Posted 2026-12-08",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$70\u2013$84 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Red Teamer Type: Contract Compensation: $70\u2013$84/hour Location: Remote Role Responsibilities De",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "d3d2cdbe6669b563",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Red Teamer Expert",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-red-teamer-expert-9741803122",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-07",
+  "deadline_note": "Posted 2026-12-09",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$70\u2013$84 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Red Teamer Type: Contract Compensation: $70\u2013$84/hour Location: Remote Role Responsibilities De",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "6712ca948245ee3f",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Practitioner - Expert Evaluator",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-practitioner-expert-evaluator-8126170229",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-08",
+  "deadline_note": "Posted 2026-12-10",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$60\u2013$70 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Practitioner Type: Contract Compensation: $60\u2013$70/hour Location: Remote Role Responsibilities ",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "d7550112140ed59d",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Specialist - Fully Remote | Upto $84/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-84-hr-3103316500",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Austria, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-08",
+  "deadline_note": "Posted 2026-12-10",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$70\u2013$84 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Red Teamer Type: Contract Compensation: $70\u2013$84/hour Location: Remote Role Responsibilities De",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "f0962774dd0364e1",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Cybersecurity Expert",
+  "host": "micro1",
+  "url": "https://himalayas.app/companies/micro1/jobs/cybersecurity-expert",
+  "source": "jobs:himalayas",
+  "location": "Remote (Worldwide)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-09",
+  "deadline_note": "Posted 2026-12-11",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$60\u2013$120 an hour",
+  "eligibility": "",
+  "summary": "Cybersecurity Expert Pay: $60\u2013$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Cybersecurity Experts to contribute to a project focused on improving advanced AI systems. You will use your security and programming expertise to create re",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "policy"
+  ],
+  "id": "8f3d27f8bc928712",
+  "standing": 42,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Fraud Engineer - AI Specialist",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-16",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$80 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Fraud Engineer (Coding Agent Experience) Type: Contract Compensation: $80/hour Location: Remote Role Res",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "3e3cd4177d1f61a7",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "closing-soon",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "competition",
+  "title": "BSides Algiers 2026 (Jeopardy)",
+  "host": "sarrus",
+  "url": "https://shellmates.club/",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-17",
+  "deadline_note": "Starts (register before)",
+  "starts": "2026-12-17",
+  "ends": "2026-12-19",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 22.9. BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more. Organized by Shellmates Club. Infra sponsored b",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3475/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "7fb30ad323ba2236",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "competition",
+  "title": "GaianSpace Perihelion CTF 2027 (Jeopardy)",
+  "host": "GaianSpace",
+  "url": "https://gaian.space/ctf",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-02",
+  "deadline_note": "Starts (register before)",
+  "starts": "2027-01-02",
+  "ends": "2027-01-03",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 25.0. GaianSpace CTF, hosted by GaianSpace! Challenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more. Varied difficulties ensure fun for all skill levels. Hack the cosmos wit",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3492/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "1197c56b3f4045b5",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - Red Teamer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-red-teamer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-19",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$17\u2013$25 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Vietnamese Type: Contract Compensation: $17\u2013$25/hour Location: Remote Role",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "7373332912f506b5",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - Adversarial ML",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-adversarial-ml-4111010110",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-19",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$16\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Odia Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role Respo",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "1214a5e38c49a553",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - Fully Remote | Upto $22/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-upto-22-hr-3705574411",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-19",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$16\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Malayalam Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role ",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "2826223d8f84b18e",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Adversarial Specialist - Fully Remote | Upto $25/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-adversarial-specialist-fully-remote-upto-25-hr-1317827174",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-29",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$17\u2013$25 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Vietnamese Type: Contract Compensation: $17\u2013$25/hour Location: Remote Role",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "dd599011c33ad4dd",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - Fully Remote | Up to $37/task",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-fully-remote-up-to-37-task",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-29",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Specialist Type: Contract Compensation: $37 per task Location: Remote Role Responsibilities Ev",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "d09cb2b11deca044",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Red Team Specialist - LLM",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-red-team-specialist-llm",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$60\u2013$90 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: LLM Red Team Specialist \u2014 Failure Modes & Edge Cases Type: Contract Compensation: $60\u2013$90/hour Location:",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "695672dcd8bbd693",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Specialist - Bilingual",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-bilingual-6922577039",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$16\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Malayalam Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role ",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "16bad2bf6808b87a",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Specialist Type: Contract Compensation: $37 per task Location: Remote Role Responsibilities Ev",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "8f41510334ae1cc3",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Specialist - Red Teaming",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-red-teaming",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Specialist Type: Contract Compensation: $37 per task Location: Remote Role Responsibilities Ev",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "bfe1ba5694ce53b8",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Security Specialist - Red Team",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-security-specialist-red-team",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$90\u2013$140 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Responsible AI / Security Specialist Type: Contract Compensation: $90\u2013$140/hour Location: Remote Role Re",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "fe5776a11c0ada89",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - Adversarial ML - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-adversarial-ml-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$16\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Bengali Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role Re",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "7e5f6f949b8e30ef",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - Bilingual",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-bilingual-4703401191",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$16\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Marathi Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role Re",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "2b206a12915e461b",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - Red Team - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-red-team-ai-trainer-6663728868",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$29\u2013$45 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Portuguese (global) Type: Contract Compensation: $29\u2013$45/hour Location: Re",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "8c0c9bf36a2f75a0",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - Red Team",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-red-team-5186450752",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$20\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Assamese Type: Contract Compensation: $20\u2013$22/hour Location: Remote Role R",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "8c11581ae760e40b",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Fraud Engineer - AI Specialist - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$80 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Fraud Engineer (Coding Agent Experience) Type: Contract Compensation: $80/hour Location: Remote Role Res",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "02405eb8bf3fc11a",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Network & Infrastructure Security Analyst",
+  "host": "Alignerr",
+  "url": "https://himalayas.app/companies/alignerr/jobs/network-infrastructure-security-analyst",
+  "source": "jobs:himalayas",
+  "location": "Remote (Worldwide)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Posted 2026-12-03",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Network & Infrastructure Security Analyst (AI Training) About the Role We're partnering with the world's leading AI research teams to build the next generation of security-aware AI systems \u2014 and we need experienced practitioners to make it happen. As a Network & Infrastructure Security Analyst, you'll bring your hands-on expertise to a cutting-edge project: ",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "fb9c26c2e6468f61",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Red Team Tester",
+  "host": "Alignerr",
+  "url": "https://himalayas.app/companies/alignerr/jobs/ai-red-team-tester",
+  "source": "jobs:himalayas",
+  "location": "Remote (Worldwide)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Posted 2026-12-03",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "AI Red Team Tester About the Role What if your curiosity, creativity, and knack for thinking outside the box could directly make AI safer for millions of people? We're looking for AI Red Team Testers to put cutting-edge AI systems to the ultimate test \u2014 crafting clever prompts, probing for blind spots, and uncovering the failure modes that researchers need t",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "097971554783132e",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Cybersecurity Penetration Testing Expert",
+  "host": "Alignerr",
+  "url": "https://himalayas.app/companies/alignerr/jobs/cybersecurity-penetration-testing-expert",
+  "source": "jobs:himalayas",
+  "location": "Remote (Australia, Brazil, Canada, Germany, India, Netherlands, Poland, Singapore, United Kingdom, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Posted 2026-12-03",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Cybersecurity Penetration Testing Expert (AI Security) About the Role What if your hacking skills could directly shape how safe and secure AI systems are for millions of users worldwide? We're looking for Cybersecurity Penetration Testing Experts to probe, attack, and stress-test AI-powered applications and infrastructure \u2014 identifying vulnerabilities before",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "d8a1d31e03fa939b",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "GenAI Security Evaluation Engineer",
+  "host": "Turing",
+  "url": "https://himalayas.app/companies/turing/jobs/genai-security-evaluation-engineer",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-03",
+  "deadline_note": "Posted 2026-12-05",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Role Overview We\u2019re looking for experienced GenAI Security Engineers to create and evaluate security tasks for GenAI applications. As a Security Task Engineer, you\u2019ll source or build GenAI applications, create vulnerable and patched versions, document security findings, and write tests for each vulnerability mechanism. Where possible, you\u2019ll also demonstrate",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "6dd95163f41ff51d",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "competition",
+  "title": "BITSCTF 2027 (Jeopardy)",
+  "host": "BITSkrieg",
+  "url": "https://ctf.bitskrieg.in/",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-05",
+  "deadline_note": "Starts (register before)",
+  "starts": "2027-02-05",
+  "ends": "2027-02-07",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 28.32. BITSCTF {2027} is our annual CTF competition organized by BITSkrieg from BITS Goa, India. This flagship event of our annual tech festival, Quark, caters to all skill levels. The event will be fully online without needing",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3533/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "cb3e8d74b7ecdbe8",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Specialist - Fully Remote | Upto $62/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-62-hr-1159019884",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-06",
+  "deadline_note": "Posted 2026-12-08",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$48\u2013$62 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Norwegian Type: Contract Compensation: $48\u2013$62/hour Location: Remote Role ",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "210f40e16afbd93a",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Incident Response Lead, Cyber Security",
+  "host": "Alignerr",
+  "url": "https://himalayas.app/companies/alignerr/jobs/incident-response-lead-cyber-security",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Posted 2026-12-03",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Incident Response Lead, Cyber Security About the Role What if your hard-won experience in SOC operations could directly strengthen how organizations detect, respond to, and contain cyber threats? We're looking for a seasoned Incident Response Lead to evaluate real-world security operations \u2014 scrutinizing detection workflows, response playbooks, and triage lo",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "105fd87d82236746",
+  "standing": 38,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 13,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "DFIR"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
   "section": "side"
  },
  {
@@ -6882,6 +9157,147 @@
   "section": "boards"
  },
  {
+  "kind": "paid",
+  "title": "AI QA Trainer \u2013 LLM Evaluation",
+  "host": "Invisible Technologies",
+  "url": "https://himalayas.app/companies/inv/jobs/ai-qa-trainer-llm-evaluation",
+  "source": "jobs:himalayas",
+  "location": "Remote (Worldwide)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-12",
+  "deadline_note": "Posted 2026-11-28",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$6\u2013$65 an hour",
+  "eligibility": "",
+  "summary": "Are you an AI QA expert eager to shape the future of AI? Large-scale language models are evolving from clever chatbots into enterprise-grade platforms. With rigorous evaluation data, tomorrow\u2019s AI can democratize world-class education, keep pace with cutting-edge research, and streamline workflows for teams everywhere. That quality begins with you\u2014we need yo",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "a33358c8c0d4a511",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "closing-soon",
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Consultant - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-consultant-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-26",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Specialist Type: Contract Compensation: $37 per task Location: Remote Role Responsibilities Ev",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "1b7d58d41975538f",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Consultant - Fully Remote | Upto $45/task Task based",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-consultant-fully-remote-upto-45-task-task-based",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-27",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Specialist Type: Contract Compensation: $37 per task Location: Remote Role Responsibilities Ev",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "cae8f361922eb566",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
   "kind": "teach",
   "title": "Course Instructor Position \u2013 Online Master's Degree in Artificial Intelligence",
   "host": "DigiPen Institute of Technology",
@@ -6925,6 +9341,196 @@
    "new-today"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Bilingual Content Evaluator - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/bilingual-content-evaluator-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$18\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Bilingual Indonesian Generalist Expert \u2014 AI Safety Type: Contract Compensation: $18\u2013$22/hour Location: R",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "cf9dd6e310076231",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Bilingual Content Reviewer - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/bilingual-content-reviewer-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-31",
+  "deadline_note": "Posted 2026-12-02",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$48\u2013$52 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Bilingual Finnish Generalist Expert \u2014 AI Safety Type: Contract Compensation: $48\u2013$52/hour Location: Remo",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "bb49e9bbb02bfecc",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Bilingual Danish Specialist - AI Trainer",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/bilingual-danish-specialist-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-31",
+  "deadline_note": "Posted 2026-12-02",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$48\u2013$52 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Bilingual Danish Generalist Expert \u2014 AI Safety Type: Contract Compensation: $48\u2013$52/hour Location: Remot",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "d149379037f76cc7",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "SOC Manager",
+  "host": "Alignerr",
+  "url": "https://himalayas.app/companies/alignerr/jobs/soc-manager",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Posted 2026-12-03",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "SOC Manager (Security Operations Assessor) About the Role What if your hard-won experience in security operations could directly strengthen how organizations detect, respond to, and contain threats? We're looking for a seasoned SOC Manager to evaluate real-world security operations \u2014 scrutinizing detection workflows, response playbooks, and incident handling",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security"
+  ],
+  "id": "e750aed5359f119a",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
   "section": "side"
  }
 ]
