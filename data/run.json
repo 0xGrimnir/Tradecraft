@@ -1,7 +1,7 @@
 {
- "ran_at": "2026-12-11T16:42:18+00:00",
+ "ran_at": "2026-12-11T17:07:56+00:00",
  "jobs": {
-  "fetched": 18625,
+  "fetched": 18627,
   "in_scope": 4036,
   "unique": 1355,
   "sources": {
@@ -12,9 +12,9 @@
    "jobicy": "ok 864",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
-   "greenhouse:anthropic": "ok 708",
-   "ashby:openai": "ok 905",
-   "ashby:cohere": "ok 113",
+   "greenhouse:anthropic": "ok 709",
+   "ashby:openai": "ok 904",
+   "ashby:cohere": "ok 114",
    "greenhouse:scaleai": "ok 162",
    "ashby:lakera.ai": "ok 0",
    "greenhouse:hiddenlayer": "ok 20",
@@ -30,7 +30,7 @@
    "greenhouse:wizinc": "ok 86",
    "greenhouse:cloudflare": "ok 551",
    "greenhouse:datadog": "ok 401",
-   "greenhouse:okta": "ok 341",
+   "greenhouse:okta": "ok 342",
    "greenhouse:elastic": "ok 343",
    "greenhouse:chainguard": "ok 100",
    "ashby:semgrep": "ok 14",
