@@ -4,194 +4,373 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Tradecraft</title>
+<title>Tradecraft Daily Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Interim reading view. The designed site replaces this page once a concept is chosen. */
-:root{--bg:#f4f2ee;--ink:#141414;--ink2:#5b5853;--rule:#d6d2ca;--accent:#9a3412;--hi:#ebe7df}
-@media (prefers-color-scheme:dark){:root{--bg:#141413;--ink:#ecebe7;--ink2:#9d9a93;--rule:#34332f;--accent:#e08a5b;--hi:#1e1d1b}}
+/* Tradecraft Daily Brief. Display faces specified: Tiempos (Klim), Söhne Schmal and Söhne Mono (Klim);
+   live open-source stand-ins: Source Serif 4, IBM Plex Sans Condensed, IBM Plex Mono. */
+:root{--bg:#F3F1EA;--ink:#16181B;--ink2:#5A5D63;--rule:#C9C6BC;--accent:#A61B1B;--hi:#EAE7DE;--paper:#F8F7F2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171A;--ink:#ECEAE3;--ink2:#A3A6AC;--rule:#34373C;--accent:#E06A5F;--hi:#1C1F23;--paper:#1A1C20}}
+:root[data-theme="dark"]{--bg:#15171A;--ink:#ECEAE3;--ink2:#A3A6AC;--rule:#34373C;--accent:#E06A5F;--hi:#1C1F23;--paper:#1A1C20}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif}
-.mono,table,select,input,button,.flag,.n{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12.5px}
-header{padding:28px 20px 12px;border-bottom:1px solid var(--ink);max-width:1240px;margin:0 auto}
-h1{margin:0;font-size:30px;font-weight:600;letter-spacing:-.01em}
-.sub{color:var(--ink2);margin-top:4px}
-.note{color:var(--ink2);font-size:13px;margin-top:8px}
-nav{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;gap:0;flex-wrap:wrap;border-bottom:1px solid var(--rule)}
-nav button{background:none;border:0;border-bottom:2px solid transparent;color:var(--ink2);padding:12px 14px 10px;cursor:pointer}
-nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
-main{max-width:1240px;margin:0 auto;padding:16px 20px 60px}
-.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:8px 0 16px}
-.bar label{color:var(--ink2)}
-select,input{background:var(--bg);color:var(--ink);border:1px solid var(--rule);padding:6px 8px;border-radius:0}
-input[type=search]{min-width:220px}
-h2{font-size:19px;font-weight:600;margin:28px 0 6px;border-top:1px solid var(--ink);padding-top:10px}
-h2 .n{color:var(--ink2);font-weight:400;margin-left:8px}
-.item{display:grid;grid-template-columns:52px 1fr 200px;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--rule)}
-.item:hover{background:var(--hi)}
-.score{font:600 22px/1 ui-monospace,Menlo,monospace;text-align:right;padding-top:2px}
-.score small{display:block;font-size:10px;font-weight:400;color:var(--ink2);margin-top:4px}
-.t a{color:var(--ink);text-decoration:none;font-weight:600}
-.t a:hover{text-decoration:underline}
-.meta{color:var(--ink2);font-size:13.5px}
-.act{font-size:14px;margin-top:4px}
-.act::before{content:"Next — ";color:var(--accent)}
-.when{text-align:right;font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
-.when b{display:block;font-size:13.5px}
-.when .meta{font-size:12px;line-height:1.35}
-.flag{display:inline-block;border:1px solid var(--rule);padding:0 5px;margin:4px 4px 0 0;color:var(--ink2)}
-.flag.hot{border-color:var(--accent);color:var(--accent)}
-.memo{margin-top:6px}
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
-th{font-weight:600;border-bottom:1px solid var(--ink)}
-td a{color:var(--ink)}
-.empty{color:var(--ink2);padding:24px 0}
-.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:12px 0}
-.kv div{border-top:1px solid var(--ink);padding-top:6px}
-.kv b{display:block;font:600 22px ui-monospace,Menlo,monospace}
-@media (max-width:720px){.item{grid-template-columns:44px 1fr}.when{grid-column:2;text-align:left}input[type=search]{min-width:0;width:100%}}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Serif 4",Georgia,serif}
+a{color:inherit}
+.cond{font-family:"IBM Plex Sans Condensed","Arial Narrow",sans-serif}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+.banner{background:var(--accent);color:var(--bg);text-align:center;font:600 12px/1 "IBM Plex Sans Condensed",sans-serif;letter-spacing:.18em;padding:8px 16px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 80px}
+header.mast{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding:30px 0 14px}
+.dateline{font:500 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;color:var(--ink2);text-transform:uppercase}
+h1{margin:6px 0 0;font-size:44px;line-height:1.05;font-weight:600;letter-spacing:-.01em}
+.tally{font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);text-align:right;line-height:1.7}
+nav.tabs{display:flex;flex-wrap:wrap;gap:4px 24px;border-bottom:1px solid var(--rule)}
+nav.tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--ink2);font:500 15px "IBM Plex Sans Condensed",sans-serif;padding:14px 0 10px;cursor:pointer;min-height:44px}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+nav.tabs .n{font-family:"IBM Plex Mono",monospace;font-size:12px;margin-left:6px}
+.judgments{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding:22px 0 8px}
+.judgments h2,.reg h2{grid-column:1/-1;font:600 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:0 0 4px}
+.kj{grid-column:span 4;border-top:1px solid var(--ink);padding:12px 0 6px;display:grid;grid-template-columns:30px 1fr;column-gap:8px}
+.kj .no{font:22px "IBM Plex Mono",monospace;line-height:1.2}
+.kj a{font-weight:600;font-size:19px;line-height:1.3;text-decoration:none}
+.kj a:hover{text-decoration:underline}
+.kj p{margin:6px 0 0;font-size:15px}
+.kj .m{font:12px "IBM Plex Mono",monospace;color:var(--ink2);margin-top:6px;text-transform:uppercase}
+.reg{padding:22px 0 60px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 0 14px;border-bottom:1px solid var(--ink);position:sticky;top:0;background:var(--bg);z-index:2}
+.controls label{font:500 13px "IBM Plex Sans Condensed",sans-serif;color:var(--ink2);display:flex;gap:6px;align-items:center}
+.controls input[type=search],.controls select{font:13px "IBM Plex Mono",monospace;background:var(--paper);color:var(--ink);border:1px solid var(--rule);padding:8px 10px;min-height:38px;border-radius:0}
+.controls input[type=search]{width:280px}
+.controls select{max-width:240px}
+.controls input[type=checkbox]{width:16px;height:16px;accent-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font:500 13px "IBM Plex Sans Condensed",sans-serif;background:none;color:var(--ink);border:1px solid var(--rule);padding:7px 11px;min-height:36px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.count{font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);margin-left:auto}
+table.list{width:100%;border-collapse:collapse}
+table.list th{font:600 12px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);text-align:left;padding:10px 10px 8px 0;border-bottom:1px solid var(--rule);white-space:nowrap}
+table.list th button{all:unset;cursor:pointer}
+table.list th button:focus-visible{outline:2px solid var(--ink)}
+table.list th button[data-dir]::after{content:attr(data-dir);margin-left:4px}
+table.list td{padding:12px 10px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top;font-size:15px}
+table.list tr:hover td{background:var(--hi)}
+td.conf{font:500 12px "IBM Plex Mono",monospace;white-space:nowrap;text-transform:uppercase}
+td.conf b{display:block;font-size:20px;font-weight:500}
+td.t a{font-weight:600;text-decoration:none}
+td.t a:hover{text-decoration:underline}
+td.t .sub{color:var(--ink2);font-size:14px;margin-top:2px}
+td.num,td.date{font:13px "IBM Plex Mono",monospace;white-space:nowrap}
+td.grade{font:500 13px "IBM Plex Mono",monospace}
+.tag{display:inline-block;font:12px "IBM Plex Mono",monospace;border:1px solid var(--rule);color:var(--ink2);padding:0 5px;margin:5px 5px 0 0}
+.tag.hot{border-color:var(--accent);color:var(--accent)}
+details.more summary{font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);cursor:pointer;margin-top:6px;list-style:none}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::before{content:"+ ";}
+details.more[open] summary::before{content:"− ";}
+details.more p{margin:6px 0 0;font-size:14.5px;max-width:78ch}
+details.more .act{color:var(--ink)}
+details.more .act::before{content:"Next: ";color:var(--accent);font-family:"IBM Plex Mono",monospace;font-size:12.5px}
+select.memo{font:12px "IBM Plex Mono",monospace;background:var(--paper);color:var(--ink);border:1px solid var(--rule);padding:5px 6px;min-height:32px}
+.empty{padding:28px 0;color:var(--ink2)}
+.prose{max-width:78ch}
+.legend{font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);line-height:1.7;padding:18px 0 0}
+footer{border-top:1px solid var(--rule);padding:18px 0 28px;font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer button{font:inherit;background:none;color:var(--ink);border:1px solid var(--rule);padding:8px 10px;cursor:pointer}
+@media (max-width:900px){
+  .wrap{padding:0 16px}
+  h1{font-size:32px}
+  .kj{grid-column:1/-1}
+  .controls{position:static}
+  .controls input[type=search]{width:100%}
+  .count{margin-left:0}
+  table.list thead{display:none}
+  table.list,table.list tbody,table.list tr,table.list td{display:block;width:100%}
+  table.list tr{border-bottom:1px solid var(--rule);padding:10px 0}
+  table.list td{border:0;padding:3px 0}
+  td.conf b{display:inline;font-size:16px;margin-right:6px}
+}
 </style>
 </head>
 <body>
-<header>
-  <h1>Tradecraft</h1>
-  <div class="sub" id="summary"></div>
-  <div class="note">Interim reading view. Ranked by Standing: prestige of the host, the credit you walk away with, reach, fit with AI × security, and ease.</div>
-</header>
-<nav role="tablist" id="tabs"></nav>
-<main id="view"></main>
+<div class="banner">TRADECRAFT DAILY BRIEF · PREPARED FOR T. L. JONES · PERSONAL</div>
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <div class="dateline" id="dateline"></div>
+      <h1 id="headline">Key judgments for today</h1>
+    </div>
+    <div class="tally" id="tally"></div>
+  </header>
+  <nav class="tabs" role="tablist" id="tabs" aria-label="Sections"></nav>
+  <main id="view"></main>
+  <footer>
+    <span id="refreshed"></span>
+    <span><button type="button" id="export">Export my statuses</button> <button type="button" id="theme">Light / dark</button></span>
+  </footer>
+</div>
+<div class="banner">TRADECRAFT DAILY BRIEF · PREPARED FOR T. L. JONES · PERSONAL</div>
 <!--TRADECRAFT_DATA-->
 <script>
 const D = JSON.parse(document.getElementById('tc-data')?.textContent || '{"jobs":[],"ops":[],"doctoral":{},"market":{},"run":{},"history":[]}');
-const SECTIONS = {stage:'The stage',funding:'Funding & fellowships',findings:'Findings & bounties',credit:'Named credit & policy',press:'Press',boards:'Boards & committees',side:'Side work & growth'};
-const KIND = {call:'Call for papers & talks',journal:'Journal / DOI',grant:'Grant',program:'Fellowship / program',bounty:'Bounty',competition:'Competition',lead:'Research lead',contribute:'Named-credit contribution',comment:'Public comment',press:'Journalist request',byline:'Byline',media:'Source network',board:'Board / committee',teach:'Teaching & reviewing',paid:'Paid expert work',credential:'Credential'};
-const BOARD = {startup:'Startup advisory',nonprofit:'Nonprofit',corporate:'Corporate (paid)',committee:'Standards & program committees'};
-const STATUSES = ['','interested','drafting','submitted','accepted','declined','passed'];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const today = new Date().toISOString().slice(0,10);
-let memos = {}; try { memos = JSON.parse(localStorage.getItem('tc-memos') || '{}'); } catch (e) {}
-const saveMemo = (id, v) => { memos[id] = v; try { localStorage.setItem('tc-memos', JSON.stringify(memos)); } catch (e) {} };
-const days = d => d ? Math.round((new Date(d) - new Date(today)) / 864e5) : null;
-const money = j => { if (j.salary_min == null) return 'pay not stated'; const k = v => '$' + Math.round((j.salary_period === 'hour' ? v * 2080 : v) / 1000) + 'k'; return k(j.salary_min) + (j.salary_max && j.salary_max !== j.salary_min ? '–' + k(j.salary_max) : '') + (j.salary_estimated ? ' est.' : ''); };
+const today = new Date().toISOString().slice(0, 10);
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+let memos = store.get('tc-memos', {});
+const STATUSES = ['', 'interested', 'drafting', 'applied', 'submitted', 'accepted', 'declined', 'passed'];
+const SECTIONS = {stage: 'The stage', funding: 'Funding', findings: 'Findings & bounties', credit: 'Named credit & policy', side: 'Side work & growth'};
+const KIND = {call: 'Call for papers / talks', journal: 'Journal / DOI', grant: 'Grant', program: 'Fellowship / program', bounty: 'Bug bounty', competition: 'Competition', lead: 'Research lead', contribute: 'Named-credit contribution', comment: 'Public comment', press: 'Journalist request', byline: 'Byline', media: 'Source network', board: 'Board / committee', teach: 'Teaching / reviewing', paid: 'Paid expert work', credential: 'Credential'};
+const BOARD = {startup: 'Startup advisory', nonprofit: 'Nonprofit', corporate: 'Corporate (paid)', committee: 'Standards & program committees'};
+const LANES = Object.fromEntries((D.market?.codebook || []).map(l => [l.id, l.label]));
+const floor = D.market?.settings?.salary_floor || 125000;
 
-const TABS = [['desk','Desk'],['jobs','Jobs'],['boards','Boards'],['press','Press'],['doctoral','Doctoral watch'],['run','Run']];
-let tab = 'desk'; try { tab = localStorage.getItem('tc-tab') || 'desk'; } catch (e) {}
-const tabs = document.getElementById('tabs');
-function renderTabs() {
-  tabs.innerHTML = TABS.map(([id, l]) => `<button role="tab" aria-selected="${id === tab}" data-t="${id}">${l}</button>`).join('');
+// Estimative language and Admiralty-style source grades.
+const conf = n => n >= 80 ? 'High' : n >= 60 ? 'Moderate' : 'Low';
+const ATS = /^(greenhouse|lever|ashby|workable|smartrecruiters)$/;
+function grade(src) {
+  if (src === 'curated' || src === 'usajobs' || src === 'federalregister' || src === 'grantsgov') return 'A1';
+  if (ATS.test(src) || /^github/.test(src)) return 'A2';
+  if (src === 'mastodon' || src === 'bluesky') return 'C3';
+  return 'B2';
 }
-tabs.onclick = e => { const t = e.target.dataset.t; if (!t) return; tab = t; try { localStorage.setItem('tc-tab', t); } catch (e) {} renderTabs(); render(); };
-
-const s = D.run?.ran_at ? new Date(D.run.ran_at).toLocaleString() : 'no run yet';
-document.getElementById('summary').textContent = `${D.ops.length} opportunities · ${D.jobs.length} senior+ remote jobs · refreshed ${s}`;
-
-function opItem(o) {
-  const d = days(o.deadline), o2 = days(o.opens);
-  const when = o.opens && o2 > 0 ? `<b>opens ${o.opens}</b>in ${o2} days` : o.deadline ? `<b>${o.deadline}</b>${d === 0 ? 'today' : d + ' days'}` : '<b>rolling</b>';
-  const hot = new Set(['closing-soon','new-today','paid']);
-  const flags = (o.flags || []).filter(f => f !== 'rolling').map(f => `<span class="flag ${hot.has(f) ? 'hot' : ''}">${esc(f)}</span>`).join('');
-  const kindLabel = o.kind === 'board' ? (BOARD[o.board_type] || 'Board') : KIND[o.kind];
-  const memo = `<select class="memo" data-id="${o.id}" aria-label="status">${STATUSES.map(x => `<option ${memos[o.id] === x ? 'selected' : ''} value="${x}">${x || 'status'}</option>`).join('')}</select>`;
-  return `<div class="item"><div class="score">${o.standing}<small>standing</small></div>
-    <div class="t"><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>
-      <div class="meta">${esc(kindLabel)} · ${esc(o.host)}${o.location ? ' · ' + esc(o.location) : ''}${o.pay ? ' · ' + esc(o.pay) : ''}${o.cost ? ' · ' + esc(o.cost) : ''}</div>
-      ${o.summary ? `<div class="meta">${esc(o.summary.slice(0, 320))}</div>` : ''}
-      ${o.action ? `<div class="act">${esc(o.action)}</div>` : ''}
-      <div>${(o.why || []).map(w => `<span class="flag">${esc(w)}</span>`).join('')}${flags}</div></div>
-    <div class="when">${when}<div class="meta">${esc(o.deadline_note || '').slice(0, 90)}</div>${memo}</div></div>`;
+const days = d => d ? Math.round((new Date(d + 'T00:00:00Z') - new Date(today + 'T00:00:00Z')) / 864e5) : null;
+const fmtDate = d => d ? new Date(d.slice(0, 10) + 'T00:00:00Z').toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: d.slice(0, 4) !== today.slice(0, 4) ? 'numeric' : undefined, timeZone: 'UTC'}) : '';
+function pay(j) {
+  if (j.salary_min == null) return '—';
+  const a = v => Math.round((j.salary_period === 'hour' ? v * 2080 : v) / 1000);
+  const lo = a(j.salary_min), hi = j.salary_max ? a(j.salary_max) : lo;
+  return '$' + lo + (hi !== lo ? '–' + hi : '') + 'k' + (j.salary_estimated ? ' est.' : '');
+}
+const topPay = j => j.salary_min == null ? -1 : (j.salary_period === 'hour' ? 2080 : 1) * (j.salary_max || j.salary_min);
+function memoSelect(id) {
+  return `<select class="memo" data-id="${esc(id)}" aria-label="Status">${STATUSES.map(s => `<option value="${s}" ${memos[id] === s ? 'selected' : ''}>${s || 'status'}</option>`).join('')}</select>`;
 }
 
-function drawDesk(sections, extra) {
+// ---------------------------------------------------------------- masthead
+const ran = D.run?.ran_at ? new Date(D.run.ran_at) : null;
+const firstDay = (D.history[0] && D.history[0].date) || today;
+const issue = Math.max(1, days(firstDay) == null ? 1 : 1 - days(firstDay));
+document.getElementById('dateline').textContent = new Date().toLocaleDateString('en-US', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'}) + ' · Issue ' + String(issue).padStart(3, '0');
+const newJobs = D.jobs.filter(j => (j.flags || []).includes('new-today')).length;
+const newOps = D.ops.filter(o => (o.flags || []).includes('new-today')).length;
+document.getElementById('tally').innerHTML = `${D.jobs.length} positions · ${D.ops.length} opportunities<br>${newJobs + newOps} new since yesterday`;
+document.getElementById('refreshed').textContent = ran ? 'Data refreshed ' + ran.toLocaleString() : 'No data run yet';
+
+// ---------------------------------------------------------------- tabs
+const opsIn = secs => D.ops.filter(o => secs.includes(o.section));
+const TABS = [
+  ['positions', 'Positions', () => D.jobs.length],
+  ['opportunities', 'Opportunities', () => opsIn(Object.keys(SECTIONS)).length],
+  ['press', 'Press', () => opsIn(['press']).length],
+  ['boards', 'Boards', () => opsIn(['boards']).length],
+  ['doctoral', 'Doctoral', () => (D.doctoral?.programs || []).length],
+  ['sources', 'Sources', () => '']
+];
+let tab = store.get('tc-tab', 'positions');
+if (!TABS.some(t => t[0] === tab)) tab = 'positions';
+function drawTabs() {
+  document.getElementById('tabs').innerHTML = TABS.map(([id, label, n]) =>
+    `<button type="button" role="tab" aria-selected="${id === tab}" data-tab="${id}">${label}<span class="n">${n()}</span></button>`).join('');
+}
+document.getElementById('tabs').addEventListener('click', e => {
+  const b = e.target.closest('button[data-tab]'); if (!b) return;
+  tab = b.dataset.tab; store.set('tc-tab', tab); drawTabs(); render();
+});
+
+// ---------------------------------------------------------------- key judgments
+function judgments(items, kind) {
+  if (!items.length) return '';
+  return `<section class="judgments" aria-label="Key judgments"><h2>Key judgments</h2>${items.slice(0, 3).map((x, i) => {
+    if (kind === 'job') return `<div class="kj"><div class="no">${i + 1}</div><div><a href="${esc(x.apply_url || x.url)}" target="_blank" rel="noopener">${esc(x.title)}, ${esc(x.company)}</a>
+      <p>We assess with <b>${conf(x.fit).toLowerCase()} confidence</b> that this role fits: ${esc((x.fit_reasons || []).join('; ').toLowerCase())}.</p>
+      <div class="m">Fit ${x.fit} · ${esc(x.seniority)} · ${pay(x)}${x.clearance === 'required' ? ' · clearance required' : ''}</div></div></div>`;
+    const d = days(x.deadline);
+    return `<div class="kj"><div class="no">${i + 1}</div><div><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
+      <p>We assess with <b>${conf(x.standing).toLowerCase()} confidence</b> that this is worth your time. ${esc(x.action || '')}</p>
+      <div class="m">Standing ${x.standing} · ${esc(x.credit)} · ${x.deadline ? (d === 0 ? 'due today' : d + ' days left') : x.opens && days(x.opens) > 0 ? 'opens ' + fmtDate(x.opens) : 'rolling'}</div></div></div>`;
+  }).join('')}</section>`;
+}
+
+// ---------------------------------------------------------------- positions register
+const jobState = store.get('tc-jobs', {q: '', lane: '', sort: 'fit', dir: -1, hideClear: false, hideFloor: false, mix: false, hidePassed: false, newOnly: false, hideStaffing: false});
+function positions() {
   const v = document.getElementById('view');
-  v.innerHTML = `<div class="bar">
-    <input type="search" id="q" placeholder="Search title, host, summary">
-    <label>Kind <select id="kind"><option value="">all</option>${Object.entries(KIND).map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select></label>
-    <label>Sort <select id="sort"><option value="standing">Standing</option><option value="deadline">Deadline</option><option value="new">Newest</option></select></label>
-    <label><input type="checkbox" id="aisec"> AI × security only</label>
-    <label><input type="checkbox" id="hidepassed"> Hide passed</label>
-    <button id="export">Export memos</button></div><div id="list"></div>`;
+  const top = D.jobs.filter(j => !(j.flags || []).includes('below-floor') && j.clearance !== 'required').slice(0, 3);
+  v.innerHTML = judgments(top, 'job') + `<section class="reg" aria-label="All positions"><h2 class="cond" style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:0">ALL POSITIONS</h2>
+    <div class="controls">
+      <input type="search" id="jq" placeholder="Search title, company, location" aria-label="Search positions" value="${esc(jobState.q)}">
+      <label>Lane <select id="jlane"><option value="">all</option>${Object.entries(LANES).map(([k, l]) => `<option value="${k}" ${jobState.lane === k ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label>
+      <label><input type="checkbox" id="jmix" ${jobState.mix ? 'checked' : ''}> AI × security</label>
+      <label><input type="checkbox" id="jclear" ${jobState.hideClear ? 'checked' : ''}> Hide clearance required</label>
+      <label><input type="checkbox" id="jfloor" ${jobState.hideFloor ? 'checked' : ''}> Hide under $${Math.round(floor / 1000)}k</label>
+      <label><input type="checkbox" id="jstaff" ${jobState.hideStaffing ? 'checked' : ''}> Hide recruiters</label>
+      <label><input type="checkbox" id="jnew" ${jobState.newOnly ? 'checked' : ''}> New today</label>
+      <label><input type="checkbox" id="jpassed" ${jobState.hidePassed ? 'checked' : ''}> Hide passed</label>
+      <span class="count" id="jcount"></span>
+    </div>
+    <table class="list"><thead><tr>
+      <th scope="col"><button type="button" data-sort="fit">Fit</button></th>
+      <th scope="col"><button type="button" data-sort="title">Position</button></th>
+      <th scope="col"><button type="button" data-sort="level">Level</button></th>
+      <th scope="col"><button type="button" data-sort="pay">Pay</button></th>
+      <th scope="col"><button type="button" data-sort="posted">Posted</button></th>
+      <th scope="col">Grade</th><th scope="col">Status</th></tr></thead><tbody id="jrows"></tbody></table>
+    <div class="legend">Fit: high confidence is 80 and above, moderate 60 to 79, low below 60. Grades: A1 government or hand-checked, A2 the employer's own job board, B2 a job aggregator.</div></section>`;
+  const LV = {executive: 7, director: 6, principal: 5, staff: 4, lead: 3, manager: 3, senior: 2, unknown: 0};
   const fill = () => {
-    const q = document.getElementById('q').value.toLowerCase(), kind = document.getElementById('kind').value,
-      sort = document.getElementById('sort').value, aisec = document.getElementById('aisec').checked,
-      hide = document.getElementById('hidepassed').checked;
-    let xs = D.ops.filter(o => sections.includes(o.section) && (!extra || extra(o)) && (!kind || o.kind === kind)
-      && (!aisec || ((o.tags || []).includes('ai') && (o.tags || []).includes('security')))
-      && (!hide || !['passed','declined'].includes(memos[o.id]))
-      && (!q || (o.title + ' ' + o.host + ' ' + o.summary).toLowerCase().includes(q)));
-    const by = {standing: (a, b) => b.standing - a.standing, deadline: (a, b) => (a.deadline || '9999').localeCompare(b.deadline || '9999'),
-      new: (a, b) => (b.first_seen || '').localeCompare(a.first_seen || '')}[sort];
-    const groups = sections.map(sec => {
-      const g = xs.filter(o => o.section === sec).sort(by);
-      if (!g.length) return '';
-      const sub = sec === 'boards' ? Object.keys(BOARD).map(bt => { const gg = g.filter(o => o.board_type === bt || (!o.board_type && bt === 'startup'));
-        return gg.length ? `<h2>${BOARD[bt]}<span class="n">${gg.length}</span></h2>` + gg.map(opItem).join('') : ''; }).join('')
-        : `<h2>${SECTIONS[sec]}<span class="n">${g.length}</span></h2>` + g.map(opItem).join('');
-      return sub;
-    }).join('');
-    document.getElementById('list').innerHTML = `<p class="meta">Showing ${xs.length} of ${D.ops.filter(o => sections.includes(o.section)).length} opportunities.</p>` + (groups || '<div class="empty">Nothing matches.</div>');
+    Object.assign(jobState, {q: jq.value, lane: jlane.value, mix: jmix.checked, hideClear: jclear.checked, hideFloor: jfloor.checked, newOnly: jnew.checked, hidePassed: jpassed.checked, hideStaffing: jstaff.checked});
+    store.set('tc-jobs', jobState);
+    const q = jobState.q.toLowerCase();
+    let xs = D.jobs.filter(j => (!q || `${j.title} ${j.company} ${j.location}`.toLowerCase().includes(q))
+      && (!jobState.lane || (j.lanes && j.lanes[jobState.lane] >= 1)) && (!jobState.mix || j.ai_x_security)
+      && (!jobState.hideClear || j.clearance !== 'required') && (!jobState.hideFloor || !(j.flags || []).includes('below-floor'))
+      && (!jobState.newOnly || (j.flags || []).includes('new-today')) && (!jobState.hideStaffing || !j.staffing_agency) && (!jobState.hidePassed || !['passed', 'declined'].includes(memos[j.id])));
+    const key = {fit: j => j.fit, title: j => j.title.toLowerCase(), level: j => LV[j.seniority] ?? 1, pay: topPay, posted: j => j.posted_at || j.first_seen || ''}[jobState.sort];
+    xs.sort((a, b) => { const x = key(a), y = key(b); return (x < y ? -1 : x > y ? 1 : 0) * jobState.dir; });
+    document.querySelectorAll('th button[data-sort]').forEach(b => { if (b.dataset.sort === jobState.sort) b.dataset.dir = jobState.dir > 0 ? '↑' : '↓'; else delete b.dataset.dir; });
+    document.getElementById('jcount').textContent = `Showing ${xs.length} of ${D.jobs.length}`;
+    document.getElementById('jrows').innerHTML = xs.length ? xs.map(j => {
+      const flags = (j.flags || []).filter(f => !['no-salary', 'level-unstated'].includes(f));
+      const hot = new Set(['clearance-required', 'new-today', 'closing-soon']);
+      return `<tr><td class="conf"><b>${j.fit}</b>${conf(j.fit)}</td>
+        <td class="t"><a href="${esc(j.apply_url || j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+          <div class="sub">${esc(j.company)} · ${esc(j.location || j.work_mode)}${j.ai_x_security ? ' · AI × security' : ''}${j.staffing_agency ? ' · via recruiter' : ''}</div>
+          <div>${flags.map(f => `<span class="tag ${hot.has(f) ? 'hot' : ''}">${esc(f.replace(/-/g, ' '))}</span>`).join('')}</div>
+          <details class="more"><summary>details</summary><p>${esc((j.fit_reasons || []).join(' · '))}</p><p>${esc(j.description || '')}</p><p class="mono" style="font-size:12px;color:var(--ink2)">${esc(j.attribution || j.source)}${(j.also_on || []).length ? ' · also on ' + esc(j.also_on.join(', ')) : ''}</p></details></td>
+        <td class="num">${esc(j.seniority === 'unknown' ? 'unstated' : j.seniority)}</td><td class="num">${pay(j)}</td>
+        <td class="date">${fmtDate(j.posted_at || j.first_seen)}</td><td class="grade">${grade(j.source)}</td><td>${memoSelect(j.id)}</td></tr>`;
+    }).join('') : `<tr><td colspan="7" class="empty">No positions match these filters.</td></tr>`;
   };
-  ['q','kind','sort','aisec','hidepassed'].forEach(id => document.getElementById(id).addEventListener('input', fill));
-  document.getElementById('export').onclick = () => {
-    const blob = new Blob([JSON.stringify(memos, null, 1)], {type: 'application/json'});
-    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'tradecraft-memos.json'; a.click();
-  };
-  document.getElementById('list').addEventListener('change', e => { if (e.target.dataset.id) saveMemo(e.target.dataset.id, e.target.value); });
+  const jq = document.getElementById('jq'), jlane = document.getElementById('jlane'), jmix = document.getElementById('jmix'),
+    jclear = document.getElementById('jclear'), jfloor = document.getElementById('jfloor'), jnew = document.getElementById('jnew'), jpassed = document.getElementById('jpassed'), jstaff = document.getElementById('jstaff');
+  [jq, jlane, jmix, jclear, jfloor, jstaff, jnew, jpassed].forEach(el => el.addEventListener('input', fill));
+  v.querySelector('thead').addEventListener('click', e => {
+    const b = e.target.closest('button[data-sort]'); if (!b) return;
+    if (jobState.sort === b.dataset.sort) jobState.dir *= -1; else { jobState.sort = b.dataset.sort; jobState.dir = b.dataset.sort === 'title' ? 1 : -1; }
+    fill();
+  });
   fill();
 }
 
-function jobs() {
+// ---------------------------------------------------------------- opportunity registers
+const opState = store.get('tc-ops', {});
+function opportunities(sections, stateKey, title, chipsFrom) {
+  const st = opState[stateKey] = Object.assign({q: '', chip: '', kind: '', sort: 'standing', dir: -1, mix: false, hidePassed: false, rolling: true}, opState[stateKey] || {});
+  const pool = opsIn(sections);
   const v = document.getElementById('view');
-  const lanes = D.market?.codebook || [];
-  v.innerHTML = `<div class="bar"><input type="search" id="jq" placeholder="Search jobs">
-    <label>Lane <select id="lane"><option value="">all</option>${lanes.map(l => `<option value="${l.id}">${esc(l.label)}</option>`).join('')}</select></label>
-    <label><input type="checkbox" id="noclear"> Hide clearance-required</label>
-    <label><input type="checkbox" id="floor"> Hide below $${Math.round((D.market?.settings?.salary_floor || 0) / 1000)}k floor</label>
-    <label><input type="checkbox" id="mix"> AI × security only</label></div><div id="jl"></div>`;
+  const chips = chipsFrom === 'board' ? Object.entries(BOARD) : chipsFrom === 'section' ? Object.entries(SECTIONS).filter(([k]) => sections.includes(k)) : [];
+  const kinds = [...new Set(pool.map(o => o.kind))];
+  // Key judgments: the strongest items with a real deadline in the next 60 days.
+  const top = pool.filter(o => o.deadline && days(o.deadline) <= 60 && !(o.opens && days(o.opens) > 0)).sort((a, b) => b.standing - a.standing);
+  v.innerHTML = judgments(top.length >= 3 ? top : pool, 'op') + `<section class="reg" aria-label="${esc(title)}"><h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:0">${esc(title.toUpperCase())}</h2>
+    <div class="controls">
+      <input type="search" id="oq" placeholder="Search title, host, summary" aria-label="Search" value="${esc(st.q)}">
+      ${chips.length ? `<div class="chips" role="group" aria-label="Filter">${[['', 'All'], ...chips].map(([k, l]) => `<button type="button" data-chip="${k}" aria-pressed="${st.chip === k}">${esc(l)}</button>`).join('')}</div>` : ''}
+      ${kinds.length > 1 ? `<label>Kind <select id="okind"><option value="">all</option>${kinds.map(k => `<option value="${k}" ${st.kind === k ? 'selected' : ''}>${esc(KIND[k])}</option>`).join('')}</select></label>` : ''}
+      <label><input type="checkbox" id="omix" ${st.mix ? 'checked' : ''}> AI × security</label>
+      <label><input type="checkbox" id="oroll" ${st.rolling ? 'checked' : ''}> Include rolling</label>
+      <label><input type="checkbox" id="opassed" ${st.hidePassed ? 'checked' : ''}> Hide passed</label>
+      <span class="count" id="ocount"></span>
+    </div>
+    <table class="list"><thead><tr>
+      <th scope="col"><button type="button" data-sort="standing">Standing</button></th>
+      <th scope="col"><button type="button" data-sort="title">Opportunity</button></th>
+      <th scope="col"><button type="button" data-sort="kind">Kind</button></th>
+      <th scope="col"><button type="button" data-sort="deadline">Closes</button></th>
+      <th scope="col">Credit</th><th scope="col">Grade</th><th scope="col">Status</th></tr></thead><tbody id="orows"></tbody></table>
+    <div class="legend">Standing adds prestige (up to 30), the credit you can cite (20), reach (15), fit with AI and security (20) and ease (12). Grades: A1 government or hand-checked, A2 the publisher's own system, B2 an aggregator, C3 an unverified public post.</div></section>`;
+  const oq = document.getElementById('oq'), okind = document.getElementById('okind'), omix = document.getElementById('omix'),
+    oroll = document.getElementById('oroll'), opassed = document.getElementById('opassed');
   const fill = () => {
-    const q = document.getElementById('jq').value.toLowerCase(), lane = document.getElementById('lane').value,
-      nc = document.getElementById('noclear').checked, fl = document.getElementById('floor').checked, mix = document.getElementById('mix').checked;
-    const xs = D.jobs.filter(j => (!q || (j.title + ' ' + j.company).toLowerCase().includes(q)) && (!lane || j.lanes[lane])
-      && (!nc || j.clearance !== 'required') && (!fl || !(j.flags || []).includes('below-floor')) && (!mix || j.ai_x_security));
-    document.getElementById('jl').innerHTML = `<p class="meta">Showing ${xs.length} of ${D.jobs.length} jobs.</p>` + (xs.length ? `<table><thead><tr><th>Fit</th><th>Role</th><th>Level</th><th>Pay</th><th>Flags</th><th>Posted</th></tr></thead><tbody>${
-      xs.map(j => `<tr><td>${j.fit}</td><td><a href="${esc(j.apply_url || j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a><div class="meta">${esc(j.company)} · ${esc(j.location)} · ${esc((j.fit_reasons || []).join(' · '))}</div></td>
-        <td>${esc(j.seniority)}</td><td>${money(j)}</td><td>${(j.flags || []).map(f => `<span class="flag ${f === 'clearance-required' ? 'hot' : ''}">${esc(f)}</span>`).join('')}</td><td>${esc((j.posted_at || j.first_seen || '').slice(0, 10))}</td></tr>`).join('')
-    }</tbody></table>` : '<div class="empty">No jobs match these filters.</div>');
+    Object.assign(st, {q: oq.value, kind: okind ? okind.value : '', mix: omix.checked, rolling: oroll.checked, hidePassed: opassed.checked});
+    store.set('tc-ops', opState);
+    const q = st.q.toLowerCase();
+    let xs = pool.filter(o => (!q || `${o.title} ${o.host} ${o.summary}`.toLowerCase().includes(q))
+      && (!st.chip || (chipsFrom === 'board' ? (o.board_type || 'startup') === st.chip : o.section === st.chip))
+      && (!st.kind || o.kind === st.kind) && (!st.mix || ((o.tags || []).includes('ai') && (o.tags || []).includes('security')))
+      && (st.rolling || o.deadline) && (!st.hidePassed || !['passed', 'declined'].includes(memos[o.id])));
+    const key = {standing: o => o.standing, title: o => o.title.toLowerCase(), kind: o => o.kind, deadline: o => o.deadline || (st.dir > 0 ? '9999' : '0000')}[st.sort];
+    xs.sort((a, b) => { const x = key(a), y = key(b); return (x < y ? -1 : x > y ? 1 : 0) * st.dir; });
+    v.querySelectorAll('th button[data-sort]').forEach(b => { if (b.dataset.sort === st.sort) b.dataset.dir = st.dir > 0 ? '↑' : '↓'; else delete b.dataset.dir; });
+    v.querySelectorAll('.chips button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.chip === st.chip)));
+    document.getElementById('ocount').textContent = `Showing ${xs.length} of ${pool.length}`;
+    document.getElementById('orows').innerHTML = xs.length ? xs.map(o => {
+      const d = days(o.deadline), opensIn = days(o.opens);
+      const when = o.opens && opensIn > 0 ? `opens ${fmtDate(o.opens)}` : o.deadline ? `${fmtDate(o.deadline)}<br><span style="color:var(--ink2)">${d === 0 ? 'today' : d + ' days'}</span>` : 'rolling';
+      const hot = new Set(['closing-soon', 'new-today', 'paid']);
+      const flags = (o.flags || []).filter(f => !['rolling', 'not-open-yet'].includes(f));
+      const kindLabel = o.kind === 'board' ? (BOARD[o.board_type] || 'Board') : KIND[o.kind];
+      return `<tr><td class="conf"><b>${o.standing}</b>${conf(o.standing)}</td>
+        <td class="t"><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>
+          <div class="sub">${esc(o.host)}${o.location ? ' · ' + esc(o.location) : ''}${o.pay ? ' · ' + esc(o.pay) : ''}${o.cost ? ' · ' + esc(o.cost) : ''}</div>
+          <div>${flags.map(f => `<span class="tag ${hot.has(f) ? 'hot' : ''}">${esc(f.replace(/-/g, ' '))}</span>`).join('')}</div>
+          <details class="more"><summary>details</summary>${o.summary ? `<p>${esc(o.summary)}</p>` : ''}${o.action ? `<p class="act">${esc(o.action)}</p>` : ''}${o.deadline_note ? `<p class="mono" style="font-size:12.5px;color:var(--ink2)">${esc(o.deadline_note)}</p>` : ''}<p class="mono" style="font-size:12px;color:var(--ink2)">${esc(o.attribution || o.source)}${o.checked ? ' · checked ' + esc(o.checked) : ''}</p></details></td>
+        <td class="num" style="white-space:normal;max-width:160px">${esc(kindLabel)}</td><td class="date">${when}</td>
+        <td class="num">${esc(o.credit)}</td><td class="grade">${grade(o.source)}</td><td>${memoSelect(o.id)}</td></tr>`;
+    }).join('') : `<tr><td colspan="7" class="empty">Nothing matches these filters.</td></tr>`;
   };
-  ['jq','lane','noclear','floor','mix'].forEach(id => document.getElementById(id).addEventListener('input', fill));
+  [oq, okind, omix, oroll, opassed].filter(Boolean).forEach(el => el.addEventListener('input', fill));
+  v.querySelector('.chips')?.addEventListener('click', e => { const b = e.target.closest('button[data-chip]'); if (!b) return; st.chip = b.dataset.chip; fill(); });
+  v.querySelector('thead').addEventListener('click', e => {
+    const b = e.target.closest('button[data-sort]'); if (!b) return;
+    if (st.sort === b.dataset.sort) st.dir *= -1; else { st.sort = b.dataset.sort; st.dir = ['title', 'deadline', 'kind'].includes(b.dataset.sort) ? 1 : -1; }
+    fill();
+  });
   fill();
 }
 
+// ---------------------------------------------------------------- doctoral
 function doctoral() {
-  const d = D.doctoral || {}, ps = (d.programs || []).slice().sort((a, b) => a.rank - b.rank), b = d.brief || {};
-  const tr = {ai: 'AI', cyber: 'Cyber', dba: 'DBA'};
-  document.getElementById('view').innerHTML = `<h2>Today's sweep</h2>${b.date ? `<p class="meta">${esc(b.date)}</p><p>${esc(b.headline || '')}</p>${(b.findings || []).map(f => `<p>— ${esc(f.text || f)}${f.url ? ` <a href="${esc(f.url)}">source</a>` : ''}</p>`).join('')}` : '<p class="empty">No sweep has run yet. The daily scheduled task writes it here.</p>'}
-    <h2>Programs<span class="n">${ps.length}</span></h2><table><thead><tr><th>#</th><th>Program</th><th>Track</th><th>Status</th><th>Delivery · residency</th><th>Cost</th><th>Page changed</th></tr></thead><tbody>${
-    ps.map(p => `<tr><td>${p.rank}</td><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.school)}</a><div class="meta">${esc(p.program)}</div><div class="meta">${esc(p.notes || '')}</div></td>
-      <td>${tr[p.track] || p.track}</td><td>${esc(p.status)}${p.deadline ? `<div class="meta">deadline ${esc(p.deadline)}</div>` : ''}<div class="meta">${esc(p.deadline_note || '')}</div></td>
-      <td>${esc(p.delivery)}<div class="meta">${esc(p.residency)}</div></td><td>${esc(p.cost || '')}</td>
-      <td>${p.last_changed ? `<span class="flag hot">${esc(p.last_changed.slice(0, 10))}</span>${(p.changes || []).flatMap(c => c.added).slice(0, 3).map(x => `<div class="meta">+ ${esc(x)}</div>`).join('')}` : '<span class="meta">no change</span>'}</td></tr>`).join('')
-  }</tbody></table>`;
+  const d = D.doctoral || {}, b = d.brief || {}, ps = (d.programs || []).slice().sort((a, x) => a.rank - x.rank);
+  const TR = {ai: 'AI', cyber: 'Cybersecurity', dba: 'DBA'};
+  document.getElementById('view').innerHTML = `<section class="reg"><h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:0 0 8px">TODAY'S DOCTORAL SWEEP</h2>
+    <div class="prose">${b.date ? `<p style="margin:0;font-size:19px;font-weight:600">${esc(b.headline || '')}</p><p class="mono" style="font-size:12.5px;color:var(--ink2)">${esc(b.date)}</p>${(b.findings || []).map(f => `<p>${esc(f.text || f)}${f.url ? ` <a href="${esc(f.url)}" target="_blank" rel="noopener">Source</a>` : ''}</p>`).join('')}` : '<p class="empty">The first daily sweep runs at 4:43 a.m. Eastern and appears here after the next refresh.</p>'}</div>
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:28px 0 0">ALL PROGRAMS (${ps.length})</h2>
+    <table class="list"><thead><tr><th scope="col">#</th><th scope="col">Program</th><th scope="col">Track</th><th scope="col">Status and deadline</th><th scope="col">Delivery</th><th scope="col">Cost</th><th scope="col">Page changed</th></tr></thead><tbody>${ps.map(p => `<tr>
+      <td class="num">${p.rank}</td><td class="t"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.school)}</a><div class="sub">${esc(p.program)}</div><details class="more"><summary>notes</summary><p>${esc(p.notes || '')}</p><p class="mono" style="font-size:12px;color:var(--ink2)">checked ${esc(p.checked || '')}</p></details></td>
+      <td class="num">${TR[p.track] || esc(p.track)}</td><td style="font-size:14.5px">${esc(p.status)}${p.deadline ? `<div class="mono" style="font-size:12.5px">${fmtDate(p.deadline)} · ${days(p.deadline)} days</div>` : ''}<div class="sub" style="color:var(--ink2)">${esc(p.deadline_note || '')}</div></td>
+      <td style="font-size:14.5px">${esc(p.delivery)}<div style="color:var(--ink2)">${esc(p.residency)}</div></td><td style="font-size:14.5px">${esc(p.cost || '')}</td>
+      <td class="date">${p.last_changed ? `<span class="tag hot">${fmtDate(p.last_changed)}</span>${(p.changes || []).flatMap(c => c.added).slice(0, 3).map(x => `<p style="font-family:'Source Serif 4',serif;white-space:normal;margin:6px 0 0">+ ${esc(x)}</p>`).join('')}` : '<span style="color:var(--ink2)">no change</span>'}</td></tr>`).join('')}</tbody></table></section>`;
 }
 
-function run() {
-  const r = D.run || {}, h = D.history || [];
-  const rows = (obj) => Object.entries(obj || {}).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('');
-  const last = h[h.length - 1] || {};
-  document.getElementById('view').innerHTML = `<div class="kv"><div>Opportunities<b>${last.ops ?? D.ops.length}</b></div><div>Jobs<b>${last.jobs ?? D.jobs.length}</b></div><div>AI × security jobs<b>${last.ai_x_security ?? '—'}</b></div><div>Days of history<b>${h.length}</b></div></div>
-    <h2>Job sources</h2><table><tbody>${rows(r.jobs?.sources)}</tbody></table>
-    <h2>Desk feeds</h2><table><tbody>${rows(r.ops?.sources)}</tbody></table>
-    <h2>Doctoral watch</h2><table><tbody>${rows(r.doctoral)}</tbody></table>`;
+// ---------------------------------------------------------------- sources
+function sources() {
+  const r = D.run || {};
+  const rows = o => Object.entries(o || {}).map(([k, v]) => `<tr><td class="num">${esc(k)}</td><td class="num" style="white-space:normal">${esc(v)}</td></tr>`).join('');
+  document.getElementById('view').innerHTML = `<section class="reg"><div class="prose"><p>Every list on this site is complete: the pipeline reads each source to the end and keeps everything that passes the rules (senior level and above, remote, US, in a security or AI lane). Nothing is cut for length. Sources that failed or need a key are listed below.</p></div>
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">JOB SOURCES</h2><table class="list"><tbody>${rows(r.jobs?.sources)}</tbody></table>
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">OPPORTUNITY FEEDS</h2><table class="list"><tbody>${rows(r.ops?.sources)}</tbody></table>
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">DOCTORAL WATCH</h2><table class="list"><tbody>${rows(r.doctoral)}</tbody></table></section>`;
 }
 
+// ---------------------------------------------------------------- shell
 function render() {
-  if (tab === 'desk') drawDesk(Object.keys(SECTIONS));
-  else if (tab === 'boards') drawDesk(['boards']);
-  else if (tab === 'press') drawDesk(['press']);
-  else if (tab === 'jobs') jobs();
-  else if (tab === 'doctoral') doctoral();
-  else run();
+  const h = document.getElementById('headline');
+  if (tab === 'positions') { h.textContent = 'Key judgments: positions'; positions(); }
+  else if (tab === 'opportunities') { h.textContent = 'Key judgments: opportunities'; opportunities(Object.keys(SECTIONS), 'all', 'All opportunities', 'section'); }
+  else if (tab === 'press') { h.textContent = 'Key judgments: press'; opportunities(['press'], 'press', 'All press opportunities', null); }
+  else if (tab === 'boards') { h.textContent = 'Key judgments: boards'; opportunities(['boards'], 'boards', 'All boards and committees', 'board'); }
+  else if (tab === 'doctoral') { h.textContent = 'Doctoral watch'; doctoral(); }
+  else { h.textContent = 'Sources and run status'; sources(); }
 }
-renderTabs(); render();
+document.getElementById('view').addEventListener('change', e => {
+  if (e.target.matches('select.memo')) { memos[e.target.dataset.id] = e.target.value; store.set('tc-memos', memos); }
+});
+document.getElementById('export').addEventListener('click', () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(memos, null, 1)], {type: 'application/json'}));
+  a.download = 'tradecraft-statuses.json'; a.click();
+});
+document.getElementById('theme').addEventListener('click', () => {
+  const cur = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = cur === 'dark' ? 'light' : 'dark'; store.set('tc-theme', document.documentElement.dataset.theme);
+});
+const savedTheme = store.get('tc-theme', null); if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+drawTabs(); render();
 </script>
 </body>
 </html>

@@ -77,8 +77,8 @@ Any source that fails or lacks a key is skipped and named in `data/run.json`.
 one-time settings and optional keys. The page carries `noindex` and a disallow-all
 `robots.txt`; no listing is passed on to other boards or search engines.
 
-The page in `site/` is an interim reading view; the designed site replaces it once a
-design concept is chosen.
+The page in `site/` is the Daily Brief design: each tab opens with three key judgments
+and then lists every match in full, with a count, sorting and filters.
 
 ## License
 
