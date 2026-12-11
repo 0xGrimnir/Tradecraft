@@ -1,0 +1,179 @@
+# Bug bounties, disclosure programs and competitions where AI × security findings
+# earn money, CVEs, rankings or named credit. Checked on the date in `checked`.
+
+[[item]]
+kind = "bounty"
+title = "0DIN: GenAI bug bounty (model and prompt-injection findings)"
+host = "0DIN (Mozilla)"
+url = "https://0din.ai/policy"
+location = "Online"
+mode = "remote"
+pay = "$500 – $15,000 per finding"
+deadline_note = "Ongoing; policy updated Oct 2, 2026"
+summary = "Pays for guardrail jailbreaks, prompt extraction, content manipulation and weight disclosure in widely used models, and for prompt-injection chains that lead to read, write or execute violations in applications. US researchers need a W-9."
+action = "Start with a prompt-injection-to-action chain in an agentic app."
+checked = "2026-12-10"
+tier = 2
+credit = "prize"
+reach = 2
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "bounty"
+title = "Google AI Vulnerability Reward Program"
+host = "Google Bug Hunters"
+url = "https://bughunters.google.com"
+location = "Online"
+mode = "remote"
+pay = "Up to about $30,000 for top-tier AI findings"
+deadline_note = "Ongoing (launched October 2025)"
+summary = "Covers rogue actions, data exfiltration and other security impact in Google's AI products, separate from content-only jailbreaks. Google publishes researcher credit."
+action = "Read the AI VRP rules on Bug Hunters; target agentic features with tool access."
+checked = "2026-12-10"
+tier = 1
+credit = "prize"
+reach = 2
+effort = "weeks"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "bounty"
+title = "Microsoft AI bounty program (Copilot and AI services)"
+host = "Microsoft Security Response Center"
+url = "https://www.microsoft.com/en-us/msrc/bounty"
+location = "Online"
+mode = "remote"
+pay = "Varies by severity; see program terms"
+deadline_note = "Ongoing"
+summary = "MSRC bounties include Microsoft's AI products. MSRC credits researchers in advisories and runs a public leaderboard."
+action = "Pick the AI program from the MSRC bounty list and read its scope."
+checked = "2026-12-10"
+tier = 1
+credit = "cve"
+reach = 2
+effort = "weeks"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "bounty"
+title = "OpenAI bug bounty (Bugcrowd)"
+host = "OpenAI"
+url = "https://bugcrowd.com/openai"
+location = "Online"
+mode = "remote"
+pay = "Varies by severity"
+deadline_note = "Ongoing"
+summary = "Security vulnerabilities in OpenAI's products and infrastructure. Model-behaviour jailbreaks are generally out of scope here."
+action = "Focus on plugin, tool and connector surfaces."
+checked = "2026-12-10"
+tier = 1
+credit = "prize"
+reach = 2
+effort = "weeks"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "bounty"
+title = "Meta bug bounty (including Llama and Meta AI)"
+host = "Meta"
+url = "https://bugbounty.meta.com"
+location = "Online"
+mode = "remote"
+pay = "Varies by severity"
+deadline_note = "Ongoing"
+summary = "Meta's program covers AI products and the Llama stack, with a public hall of fame."
+action = "Read the AI-specific scope before testing."
+checked = "2026-12-10"
+tier = 1
+credit = "prize"
+reach = 2
+effort = "weeks"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "bounty"
+title = "Report open-source AI-stack vulnerabilities through GitHub private reporting"
+host = "GitHub Security Advisories"
+url = "https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability"
+location = "Online"
+mode = "remote"
+deadline_note = "Ongoing"
+summary = "Most AI frameworks accept private reports on GitHub; maintainers request the CVE and credit you in the advisory. The Research leads list on this site shows the bug classes landing right now."
+action = "Take one lead from this week's list and hunt the same pattern in a sibling project."
+checked = "2026-12-10"
+tier = 2
+credit = "cve"
+reach = 2
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "competition"
+title = "huntr AI security challenges"
+host = "huntr"
+url = "https://huntr.com/"
+location = "Online"
+mode = "remote"
+pay = "Prize pools (recent challenges $15,000)"
+deadline_note = "Rolling challenges; one ('Lockdown') was running in December 2026"
+summary = "Time-boxed AI/ML security challenges with cash prizes for top finishers."
+action = "Enter the open challenge; post a write-up after it closes."
+checked = "2026-12-10"
+tier = 3
+credit = "prize"
+reach = 1
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "competition"
+title = "Gray Swan Arena: AI agent red-teaming challenges"
+host = "Gray Swan AI"
+url = "https://app.grayswan.ai/arena/about"
+location = "Online"
+mode = "remote"
+pay = "Prize pools (Arena 2.0 launched with $300,000)"
+deadline_note = "Rolling challenges"
+summary = "Public jailbreak and agent-attack competitions run with model labs and government evaluators; leaderboard placings are public and results feed published research."
+action = "Enter the current agent red-teaming challenge."
+checked = "2026-12-10"
+tier = 2
+credit = "prize"
+reach = 2
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "competition"
+title = "SANS Holiday Hack Challenge"
+host = "SANS Institute / Counter Hack"
+url = "https://www.sans.org/mlp/holiday-hack-challenge-2024/"
+location = "Online"
+mode = "remote"
+deadline_note = "Runs each December into early January; check the current year's page for the report deadline"
+summary = "Free, story-driven challenge set. Report write-ups are judged and winners are named publicly."
+action = "Play over the holidays; submit a polished report."
+checked = "2026-12-10"
+tier = 2
+credit = "prize"
+reach = 2
+effort = "days"
+tags = ["security", "dfir"]
+
+[[item]]
+kind = "competition"
+title = "Dreadnode Crucible: AI red-team challenges"
+host = "Dreadnode"
+url = "https://platform.dreadnode.io/crucible"
+location = "Online"
+mode = "remote"
+deadline_note = "Always open"
+summary = "Hands-on ML and LLM attack challenges; good practice before a bounty."
+action = "Work through the prompt-injection and model-extraction tracks."
+checked = "2026-12-10"
+tier = 3
+credit = "ranking"
+reach = 1
+effort = "hours"
+tags = ["ai", "security"]

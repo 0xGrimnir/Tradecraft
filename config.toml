@@ -1,0 +1,140 @@
+# Tradecraft configuration. Keys never live here: set them as environment
+# variables (locally) or repository secrets (GitHub Actions). See SETUP.md.
+
+# Employer boards read straight from their applicant tracking system. A slug that
+# doesn't resolve shows as an error in data/run.json and can be removed.
+# `python -m tradecraft.add <careers url> "Name"` prints a block to paste here.
+employers = [
+  # AI labs and AI security
+  { ats = "greenhouse", slug = "anthropic", name = "Anthropic" },
+  { ats = "ashby", slug = "openai", name = "OpenAI" },
+  { ats = "ashby", slug = "cohere", name = "Cohere" },
+  { ats = "greenhouse", slug = "scaleai", name = "Scale AI" },
+  { ats = "ashby", slug = "lakera.ai", name = "Lakera" },
+  { ats = "ashby", slug = "haizelabs", name = "Haize Labs" },
+  { ats = "ashby", slug = "grayswan", name = "Gray Swan AI" },
+  { ats = "ashby", slug = "dreadnode", name = "Dreadnode" },
+  { ats = "ashby", slug = "xbow", name = "XBOW" },
+  { ats = "greenhouse", slug = "hiddenlayer", name = "HiddenLayer" },
+  { ats = "ashby", slug = "protectai", name = "Protect AI" },
+  { ats = "ashby", slug = "noma-security", name = "Noma Security" },
+  { ats = "ashby", slug = "pillar-security", name = "Pillar Security" },
+  { ats = "ashby", slug = "metr", name = "METR" },
+  { ats = "ashby", slug = "apollo-research", name = "Apollo Research" },
+  { ats = "lever", slug = "palantir", name = "Palantir" },
+  { ats = "workable", slug = "huggingface", name = "Hugging Face" },
+  # MDR, DFIR, detection and threat intel
+  { ats = "greenhouse", slug = "sentinellabs", name = "SentinelOne" },
+  { ats = "greenhouse", slug = "sentinelone", name = "SentinelOne" },
+  { ats = "greenhouse", slug = "huntress", name = "Huntress" },
+  { ats = "lever", slug = "huntress", name = "Huntress" },
+  { ats = "greenhouse", slug = "redcanary", name = "Red Canary" },
+  { ats = "greenhouse", slug = "expel", name = "Expel" },
+  { ats = "greenhouse", slug = "arcticwolfnetworks", name = "Arctic Wolf" },
+  { ats = "greenhouse", slug = "recordedfuture", name = "Recorded Future" },
+  { ats = "greenhouse", slug = "blackpointcyber", name = "Blackpoint Cyber" },
+  { ats = "greenhouse", slug = "binarydefense", name = "Binary Defense" },
+  { ats = "greenhouse", slug = "coalition", name = "Coalition" },
+  { ats = "greenhouse", slug = "atbay", name = "At-Bay" },
+  { ats = "greenhouse", slug = "tines", name = "Tines" },
+  { ats = "ashby", slug = "torq", name = "Torq" },
+  { ats = "ashby", slug = "dropzoneai", name = "Dropzone AI" },
+  { ats = "greenhouse", slug = "abnormalsecurity", name = "Abnormal Security" },
+  { ats = "greenhouse", slug = "wizinc", name = "Wiz" },
+  { ats = "greenhouse", slug = "cloudflare", name = "Cloudflare" },
+  { ats = "greenhouse", slug = "datadog", name = "Datadog" },
+  { ats = "greenhouse", slug = "okta", name = "Okta" },
+  { ats = "greenhouse", slug = "elastic", name = "Elastic" },
+  { ats = "greenhouse", slug = "rapid7", name = "Rapid7" },
+  { ats = "greenhouse", slug = "1password", name = "1Password" },
+  { ats = "greenhouse", slug = "chainguard", name = "Chainguard" },
+  { ats = "ashby", slug = "semgrep", name = "Semgrep" },
+  { ats = "ashby", slug = "socket", name = "Socket" },
+  { ats = "ashby", slug = "vanta", name = "Vanta" },
+  { ats = "greenhouse", slug = "hackerone", name = "HackerOne" },
+  { ats = "greenhouse", slug = "bugcrowd", name = "Bugcrowd" },
+  { ats = "greenhouse", slug = "trailofbits", name = "Trail of Bits" },
+  { ats = "greenhouse", slug = "bishopfox", name = "Bishop Fox" },
+  { ats = "greenhouse", slug = "specterops", name = "SpecterOps" },
+  { ats = "greenhouse", slug = "horizon3ai", name = "Horizon3.ai" },
+  { ats = "greenhouse", slug = "snyk", name = "Snyk" },
+  { ats = "greenhouse", slug = "crowdstrike", name = "CrowdStrike" },
+]
+
+[home]
+label = "Indianapolis, IN"
+adzuna_where = "Indianapolis, Indiana"
+radius_km = 0            # 0: remote search only
+
+[profile]
+# Pay floor for job listings only. Jobs whose top of range annualizes below it are
+# flagged "below-floor" and ranked down. Opportunities on the desk are never filtered by pay.
+salary_floor = 125000
+remote_only = true
+keep_near_home = false   # true also keeps hybrid and on-site roles in the Indianapolis metro
+
+[sources]
+# Remove a name to turn a source off. Keyed sources skip themselves without a key.
+enabled = ["usajobs", "adzuna", "himalayas", "remotive", "jobicy", "remoteok", "jooble"]
+
+[search]
+terms = [
+  "incident response", "digital forensics", "DFIR", "threat hunting", "detection engineering",
+  "threat intelligence", "security research", "AI security", "AI red team", "LLM security",
+  "adversarial machine learning", "AI governance", "responsible AI", "AI risk", "security architect",
+  "security operations manager", "CISO", "head of security", "red team", "malware analysis",
+  "MDR", "SentinelOne", "AI engineer security", "trust and safety AI",
+]
+himalayas_pages = 2
+usajobs_keywords = ["artificial intelligence", "incident response", "cyber threat intelligence", "digital forensics"]
+jobicy_tag = "security,cybersecurity,infosec,incident response,threat,ai security,machine learning,ai,llm"
+jooble_max_terms = 6
+
+[ops]
+# The opportunity desk (tradecraft/ops). Feeds are listed in SOURCES.md.
+enabled = ["sec-deadlines", "ai-deadlines", "confs.tech", "developers.events", "ctftime", "grantsgov",
+           "federalregister", "github-advisories", "github-issues"]
+curated_dir = "curated"
+grant_terms = ["cybersecurity", "artificial intelligence", "information security", "machine learning", "digital forensics"]
+comment_terms = ["artificial intelligence", "cybersecurity", "information security", "post-quantum cryptography"]
+ctftime_min_weight = 20
+ctftime_limit = 15
+advisory_days = 45
+# ecosystem:package pairs from the AI stack, for research leads.
+ai_packages = [
+  "pip:langchain", "pip:langchain-core", "pip:langchain-community", "pip:llama-index", "pip:llama-index-core",
+  "pip:transformers", "pip:vllm", "pip:gradio", "pip:mlflow", "pip:ray", "pip:open-webui", "pip:litellm",
+  "pip:keras", "pip:torch", "pip:onnx", "pip:huggingface-hub", "pip:mcp", "pip:crewai", "pip:autogen-agentchat",
+  "pip:sglang", "pip:diskcache", "pip:bentoml", "pip:modelscope", "npm:@modelcontextprotocol/sdk",
+  "npm:langchain", "npm:@langchain/core", "npm:n8n", "npm:flowise", "go:github.com/ollama/ollama",
+]
+contribute_repos = [
+  { repo = "NVIDIA/garak", name = "garak (LLM vulnerability scanner)", tier = 2, tags = ["ai", "security"] },
+  { repo = "Azure/PyRIT", name = "PyRIT (Microsoft AI red-team toolkit)", tier = 2, tags = ["ai", "security"] },
+  { repo = "promptfoo/promptfoo", name = "promptfoo (LLM red-teaming and evals)", tier = 2, tags = ["ai", "security"] },
+  { repo = "mitre-atlas/atlas-data", name = "MITRE ATLAS data", tier = 1, tags = ["ai", "security"] },
+  { repo = "OWASP/www-project-top-10-for-large-language-model-applications", name = "OWASP GenAI Security Project", tier = 1, tags = ["ai", "security"] },
+  { repo = "meta-llama/PurpleLlama", name = "Purple Llama (Meta)", tier = 2, tags = ["ai", "security"] },
+  { repo = "protectai/llm-guard", name = "LLM Guard", tier = 3, tags = ["ai", "security"] },
+  { repo = "responsible-ai-collaborative/aiid", name = "AI Incident Database", tier = 2, tags = ["ai", "policy"] },
+  { repo = "SigmaHQ/sigma", name = "Sigma detection rules", tier = 2, tags = ["security", "dfir"] },
+  { repo = "Velocidex/velociraptor", name = "Velociraptor", tier = 2, tags = ["security", "dfir"] },
+  { repo = "Yamato-Security/hayabusa", name = "Hayabusa", tier = 3, tags = ["security", "dfir"] },
+  { repo = "WithSecureLabs/chainsaw", name = "Chainsaw", tier = 3, tags = ["security", "dfir"] },
+  { repo = "log2timeline/plaso", name = "Plaso / log2timeline", tier = 2, tags = ["security", "dfir"] },
+  { repo = "google/timesketch", name = "Timesketch", tier = 2, tags = ["security", "dfir"] },
+  { repo = "dfir-iris/iris-web", name = "DFIR-IRIS", tier = 3, tags = ["security", "dfir"] },
+  { repo = "redcanaryco/atomic-red-team", name = "Atomic Red Team", tier = 2, tags = ["security"] },
+  { repo = "LOLBAS-Project/LOLBAS", name = "LOLBAS", tier = 2, tags = ["security", "dfir"] },
+  { repo = "magicsword-io/LOLDrivers", name = "LOLDrivers", tier = 3, tags = ["security", "dfir"] },
+  { repo = "invictus-ir/Microsoft-Extractor-Suite", name = "Microsoft Extractor Suite", tier = 3, tags = ["security", "dfir"] },
+]
+
+[press]
+# Journalist requests from public timelines. Bluesky needs BSKY_HANDLE and BSKY_APP_PASSWORD.
+enabled = ["mastodon", "bluesky"]
+mastodon_instances = ["journa.host", "mastodon.social", "infosec.exchange", "newsie.social"]
+hashtags = ["journorequest", "journorequests", "sourcerequest", "prrequest"]
+
+[doctoral]
+file = "curated/doctoral.toml"

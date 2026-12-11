@@ -1,0 +1,163 @@
+# Side work and growth: teaching, reviewing, exam writing, paid expert work and
+# credentials. Remote teaching and advisory postings found in the job feeds are
+# added automatically. Checked on the date in `checked`.
+
+[[item]]
+kind = "credential"
+title = "ISC2 AI Security pilot exam: sit it by Jan 24, 2027"
+host = "ISC2"
+url = "https://www.isc2.org"
+location = "Online or test center"
+mode = "remote"
+deadline = "2027-01-24"
+deadline_note = "Your pilot window closes Jan 24, 2027"
+summary = "You're one of the pilot candidates for ISC2's new AI Security exam. Passing early makes you one of the first holders, which is a line for bios, talks and board slates."
+action = "Book the seat now; schedule study blocks on your off days."
+checked = "2026-12-10"
+tier = 1
+credit = "certificate"
+reach = 2
+effort = "weeks"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "credential"
+title = "BlueDot Impact: free AI safety and governance courses"
+host = "BlueDot Impact"
+url = "https://bluedot.org"
+location = "Online"
+mode = "remote"
+cost = "Free"
+deadline_note = "Cohorts start through the year"
+summary = "Cohort-based courses on AI governance and technical AI safety; graduates join a network that feeds fellowships and policy roles."
+action = "Take the AGI strategy or governance course; facilitate a later cohort."
+checked = "2026-12-10"
+tier = 2
+credit = "network"
+reach = 1
+effort = "weeks"
+tags = ["ai", "governance", "policy"]
+
+[[item]]
+kind = "teach"
+title = "ISACA: write exam questions"
+host = "ISACA"
+url = "https://www.isaca.org/credentialing/write-an-exam-question"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "Item writers draft questions for ISACA certifications, including its AI credentials, and earn CPEs."
+action = "Submit items in the AI governance and incident-response domains."
+checked = "2026-12-10"
+tier = 2
+credit = "named credit"
+reach = 1
+effort = "hours"
+tags = ["ai", "security", "governance"]
+
+[[item]]
+kind = "teach"
+title = "ISC2 volunteer opportunities (exam development, content, events)"
+host = "ISC2"
+url = "https://www.isc2.org/volunteer"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "ISC2 recruits volunteers for exam development, content and events; volunteering earns CPEs. As an AI Security pilot candidate you're a natural fit for that exam's later item-writing."
+action = "Register through the volunteer form and flag AI Security exam development."
+checked = "2026-12-10"
+tier = 2
+credit = "named credit"
+reach = 1
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "teach"
+title = "O'Reilly: author or live-training instructor"
+host = "O'Reilly Media"
+url = "https://www.oreilly.com/work-with-us.html"
+location = "Online"
+mode = "remote"
+pay = "Royalties or per-course fees"
+deadline_note = "Rolling proposals"
+summary = "Live online courses and books under the O'Reilly name; a short course on AI-assisted incident response is a credible first proposal."
+action = "Propose a three-hour live course: AI agents in the SOC, safely."
+checked = "2026-12-10"
+tier = 1
+credit = "byline"
+reach = 3
+effort = "months"
+tags = ["ai", "security", "dfir"]
+
+[[item]]
+kind = "teach"
+title = "LinkedIn Learning: instructor"
+host = "LinkedIn Learning"
+url = "https://learning.linkedin.com/instructors"
+location = "Online"
+mode = "remote"
+pay = "Paid per course"
+deadline_note = "Rolling"
+summary = "Recorded courses that show up on your LinkedIn profile and in front of hiring managers."
+action = "Pitch a short course on AI governance for security teams."
+checked = "2026-12-10"
+tier = 2
+credit = "byline"
+reach = 3
+effort = "months"
+tags = ["ai", "security", "governance"]
+
+[[item]]
+kind = "paid"
+title = "Expert networks: GLG"
+host = "GLG"
+url = "https://glginsights.com/network-member-recruitment/"
+location = "Online"
+mode = "remote"
+pay = "Hourly consultation fees"
+deadline_note = "Rolling"
+summary = "Investors and consultancies pay for hour-long calls with practitioners. MSSP, MDR and AI-security operations knowledge is in demand. Check Clearwater's outside-work and confidentiality rules first."
+action = "Join as a network member; describe yourself by function, not employer secrets."
+checked = "2026-12-10"
+tier = 3
+credit = "pay"
+reach = 1
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "paid"
+title = "Expert networks: AlphaSights, Guidepoint, Third Bridge"
+host = "AlphaSights · Guidepoint · Third Bridge"
+url = "https://www.guidepoint.com"
+location = "Online"
+mode = "remote"
+pay = "Hourly consultation fees"
+deadline_note = "Rolling; most recruit experts as projects come up"
+summary = "The other large expert networks; being in several raises how often you're called."
+action = "Register with each; keep a one-paragraph expertise summary ready."
+checked = "2026-12-10"
+tier = 3
+credit = "pay"
+reach = 1
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "paid"
+title = "Mercor: cybersecurity expert work for AI labs"
+host = "Mercor"
+url = "https://work.mercor.com"
+location = "Online"
+mode = "remote"
+pay = "Hourly; varies by project"
+deadline_note = "Rolling project listings (SOC, incident response, detection, offensive research)"
+summary = "AI labs hire practitioners to write and grade security tasks and to give paid expert interviews. Fits the AI side-income goal without a long commitment."
+action = "Apply to the incident-response or detection listings."
+checked = "2026-12-10"
+tier = 3
+credit = "pay"
+reach = 1
+effort = "ongoing"
+tags = ["ai", "security", "dfir"]

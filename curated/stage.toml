@@ -1,0 +1,297 @@
+# The stage: calls for papers and talks with no machine-readable feed, journals that
+# take submissions all year, and ways to mint a DOI for work you already have.
+# Each entry was checked on the date in `checked`. Past deadlines drop off on their own.
+# Standing inputs: tier 1 flagship · 2 strong · 3 community; reach 1 niche · 2 field · 3 broad.
+
+[[item]]
+kind = "call"
+title = "Black Hat USA 2027 Briefings: call for papers"
+host = "Black Hat"
+url = "https://www.blackhat.com/call-for-papers.html"
+location = "Las Vegas, NV (Mandalay Bay)"
+mode = "in person"
+opens = "2027-02-01"
+deadline_note = "Opens February 2027 and closes March 2027; exact dates TBA. Briefings are Aug 4–5, 2027; notifications in May."
+summary = "The highest-visibility practitioner stage in the field. The review board weighs novel research, a working demo and a clear takeaway; Black Hat runs a dedicated AI track."
+action = "Draft the abstract now: an AI-assisted DFIR or agent-security finding with a tool release behind it."
+checked = "2026-12-10"
+tier = 1
+credit = "talk"
+reach = 3
+effort = "weeks"
+tags = ["ai", "security", "dfir"]
+
+[[item]]
+kind = "call"
+title = "DFC Americas 2027 (formerly DFRWS USA): papers, presentations, workshops"
+host = "DFRWS"
+url = "https://easychair.org/cfp/dfc-americas-2027"
+location = "Vancouver, Canada (SFU Harbour Centre)"
+mode = "in person"
+deadline = "2027-01-11"
+deadline_note = "All submission types due Jan 11, 2027 (AoE). Conference July 19–23, 2027."
+summary = "The digital forensics research conference. Takes full papers, ~500-word presentation or demo proposals, and 2–4 hour workshops. Topics include LLMs in forensics and the forensics of AI systems; accepted papers publish in Forensic Science International: Digital Investigation."
+action = "Submit a 500-word practitioner presentation on AI in DFIR casework, or a workshop built on your BEC kit."
+checked = "2026-12-10"
+tier = 1
+credit = "paper"
+reach = 2
+effort = "weeks"
+tags = ["ai", "security", "dfir"]
+
+[[item]]
+kind = "call"
+title = "USENIX SAIS '27: Conference on Secure Agentic-AI Systems"
+host = "USENIX"
+url = "https://www.usenix.org/node/326600"
+location = "Santa Clara, CA"
+mode = "in person"
+deadline = "2027-02-04"
+deadline_note = "Papers due Feb 4, 2027 (AoE). Conference June 7–8, 2027."
+summary = "A new USENIX venue squarely on agent security: prompt injection, tool-integration supply chain, containment of cyber-capable agents, red-teaming, and negative results. 13-page main body."
+action = "Write up an agent-security finding with a reproducible harness; negative results count here."
+checked = "2026-12-10"
+tier = 1
+credit = "paper"
+reach = 2
+effort = "months"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "call"
+title = "SANS AI Cybersecurity Summit 2027"
+host = "SANS Institute"
+url = "https://www.sans.org/cyber-security-training-events/ai-summit-spring-2027"
+location = "Denver, CO and online"
+mode = "hybrid"
+starts = "2027-04-27"
+ends = "2027-04-28"
+deadline_note = "Summit Apr 27–28, 2027. The event page doesn't post a speaker deadline; SANS takes proposals through its speak-at-a-summit page."
+summary = "SANS summit talks are 30 minutes, practitioner-first and recorded; the audience is the defenders you want to know your name."
+action = "Send a proposal through SANS's speak-at-a-summit form and ask the summit chair about timing."
+checked = "2026-12-10"
+tier = 2
+credit = "talk"
+reach = 2
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "call"
+title = "SANS DFIR Summit 2027"
+host = "SANS Institute"
+url = "https://www.sans.org/cyber-security-training-events/digital-forensics-summit-2027"
+location = "See event page"
+mode = "hybrid"
+deadline_note = "The call for presentations isn't open yet; the CFP page says closed. Watch it."
+summary = "The DFIR community's summit. A talk here puts you in front of the people who hire and cite DFIR practitioners."
+action = "Watch sans.org/mlp/dfir-summit-cfp; have an AI-in-casework abstract ready."
+checked = "2026-12-10"
+tier = 1
+credit = "talk"
+reach = 2
+effort = "days"
+tags = ["security", "dfir", "ai"]
+
+[[item]]
+kind = "call"
+title = "ISC2 Security Congress 2027: call for presentations"
+host = "ISC2"
+url = "https://www.isc2.org/insights"
+location = "See ISC2"
+mode = "in person"
+deadline_note = "Not open yet. The 2025 and 2026 calls opened in February; watch ISC2 Insights."
+summary = "ISC2's annual conference. Fits your ISC2 AI Security pilot and an AI-governance or AI-in-the-SOC talk."
+action = "Watch for the February call; pair a talk with your AI Security credential."
+checked = "2026-12-10"
+tier = 2
+credit = "talk"
+reach = 2
+effort = "days"
+tags = ["ai", "security", "governance"]
+
+[[item]]
+kind = "call"
+title = "DEF CON 35: call for papers and village talks"
+host = "DEF CON"
+url = "https://defcon.org/"
+location = "Las Vegas, NV"
+mode = "in person"
+deadline_note = "Not open yet. Watch defcon.org; villages (AI Village, Blue Team, DFIR-adjacent) run their own calls on their own dates."
+summary = "Main stage or a village talk. Villages are the realistic first DEF CON slot and carry real weight with practitioners."
+action = "Pick a village (AI Village fits AI × security) and follow its call."
+checked = "2026-12-10"
+tier = 1
+credit = "talk"
+reach = 3
+effort = "weeks"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "call"
+title = "[un]prompted: the AI security practitioner conference"
+host = "[un]prompted"
+url = "https://unpromptedcon.org"
+location = "San Francisco, CA and other editions"
+mode = "in person"
+deadline_note = "The March 2026 call closed Jan 29, 2026; the next edition's call isn't posted. Watch the site and Sessionize."
+summary = "Practitioner-only AI security talks: attacking and building secure AI, AI for offense and defense, governance reality. 20-minute talks and 10-minute lightning slots."
+action = "Watch for the next call; a lightning talk on AI in an MSSP SOC is an easy first slot."
+checked = "2026-12-10"
+tier = 2
+credit = "talk"
+reach = 2
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "call"
+title = "Local chapter talks: ISACA Central Indiana"
+host = "ISACA Central Indiana Chapter"
+url = "https://engage.isaca.org/centralindianachapter/aboutchapter/about"
+location = "Indianapolis, IN"
+mode = "in person"
+summary = "Chapter meetings need speakers all year and grant CPEs to attendees. A low-effort way to be the person Indianapolis security leaders have heard speak on AI."
+action = "Email the chapter's programs lead with two talk titles."
+checked = "2026-12-10"
+tier = 3
+credit = "talk"
+reach = 1
+effort = "days"
+tags = ["ai", "security", "local", "governance"]
+
+[[item]]
+kind = "journal"
+title = "ACM Digital Threats: Research and Practice (DTRAP), including Field Notes"
+host = "ACM"
+url = "https://dtrap-blog.acm.org/2019/03/29/field-notes-rapid-communications-in-the-dtrap-journal/"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling submissions"
+summary = "ACM's journal built for practitioners. Field Notes are short rapid communications on what defenders are seeing; full papers bridge research and practice. ACM DOI."
+action = "Turn a sanitized case pattern from MSSP work into a Field Note."
+checked = "2026-12-10"
+tier = 1
+credit = "doi"
+reach = 2
+effort = "weeks"
+tags = ["security", "dfir"]
+
+[[item]]
+kind = "journal"
+title = "Forensic Science International: Digital Investigation"
+host = "Elsevier / DFRWS"
+url = "https://www.sciencedirect.com/journal/forensic-science-international-digital-investigation"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling submissions"
+summary = "The digital forensics journal of record; also publishes the DFRWS/DFC proceedings."
+action = "Submit a technical note on an artifact or method you use in casework."
+checked = "2026-12-10"
+tier = 1
+credit = "doi"
+reach = 2
+effort = "months"
+tags = ["security", "dfir"]
+
+[[item]]
+kind = "journal"
+title = "Journal of Cybersecurity (Oxford)"
+host = "Oxford University Press"
+url = "https://academic.oup.com/cybersecurity"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling submissions; open access"
+summary = "Interdisciplinary: policy, economics, law and technical work. The natural home for power-and-governance arguments about AI in security."
+action = "Pitch a policy-facing paper on AI agents in incident response."
+checked = "2026-12-10"
+tier = 1
+credit = "doi"
+reach = 2
+effort = "months"
+tags = ["ai", "security", "policy"]
+
+[[item]]
+kind = "journal"
+title = "IEEE Security & Privacy magazine"
+host = "IEEE Computer Society"
+url = "https://www.computer.org/csdl/magazine/sp"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling submissions plus themed special-issue calls"
+summary = "Magazine-length, practitioner-readable, IEEE DOI. Special issues on AI security recur."
+action = "Check the open special-issue calls; propose a column-length piece."
+checked = "2026-12-10"
+tier = 1
+credit = "doi"
+reach = 2
+effort = "weeks"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "journal"
+title = "AI and Ethics (Springer)"
+host = "Springer Nature"
+url = "https://link.springer.com/journal/43681"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling submissions"
+summary = "Governance, accountability and the social effects of AI. Takes opinion pieces as well as research."
+action = "Submit an opinion piece on accountability for agentic AI in security operations."
+checked = "2026-12-10"
+tier = 2
+credit = "doi"
+reach = 2
+effort = "weeks"
+tags = ["ai", "governance", "policy"]
+
+[[item]]
+kind = "journal"
+title = "arXiv (cs.CR, cs.CY, cs.AI): preprints with a DOI"
+host = "arXiv"
+url = "https://info.arxiv.org/help/endorsement.html"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling; first-time submitters in a category need an endorsement"
+summary = "Posting a preprint gets your work dated, citable and indexed by Google Scholar. arXiv now assigns DataCite DOIs."
+action = "Line up an endorser in cs.CR from your network before your first paper is ready."
+checked = "2026-12-10"
+tier = 2
+credit = "doi"
+reach = 2
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "journal"
+title = "Rogue Scholar: DOIs for your blog posts"
+host = "Rogue Scholar"
+url = "https://rogue-scholar.org"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "Registers DOIs for posts on science blogs and archives them, so Medium-style essays become citable records tied to your ORCID."
+action = "Register your blog; your three AI-personality essays are the first DOIs."
+checked = "2026-12-10"
+tier = 3
+credit = "doi"
+reach = 1
+effort = "hours"
+tags = ["ai"]
+
+[[item]]
+kind = "journal"
+title = "Zenodo: DOIs for software releases and datasets"
+host = "CERN / OpenAIRE"
+url = "https://zenodo.org"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "Link a GitHub repo and every release gets a DOI tied to your ORCID. Your tools (Chronicor, PostCurve, the BEC kit, NemesIIS) become citable."
+action = "Turn on the GitHub–Zenodo integration for your public tool repos."
+checked = "2026-12-10"
+tier = 3
+credit = "doi"
+reach = 1
+effort = "hours"
+tags = ["security", "dfir"]

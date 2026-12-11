@@ -1,0 +1,85 @@
+name: refresh
+
+# Daily: fetch and score jobs, run the opportunity desk and the doctoral watch,
+# commit the data, publish the site. A push republishes from a fresh run too.
+on:
+  schedule:
+    - cron: "17 10 * * *"     # 05:17 Eastern standard time (06:17 during daylight time)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tradecraft
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      # actions/checkout initializes a SHA-1 repository and cannot fetch from a
+      # SHA-256 one, so check out with plain git instead.
+      - name: Check out (SHA-256 repository)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth=1 origin "${GITHUB_REF}"
+          git checkout -q -B "${GITHUB_REF_NAME}" FETCH_HEAD
+          git log -1 --format="%H %s"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -q -r requirements.txt
+
+      - name: Test
+        run: python -m unittest discover -s tests -t .
+
+      - name: Fetch, score and watch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TRADECRAFT_CONTACT: ${{ secrets.TRADECRAFT_CONTACT }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+        run: python -m tradecraft.pipeline
+
+      - name: Commit data
+        run: |
+          git config user.name "tradecraft-bot"
+          git config user.email "tradecraft-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -q -m "data: refresh $(date -u +%F)"
+          git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
+          git push -q origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Build site
+        run: python site/build.py data _site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

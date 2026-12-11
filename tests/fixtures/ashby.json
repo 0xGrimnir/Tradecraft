@@ -1,0 +1,19 @@
+{
+ "jobs": [
+  {
+   "id": "1",
+   "title": "Patient Experience Manager",
+   "isListed": true,
+   "location": "Indianapolis",
+   "jobUrl": "https://jobs.ashbyhq.com/acme/1",
+   "descriptionPlain": "Hospital patient experience.",
+   "employmentType": "FullTime",
+   "publishedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+   "id": "2",
+   "title": "Hidden Role",
+   "isListed": false
+  }
+ ]
+}

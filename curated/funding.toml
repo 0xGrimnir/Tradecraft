@@ -1,0 +1,158 @@
+# Funding, fellowships and research programs open to an independent, employed
+# practitioner. Checked on the date in `checked`.
+
+[[item]]
+kind = "program"
+title = "SPAR Spring 2027: part-time remote AI safety research"
+host = "Supervised Program for Alignment Research"
+url = "https://sparai.org/"
+location = "Online"
+mode = "remote"
+opens = "2026-12-16"
+deadline = "2027-01-13"
+deadline_note = "Fellow applications Dec 16 – Jan 13 (AoE); decisions Feb 1; projects Feb 8 – May 10; Demo Day May 15."
+summary = "Mentored research projects at 5–40 hours a week, fully virtual, open to professionals. Streams cover technical AI safety and AI policy; projects end in a write-up or paper."
+action = "Apply Dec 16; pick a project at the security/safety boundary. Mentor slots for later rounds reopen mid-year."
+checked = "2026-12-10"
+tier = 2
+credit = "paper"
+reach = 2
+effort = "months"
+tags = ["ai", "security", "policy"]
+
+[[item]]
+kind = "program"
+title = "Anthropic Fellows Program: AI safety and security tracks"
+host = "Anthropic"
+url = "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026"
+location = "See posting"
+mode = ""
+deadline_note = "Rolling applications by cohort; the January cohort's cutoff was Oct 18."
+summary = "Four months of full-time empirical research with Anthropic mentors and about $15k a month in compute, usually ending in a public paper. The security track covers AI-enabled cyberattacks and fast defenses against new jailbreaks."
+action = "Full-time for four months, so it needs leave or a gap; keep it as a reach option."
+checked = "2026-12-10"
+tier = 1
+credit = "fellowship"
+reach = 3
+effort = "months"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "grant"
+title = "OpenAI Cybersecurity Grant Program"
+host = "OpenAI"
+url = "https://openai.com/form/cybersecurity-grant-program"
+location = "Online"
+mode = "remote"
+deadline_note = "Proposals accepted on a rolling basis; no closing date posted"
+summary = "Funds research on AI and cyber defense: prompt-injection defenses, misconfiguration detection, secure inference, autonomous defense agents. Past grantees include an individual."
+action = "Submit a short proposal for an AI-assisted DFIR triage tool released as open source."
+checked = "2026-12-10"
+tier = 1
+credit = "grant"
+reach = 2
+effort = "days"
+tags = ["ai", "security", "dfir"]
+
+[[item]]
+kind = "grant"
+title = "Long-Term Future Fund"
+host = "EA Funds"
+url = "https://funds.effectivealtruism.org/funds/far-future"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling applications"
+summary = "Grants to individuals for AI safety work, including security of AI systems. Small, fast grants for a defined project or time buy-out."
+action = "Apply for a defined project with a public output (paper, tool, dataset)."
+checked = "2026-12-10"
+tier = 2
+credit = "grant"
+reach = 1
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "grant"
+title = "Manifund: public project funding for AI safety"
+host = "Manifund"
+url = "https://manifund.org"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling; projects are posted publicly for regrantors"
+summary = "Post a project publicly; regrantors can fund it. The public page itself is visibility."
+action = "Post a scoped AI-security project with milestones."
+checked = "2026-12-10"
+tier = 3
+credit = "grant"
+reach = 2
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "grant"
+title = "NLnet open call (Restack, CodeSupply and open call)"
+host = "NLnet Foundation"
+url = "https://nlnet.nl/propose/"
+location = "Online"
+mode = "remote"
+deadline = "2027-01-03"
+deadline_note = "Next deadline Jan 3, 2027, 12:00 CET"
+summary = "€5k–€50k first grants for open-source technical work, open to individuals. EU-backed funds want a European dimension; non-EU applicants must explain theirs."
+action = "Only if a tool has European users or partners; otherwise skip."
+checked = "2026-12-10"
+tier = 2
+credit = "grant"
+reach = 1
+effort = "days"
+tags = ["security"]
+
+[[item]]
+kind = "grant"
+title = "GitHub Secure Open Source Fund"
+host = "GitHub"
+url = "https://github.com/open-source/github-secure-open-source-fund"
+location = "Online"
+mode = "remote"
+deadline_note = "Cohort-based; check the page for the next intake"
+summary = "Funding plus a security cohort for maintainers of widely used open-source projects. Needs adoption first."
+action = "Revisit once one of your tools has real downstream users."
+checked = "2026-12-10"
+tier = 2
+credit = "grant"
+reach = 2
+effort = "days"
+tags = ["security"]
+
+[[item]]
+kind = "program"
+title = "Apart Research sprints and hackathons"
+host = "Apart Research"
+url = "https://www.apartresearch.com"
+location = "Online and local nodes"
+mode = "remote"
+deadline_note = "Recurring weekend events; check the events list"
+summary = "Weekend research sprints on AI security, control and evaluation. Teams publish short reports, and strong ones get developed into papers."
+action = "Join the next AI security sprint; it fits a 4×10 schedule."
+checked = "2026-12-10"
+tier = 2
+credit = "paper"
+reach = 2
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "program"
+title = "AI Safety Camp (next edition)"
+host = "AI Safety Camp"
+url = "https://www.lesswrong.com/posts/PvnACayHxr9FEmTfF/project-lead-applications-for-ai-safety-camp-2027-are-open"
+location = "Online"
+mode = "remote"
+deadline_note = "The 2027 edition runs Jan–Apr with teams already forming; project-lead applications for the next edition open in the autumn."
+summary = "Part-time remote research teams over three months, ending in an online conference. Leading a project is the higher-standing role."
+action = "Plan to propose a project as a lead in the next autumn window."
+checked = "2026-12-10"
+tier = 3
+credit = "paper"
+reach = 1
+effort = "months"
+tags = ["ai", "security"]

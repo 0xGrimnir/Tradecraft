@@ -1,0 +1,155 @@
+# Contributions that put your name on something people cite, and standing ways
+# into public policy. Checked on the date in `checked`.
+
+[[item]]
+kind = "contribute"
+title = "MITRE ATT&CK: contribute a technique, procedure or detection"
+host = "MITRE"
+url = "https://attack.mitre.org/resources/engage-with-attack/contribute/"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling; ATT&CK releases twice a year"
+summary = "Accepted contributions are credited by name on the technique page, read by every SOC in the world. Your MSSP vantage point (many tenants, real intrusions) is exactly what the team asks for."
+action = "Send a sanitized procedure example or a new sub-technique from a recent case."
+checked = "2026-12-10"
+tier = 1
+credit = "named credit"
+reach = 3
+effort = "days"
+tags = ["security", "dfir"]
+
+[[item]]
+kind = "contribute"
+title = "MITRE ATLAS: case studies and techniques for attacks on AI systems"
+host = "MITRE"
+url = "https://atlas.mitre.org"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "The ATT&CK-style knowledge base for adversarial AI. Contributors are credited on case studies; the data lives on GitHub (also tracked in the issues feed)."
+action = "Write up an observed or researched attack on an AI-enabled system as a case study."
+checked = "2026-12-10"
+tier = 1
+credit = "named credit"
+reach = 2
+effort = "days"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "contribute"
+title = "OWASP GenAI Security Project: working groups"
+host = "OWASP Foundation"
+url = "https://genai.owasp.org"
+location = "Online"
+mode = "remote"
+deadline_note = "Open to join any time"
+summary = "Home of the Top 10 for LLM Applications and the agentic-AI threat guidance. Contributors are named in the published documents."
+action = "Join the Slack, pick a working group (agentic security or incident response) and own a section."
+checked = "2026-12-10"
+tier = 1
+credit = "named credit"
+reach = 3
+effort = "ongoing"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "contribute"
+title = "OWASP AI Exchange"
+host = "OWASP Foundation"
+url = "https://owaspai.org"
+location = "Online"
+mode = "remote"
+deadline_note = "Open contributions"
+summary = "Open AI-security guidance feeding international standards work. Contributors are listed on the site."
+action = "Propose an addition on detection and response for AI systems."
+checked = "2026-12-10"
+tier = 2
+credit = "named credit"
+reach = 2
+effort = "days"
+tags = ["ai", "security", "governance"]
+
+[[item]]
+kind = "contribute"
+title = "Cloud Security Alliance AI Safety Initiative: working groups"
+host = "Cloud Security Alliance"
+url = "https://cloudsecurityalliance.org/ai-safety-initiative"
+location = "Online"
+mode = "remote"
+deadline_note = "Open to volunteers"
+summary = "Volunteer-written guidance on AI security and governance. Contributors are listed on each publication."
+action = "Join a working group; ask to co-author the next paper's incident-response section."
+checked = "2026-12-10"
+tier = 2
+credit = "named credit"
+reach = 2
+effort = "ongoing"
+tags = ["ai", "security", "governance"]
+
+[[item]]
+kind = "contribute"
+title = "AI Incident Database: submit and edit incidents"
+host = "Responsible AI Collaborative"
+url = "https://incidentdatabase.ai"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "The reference record of AI harms, cited by researchers and policymakers. Submissions are credited; editors are named."
+action = "Submit AI-enabled intrusion and fraud incidents you see covered in the press."
+checked = "2026-12-10"
+tier = 2
+credit = "named credit"
+reach = 2
+effort = "hours"
+tags = ["ai", "security", "policy"]
+
+[[item]]
+kind = "contribute"
+title = "SANS Internet Storm Center: become a handler"
+host = "SANS Internet Storm Center"
+url = "https://isc.sans.edu/handlerroadmap"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling; the roadmap starts with guest diaries"
+summary = "Handlers write the ISC daily diaries read across the industry. The path runs through published guest diaries and community contribution."
+action = "Write a guest diary on something odd from your SOC this month."
+checked = "2026-12-10"
+tier = 1
+credit = "byline"
+reach = 3
+effort = "ongoing"
+tags = ["security", "dfir"]
+
+[[item]]
+kind = "comment"
+title = "NIST CSRC: drafts open for public comment"
+host = "NIST Computer Security Resource Center"
+url = "https://csrc.nist.gov/publications/drafts-open-for-comments"
+location = "Online"
+mode = "remote"
+deadline_note = "Standing list; each draft has its own deadline"
+summary = "NIST drafts (SPs, IRs, the Cyber AI Profile) take public comment; comments are published with your name. Federal Register notices on AI and cyber also appear in this desk automatically."
+action = "Check monthly; comment on anything touching AI, incident response or post-quantum migration."
+checked = "2026-12-10"
+tier = 1
+credit = "public record"
+reach = 2
+effort = "days"
+tags = ["ai", "security", "policy"]
+
+[[item]]
+kind = "comment"
+title = "NIST NCCoE Cyber AI Profile: community of interest"
+host = "NIST NCCoE"
+url = "https://www.nccoe.nist.gov/news-insights/participate-development-new-cyber-ai-profile"
+location = "Online"
+mode = "remote"
+deadline_note = "Open sign-up; working sessions ran through 2026"
+summary = "The CSF profile for AI-related cyber risk. Community-of-interest members get drafts and working-session invites and can shape the text."
+action = "Join the community of interest by email or the sign-up form."
+checked = "2026-12-10"
+tier = 1
+credit = "network"
+reach = 2
+effort = "ongoing"
+tags = ["ai", "security", "policy", "governance"]

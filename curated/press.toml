@@ -1,0 +1,263 @@
+# Press: source networks that deliver journalist requests (the successors to HARO),
+# and outlets that take contributed articles from practitioners.
+# Live #journorequest posts from Mastodon and Bluesky are added by the press feeds.
+
+[[item]]
+kind = "media"
+title = "HARO (Help a Reporter Out), relaunched"
+host = "Featured"
+url = "https://www.helpareporter.com"
+location = "Email"
+mode = "remote"
+cost = "Free"
+deadline_note = "Daily email digests"
+summary = "The original source-request newsletter, now run by Featured. Free for sources; reply to queries by email."
+action = "Sign up as a source and filter to Technology and Business; answer within hours."
+checked = "2026-12-10"
+tier = 2
+credit = "quote"
+reach = 3
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "media"
+title = "Featured: expert Q&A placed in publications"
+host = "Featured"
+url = "https://featured.com"
+location = "Online"
+mode = "remote"
+cost = "Free tier; paid plans for volume"
+deadline_note = "Rolling questions"
+summary = "Answer published questions; editors pick answers for articles on partner sites."
+action = "Build a profile; answer two AI-security questions a week."
+checked = "2026-12-10"
+tier = 3
+credit = "quote"
+reach = 2
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "media"
+title = "Qwoted: verified journalists, expert requests"
+host = "Qwoted"
+url = "https://www.qwoted.com"
+location = "Online"
+mode = "remote"
+cost = "Free tier with a monthly pitch limit"
+deadline_note = "Rolling requests"
+summary = "The most-used HARO successor among tech reporters. Journalists are verified before they can post."
+action = "Create an expert profile listing DFIR, AI security and MSSP operations."
+checked = "2026-12-10"
+tier = 2
+credit = "quote"
+reach = 3
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "media"
+title = "MentionMatch (formerly Help a B2B Writer)"
+host = "MentionMatch"
+url = "https://helpab2bwriter.com"
+location = "Email"
+mode = "remote"
+cost = "Free"
+deadline_note = "Matching requests by email"
+summary = "B2B and trade-press writers looking for practitioner sources; strong for security trade coverage."
+action = "Register as a source in Cybersecurity and AI."
+checked = "2026-12-10"
+tier = 3
+credit = "quote"
+reach = 2
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "media"
+title = "SourceBottle"
+host = "SourceBottle"
+url = "https://www.sourcebottle.com"
+location = "Online"
+mode = "remote"
+cost = "Free for sources"
+deadline_note = "Rolling call-outs"
+summary = "Journalist and blogger call-outs; lower volume than Qwoted but less crowded."
+action = "Subscribe to US Technology call-outs."
+checked = "2026-12-10"
+tier = 3
+credit = "quote"
+reach = 2
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "byline"
+title = "Lawfare: pitch an article"
+host = "Lawfare"
+url = "https://www.lawfaremedia.org/about/editorial-guidelines"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling pitches"
+summary = "The national-security law and policy outlet read in Washington. Cyber and AI policy pieces by practitioners run regularly."
+action = "Pitch a short piece on accountability when AI agents act during incident response."
+checked = "2026-12-10"
+tier = 1
+credit = "byline"
+reach = 3
+effort = "weeks"
+tags = ["ai", "security", "policy"]
+
+[[item]]
+kind = "byline"
+title = "Tech Policy Press: contributor pitches"
+host = "Tech Policy Press"
+url = "https://www.techpolicy.press/contributor-guidelines/"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling pitches, plus themed calls for contributions"
+summary = "Power, platforms and AI governance. Fits your power-and-influence framing."
+action = "Pitch an analysis of who holds power when MSSPs automate response with AI."
+checked = "2026-12-10"
+tier = 2
+credit = "byline"
+reach = 2
+effort = "weeks"
+tags = ["ai", "policy", "governance"]
+
+[[item]]
+kind = "byline"
+title = "Dark Reading: submit a column"
+host = "Dark Reading"
+url = "https://www.darkreading.com/cyberattacks-data-breaches/how-to-submit-a-column-to-dark-reading"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling; vendor-neutral practitioner commentary only"
+summary = "The largest security trade outlet's commentary section. No product pitches; practitioner perspective gets picked."
+action = "Submit 800 words on what AI changes in MSSP incident response, vendor-neutral."
+checked = "2026-12-10"
+tier = 2
+credit = "byline"
+reach = 3
+effort = "days"
+tags = ["ai", "security", "dfir"]
+
+[[item]]
+kind = "byline"
+title = "Cybersecurity Dive: submit an opinion piece"
+host = "Cybersecurity Dive"
+url = "https://www.cybersecuritydive.com/opinion/submit-opinion/"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "Read by security leaders and CISOs; opinion pieces carry your byline and title."
+action = "Pitch a leadership-angle piece on governing AI in the SOC."
+checked = "2026-12-10"
+tier = 2
+credit = "byline"
+reach = 2
+effort = "days"
+tags = ["ai", "security", "governance"]
+
+[[item]]
+kind = "byline"
+title = "War on the Rocks: Cogs of War (technology and defense)"
+host = "War on the Rocks"
+url = "https://warontherocks.com/guidelines/"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling pitches"
+summary = "Defense and national-security readership; Cogs of War covers technology. Respected in the circles a policy doctorate leads toward."
+action = "Pitch an AI-enabled cyber operations piece from the defender's chair."
+checked = "2026-12-10"
+tier = 1
+credit = "byline"
+reach = 2
+effort = "weeks"
+tags = ["ai", "security", "policy"]
+
+[[item]]
+kind = "byline"
+title = "Just Security: submissions"
+host = "Just Security"
+url = "https://justsecurity.org/submissions-style-guide"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "Law and policy outlet at NYU Law; publishes cyber and AI governance analysis."
+action = "Pitch alongside or after a Lawfare piece, not the same piece."
+checked = "2026-12-10"
+tier = 1
+credit = "byline"
+reach = 2
+effort = "weeks"
+tags = ["ai", "security", "policy"]
+
+[[item]]
+kind = "byline"
+title = "Bulletin of the Atomic Scientists: write for the Bulletin"
+host = "Bulletin of the Atomic Scientists"
+url = "https://thebulletin.org/write-bulletin"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "Covers disruptive technologies, including AI risk, for a broad policy audience."
+action = "Pitch an AI-and-cyber-risk essay aimed at non-specialists."
+checked = "2026-12-10"
+tier = 1
+credit = "byline"
+reach = 3
+effort = "weeks"
+tags = ["ai", "security", "policy"]
+
+[[item]]
+kind = "byline"
+title = "AI Policy Bulletin: pitch an article"
+host = "AI Policy Bulletin"
+url = "https://docs.google.com/forms/d/e/1FAIpQLSdon16gv6BYoxNytgDSF9MrlZ6FWnSGVU8qwIG2SW0QzKfHZw/viewform"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling pitch form"
+summary = "Short AI-policy pieces for a policy audience."
+action = "Pitch a short practitioner view on AI security standards."
+checked = "2026-12-10"
+tier = 3
+credit = "byline"
+reach = 2
+effort = "days"
+tags = ["ai", "policy"]
+
+[[item]]
+kind = "byline"
+title = "Homeland Security Today: contributed articles"
+host = "HSToday"
+url = "https://www.hstoday.us/submission-guidelines/"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "Read across the homeland-security community; takes practitioner analysis."
+action = "Submit a piece on AI-enabled threats to state and local government."
+checked = "2026-12-10"
+tier = 3
+credit = "byline"
+reach = 2
+effort = "days"
+tags = ["ai", "security", "policy"]
+
+[[item]]
+kind = "byline"
+title = "ISC2 Insights: member contributor"
+host = "ISC2"
+url = "https://www.isc2.org/volunteer/volunteer-opportunities/insights-contributor"
+location = "Online"
+mode = "remote"
+deadline_note = "Year-round"
+summary = "Articles and short expert answers for ISC2's member publication. Open to members, associates and candidates; 1 Group A CPE per hour of work once published."
+action = "Register interest through the ISC2 volunteer form; send an article idea to insights@isc2.org."
+checked = "2026-12-10"
+tier = 2
+credit = "byline"
+reach = 2
+effort = "days"
+tags = ["ai", "security"]

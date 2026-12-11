@@ -1,0 +1,21 @@
+[
+ {
+  "id": "ab",
+  "text": "Research Coordinator",
+  "categories": {
+   "location": "Remote - US",
+   "commitment": "Full-time"
+  },
+  "hostedUrl": "https://jobs.lever.co/acme/ab",
+  "applyUrl": "https://jobs.lever.co/acme/ab/apply",
+  "createdAt": 1796736000000,
+  "descriptionPlain": "IRB submissions and informed consent.",
+  "workplaceType": "remote",
+  "salaryRange": {
+   "min": 70000,
+   "max": 82000,
+   "currency": "USD",
+   "interval": "per-year-salary"
+  }
+ }
+]

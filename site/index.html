@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tradecraft</title>
+<style>
+/* Interim reading view. The designed site replaces this page once a concept is chosen. */
+:root{--bg:#f4f2ee;--ink:#141414;--ink2:#5b5853;--rule:#d6d2ca;--accent:#9a3412;--hi:#ebe7df}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--ink:#ecebe7;--ink2:#9d9a93;--rule:#34332f;--accent:#e08a5b;--hi:#1e1d1b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif}
+.mono,table,select,input,button,.flag,.n{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12.5px}
+header{padding:28px 20px 12px;border-bottom:1px solid var(--ink);max-width:1240px;margin:0 auto}
+h1{margin:0;font-size:30px;font-weight:600;letter-spacing:-.01em}
+.sub{color:var(--ink2);margin-top:4px}
+.note{color:var(--ink2);font-size:13px;margin-top:8px}
+nav{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;gap:0;flex-wrap:wrap;border-bottom:1px solid var(--rule)}
+nav button{background:none;border:0;border-bottom:2px solid transparent;color:var(--ink2);padding:12px 14px 10px;cursor:pointer}
+nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+main{max-width:1240px;margin:0 auto;padding:16px 20px 60px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:8px 0 16px}
+.bar label{color:var(--ink2)}
+select,input{background:var(--bg);color:var(--ink);border:1px solid var(--rule);padding:6px 8px;border-radius:0}
+input[type=search]{min-width:220px}
+h2{font-size:19px;font-weight:600;margin:28px 0 6px;border-top:1px solid var(--ink);padding-top:10px}
+h2 .n{color:var(--ink2);font-weight:400;margin-left:8px}
+.item{display:grid;grid-template-columns:52px 1fr 200px;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.item:hover{background:var(--hi)}
+.score{font:600 22px/1 ui-monospace,Menlo,monospace;text-align:right;padding-top:2px}
+.score small{display:block;font-size:10px;font-weight:400;color:var(--ink2);margin-top:4px}
+.t a{color:var(--ink);text-decoration:none;font-weight:600}
+.t a:hover{text-decoration:underline}
+.meta{color:var(--ink2);font-size:13.5px}
+.act{font-size:14px;margin-top:4px}
+.act::before{content:"Next — ";color:var(--accent)}
+.when{text-align:right;font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.when b{display:block;font-size:13.5px}
+.when .meta{font-size:12px;line-height:1.35}
+.flag{display:inline-block;border:1px solid var(--rule);padding:0 5px;margin:4px 4px 0 0;color:var(--ink2)}
+.flag.hot{border-color:var(--accent);color:var(--accent)}
+.memo{margin-top:6px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;border-bottom:1px solid var(--ink)}
+td a{color:var(--ink)}
+.empty{color:var(--ink2);padding:24px 0}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:12px 0}
+.kv div{border-top:1px solid var(--ink);padding-top:6px}
+.kv b{display:block;font:600 22px ui-monospace,Menlo,monospace}
+@media (max-width:720px){.item{grid-template-columns:44px 1fr}.when{grid-column:2;text-align:left}input[type=search]{min-width:0;width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Tradecraft</h1>
+  <div class="sub" id="summary"></div>
+  <div class="note">Interim reading view. Ranked by Standing: prestige of the host, the credit you walk away with, reach, fit with AI × security, and ease.</div>
+</header>
+<nav role="tablist" id="tabs"></nav>
+<main id="view"></main>
+<!--TRADECRAFT_DATA-->
+<script>
+const D = JSON.parse(document.getElementById('tc-data')?.textContent || '{"jobs":[],"ops":[],"doctoral":{},"market":{},"run":{},"history":[]}');
+const SECTIONS = {stage:'The stage',funding:'Funding & fellowships',findings:'Findings & bounties',credit:'Named credit & policy',press:'Press',boards:'Boards & committees',side:'Side work & growth'};
+const KIND = {call:'Call for papers & talks',journal:'Journal / DOI',grant:'Grant',program:'Fellowship / program',bounty:'Bounty',competition:'Competition',lead:'Research lead',contribute:'Named-credit contribution',comment:'Public comment',press:'Journalist request',byline:'Byline',media:'Source network',board:'Board / committee',teach:'Teaching & reviewing',paid:'Paid expert work',credential:'Credential'};
+const BOARD = {startup:'Startup advisory',nonprofit:'Nonprofit',corporate:'Corporate (paid)',committee:'Standards & program committees'};
+const STATUSES = ['','interested','drafting','submitted','accepted','declined','passed'];
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const today = new Date().toISOString().slice(0,10);
+let memos = {}; try { memos = JSON.parse(localStorage.getItem('tc-memos') || '{}'); } catch (e) {}
+const saveMemo = (id, v) => { memos[id] = v; try { localStorage.setItem('tc-memos', JSON.stringify(memos)); } catch (e) {} };
+const days = d => d ? Math.round((new Date(d) - new Date(today)) / 864e5) : null;
+const money = j => { if (j.salary_min == null) return 'pay not stated'; const k = v => '$' + Math.round((j.salary_period === 'hour' ? v * 2080 : v) / 1000) + 'k'; return k(j.salary_min) + (j.salary_max && j.salary_max !== j.salary_min ? '–' + k(j.salary_max) : '') + (j.salary_estimated ? ' est.' : ''); };
+
+const TABS = [['desk','Desk'],['jobs','Jobs'],['boards','Boards'],['press','Press'],['doctoral','Doctoral watch'],['run','Run']];
+let tab = 'desk'; try { tab = localStorage.getItem('tc-tab') || 'desk'; } catch (e) {}
+const tabs = document.getElementById('tabs');
+function renderTabs() {
+  tabs.innerHTML = TABS.map(([id, l]) => `<button role="tab" aria-selected="${id === tab}" data-t="${id}">${l}</button>`).join('');
+}
+tabs.onclick = e => { const t = e.target.dataset.t; if (!t) return; tab = t; try { localStorage.setItem('tc-tab', t); } catch (e) {} renderTabs(); render(); };
+
+const s = D.run?.ran_at ? new Date(D.run.ran_at).toLocaleString() : 'no run yet';
+document.getElementById('summary').textContent = `${D.ops.length} opportunities · ${D.jobs.length} senior+ remote jobs · refreshed ${s}`;
+
+function opItem(o) {
+  const d = days(o.deadline), o2 = days(o.opens);
+  const when = o.opens && o2 > 0 ? `<b>opens ${o.opens}</b>in ${o2} days` : o.deadline ? `<b>${o.deadline}</b>${d === 0 ? 'today' : d + ' days'}` : '<b>rolling</b>';
+  const hot = new Set(['closing-soon','new-today','paid']);
+  const flags = (o.flags || []).filter(f => f !== 'rolling').map(f => `<span class="flag ${hot.has(f) ? 'hot' : ''}">${esc(f)}</span>`).join('');
+  const kindLabel = o.kind === 'board' ? (BOARD[o.board_type] || 'Board') : KIND[o.kind];
+  const memo = `<select class="memo" data-id="${o.id}" aria-label="status">${STATUSES.map(x => `<option ${memos[o.id] === x ? 'selected' : ''} value="${x}">${x || 'status'}</option>`).join('')}</select>`;
+  return `<div class="item"><div class="score">${o.standing}<small>standing</small></div>
+    <div class="t"><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>
+      <div class="meta">${esc(kindLabel)} · ${esc(o.host)}${o.location ? ' · ' + esc(o.location) : ''}${o.pay ? ' · ' + esc(o.pay) : ''}${o.cost ? ' · ' + esc(o.cost) : ''}</div>
+      ${o.summary ? `<div class="meta">${esc(o.summary.slice(0, 320))}</div>` : ''}
+      ${o.action ? `<div class="act">${esc(o.action)}</div>` : ''}
+      <div>${(o.why || []).map(w => `<span class="flag">${esc(w)}</span>`).join('')}${flags}</div></div>
+    <div class="when">${when}<div class="meta">${esc(o.deadline_note || '').slice(0, 90)}</div>${memo}</div></div>`;
+}
+
+function drawDesk(sections, extra) {
+  const v = document.getElementById('view');
+  v.innerHTML = `<div class="bar">
+    <input type="search" id="q" placeholder="Search title, host, summary">
+    <label>Kind <select id="kind"><option value="">all</option>${Object.entries(KIND).map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select></label>
+    <label>Sort <select id="sort"><option value="standing">Standing</option><option value="deadline">Deadline</option><option value="new">Newest</option></select></label>
+    <label><input type="checkbox" id="aisec"> AI × security only</label>
+    <label><input type="checkbox" id="hidepassed"> Hide passed</label>
+    <button id="export">Export memos</button></div><div id="list"></div>`;
+  const fill = () => {
+    const q = document.getElementById('q').value.toLowerCase(), kind = document.getElementById('kind').value,
+      sort = document.getElementById('sort').value, aisec = document.getElementById('aisec').checked,
+      hide = document.getElementById('hidepassed').checked;
+    let xs = D.ops.filter(o => sections.includes(o.section) && (!extra || extra(o)) && (!kind || o.kind === kind)
+      && (!aisec || ((o.tags || []).includes('ai') && (o.tags || []).includes('security')))
+      && (!hide || !['passed','declined'].includes(memos[o.id]))
+      && (!q || (o.title + ' ' + o.host + ' ' + o.summary).toLowerCase().includes(q)));
+    const by = {standing: (a, b) => b.standing - a.standing, deadline: (a, b) => (a.deadline || '9999').localeCompare(b.deadline || '9999'),
+      new: (a, b) => (b.first_seen || '').localeCompare(a.first_seen || '')}[sort];
+    const groups = sections.map(sec => {
+      const g = xs.filter(o => o.section === sec).sort(by);
+      if (!g.length) return '';
+      const sub = sec === 'boards' ? Object.keys(BOARD).map(bt => { const gg = g.filter(o => o.board_type === bt || (!o.board_type && bt === 'startup'));
+        return gg.length ? `<h2>${BOARD[bt]}<span class="n">${gg.length}</span></h2>` + gg.map(opItem).join('') : ''; }).join('')
+        : `<h2>${SECTIONS[sec]}<span class="n">${g.length}</span></h2>` + g.map(opItem).join('');
+      return sub;
+    }).join('');
+    document.getElementById('list').innerHTML = groups || '<div class="empty">Nothing matches.</div>';
+  };
+  ['q','kind','sort','aisec','hidepassed'].forEach(id => document.getElementById(id).addEventListener('input', fill));
+  document.getElementById('export').onclick = () => {
+    const blob = new Blob([JSON.stringify(memos, null, 1)], {type: 'application/json'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'tradecraft-memos.json'; a.click();
+  };
+  document.getElementById('list').addEventListener('change', e => { if (e.target.dataset.id) saveMemo(e.target.dataset.id, e.target.value); });
+  fill();
+}
+
+function jobs() {
+  const v = document.getElementById('view');
+  const lanes = D.market?.codebook || [];
+  v.innerHTML = `<div class="bar"><input type="search" id="jq" placeholder="Search jobs">
+    <label>Lane <select id="lane"><option value="">all</option>${lanes.map(l => `<option value="${l.id}">${esc(l.label)}</option>`).join('')}</select></label>
+    <label><input type="checkbox" id="noclear"> Hide clearance-required</label>
+    <label><input type="checkbox" id="floor" checked> Hide below $${Math.round((D.market?.settings?.salary_floor || 0) / 1000)}k floor</label>
+    <label><input type="checkbox" id="mix"> AI × security only</label></div><div id="jl"></div>`;
+  const fill = () => {
+    const q = document.getElementById('jq').value.toLowerCase(), lane = document.getElementById('lane').value,
+      nc = document.getElementById('noclear').checked, fl = document.getElementById('floor').checked, mix = document.getElementById('mix').checked;
+    const xs = D.jobs.filter(j => (!q || (j.title + ' ' + j.company).toLowerCase().includes(q)) && (!lane || j.lanes[lane])
+      && (!nc || j.clearance !== 'required') && (!fl || !(j.flags || []).includes('below-floor')) && (!mix || j.ai_x_security));
+    document.getElementById('jl').innerHTML = xs.length ? `<table><thead><tr><th>Fit</th><th>Role</th><th>Level</th><th>Pay</th><th>Flags</th><th>Posted</th></tr></thead><tbody>${
+      xs.map(j => `<tr><td>${j.fit}</td><td><a href="${esc(j.apply_url || j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a><div class="meta">${esc(j.company)} · ${esc(j.location)} · ${esc((j.fit_reasons || []).join(' · '))}</div></td>
+        <td>${esc(j.seniority)}</td><td>${money(j)}</td><td>${(j.flags || []).map(f => `<span class="flag ${f === 'clearance-required' ? 'hot' : ''}">${esc(f)}</span>`).join('')}</td><td>${esc((j.posted_at || j.first_seen || '').slice(0, 10))}</td></tr>`).join('')
+    }</tbody></table>` : '<div class="empty">No jobs in the current data. The first live run fills this tab.</div>';
+  };
+  ['jq','lane','noclear','floor','mix'].forEach(id => document.getElementById(id).addEventListener('input', fill));
+  fill();
+}
+
+function doctoral() {
+  const d = D.doctoral || {}, ps = (d.programs || []).slice().sort((a, b) => a.rank - b.rank), b = d.brief || {};
+  const tr = {ai: 'AI', cyber: 'Cyber', dba: 'DBA'};
+  document.getElementById('view').innerHTML = `<h2>Today's sweep</h2>${b.date ? `<p class="meta">${esc(b.date)}</p><p>${esc(b.headline || '')}</p>${(b.findings || []).map(f => `<p>— ${esc(f.text || f)}${f.url ? ` <a href="${esc(f.url)}">source</a>` : ''}</p>`).join('')}` : '<p class="empty">No sweep has run yet. The daily scheduled task writes it here.</p>'}
+    <h2>Programs<span class="n">${ps.length}</span></h2><table><thead><tr><th>#</th><th>Program</th><th>Track</th><th>Status</th><th>Delivery · residency</th><th>Cost</th><th>Page changed</th></tr></thead><tbody>${
+    ps.map(p => `<tr><td>${p.rank}</td><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.school)}</a><div class="meta">${esc(p.program)}</div><div class="meta">${esc(p.notes || '')}</div></td>
+      <td>${tr[p.track] || p.track}</td><td>${esc(p.status)}${p.deadline ? `<div class="meta">deadline ${esc(p.deadline)}</div>` : ''}<div class="meta">${esc(p.deadline_note || '')}</div></td>
+      <td>${esc(p.delivery)}<div class="meta">${esc(p.residency)}</div></td><td>${esc(p.cost || '')}</td>
+      <td>${p.last_changed ? `<span class="flag hot">${esc(p.last_changed.slice(0, 10))}</span>${(p.changes || []).flatMap(c => c.added).slice(0, 3).map(x => `<div class="meta">+ ${esc(x)}</div>`).join('')}` : '<span class="meta">no change</span>'}</td></tr>`).join('')
+  }</tbody></table>`;
+}
+
+function run() {
+  const r = D.run || {}, h = D.history || [];
+  const rows = (obj) => Object.entries(obj || {}).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('');
+  const last = h[h.length - 1] || {};
+  document.getElementById('view').innerHTML = `<div class="kv"><div>Opportunities<b>${last.ops ?? D.ops.length}</b></div><div>Jobs<b>${last.jobs ?? D.jobs.length}</b></div><div>AI × security jobs<b>${last.ai_x_security ?? '—'}</b></div><div>Days of history<b>${h.length}</b></div></div>
+    <h2>Job sources</h2><table><tbody>${rows(r.jobs?.sources)}</tbody></table>
+    <h2>Desk feeds</h2><table><tbody>${rows(r.ops?.sources)}</tbody></table>
+    <h2>Doctoral watch</h2><table><tbody>${rows(r.doctoral)}</tbody></table>`;
+}
+
+function render() {
+  if (tab === 'desk') drawDesk(Object.keys(SECTIONS));
+  else if (tab === 'boards') drawDesk(['boards']);
+  else if (tab === 'press') drawDesk(['press']);
+  else if (tab === 'jobs') jobs();
+  else if (tab === 'doctoral') doctoral();
+  else run();
+}
+renderTabs(); render();
+</script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+{
+ "SearchResult": {
+  "SearchResultItems": [
+   {
+    "MatchedObjectId": "801",
+    "MatchedObjectDescriptor": {
+     "PositionID": "VA-26-801",
+     "PositionTitle": "Social Science Analyst",
+     "PositionURI": "https://www.usajobs.gov/job/801",
+     "ApplyURI": [
+      "https://www.usajobs.gov/job/801/apply"
+     ],
+     "PositionLocationDisplay": "Indianapolis, Indiana",
+     "PositionLocation": [
+      {
+       "CityName": "Indianapolis, Indiana",
+       "CountrySubDivisionCode": "Indiana"
+      }
+     ],
+     "OrganizationName": "Veterans Health Administration",
+     "DepartmentName": "Department of Veterans Affairs",
+     "JobCategory": [
+      {
+       "Name": "Social Science",
+       "Code": "0101"
+      }
+     ],
+     "PositionSchedule": [
+      {
+       "Name": "Full-time"
+      }
+     ],
+     "PositionOfferingType": [
+      {
+       "Name": "Permanent"
+      }
+     ],
+     "QualificationSummary": "Experience designing surveys and qualitative studies.",
+     "PositionRemuneration": [
+      {
+       "MinimumRange": "72553",
+       "MaximumRange": "94317",
+       "RateIntervalCode": "PA"
+      }
+     ],
+     "PublicationStartDate": "2026-12-01T00:00:00.0000",
+     "ApplicationCloseDate": "2026-12-29T23:59:59.9970",
+     "UserArea": {
+      "Details": {
+       "JobSummary": "Support health services research on veteran health literacy.",
+       "TeleworkEligible": true,
+       "RemoteIndicator": false
+      }
+     }
+    }
+   },
+   {
+    "MatchedObjectId": "802",
+    "MatchedObjectDescriptor": {
+     "PositionID": "VA-26-802",
+     "PositionTitle": "Registered Nurse - Medicaid Liaison",
+     "PositionURI": "https://www.usajobs.gov/job/802",
+     "PositionLocation": [
+      {
+       "CityName": "Indianapolis, Indiana",
+       "CountrySubDivisionCode": "Indiana"
+      }
+     ],
+     "JobCategory": [
+      {
+       "Code": "0610"
+      }
+     ],
+     "PositionOfferingType": [
+      {
+       "Name": "Permanent"
+      }
+     ],
+     "PositionRemuneration": [
+      {}
+     ],
+     "UserArea": {
+      "Details": {}
+     }
+    }
+   }
+  ]
+ }
+}

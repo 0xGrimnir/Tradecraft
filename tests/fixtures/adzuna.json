@@ -1,0 +1,67 @@
+{
+ "results": [
+  {
+   "id": "5001",
+   "title": "Medicaid Operations Manager",
+   "company": {
+    "display_name": "CareCo Health Plan"
+   },
+   "location": {
+    "display_name": "Indianapolis, Marion County",
+    "area": [
+     "US",
+     "Indiana",
+     "Marion County",
+     "Indianapolis"
+    ]
+   },
+   "salary_min": 78000,
+   "salary_max": 96000,
+   "salary_is_predicted": "1",
+   "created": "2026-12-05T14:00:00Z",
+   "redirect_url": "https://www.adzuna.com/land/ad/5001",
+   "description": "Lead a team supporting Medicaid LTSS enrollment and claims. Hybrid.",
+   "contract_type": "permanent",
+   "contract_time": "full_time"
+  },
+  {
+   "id": "5002",
+   "title": "Claims Adjuster",
+   "company": {
+    "display_name": "Auto Mutual"
+   },
+   "location": {
+    "display_name": "Carmel, Hamilton County",
+    "area": [
+     "US",
+     "Indiana",
+     "Hamilton County",
+     "Carmel"
+    ]
+   },
+   "created": "2026-12-06T14:00:00Z",
+   "redirect_url": "https://www.adzuna.com/land/ad/5002",
+   "description": "Auto property damage claims."
+  },
+  {
+   "id": "5003",
+   "title": "Enrollment Coordinator",
+   "company": {
+    "display_name": "Insight Global"
+   },
+   "location": {
+    "display_name": "Fishers, Hamilton County",
+    "area": [
+     "US",
+     "Indiana",
+     "Hamilton County",
+     "Fishers"
+    ]
+   },
+   "created": "2026-12-07T14:00:00Z",
+   "redirect_url": "https://www.adzuna.com/land/ad/5003",
+   "description": "On behalf of our client, a health plan, 6-month contract role in Medicaid enrollment.",
+   "contract_type": "contract"
+  }
+ ]
+}

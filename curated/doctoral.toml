@@ -1,0 +1,163 @@
+# Doctoral watch. Filters: US, nonprofit, no residency, reputation weighted;
+# AI with a real AI bent in the coursework (non-math preferred), cybersecurity,
+# and DBAs with AI content. Each `watch` URL is fetched daily; a change is flagged
+# with the sentences that were added. Facts here were checked on `checked`.
+
+[[program]]
+school = "Augusta University"
+program = "PhD in Intelligence, Defense & Cybersecurity Policy"
+track = "cyber"
+status = "Open: Fall 2027"
+delivery = "Synchronous online"
+residency = "None"
+cost = "About $901/credit out of state; 84 credits (~$75.7k)"
+deadline = "2027-03-31"
+deadline_note = "Standard deadline Mar 31, 2027; documents due Apr 14, 2027. Letters must come from professors or supervisors."
+notes = "Strongest fit for boards, the C-suite and policy. Applicants must reasonably expect to qualify for a DoD clearance."
+rank = 1
+url = "https://www.augusta.edu/gradschool/phd-idcp.php"
+watch = ["https://www.augusta.edu/gradschool/phd-idcp.php"]
+checked = "2026-12-05"
+
+[[program]]
+school = "Capitol Technology University"
+program = "PhD in AI Management"
+track = "ai"
+status = "Pending Maryland (MHEC) approval"
+delivery = "Online"
+residency = "None described"
+cost = "About $58–60k typical for Capitol doctorates"
+deadline_note = "No intake until MHEC acts; objection deadline was 9/5/2026, final action still blank in early December"
+notes = "The one non-math AI doctorate on the horizon. Capitol's companion master's is marketed for Spring 2027."
+rank = 2
+url = "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451"
+watch = ["https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451",
+         "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres"]
+checked = "2026-12-05"
+
+[[program]]
+school = "Mississippi State University"
+program = "Online PhD in Computer Science (cybersecurity research area)"
+track = "cyber"
+status = "Open: Fall intake"
+delivery = "Fully online"
+residency = "None"
+cost = "$602.50/credit; 55 credits; out-of-state online students pay in-state rates"
+deadline_note = "June 1 for Fall"
+notes = "Strongest brand in fully online cyber (CAE-CD, CAE-R, CAE-CO). A real CS PhD with a theory core and qualifying exam, which cuts against the non-math preference."
+rank = 3
+url = "https://www.online.msstate.edu/phcse"
+watch = ["https://www.online.msstate.edu/phcse"]
+checked = "2026-12-05"
+
+[[program]]
+school = "Nova Southeastern University"
+program = "PhD in Cybersecurity Management"
+track = "cyber"
+status = "Open"
+delivery = "Online"
+residency = "None stated, but dissertation courses may include an on-campus meeting; call to confirm"
+cost = "$1,442/credit (~$95k)"
+notes = "CAE-R; management-oriented."
+rank = 4
+url = "https://computing.nova.edu/doctoral/dcm/index.html"
+watch = ["https://computing.nova.edu/doctoral/dcm/index.html"]
+checked = "2026-12-05"
+
+[[program]]
+school = "Capitol Technology University"
+program = "DSc in Cybersecurity / PhD in Offensive Cyber Engineering"
+track = "cyber"
+status = "Open"
+delivery = "Fully online"
+residency = "None"
+cost = "Offensive Cyber Engineering: $980/credit, 60 credits (~$58.8k)"
+notes = "CAE-CD. Structurally thin; best when employer-funded."
+rank = 5
+url = "https://www.captechu.edu"
+watch = []
+checked = "2026-12-05"
+
+[[program]]
+school = "University of the Cumberlands"
+program = "PhD in Artificial Intelligence / PhD in Information Technology"
+track = "ai"
+status = "Open"
+delivery = "Fully online"
+residency = "None"
+cost = "Around $30k total (cheapest credible option)"
+notes = "Non-research Carnegie classification and high acceptance rate; a safety option."
+rank = 6
+url = "https://www.ucumberlands.edu/academics/graduate/phd-artificial-intelligence"
+watch = ["https://www.ucumberlands.edu/academics/graduate/phd-artificial-intelligence"]
+checked = "2026-10-17"
+
+[[program]]
+school = "National University"
+program = "PhD in Cybersecurity"
+track = "cyber"
+status = "Open; weekly starts"
+delivery = "Fully online, asynchronous"
+residency = "None"
+cost = "$1,039/credit; 60 credits"
+notes = "Nonprofit; CAE-CD; covers governance, risk and compliance."
+rank = 7
+url = "https://www.nu.edu"
+watch = []
+checked = "2026-12-05"
+
+[[program]]
+school = "New England College"
+program = "DBA in Technology and AI Strategies"
+track = "dba"
+status = "Open"
+delivery = "Online"
+residency = "Confirm"
+cost = "Confirm"
+notes = "Best AI-curriculum fit among DBAs. You've put DBAs on hold; kept here for the comparison."
+rank = 8
+url = "https://www.nec.edu"
+watch = []
+checked = "2026-09-05"
+
+[[program]]
+school = "George Washington University"
+program = "Online Doctor of Engineering in AI & Machine Learning"
+track = "ai"
+status = "January 2027 cohort closed (deadline was Nov 30, 2026)"
+delivery = "Online"
+residency = "Confirm"
+cost = "Confirm"
+notes = "Strong brand, but technical and math-heavy."
+rank = 9
+url = "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
+watch = ["https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"]
+checked = "2026-12-05"
+
+[[program]]
+school = "Indiana University (Luddy School)"
+program = "PhD in Informatics, Security Informatics track (Bloomington)"
+track = "cyber"
+status = "Campus program"
+delivery = "On campus"
+residency = "Fails the no-residency rule"
+cost = "Funded students receive stipends and tuition remission"
+notes = "Kept for the Indianapolis/IU angle and CACR. Full-time study is realistically incompatible with a full-time job."
+rank = 10
+url = "https://luddy.indiana.edu"
+watch = []
+checked = "2026-10-17"
+
+[[program]]
+school = "Dakota State University"
+program = "PhD in Cyber Defense"
+track = "cyber"
+status = "Fails the no-residency rule"
+delivery = "Online plus required on-site research seminars"
+residency = "Three on-site seminars in Madison, SD"
+cost = ""
+notes = "Some rankings list it as fully online; DSU's own page says otherwise."
+rank = 11
+url = "https://dsu.edu/programs/phdcd/"
+watch = ["https://dsu.edu/programs/phdcd/"]
+checked = "2026-12-05"

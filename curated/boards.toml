@@ -1,0 +1,397 @@
+# Boards and committees, in four kinds: startup advisory, nonprofit, corporate
+# (paid) and standards/program committees. Checked on the date in `checked`.
+
+# ---------------------------------------------------------------- startup advisory
+
+[[item]]
+kind = "board"
+board_type = "startup"
+title = "Elevate Ventures: Indiana startup mentor and advisor network"
+host = "Elevate Ventures"
+url = "https://elevateventures.com"
+location = "Indiana"
+mode = "hybrid"
+deadline_note = "Rolling"
+summary = "Indiana's main early-stage investor works with a bench of entrepreneurs-in-residence and mentors; founders it backs need security and AI advisors."
+action = "Ask the Indianapolis team how they bring in technical advisors for portfolio companies."
+checked = "2026-12-10"
+tier = 2
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["ai", "security", "local"]
+
+[[item]]
+kind = "board"
+board_type = "startup"
+title = "gener8tor Indianapolis: mentor for accelerator cohorts"
+host = "gener8tor"
+url = "https://www.gener8tor.com"
+location = "Indianapolis, IN"
+mode = "hybrid"
+deadline_note = "Rolling; cohorts run through the year"
+summary = "Accelerator mentors meet founders during each cohort; the advisory-board asks usually start there."
+action = "Offer office hours on security and AI to the next Indianapolis cohort."
+checked = "2026-12-10"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["ai", "security", "local"]
+
+[[item]]
+kind = "board"
+board_type = "startup"
+title = "Techstars mentor network"
+host = "Techstars"
+url = "https://www.techstars.com"
+location = "Remote and program cities"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "Mentors are listed by program; advisory equity offers commonly come from founders met there. Security-focused programs exist."
+action = "Apply to mentor a program with AI or security startups."
+checked = "2026-12-10"
+tier = 2
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "board"
+board_type = "startup"
+title = "Nurole: board and advisory roles"
+host = "Nurole"
+url = "https://www.nurole.com"
+location = "Online"
+mode = "remote"
+cost = "Free for candidates"
+deadline_note = "Rolling listings"
+summary = "Board-search platform listing non-executive, trustee and advisory roles, with technology and cyber seats among them."
+action = "Build a profile and set alerts for technology and cyber advisory roles."
+checked = "2026-12-10"
+tier = 2
+credit = "title"
+reach = 2
+effort = "hours"
+tags = ["ai", "security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "startup"
+title = "BoardProspects: board and advisory listings"
+host = "BoardProspects"
+url = "https://www.boardprospects.com"
+location = "Online"
+mode = "remote"
+cost = "Free profile; paid tiers"
+deadline_note = "Rolling listings"
+summary = "Board-matching network with advisory, private and nonprofit roles."
+action = "Create a profile positioned on AI governance and cyber-risk oversight."
+checked = "2026-12-10"
+tier = 3
+credit = "title"
+reach = 2
+effort = "hours"
+tags = ["ai", "security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "startup"
+title = "AdvisoryCloud: paid advisory-board marketplace"
+host = "AdvisoryCloud"
+url = "https://www.advisorycloud.com"
+location = "Online"
+mode = "remote"
+cost = "Paid membership"
+deadline_note = "Rolling"
+summary = "Companies post advisory-board seats; advisors pay a membership to be matched. Weigh the fee against warmer routes like accelerators."
+action = "Optional. Try the free routes first."
+checked = "2026-12-10"
+tier = 3
+credit = "title"
+reach = 1
+effort = "hours"
+tags = ["ai", "security"]
+
+# ---------------------------------------------------------------- nonprofit
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+title = "Get on Board (Leadership Indianapolis)"
+host = "Leadership Indianapolis"
+url = "https://www.leadershipindianapolis.org"
+location = "Indianapolis, IN"
+mode = "in person"
+cost = "Free to attend; optional prep workshops"
+deadline_note = "Annual event each June (2026 edition presented by AES Indiana); watch for 2027 registration"
+summary = "Indianapolis's board-matching fair: local nonprofits recruiting board, committee and volunteer members in one room."
+action = "Register in spring; target nonprofits that need technology and cyber-risk oversight."
+checked = "2026-12-10"
+tier = 2
+credit = "title"
+reach = 1
+effort = "hours"
+tags = ["local", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+title = "Idealist: board openings in Indianapolis"
+host = "Idealist"
+url = "https://www.idealist.org/en/volunteer?q=board&locationString=Indianapolis%2C%20IN"
+location = "Indianapolis, IN"
+mode = "in person"
+deadline_note = "Rolling listings"
+summary = "Indianapolis nonprofits post board and board-committee openings here (for example, GiGi's Playhouse Indianapolis's board of managers)."
+action = "Save the search; a technology or finance committee seat is the usual first step to a board seat."
+checked = "2026-12-10"
+tier = 3
+credit = "title"
+reach = 1
+effort = "hours"
+tags = ["local", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+title = "BoardnetUSA: nonprofit board matching"
+host = "BoardnetUSA"
+url = "https://www.boardnetusa.org"
+location = "Online"
+mode = "remote"
+cost = "Free for candidates"
+deadline_note = "Rolling"
+summary = "Matches candidates with nonprofit boards nationally."
+action = "Create a profile with cyber-risk and AI governance as your board skills."
+checked = "2026-12-10"
+tier = 3
+credit = "title"
+reach = 1
+effort = "hours"
+tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+title = "Catchafire: skills-based volunteering and board matching"
+host = "Catchafire"
+url = "https://www.catchafire.org"
+location = "Online"
+mode = "remote"
+cost = "Free for volunteers"
+deadline_note = "Rolling"
+summary = "Nonprofits post defined projects (security assessments, IT policy) and board roles. A finished project is often how a board invitation starts; it also fits your idea of volunteer security for nonprofits."
+action = "Take one security-assessment project for an Indianapolis nonprofit."
+checked = "2026-12-10"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "days"
+tags = ["security", "local"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+title = "CyberPeace Builders: volunteer security for NGOs"
+host = "CyberPeace Institute"
+url = "https://cyberpeaceinstitute.org"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling volunteer intake"
+summary = "Corporate and individual volunteers help humanitarian NGOs with security. Closest existing match to the volunteer nonprofit-security group you've considered starting."
+action = "Volunteer for a cycle before deciding whether to found your own group."
+checked = "2026-12-10"
+tier = 2
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["security"]
+
+# ---------------------------------------------------------------- standards & program committees
+
+[[item]]
+kind = "board"
+board_type = "committee"
+title = "Indiana Executive Council on Cybersecurity: advisory member"
+host = "State of Indiana (IDHS, IOT, ISP, Indiana National Guard)"
+url = "https://www.in.gov/cybersecurity/executive-council/index"
+location = "Indiana"
+mode = "hybrid"
+deadline_note = "Membership lists are voted in periodically (the latest in April 2026)"
+summary = "35 members and more than 250 advisory members across government, industry, research and academia. An advisory seat puts you on the state's cyber committees."
+action = "Contact David Ayers (IOT communications, dayers@iot.in.gov) about advisory membership and which committee needs DFIR and AI expertise."
+checked = "2026-12-10"
+tier = 2
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["security", "ai", "local", "policy"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+title = "TechPoint Mira Awards: category judge"
+host = "TechPoint"
+url = "https://techpoint.org/mira-judges/mira-awards-judges/"
+location = "Indianapolis, IN"
+mode = "in person"
+deadline_note = "Live judging Feb 10–11, 2027; winners Apr 23, 2027"
+summary = "Indiana's tech awards. Judges are senior leaders and subject-matter experts; the page doesn't describe an application, so ask."
+action = "Email mikela@techpoint.org offering to judge an AI or security category."
+checked = "2026-12-10"
+tier = 2
+credit = "title"
+reach = 2
+effort = "days"
+tags = ["ai", "security", "local"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+title = "OWASP Global Board of Directors"
+host = "OWASP Foundation"
+url = "https://owasp.org/board/elections/"
+location = "Online"
+mode = "remote"
+deadline_note = "Annual election; in 2026 self-nominations ran Aug 14–31 and voting Oct 15–30. Candidates need 12 months of individual membership by Membership Day (Sept 30) plus volunteer contribution."
+summary = "Three seats a year, two-year terms. A real board seat in the AppSec world, won by members who have contributed."
+action = "Join OWASP and start contributing now (GenAI project); membership must be 12 months old by Sept 30 of the election year."
+checked = "2026-12-10"
+tier = 1
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["security", "ai", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+title = "ISACA Board of Directors and chapter boards"
+host = "ISACA"
+url = "https://www.isaca.org/why-isaca/leadership-and-governance/board-of-directors/nominations"
+location = "Online"
+mode = "remote"
+deadline_note = "Nominations for 2026–27 are closed; chapter boards (Central Indiana) elect locally"
+summary = "The international board is a long-run target; a Central Indiana chapter board seat is reachable within a year."
+action = "Start with the Central Indiana chapter: volunteer, then stand for its board."
+checked = "2026-12-10"
+tier = 2
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["security", "governance", "local"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+title = "Coalition for Secure AI (CoSAI): workstreams"
+host = "OASIS Open"
+url = "https://www.coalitionforsecureai.org"
+location = "Online"
+mode = "remote"
+deadline_note = "Open participation through OASIS"
+summary = "Industry standards work on AI supply chain, defender preparedness and agentic AI. Contributors are credited in published papers."
+action = "Join the defender-preparedness workstream; that's your MSSP lane."
+checked = "2026-12-10"
+tier = 1
+credit = "named credit"
+reach = 2
+effort = "ongoing"
+tags = ["ai", "security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+title = "Conference program committees and artifact evaluation"
+host = "USENIX, ACSAC, DFRWS/DFC"
+url = "https://www.usenix.org"
+location = "Online"
+mode = "remote"
+deadline_note = "Calls for artifact-evaluation volunteers usually open early in the conference year; DFRWS/DFC recruits reviewers through its organizers"
+summary = "Program-committee and artifact-evaluation seats are named on the conference site and count as service on an academic CV."
+action = "Self-nominate for USENIX Security artifact evaluation; ask DFC organizers about reviewing."
+checked = "2026-12-10"
+tier = 2
+credit = "title"
+reach = 1
+effort = "weeks"
+tags = ["security", "dfir", "ai"]
+
+# ---------------------------------------------------------------- corporate (paid)
+
+[[item]]
+kind = "board"
+board_type = "corporate"
+title = "NACD: membership and the Directorship Certification"
+host = "National Association of Corporate Directors"
+url = "https://nacdonline.org/nacd-credentials"
+location = "Online"
+mode = "remote"
+cost = "Paid"
+deadline_note = "Rolling"
+summary = "The credential nominating committees recognize. NACD also runs a CERT Certificate in Cyber-Risk Oversight, made for technical people heading to boards."
+action = "Start with the Cyber-Risk Oversight certificate; it's the shortest path to board-ready language."
+checked = "2026-12-10"
+tier = 1
+credit = "certificate"
+reach = 2
+effort = "weeks"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "corporate"
+title = "Digital Directors Network: Qualified Technology Expert (QTE)"
+host = "Digital Directors Network"
+url = "https://www.digitaldirectors.network"
+location = "Online"
+mode = "remote"
+cost = "Paid"
+deadline_note = "Rolling"
+summary = "Board-readiness training and credential for technology and cyber executives, aimed at the cyber-expert seats SEC disclosure rules made boards think about."
+action = "Compare its curriculum with NACD's before paying for either."
+checked = "2026-12-10"
+tier = 2
+credit = "certificate"
+reach = 2
+effort = "weeks"
+tags = ["security", "ai", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "corporate"
+title = "Diligent Institute: Cyber Risk & Strategy Certification"
+host = "Diligent Institute"
+url = "https://diligent.com/solutions/cyber-risk-strategy-leadership-certification"
+location = "Online"
+mode = "remote"
+cost = "Paid"
+deadline_note = "Rolling"
+summary = "Directors' certification in cyber-risk oversight from the board-software company."
+action = "Third choice after NACD and DDN."
+checked = "2026-12-10"
+tier = 3
+credit = "certificate"
+reach = 1
+effort = "weeks"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "corporate"
+title = "Private Directors Association: found an Indianapolis chapter"
+host = "Private Directors Association"
+url = "https://privatedirectors.org/chapters"
+location = "Indianapolis, IN (no chapter yet; nearest are Chicago and Cincinnati)"
+mode = "in person"
+deadline_note = "PDA invites people in uncovered areas to help form a chapter"
+summary = "PDA connects directors of private companies, which is where first paid seats usually come from. Indiana has no chapter; founding one makes you the organizer every local director meets."
+action = "Email PDA through its chapters page about forming an Indianapolis chapter."
+checked = "2026-12-10"
+tier = 2
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["governance", "local"]

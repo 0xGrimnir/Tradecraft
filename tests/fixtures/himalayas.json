@@ -1,0 +1,18 @@
+{
+ "jobs": [
+  {
+   "title": "Senior Health Equity & Literacy Specialist",
+   "companyName": "Acme",
+   "employmentType": "Full Time",
+   "minSalary": 85000,
+   "maxSalary": 105000,
+   "locationRestrictions": [
+    "United States"
+   ],
+   "description": "<p>Improve health literacy for Medicaid members.</p>",
+   "pubDate": 1796736000,
+   "applicationLink": "https://himalayas.app/companies/acme/jobs/x/apply",
+   "guid": "https://himalayas.app/companies/acme/jobs/x"
+  }
+ ]
+}
