@@ -9,14 +9,14 @@
    "residency": "None",
    "cost": "About $901/credit out of state; 84 credits (~$75.7k)",
    "deadline": "2027-03-31",
-   "deadline_note": "Standard deadline Mar 31, 2027; documents due Apr 14, 2027. Letters must come from professors or supervisors.",
+   "deadline_note": "Standard deadline Mar 31, 2027; documents due Apr 14, 2027 (the Nov 15, 2026 priority deadline has passed). Letters must come from professors or supervisors.",
    "notes": "Strongest fit for boards, the C-suite and policy. Applicants must reasonably expect to qualify for a DoD clearance.",
    "rank": 1,
    "url": "https://www.augusta.edu/gradschool/phd-idcp.php",
    "watch": [
     "https://www.augusta.edu/gradschool/phd-idcp.php"
    ],
-   "checked": "2026-12-05",
+   "checked": "2026-12-12",
    "changes": [],
    "last_changed": ""
   },
@@ -24,19 +24,20 @@
    "school": "Capitol Technology University",
    "program": "PhD in AI Management",
    "track": "ai",
-   "status": "Pending Maryland (MHEC) approval",
-   "delivery": "Online",
-   "residency": "None described",
-   "cost": "About $58\u201360k typical for Capitol doctorates",
-   "deadline_note": "No intake until MHEC acts; objection deadline was 9/5/2026, final action still blank in early December",
+   "status": "Program page live with Apply links (seen 2026-12-12); MHEC final action not yet verified",
+   "delivery": "100% online",
+   "residency": "None (\"no on-campus classes or residencies required\")",
+   "cost": "$980/credit plus $55/credit IT fee (Fall 2026\u2013Summer 2027); minimum 60 credits (~$62k)",
+   "deadline_note": "No start term or deadline stated on the program page. Confirm MHEC final action on the approval log before applying; the log could not be fetched on 2026-12-12.",
    "notes": "The one non-math AI doctorate on the horizon. Capitol's companion master's is marketed for Spring 2027.",
    "rank": 2,
-   "url": "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451",
+   "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd",
    "watch": [
     "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451",
+    "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd",
     "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres"
    ],
-   "checked": "2026-12-05",
+   "checked": "2026-12-12",
    "changes": [],
    "last_changed": ""
   },
@@ -117,8 +118,17 @@
     "https://www.ucumberlands.edu/academics/graduate/phd-artificial-intelligence"
    ],
    "checked": "2026-10-17",
-   "changes": [],
-   "last_changed": ""
+   "changes": [
+    {
+     "url": "https://www.ucumberlands.edu/academics/graduate/phd-artificial-intelligence",
+     "changed_on": "2026-12-12T09:50:24+00:00",
+     "added": [
+      "in Artificial Intelligence Skip to main content December Commencement December 2026 Commencement will be held Tuesday, December 15.",
+      "Follow our EVENT page for more info!"
+     ]
+    }
+   ],
+   "last_changed": "2026-12-12T09:50:24+00:00"
   },
   {
    "school": "National University",
@@ -203,8 +213,71 @@
    "checked": "2026-12-05",
    "changes": [],
    "last_changed": ""
+  },
+  {
+   "school": "Walsh College",
+   "program": "DBA in Artificial Intelligence & Machine Learning Leadership",
+   "track": "dba",
+   "status": "Open: now accepting applications",
+   "delivery": "Online (asynchronous or live Zoom); in-person classes optional",
+   "residency": "None required",
+   "cost": "Confirm",
+   "notes": "Small Michigan nonprofit business college with no research designation, so reputation is weak. The AI focus is real at the program level, but no AI courses are named on the page. Kept on the DBA watch list.",
+   "rank": 12,
+   "url": "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/",
+   "watch": [
+    "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/"
+   ],
+   "checked": "2026-12-12",
+   "changes": [],
+   "last_changed": ""
   }
  ],
- "brief": {},
- "checked_at": "2026-12-11T17:07:56+00:00"
+ "brief": {
+  "date": "2026-12-12",
+  "headline": "Capitol Technology University now has a live program page with Apply links for its PhD in AI Management, which it describes as 100% online with no residencies; Maryland's final approval has not been verified yet.",
+  "findings": [
+   {
+    "text": "Capitol Technology University's PhD in Artificial Intelligence Management page is now live with Apply and Request Information links and no 'pending approval' wording. It says the program is 100% online with no on-campus classes or residencies, takes a minimum of 60 credits, and costs $980 per credit plus a $55 per credit IT fee for Fall 2026 through Summer 2027 (about $62k).",
+    "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
+   },
+   {
+    "text": "The Maryland (MHEC) approval log for this program could not be fetched today, so the final action is still unconfirmed. The program page gives no start term or application deadline, so check the log or call admissions before applying.",
+    "url": "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451"
+   },
+   {
+    "text": "Augusta University's Fall 2027 standard deadline for the PhD in Intelligence, Defense and Cybersecurity Policy is still March 31, 2027, with documents due April 14, 2027. The program page says materials are accepted for up to two weeks after the deadline, and the November 15, 2026 priority deadline has passed. Out-of-state tuition remains $901 per hour.",
+    "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
+   },
+   {
+    "text": "Walsh College offers an online DBA in Artificial Intelligence and Machine Learning Leadership with no required residency, and it is now accepting applications. It has been added to the DBA watch list, though Walsh has no research designation.",
+    "url": "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/"
+   },
+   {
+    "text": "George Mason University, an R1, received approval from the Virginia higher education council (SCHEV) in July 2026 for a new PhD in Cybersecurity that integrates AI throughout. Its delivery format and start term have not been announced, so it has not been added.",
+    "url": "https://content.gmu.edu/news/2026-08/george-mason-prepares-launch-new-phd-cybersecurity"
+   }
+  ],
+  "new_programs": [
+   {
+    "school": "Walsh College",
+    "program": "DBA in Artificial Intelligence & Machine Learning Leadership",
+    "track": "dba",
+    "delivery": "Online (asynchronous or live Zoom); in-person classes optional",
+    "residency": "None required",
+    "url": "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/"
+   }
+  ],
+  "next_deadlines": [
+   {
+    "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard)",
+    "date": "2027-03-31"
+   },
+   {
+    "program": "Augusta University PhD IDCP (Fall 2027 documents)",
+    "date": "2027-04-14"
+   }
+  ]
+ },
+ "checked_at": "2026-12-12T09:50:24+00:00"
 }

@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-11T17:28:16+00:00",
- "total": 1355,
- "ai_x_security": 98,
+ "generated_at": "2026-12-12T10:11:07+00:00",
+ "total": 1370,
+ "ai_x_security": 101,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 346,
-   "ai_x_security": 92,
-   "clearance_required": 14,
+   "count": 343,
+   "ai_x_security": 94,
+   "clearance_required": 15,
    "levels": {
-    "principal": 32,
-    "director": 14,
+    "principal": 34,
+    "director": 15,
     "executive": 6,
-    "lead": 48,
+    "lead": 49,
     "staff": 35,
-    "manager": 9,
-    "senior": 95,
-    "unknown": 107
+    "manager": 10,
+    "senior": 92,
+    "unknown": 102
    },
    "salary_disclosed": 233,
-   "salary_median": 214000,
+   "salary_median": 212900,
    "top_employers": [
     [
      "NVIDIA",
@@ -35,12 +35,12 @@
      5
     ],
     [
-     "Lockheed Martin Corporation",
+     "SentinelOne",
      5
     ],
     [
-     "SentinelOne",
-     5
+     "Lockheed Martin Corporation",
+     4
     ],
     [
      "Walmart - Internal",
@@ -51,21 +51,21 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 447,
-   "ai_x_security": 16,
-   "clearance_required": 18,
+   "count": 454,
+   "ai_x_security": 17,
+   "clearance_required": 19,
    "levels": {
     "lead": 51,
     "staff": 25,
-    "senior": 114,
-    "unknown": 133,
+    "senior": 115,
+    "unknown": 136,
     "director": 33,
-    "principal": 29,
-    "manager": 51,
+    "principal": 30,
+    "manager": 53,
     "executive": 11
    },
-   "salary_disclosed": 293,
-   "salary_median": 193000,
+   "salary_disclosed": 298,
+   "salary_median": 190000,
    "top_employers": [
     [
      "Crowdstrike",
@@ -78,6 +78,10 @@
     [
      "GuidePoint Security LLC",
      6
+    ],
+    [
+     "NBCUniversal",
+     5
     ],
     [
      "Peraton",
@@ -86,42 +90,38 @@
     [
      "True Zero Technologies",
      5
-    ],
-    [
-     "NBCUniversal",
-     4
     ]
    ]
   },
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 346,
+   "count": 348,
    "ai_x_security": 23,
    "clearance_required": 13,
    "levels": {
-    "principal": 31,
+    "principal": 32,
     "director": 21,
     "staff": 18,
-    "senior": 100,
-    "unknown": 101,
-    "lead": 28,
+    "senior": 99,
+    "unknown": 104,
+    "lead": 27,
     "manager": 41,
     "executive": 6
    },
-   "salary_disclosed": 236,
-   "salary_median": 186125,
+   "salary_disclosed": 237,
+   "salary_median": 185000,
    "top_employers": [
     [
      "Crowdstrike",
      15
     ],
     [
-     "GuidePoint Security LLC",
-     8
+     "Palo Alto Networks",
+     7
     ],
     [
-     "Palo Alto Networks",
+     "GuidePoint Security LLC",
      7
     ],
     [
@@ -141,20 +141,20 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 268,
+   "count": 275,
    "ai_x_security": 14,
-   "clearance_required": 21,
+   "clearance_required": 22,
    "levels": {
-    "principal": 25,
+    "principal": 28,
     "staff": 14,
     "director": 16,
-    "manager": 27,
+    "manager": 28,
     "senior": 75,
-    "unknown": 88,
-    "lead": 20,
+    "unknown": 92,
+    "lead": 19,
     "executive": 3
    },
-   "salary_disclosed": 180,
+   "salary_disclosed": 182,
    "salary_median": 182000,
    "top_employers": [
     [
@@ -174,11 +174,11 @@
      5
     ],
     [
-     "Arctic Wolf",
-     4
+     "TRM Labs",
+     5
     ],
     [
-     "Zscaler",
+     "Arctic Wolf",
      4
     ]
    ]
@@ -186,20 +186,20 @@
   "ai-governance": {
    "label": "AI governance, risk & policy",
    "family": "ai",
-   "count": 181,
-   "ai_x_security": 37,
+   "count": 183,
+   "ai_x_security": 38,
    "clearance_required": 5,
    "levels": {
     "principal": 24,
     "executive": 5,
     "director": 19,
-    "lead": 22,
-    "manager": 20,
-    "senior": 41,
+    "lead": 23,
+    "manager": 21,
+    "senior": 40,
     "staff": 5,
-    "unknown": 45
+    "unknown": 46
    },
-   "salary_disclosed": 133,
+   "salary_disclosed": 136,
    "salary_median": 200000,
    "top_employers": [
     [
@@ -208,7 +208,7 @@
     ],
     [
      "Blackbaud",
-     6
+     5
     ],
     [
      "Accenture",
@@ -231,21 +231,21 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 243,
-   "ai_x_security": 27,
-   "clearance_required": 22,
+   "count": 248,
+   "ai_x_security": 28,
+   "clearance_required": 21,
    "levels": {
-    "principal": 18,
-    "lead": 20,
-    "staff": 17,
-    "senior": 76,
-    "unknown": 84,
+    "principal": 17,
+    "lead": 19,
+    "staff": 16,
+    "senior": 78,
+    "unknown": 88,
     "director": 11,
-    "manager": 13,
-    "executive": 4
+    "manager": 14,
+    "executive": 5
    },
-   "salary_disclosed": 161,
-   "salary_median": 187500,
+   "salary_disclosed": 163,
+   "salary_median": 188000,
    "top_employers": [
     [
      "STN Incorporated",
@@ -276,21 +276,21 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 757,
-   "ai_x_security": 49,
+   "count": 755,
+   "ai_x_security": 52,
    "clearance_required": 46,
    "levels": {
-    "principal": 49,
+    "principal": 48,
     "director": 52,
-    "executive": 19,
-    "lead": 93,
-    "staff": 48,
-    "manager": 66,
-    "senior": 182,
-    "unknown": 248
+    "executive": 20,
+    "lead": 90,
+    "staff": 50,
+    "manager": 68,
+    "senior": 183,
+    "unknown": 244
    },
-   "salary_disclosed": 493,
-   "salary_median": 195300,
+   "salary_disclosed": 497,
+   "salary_median": 195000,
    "top_employers": [
     [
      "Accenture",
@@ -298,7 +298,7 @@
     ],
     [
      "GuidePoint Security LLC",
-     10
+     9
     ],
     [
      "Walmart - Internal",
@@ -321,21 +321,21 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 488,
+   "count": 497,
    "ai_x_security": 68,
-   "clearance_required": 20,
+   "clearance_required": 21,
    "levels": {
-    "principal": 48,
+    "principal": 52,
     "director": 21,
     "executive": 7,
-    "lead": 63,
+    "lead": 65,
     "staff": 53,
-    "manager": 17,
-    "senior": 126,
-    "unknown": 153
+    "manager": 18,
+    "senior": 123,
+    "unknown": 158
    },
-   "salary_disclosed": 327,
-   "salary_median": 218900,
+   "salary_disclosed": 334,
+   "salary_median": 220000,
    "top_employers": [
     [
      "NVIDIA",
@@ -350,12 +350,12 @@
      7
     ],
     [
-     "Lockheed Martin Corporation",
+     "Anthropic",
      7
     ],
     [
-     "Anthropic",
-     7
+     "Lockheed Martin Corporation",
+     6
     ],
     [
      "SentinelOne",
@@ -365,9 +365,9 @@
   }
  },
  "sources": {
-  "himalayas": 1279,
+  "himalayas": 1287,
+  "jobicy": 40,
   "greenhouse": 35,
-  "jobicy": 33,
   "ashby": 7,
   "workable": 1
  },
