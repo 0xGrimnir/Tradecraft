@@ -12,28 +12,29 @@ delivery = "Synchronous online"
 residency = "None"
 cost = "About $901/credit out of state; 84 credits (~$75.7k)"
 deadline = "2027-03-31"
-deadline_note = "Standard deadline Mar 31, 2027; documents due Apr 14, 2027. Letters must come from professors or supervisors."
+deadline_note = "Standard deadline Mar 31, 2027; documents due Apr 14, 2027 (the Nov 15, 2026 priority deadline has passed). Letters must come from professors or supervisors."
 notes = "Strongest fit for boards, the C-suite and policy. Applicants must reasonably expect to qualify for a DoD clearance."
 rank = 1
 url = "https://www.augusta.edu/gradschool/phd-idcp.php"
 watch = ["https://www.augusta.edu/gradschool/phd-idcp.php"]
-checked = "2026-12-05"
+checked = "2026-12-12"
 
 [[program]]
 school = "Capitol Technology University"
 program = "PhD in AI Management"
 track = "ai"
-status = "Pending Maryland (MHEC) approval"
-delivery = "Online"
-residency = "None described"
-cost = "About $58–60k typical for Capitol doctorates"
-deadline_note = "No intake until MHEC acts; objection deadline was 9/5/2026, final action still blank in early December"
+status = "Program page live with Apply links (seen 2026-12-12); MHEC final action not yet verified"
+delivery = "100% online"
+residency = "None (\"no on-campus classes or residencies required\")"
+cost = "$980/credit plus $55/credit IT fee (Fall 2026–Summer 2027); minimum 60 credits (~$62k)"
+deadline_note = "No start term or deadline stated on the program page. Confirm MHEC final action on the approval log before applying; the log could not be fetched on 2026-12-12."
 notes = "The one non-math AI doctorate on the horizon. Capitol's companion master's is marketed for Spring 2027."
 rank = 2
-url = "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451"
+url = "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
 watch = ["https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451",
+         "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd",
          "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres"]
-checked = "2026-12-05"
+checked = "2026-12-12"
 
 [[program]]
 school = "Mississippi State University"
@@ -161,3 +162,17 @@ rank = 11
 url = "https://dsu.edu/programs/phdcd/"
 watch = ["https://dsu.edu/programs/phdcd/"]
 checked = "2026-12-05"
+
+[[program]]
+school = "Walsh College"
+program = "DBA in Artificial Intelligence & Machine Learning Leadership"
+track = "dba"
+status = "Open: now accepting applications"
+delivery = "Online (asynchronous or live Zoom); in-person classes optional"
+residency = "None required"
+cost = "Confirm"
+notes = "Small Michigan nonprofit business college with no research designation, so reputation is weak. The AI focus is real at the program level, but no AI courses are named on the page. Kept on the DBA watch list."
+rank = 12
+url = "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/"
+watch = ["https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/"]
+checked = "2026-12-12"
