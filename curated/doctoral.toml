@@ -23,18 +23,18 @@ checked = "2026-12-12"
 school = "Capitol Technology University"
 program = "PhD in AI Management"
 track = "ai"
-status = "Program page live with Apply links (seen 2026-12-12); MHEC final action not yet verified"
+status = "MHEC final action: Recommended (decision date 2026-09-18, verified on the approval log 2026-12-13); program page live with Apply links"
 delivery = "100% online"
 residency = "None (\"no on-campus classes or residencies required\")"
 cost = "$980/credit plus $55/credit IT fee (Fall 2026–Summer 2027); minimum 60 credits (~$62k)"
-deadline_note = "No start term or deadline stated on the program page. Confirm MHEC final action on the approval log before applying; the log could not be fetched on 2026-12-12."
+deadline_note = "No start term or deadline stated on the program page as of 2026-12-12; the page could not be fetched on 2026-12-13. Ask admissions for the first start term."
 notes = "The one non-math AI doctorate on the horizon. Capitol's companion master's is marketed for Spring 2027."
 rank = 2
 url = "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
 watch = ["https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451",
          "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd",
          "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres"]
-checked = "2026-12-12"
+checked = "2026-12-13"
 
 [[program]]
 school = "Mississippi State University"
