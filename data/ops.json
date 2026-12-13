@@ -5494,7 +5494,7 @@
   "cost": "",
   "pay": "",
   "eligibility": "",
-  "summary": "CTFtime weight 77.38. BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Diamond Spons",
+  "summary": "CTFtime weight 77.38. BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/TFJRFCuE83 Supported by our Sponsors: Diamond Spon",
   "action": "Enter solo or with a team; publish a write-up afterwards.",
   "attribution": "CTFtime (https://ctftime.org/event/3472/)",
   "checked": "",
@@ -11663,54 +11663,6 @@
    "policy"
   ],
   "id": "62008e575103a7fd",
-  "standing": 36,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 11,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "AI Trainer (SWE), Remote - Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-swe-remote-contract-3631597170",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-02",
-  "deadline_note": "Posted 2026-12-04",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$120 an hour",
-  "eligibility": "",
-  "summary": "Pay: $60\u2013$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: Software engineering, AI training You will use your software engineering expertise to create challenging technical tasks, evaluate model-generated code, identify failures, and establis",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "policy"
-  ],
-  "id": "e08bd3f17772b797",
   "standing": 36,
   "standing_parts": {
    "prestige": 10,
