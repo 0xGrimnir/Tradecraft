@@ -1,20 +1,20 @@
 {
- "ran_at": "2026-12-12T09:50:24+00:00",
+ "ran_at": "2026-12-13T02:00:43+00:00",
  "jobs": {
-  "fetched": 18637,
-  "in_scope": 4114,
-  "unique": 1370,
+  "fetched": 18655,
+  "in_scope": 4130,
+  "unique": 1377,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12587",
+   "himalayas": "ok 12612",
    "remotive": "ok 528",
-   "jobicy": "ok 875",
+   "jobicy": "ok 869",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 718",
-   "ashby:openai": "ok 905",
-   "ashby:cohere": "ok 114",
+   "ashby:openai": "ok 904",
+   "ashby:cohere": "ok 117",
    "greenhouse:scaleai": "ok 162",
    "ashby:lakera.ai": "ok 0",
    "greenhouse:hiddenlayer": "ok 20",
@@ -28,9 +28,9 @@
    "greenhouse:atbay": "ok 1",
    "greenhouse:tines": "ok 35",
    "greenhouse:wizinc": "ok 86",
-   "greenhouse:cloudflare": "ok 553",
+   "greenhouse:cloudflare": "ok 551",
    "greenhouse:datadog": "ok 405",
-   "greenhouse:okta": "ok 344",
+   "greenhouse:okta": "ok 343",
    "greenhouse:elastic": "ok 347",
    "greenhouse:chainguard": "ok 100",
    "ashby:semgrep": "ok 17",
@@ -42,8 +42,8 @@
   }
  },
  "ops": {
-  "kept": 341,
-  "fetched": 729,
+  "kept": 337,
+  "fetched": 705,
   "sources": {
    "sec-deadlines": "ok 42",
    "ai-deadlines": "ok 0",
@@ -52,12 +52,12 @@
    "ctftime": "ok 10",
    "grantsgov": "ok 0",
    "federalregister": "ok 2",
-   "github-advisories": "ok 14",
+   "github-advisories": "ok 3",
    "github-issues": "ok 13",
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 537"
+   "job-feeds (teaching, advisory)": "ok 524"
   },
   "curated_problems": []
  },

@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-12T10:11:07+00:00",
- "total": 1370,
- "ai_x_security": 101,
+ "generated_at": "2026-12-13T02:21:37+00:00",
+ "total": 1377,
+ "ai_x_security": 102,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 343,
+   "count": 344,
    "ai_x_security": 94,
-   "clearance_required": 15,
+   "clearance_required": 17,
    "levels": {
-    "principal": 34,
+    "principal": 33,
     "director": 15,
     "executive": 6,
-    "lead": 49,
     "staff": 35,
-    "manager": 10,
-    "senior": 92,
+    "lead": 49,
+    "manager": 9,
+    "senior": 95,
     "unknown": 102
    },
-   "salary_disclosed": 233,
+   "salary_disclosed": 232,
    "salary_median": 212900,
    "top_employers": [
     [
@@ -51,20 +51,20 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 454,
+   "count": 455,
    "ai_x_security": 17,
-   "clearance_required": 19,
+   "clearance_required": 20,
    "levels": {
+    "staff": 26,
     "lead": 51,
-    "staff": 25,
     "senior": 115,
-    "unknown": 136,
-    "director": 33,
-    "principal": 30,
-    "manager": 53,
+    "unknown": 137,
+    "director": 32,
+    "principal": 31,
+    "manager": 52,
     "executive": 11
    },
-   "salary_disclosed": 298,
+   "salary_disclosed": 300,
    "salary_median": 190000,
    "top_employers": [
     [
@@ -72,16 +72,12 @@
      8
     ],
     [
+     "GuidePoint Security LLC",
+     7
+    ],
+    [
      "Palo Alto Networks",
      6
-    ],
-    [
-     "GuidePoint Security LLC",
-     6
-    ],
-    [
-     "NBCUniversal",
-     5
     ],
     [
      "Peraton",
@@ -90,38 +86,42 @@
     [
      "True Zero Technologies",
      5
+    ],
+    [
+     "NBCUniversal",
+     4
     ]
    ]
   },
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 348,
-   "ai_x_security": 23,
+   "count": 353,
+   "ai_x_security": 24,
    "clearance_required": 13,
    "levels": {
-    "principal": 32,
+    "principal": 33,
     "director": 21,
-    "staff": 18,
-    "senior": 99,
-    "unknown": 104,
+    "staff": 19,
+    "senior": 100,
+    "unknown": 106,
     "lead": 27,
     "manager": 41,
     "executive": 6
    },
-   "salary_disclosed": 237,
-   "salary_median": 185000,
+   "salary_disclosed": 241,
+   "salary_median": 188000,
    "top_employers": [
     [
      "Crowdstrike",
      15
     ],
     [
-     "Palo Alto Networks",
-     7
+     "GuidePoint Security LLC",
+     8
     ],
     [
-     "GuidePoint Security LLC",
+     "Palo Alto Networks",
      7
     ],
     [
@@ -145,32 +145,28 @@
    "ai_x_security": 14,
    "clearance_required": 22,
    "levels": {
-    "principal": 28,
+    "principal": 29,
     "staff": 14,
-    "director": 16,
+    "director": 15,
     "manager": 28,
-    "senior": 75,
-    "unknown": 92,
+    "senior": 73,
+    "unknown": 94,
     "lead": 19,
     "executive": 3
    },
-   "salary_disclosed": 182,
-   "salary_median": 182000,
+   "salary_disclosed": 183,
+   "salary_median": 185000,
    "top_employers": [
     [
      "Palo Alto Networks",
      9
     ],
     [
-     "NBCUniversal",
-     5
+     "GuidePoint Security LLC",
+     6
     ],
     [
      "Crowdstrike",
-     5
-    ],
-    [
-     "GuidePoint Security LLC",
      5
     ],
     [
@@ -180,26 +176,30 @@
     [
      "Arctic Wolf",
      4
+    ],
+    [
+     "Zscaler",
+     4
     ]
    ]
   },
   "ai-governance": {
    "label": "AI governance, risk & policy",
    "family": "ai",
-   "count": 183,
+   "count": 184,
    "ai_x_security": 38,
    "clearance_required": 5,
    "levels": {
     "principal": 24,
     "executive": 5,
-    "director": 19,
-    "lead": 23,
+    "director": 18,
+    "lead": 25,
     "manager": 21,
     "senior": 40,
     "staff": 5,
     "unknown": 46
    },
-   "salary_disclosed": 136,
+   "salary_disclosed": 138,
    "salary_median": 200000,
    "top_employers": [
     [
@@ -231,21 +231,21 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 248,
+   "count": 247,
    "ai_x_security": 28,
    "clearance_required": 21,
    "levels": {
     "principal": 17,
-    "lead": 19,
     "staff": 16,
-    "senior": 78,
+    "lead": 20,
+    "senior": 77,
     "unknown": 88,
-    "director": 11,
+    "director": 10,
     "manager": 14,
     "executive": 5
    },
-   "salary_disclosed": 163,
-   "salary_median": 188000,
+   "salary_disclosed": 162,
+   "salary_median": 187750,
    "top_employers": [
     [
      "STN Incorporated",
@@ -276,25 +276,25 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 755,
-   "ai_x_security": 52,
+   "count": 756,
+   "ai_x_security": 53,
    "clearance_required": 46,
    "levels": {
-    "principal": 48,
-    "director": 52,
+    "principal": 47,
+    "director": 50,
     "executive": 20,
-    "lead": 90,
-    "staff": 50,
-    "manager": 68,
-    "senior": 183,
-    "unknown": 244
+    "staff": 52,
+    "lead": 91,
+    "manager": 65,
+    "senior": 185,
+    "unknown": 246
    },
-   "salary_disclosed": 497,
-   "salary_median": 195000,
+   "salary_disclosed": 502,
+   "salary_median": 194500,
    "top_employers": [
     [
      "Accenture",
-     12
+     11
     ],
     [
      "GuidePoint Security LLC",
@@ -321,21 +321,21 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 497,
-   "ai_x_security": 68,
-   "clearance_required": 21,
+   "count": 505,
+   "ai_x_security": 69,
+   "clearance_required": 22,
    "levels": {
-    "principal": 52,
+    "principal": 53,
     "director": 21,
     "executive": 7,
-    "lead": 65,
-    "staff": 53,
-    "manager": 18,
-    "senior": 123,
-    "unknown": 158
+    "staff": 54,
+    "lead": 66,
+    "manager": 16,
+    "senior": 127,
+    "unknown": 161
    },
-   "salary_disclosed": 334,
-   "salary_median": 220000,
+   "salary_disclosed": 339,
+   "salary_median": 218900,
    "top_employers": [
     [
      "NVIDIA",
@@ -347,6 +347,10 @@
     ],
     [
      "Reddit",
+     8
+    ],
+    [
+     "Lockheed Martin Corporation",
      7
     ],
     [
@@ -354,19 +358,15 @@
      7
     ],
     [
-     "Lockheed Martin Corporation",
-     6
-    ],
-    [
-     "SentinelOne",
+     "Clera",
      6
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 1287,
-  "jobicy": 40,
+  "himalayas": 1293,
+  "jobicy": 41,
   "greenhouse": 35,
   "ashby": 7,
   "workable": 1
