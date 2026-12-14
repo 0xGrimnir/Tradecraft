@@ -1,16 +1,29 @@
 {
   "date": "2026-12-14",
-  "headline": "No change today. The institution pages could not be fetched in this run, so no deadline was re-verified and none is listed.",
+  "headline": "No change today; the nearest deadline is Augusta University's Fall 2027 standard application deadline of March 31, 2027, with documents due April 14, 2027.",
   "findings": [
     {
-      "text": "Today's run could not open the Augusta University, Capitol Technology University or Maryland approval-log pages, because the page-fetch permission it needed was not granted while the run was unattended. The program facts on file were therefore not re-verified today, and no deadline is restated here from earlier runs.",
+      "text": "Augusta University's PhD in Intelligence, Defense & Cybersecurity Policy page still lists the Fall 2027 standard application deadline as March 31, 2027 and the document deadline as April 14, 2027, and it still describes the program as online with no residency stated. The November 15, 2026 priority deadline has passed, so the March 31 date is the one that matters now.",
       "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
     },
     {
-      "text": "Today's page-change check flagged nothing new on the watched program pages beyond the cosmetic Mississippi State and University of the Cumberlands edits already reported yesterday. Web searches did not turn up a newly announced US, nonprofit, fully online doctorate in the AI, cybersecurity or AI-focused DBA tracks that could be confirmed on an institution's own page.",
-      "url": "https://www.online.msstate.edu/phcse"
+      "text": "Capitol Technology University's PhD in AI Management page is unchanged: it is 100% online with no on-campus classes or residencies, costs $980 per credit plus a $55 per-credit IT fee for Fall 2026 to Summer 2027, and requires a minimum of 60 credits. The page still names no start term or deadline, so asking admissions about the first start term remains the open step.",
+      "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
+    },
+    {
+      "text": "George Mason University's announcement of its new PhD in Cybersecurity says it was approved by Virginia's higher education council in July 2026, but it states neither the delivery format nor any residency requirement. The program stays off the list until Mason says whether it can be completed fully online.",
+      "url": "https://cec.gmu.edu/news/2026-08/george-mason-prepares-launch-new-phd-cybersecurity"
     }
   ],
   "new_programs": [],
-  "next_deadlines": []
+  "next_deadlines": [
+    {
+      "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard application)",
+      "date": "2027-03-31"
+    },
+    {
+      "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 documents)",
+      "date": "2027-04-14"
+    }
+  ]
 }
