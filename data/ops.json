@@ -3937,6 +3937,53 @@
   "section": "funding"
  },
  {
+  "kind": "call",
+  "title": "Conf42 AI Governance 2027: call for papers",
+  "host": "Conf42 AI Governance 2027",
+  "url": "https://cfp.ninja/e/conf42-aigovernance-2027",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-05-13",
+  "deadline_note": "CFP closes",
+  "starts": "2027-06-10",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.conf42.com/aigovernance2027",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "policy"
+  ],
+  "id": "f97ef016ec5d9094",
+  "standing": 57,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 11,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-14T01:54:43+00:00",
+  "section": "stage"
+ },
+ {
   "kind": "board",
   "title": "AdvisoryCloud: paid advisory-board marketplace",
   "host": "AdvisoryCloud",
@@ -4178,54 +4225,6 @@
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "press"
- },
- {
-  "kind": "call",
-  "title": "SPAIML 2027: 2nd International Workshop on Security and Privacy-Preserving AI/ML",
-  "host": "2nd International Workshop on Security and Privacy-Preserving AI/ML",
-  "url": "https://spaiml.com/2027",
-  "source": "sec-deadlines",
-  "location": "Washington, D.C., USA",
-  "mode": "",
-  "opens": "",
-  "deadline": "2026-12-13",
-  "deadline_note": "Paper deadline (AoE); In conjunction with ACM TRUST 2027.",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Academic security venue. Event: March 7-9, Washington, D.C., USA.",
-  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
-  "attribution": "sec-deadlines.github.io",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "paper",
-  "reach": 2,
-  "effort": "months",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "2f42b750dd7e3390",
-  "standing": 55,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 20,
-   "reach": 9,
-   "fit": 14,
-   "ease": 2
-  },
-  "why": [
-   "credit: paper",
-   "AI \u00d7 security"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "stage"
  },
  {
   "kind": "board",
@@ -4692,6 +4691,144 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Conf42 Software Supply Chain Security 2027: call for papers",
+  "host": "Conf42 Software Supply Chain Security 2027",
+  "url": "https://cfp.ninja/e/conf42-supplychain-2027",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-07-22",
+  "deadline_note": "CFP closes",
+  "starts": "2027-08-19",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.conf42.com/supplychain2027",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "1b9123263a6dfac2",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-14T01:54:43+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Conf42 AI Evals 2027: call for papers",
+  "host": "Conf42 AI Evals 2027",
+  "url": "https://cfp.ninja/e/conf42-aievals-2027",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-08-12",
+  "deadline_note": "CFP closes",
+  "starts": "2027-09-09",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.conf42.com/aievals2027",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "e63613462d26ce87",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-14T01:54:43+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Conf42 AI Agents 2027: call for papers",
+  "host": "Conf42 AI Agents 2027",
+  "url": "https://cfp.ninja/e/conf42-agents-2027",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-08-26",
+  "deadline_note": "CFP closes",
+  "starts": "2027-09-23",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.conf42.com/agents2027",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "017ef581b2afe7ba",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-14T01:54:43+00:00",
   "section": "stage"
  },
  {
@@ -5977,6 +6114,50 @@
   "section": "side"
  },
  {
+  "kind": "call",
+  "title": "Conf42 DevSecOps 2027: call for papers",
+  "host": "Conf42 DevSecOps 2027",
+  "url": "https://cfp.ninja/e/conf42-devsecops-2027",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-02-18",
+  "deadline_note": "CFP closes",
+  "starts": "2027-03-18",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.conf42.com/devsecops2027",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "543d27ade5a5c5cc",
+  "standing": 46,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-14T01:54:43+00:00",
+  "section": "stage"
+ },
+ {
   "kind": "paid",
   "title": "Expert networks: GLG",
   "host": "GLG",
@@ -6128,56 +6309,6 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Information Security Analyst",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/information-security-analyst",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-13",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Cybersecurity Expert Type: Contract Compensation: $1,750\u2013$2,150 total Location: Remote Role Responsibili",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security",
-   "dfir"
-  ],
-  "id": "c46a7a9e16a4c787",
-  "standing": 44,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 19,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "DFIR"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-11T13:52:11+00:00",
   "section": "side"
  },
  {
@@ -6767,6 +6898,50 @@
   "section": "side"
  },
  {
+  "kind": "call",
+  "title": "LLMday NYC 2027 Q1: call for papers",
+  "host": "LLMday NYC 2027 Q1",
+  "url": "https://cfp.ninja/e/llmday-2027-nyc-q1",
+  "source": "developers.events",
+  "location": "New York, NY (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-02-02",
+  "deadline_note": "CFP closes",
+  "starts": "2027-03-02",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://llmday.com/2027-nyc-q1/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "604603546a333112",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-14T01:54:43+00:00",
+  "section": "stage"
+ },
+ {
   "kind": "paid",
   "title": "Incident Response Analyst - AI Trainer",
   "host": "Mercor",
@@ -6857,6 +7032,98 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "paid",
+  "title": "Information Security Analyst",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/information-security-analyst",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-11",
+  "deadline_note": "Posted 2026-12-13",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Cybersecurity Expert Type: Contract Compensation: $1,750\u2013$2,150 total Location: Remote Role Responsibili",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security",
+   "dfir"
+  ],
+  "id": "c46a7a9e16a4c787",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 19,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "call",
+  "title": "LLMday NYC 2027 Q2: call for papers",
+  "host": "LLMday NYC 2027 Q2",
+  "url": "https://cfp.ninja/e/llmday-2027-nyc-q2",
+  "source": "developers.events",
+  "location": "New York, NY (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-05-13",
+  "deadline_note": "CFP closes",
+  "starts": "2027-06-10",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://llmday.com/2027-nyc-q2/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "1fe896f08feea100",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-14T01:54:43+00:00",
   "section": "stage"
  },
  {
@@ -11054,8 +11321,7 @@
    "paid"
   ],
   "flags": [
-   "paid",
-   "new-today"
+   "paid"
   ],
   "first_seen": "2026-12-13T02:00:43+00:00",
   "section": "side"
@@ -11817,6 +12083,7 @@
    "paid"
   ],
   "flags": [
+   "closing-soon",
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
@@ -15312,229 +15579,6 @@
  },
  {
   "kind": "paid",
-  "title": "Senior Software Engineer - AI Evaluation / Coding Agents ($100-150/hr)",
-  "host": "Turing",
-  "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-ai-evaluation-coding-agents-100-150-hr",
-  "source": "jobs:himalayas",
-  "location": "Remote (Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Cura\u00e7ao, Dominica, Dominican Republic, El Salvador, Greenland, Grenada, Guadeloupe, Guatemala, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Puerto Rico, Saint Barth\u00e9lemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Virgin Islands, British, Virgin Islands, U.S.)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-03",
-  "deadline_note": "Posted 2026-12-05",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$100\u2013$150 an hour",
-  "eligibility": "",
-  "summary": "Role Overview Freelance \u00b7 Remote \u00b7 North America (only) We\u2019re looking for experienced, hands-on software engineers to help evaluate and improve AI coding models . Rather than primarily building production applications, you\u2019ll work with coding agents across real-world repositories and assess the quality of their work. You\u2019ll review generated code and agent be",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "fa408a0212207872",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Senior Software Engineer \u2013 LLM Evaluation (US/Canada/WEU based)",
-  "host": "Turing",
-  "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-llm-evaluation-us-canada-weu-based",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, \u00c5land Islands)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-03",
-  "deadline_note": "Posted 2026-12-05",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections in Python, JavaScript (including ReactJS), C/C++, Java, Rust, and Go; evalua",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "40999087b3afe0b1",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Senior Software Engineer \u2013 LLM Evaluation (US-based)",
-  "host": "Turing",
-  "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-llm-evaluation-us-based-1784965605",
-  "source": "jobs:himalayas",
-  "location": "Remote (Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-03",
-  "deadline_note": "Posted 2026-12-05",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections in Python, JavaScript (including ReactJS), C/C++, Java, Rust, and Go; evalua",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "9bcdb1cee1b264c5",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Rust Developer \u2013 AI Training & Code Evaluation",
-  "host": "Turing",
-  "url": "https://himalayas.app/companies/turing/jobs/rust-developer-ai-training-code-evaluation",
-  "source": "jobs:himalayas",
-  "location": "Remote (Austria, Belgium, Canada, France, Germany, United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-03",
-  "deadline_note": "Posted 2026-12-05",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in Rust , as well as in Python, JavaScript (including ReactJS), C/",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "ee0512bce6ee623c",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "C/C++ Developer \u2013 AI Training & Code Evaluation",
-  "host": "Turing",
-  "url": "https://himalayas.app/companies/turing/jobs/c-c-developer-ai-training-code-evaluation",
-  "source": "jobs:himalayas",
-  "location": "Remote (Austria, Belgium, Canada, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland, United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-03",
-  "deadline_note": "Posted 2026-12-05",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Role Overview As a Software Engineering evaluator, you will create cutting-edge datasets for training, benchmarking, and advancing large language models, collaborating closely with researchers. This includes curating code examples, providing precise solutions, and making corrections primarily in C/C++ , as well as in Python, JavaScript (including ReactJS), J",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "1d7925e87b549ba8",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "AI Video Evaluator",
   "host": "micro1",
   "url": "https://himalayas.app/companies/micro1/jobs/ai-video-evaluator",
@@ -15854,8 +15898,7 @@
    "paid"
   ],
   "flags": [
-   "paid",
-   "new-today"
+   "paid"
   ],
   "first_seen": "2026-12-13T02:00:43+00:00",
   "section": "side"
