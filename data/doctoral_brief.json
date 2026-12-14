@@ -1,18 +1,14 @@
 {
-  "date": "2026-12-13",
-  "headline": "Maryland's approval log now shows a final action of 'Recommended' for Capitol Technology University's PhD in AI Management, with a decision date of September 18, 2026, so the state approval question is settled.",
+  "date": "2026-12-14",
+  "headline": "No change today. The institution pages could not be fetched in this run, so no deadline was re-verified and none is listed.",
   "findings": [
     {
-      "text": "The Maryland Higher Education Commission's approval log lists Capitol Technology University's PhD in Artificial Intelligence Management with an MHEC final action of 'Recommended', an objection deadline of September 5, 2026 with no objections recorded, and a final decision date of September 18, 2026. Together with the live program page and Apply links seen yesterday, this removes the main open question about the program; the remaining unknown is its first start term, which is worth asking admissions about.",
-      "url": "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451"
-    },
-    {
-      "text": "George Mason University's catalog now lists the new PhD in Cybersecurity at 72 credits (48 coursework and 24 research) and says it was approved with an initiation term of Fall 2026. The catalog still says nothing about online delivery or residency, so it stays off the list until Mason states the format.",
-      "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/cyber-security-engineering/cybersecurity-phd/"
-    },
-    {
-      "text": "The Augusta University and Capitol program pages could not be fetched today, so the Augusta Fall 2027 deadlines and the Capitol tuition were not re-verified in this run. The flagged page changes at Mississippi State (a contact block) and the University of the Cumberlands (a commencement banner) are cosmetic and do not affect the programs.",
+      "text": "Today's run could not open the Augusta University, Capitol Technology University or Maryland approval-log pages, because the page-fetch permission it needed was not granted while the run was unattended. The program facts on file were therefore not re-verified today, and no deadline is restated here from earlier runs.",
       "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
+    },
+    {
+      "text": "Today's page-change check flagged nothing new on the watched program pages beyond the cosmetic Mississippi State and University of the Cumberlands edits already reported yesterday. Web searches did not turn up a newly announced US, nonprofit, fully online doctorate in the AI, cybersecurity or AI-focused DBA tracks that could be confirmed on an institution's own page.",
+      "url": "https://www.online.msstate.edu/phcse"
     }
   ],
   "new_programs": [],
