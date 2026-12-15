@@ -27,43 +27,45 @@ status = "MHEC final action: Recommended (decision date 2026-09-18, verified on 
 delivery = "100% online"
 residency = "None (\"no on-campus classes or residencies required\")"
 cost = "$980/credit plus $55/credit IT fee (Fall 2026–Summer 2027); minimum 60 credits (~$62k)"
-deadline_note = "No start term or deadline stated on the program page as of 2026-12-12; the page could not be fetched on 2026-12-13. Ask admissions for the first start term."
-notes = "The one non-math AI doctorate on the horizon. Capitol's companion master's is marketed for Spring 2027."
+deadline = "2026-12-21"
+deadline_note = "Capitol's general doctoral admissions page: Dec 21, 2026 for Spring 2027 (classes begin Jan 5) and Apr 19, 2027 for Summer 2027 (classes begin May 3). Neither that page nor the program page says which term this PhD first starts in, so confirm with admissions."
+notes = "The one non-math AI doctorate on the horizon. The doctoral admissions page lists a $300 Residency Activity Fee without explaining it; ask whether it applies, since the program page says no residencies. Capitol's companion master's is marketed for Spring 2027."
 rank = 2
 url = "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
 watch = ["https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451",
          "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd",
-         "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres"]
-checked = "2026-12-13"
+         "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres",
+         "https://www.captechu.edu/admissions/doctoral"]
+checked = "2026-12-15"
 
 [[program]]
 school = "Mississippi State University"
 program = "Online PhD in Computer Science (cybersecurity research area)"
 track = "cyber"
-status = "Open: Fall intake"
+status = "Open: Fall and Spring intakes"
 delivery = "Fully online"
 residency = "None"
-cost = "$602.50/credit; 55 credits; out-of-state online students pay in-state rates"
-deadline_note = "June 1 for Fall"
+cost = "$602.50/credit plus $25/credit instructional support fee; 55 credits; out-of-state online students pay in-state rates"
+deadline_note = "June 1 for Fall; November 1 for Spring"
 notes = "Strongest brand in fully online cyber (CAE-CD, CAE-R, CAE-CO). A real CS PhD with a theory core and qualifying exam, which cuts against the non-math preference."
 rank = 3
 url = "https://www.online.msstate.edu/phcse"
 watch = ["https://www.online.msstate.edu/phcse"]
-checked = "2026-12-05"
+checked = "2026-12-15"
 
 [[program]]
 school = "Nova Southeastern University"
 program = "PhD in Cybersecurity Management"
 track = "cyber"
 status = "Open"
-delivery = "Online"
-residency = "None stated, but dissertation courses may include an on-campus meeting; call to confirm"
+delivery = "Unclear: the page describes a blend of online and Fort Lauderdale/Davie campus courses and activities"
+residency = "Contradictory: the same page says there are no residency requirements; call to confirm before applying"
 cost = "$1,442/credit (~$95k)"
 notes = "CAE-R; management-oriented."
 rank = 4
 url = "https://computing.nova.edu/doctoral/dcm/index.html"
 watch = ["https://computing.nova.edu/doctoral/dcm/index.html"]
-checked = "2026-12-05"
+checked = "2026-12-15"
 
 [[program]]
 school = "Capitol Technology University"
@@ -73,11 +75,13 @@ status = "Open"
 delivery = "Fully online"
 residency = "None"
 cost = "Offensive Cyber Engineering: $980/credit, 60 credits (~$58.8k)"
+deadline = "2026-12-21"
+deadline_note = "Dec 21, 2026 for Spring 2027 (classes begin Jan 5); Apr 19, 2027 for Summer 2027 (classes begin May 3), but the DSc in Cybersecurity has no summer cohort."
 notes = "CAE-CD. Structurally thin; best when employer-funded."
 rank = 5
 url = "https://www.captechu.edu"
 watch = []
-checked = "2026-12-05"
+checked = "2026-12-15"
 
 [[program]]
 school = "University of the Cumberlands"
@@ -112,20 +116,20 @@ school = "New England College"
 program = "DBA in Technology and AI Strategies"
 track = "dba"
 status = "Open"
-delivery = "Online"
-residency = "Confirm"
-cost = "Confirm"
-notes = "Best AI-curriculum fit among DBAs. You've put DBAs on hold; kept here for the comparison."
+delivery = "Fully online, 15-week terms; a separate Executive Hybrid format also exists"
+residency = "Online format: synchronous online residencies only. Executive Hybrid: in-person residencies in Henniker, NH (fails the rule)"
+cost = "Confirm; 63 credits"
+notes = "Best AI-curriculum fit among DBAs; courses include Ethics, Governance, and Responsible AI and AI and Emerging Technology. You've put DBAs on hold; kept here for the comparison."
 rank = 8
-url = "https://www.nec.edu"
-watch = []
-checked = "2026-09-05"
+url = "https://www.nec.edu/programs/doctor-of-business-administration-in-technology-and-ai-strategies"
+watch = ["https://www.nec.edu/programs/doctor-of-business-administration-in-technology-and-ai-strategies"]
+checked = "2026-12-15"
 
 [[program]]
 school = "George Washington University"
 program = "Online Doctor of Engineering in AI & Machine Learning"
 track = "ai"
-status = "January 2027 cohort closed (deadline was Nov 30, 2026)"
+status = "January 2027 cohort full; applications for the September 2027 cohort open Jan 11, 2027"
 delivery = "Online"
 residency = "Confirm"
 cost = "Confirm"
@@ -133,7 +137,7 @@ notes = "Strong brand, but technical and math-heavy."
 rank = 9
 url = "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
 watch = ["https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"]
-checked = "2026-12-05"
+checked = "2026-12-15"
 
 [[program]]
 school = "Indiana University (Luddy School)"
