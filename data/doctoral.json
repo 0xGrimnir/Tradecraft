@@ -28,16 +28,18 @@
    "delivery": "100% online",
    "residency": "None (\"no on-campus classes or residencies required\")",
    "cost": "$980/credit plus $55/credit IT fee (Fall 2026\u2013Summer 2027); minimum 60 credits (~$62k)",
-   "deadline_note": "No start term or deadline stated on the program page as of 2026-12-12; the page could not be fetched on 2026-12-13. Ask admissions for the first start term.",
-   "notes": "The one non-math AI doctorate on the horizon. Capitol's companion master's is marketed for Spring 2027.",
+   "deadline": "2026-12-21",
+   "deadline_note": "Capitol's general doctoral admissions page: Dec 21, 2026 for Spring 2027 (classes begin Jan 5) and Apr 19, 2027 for Summer 2027 (classes begin May 3). Neither that page nor the program page says which term this PhD first starts in, so confirm with admissions.",
+   "notes": "The one non-math AI doctorate on the horizon. The doctoral admissions page lists a $300 Residency Activity Fee without explaining it; ask whether it applies, since the program page says no residencies. Capitol's companion master's is marketed for Spring 2027.",
    "rank": 2,
    "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd",
    "watch": [
     "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451",
     "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd",
-    "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres"
+    "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres",
+    "https://www.captechu.edu/admissions/doctoral"
    ],
-   "checked": "2026-12-13",
+   "checked": "2026-12-15",
    "changes": [],
    "last_changed": ""
   },
@@ -45,18 +47,18 @@
    "school": "Mississippi State University",
    "program": "Online PhD in Computer Science (cybersecurity research area)",
    "track": "cyber",
-   "status": "Open: Fall intake",
+   "status": "Open: Fall and Spring intakes",
    "delivery": "Fully online",
    "residency": "None",
-   "cost": "$602.50/credit; 55 credits; out-of-state online students pay in-state rates",
-   "deadline_note": "June 1 for Fall",
+   "cost": "$602.50/credit plus $25/credit instructional support fee; 55 credits; out-of-state online students pay in-state rates",
+   "deadline_note": "June 1 for Fall; November 1 for Spring",
    "notes": "Strongest brand in fully online cyber (CAE-CD, CAE-R, CAE-CO). A real CS PhD with a theory core and qualifying exam, which cuts against the non-math preference.",
    "rank": 3,
    "url": "https://www.online.msstate.edu/phcse",
    "watch": [
     "https://www.online.msstate.edu/phcse"
    ],
-   "checked": "2026-12-05",
+   "checked": "2026-12-15",
    "changes": [
     {
      "url": "https://www.online.msstate.edu/phcse",
@@ -74,8 +76,8 @@
    "program": "PhD in Cybersecurity Management",
    "track": "cyber",
    "status": "Open",
-   "delivery": "Online",
-   "residency": "None stated, but dissertation courses may include an on-campus meeting; call to confirm",
+   "delivery": "Unclear: the page describes a blend of online and Fort Lauderdale/Davie campus courses and activities",
+   "residency": "Contradictory: the same page says there are no residency requirements; call to confirm before applying",
    "cost": "$1,442/credit (~$95k)",
    "notes": "CAE-R; management-oriented.",
    "rank": 4,
@@ -83,7 +85,7 @@
    "watch": [
     "https://computing.nova.edu/doctoral/dcm/index.html"
    ],
-   "checked": "2026-12-05",
+   "checked": "2026-12-15",
    "changes": [],
    "last_changed": ""
   },
@@ -95,11 +97,13 @@
    "delivery": "Fully online",
    "residency": "None",
    "cost": "Offensive Cyber Engineering: $980/credit, 60 credits (~$58.8k)",
+   "deadline": "2026-12-21",
+   "deadline_note": "Dec 21, 2026 for Spring 2027 (classes begin Jan 5); Apr 19, 2027 for Summer 2027 (classes begin May 3), but the DSc in Cybersecurity has no summer cohort.",
    "notes": "CAE-CD. Structurally thin; best when employer-funded.",
    "rank": 5,
    "url": "https://www.captechu.edu",
    "watch": [],
-   "checked": "2026-12-05",
+   "checked": "2026-12-15",
    "changes": [],
    "last_changed": ""
   },
@@ -151,14 +155,16 @@
    "program": "DBA in Technology and AI Strategies",
    "track": "dba",
    "status": "Open",
-   "delivery": "Online",
-   "residency": "Confirm",
-   "cost": "Confirm",
-   "notes": "Best AI-curriculum fit among DBAs. You've put DBAs on hold; kept here for the comparison.",
+   "delivery": "Fully online, 15-week terms; a separate Executive Hybrid format also exists",
+   "residency": "Online format: synchronous online residencies only. Executive Hybrid: in-person residencies in Henniker, NH (fails the rule)",
+   "cost": "Confirm; 63 credits",
+   "notes": "Best AI-curriculum fit among DBAs; courses include Ethics, Governance, and Responsible AI and AI and Emerging Technology. You've put DBAs on hold; kept here for the comparison.",
    "rank": 8,
-   "url": "https://www.nec.edu",
-   "watch": [],
-   "checked": "2026-09-05",
+   "url": "https://www.nec.edu/programs/doctor-of-business-administration-in-technology-and-ai-strategies",
+   "watch": [
+    "https://www.nec.edu/programs/doctor-of-business-administration-in-technology-and-ai-strategies"
+   ],
+   "checked": "2026-12-15",
    "changes": [],
    "last_changed": ""
   },
@@ -166,7 +172,7 @@
    "school": "George Washington University",
    "program": "Online Doctor of Engineering in AI & Machine Learning",
    "track": "ai",
-   "status": "January 2027 cohort closed (deadline was Nov 30, 2026)",
+   "status": "January 2027 cohort full; applications for the September 2027 cohort open Jan 11, 2027",
    "delivery": "Online",
    "residency": "Confirm",
    "cost": "Confirm",
@@ -176,7 +182,7 @@
    "watch": [
     "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
    ],
-   "checked": "2026-12-05",
+   "checked": "2026-12-15",
    "changes": [],
    "last_changed": ""
   },
@@ -234,24 +240,40 @@
   }
  ],
  "brief": {
-  "date": "2026-12-14",
-  "headline": "No change today; the nearest deadline is Augusta University's Fall 2027 standard application deadline of March 31, 2027, with documents due April 14, 2027.",
+  "date": "2026-12-15",
+  "headline": "Capitol Technology University's doctoral admissions page lists a December 21, 2026 deadline for Spring 2027, six days away, but does not say whether the new PhD in AI Management is included in that intake.",
   "findings": [
    {
-    "text": "Augusta University's PhD in Intelligence, Defense & Cybersecurity Policy page still lists the Fall 2027 standard application deadline as March 31, 2027 and the document deadline as April 14, 2027, and it still describes the program as online with no residency stated. The November 15, 2026 priority deadline has passed, so the March 31 date is the one that matters now.",
+    "text": "Capitol's doctoral admissions page lists application deadlines of December 21, 2026 for Spring 2027 (classes begin January 5) and April 19, 2027 for Summer 2027 (classes begin May 3). It does not mention the PhD in AI Management, so ask admissions which term that program first starts in, and whether the unexplained $300 Residency Activity Fee applies to a program advertised as having no residencies.",
+    "url": "https://www.captechu.edu/admissions/doctoral"
+   },
+   {
+    "text": "George Washington University's page for the online Doctor of Engineering in AI and Machine Learning says the January 2027 cohort is full and that applications for the September 2027 cohort open on January 11, 2027. The program remains technical and math-heavy.",
+    "url": "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
+   },
+   {
+    "text": "Nova Southeastern's PhD in Cybersecurity Management page contradicts itself: it says there are no residency requirements, but its delivery section describes a blend of online and Fort Lauderdale/Davie campus courses and activities. Treat it as unconfirmed against the no-residency rule until the school answers in writing.",
+    "url": "https://computing.nova.edu/doctoral/dcm/index.html"
+   },
+   {
+    "text": "New England College's DBA in Technology and AI Strategies has a fully online format whose residencies are held synchronously online, which settles the open residency question on file. Its separate Executive Hybrid format requires in-person residencies in New Hampshire and would fail the rule.",
+    "url": "https://www.nec.edu/programs/doctor-of-business-administration-in-technology-and-ai-strategies"
+   },
+   {
+    "text": "Golden Gate University, a nonprofit, offers an online DBA in Emerging Technologies with courses in responsible AI and in generative and agentic AI. It has not been added to the list because another page for the DBA describes three week-long immersion sessions in Asia and San Francisco without saying whether they are mandatory.",
+    "url": "https://ggu.edu/programs/doctor-of-business-administration/"
+   },
+   {
+    "text": "Augusta University's Fall 2027 dates are unchanged, with applications due March 31, 2027 and documents due April 14, 2027. These dates come from the copy of the page that this site's own daily check saved this morning, because the page could not be opened directly during the sweep.",
     "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
-   },
-   {
-    "text": "Capitol Technology University's PhD in AI Management page is unchanged: it is 100% online with no on-campus classes or residencies, costs $980 per credit plus a $55 per-credit IT fee for Fall 2026 to Summer 2027, and requires a minimum of 60 credits. The page still names no start term or deadline, so asking admissions about the first start term remains the open step.",
-    "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
-   },
-   {
-    "text": "George Mason University's announcement of its new PhD in Cybersecurity says it was approved by Virginia's higher education council in July 2026, but it states neither the delivery format nor any residency requirement. The program stays off the list until Mason says whether it can be completed fully online.",
-    "url": "https://cec.gmu.edu/news/2026-08/george-mason-prepares-launch-new-phd-cybersecurity"
    }
   ],
   "new_programs": [],
   "next_deadlines": [
+   {
+    "program": "Capitol Technology University doctoral programs (Spring 2027; confirm that AI Management is included)",
+    "date": "2026-12-21"
+   },
    {
     "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard application)",
     "date": "2027-03-31"
@@ -259,8 +281,12 @@
    {
     "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 documents)",
     "date": "2027-04-14"
+   },
+   {
+    "program": "Capitol Technology University doctoral programs (Summer 2027; no DSc in Cybersecurity cohort)",
+    "date": "2027-04-19"
    }
   ]
  },
- "checked_at": "2026-12-15T07:39:46+00:00"
+ "checked_at": "2026-12-15T09:52:05+00:00"
 }
