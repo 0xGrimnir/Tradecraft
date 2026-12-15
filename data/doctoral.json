@@ -60,14 +60,14 @@
    "changes": [
     {
      "url": "https://www.online.msstate.edu/phcse",
-     "changed_on": "2026-12-11T16:42:18+00:00",
+     "changed_on": "2026-12-15T07:39:46+00:00",
      "added": [
       "Contact Us Tyranni Outlaw Online Enrollment Services Coordinator General Program Questions Assistance with Admissions Process & Requirements to283@msstate.edu 662-325-8545 Anusha Rijal Retention & Engagement Coach Current Student Inquires Academic & Support Services Assistance a.",
-      "Jankun-Kelly Computer Science and Engineering Graduate Coordinator tjk@cse.msstate.edu 662-325-7504 Olivia Lane Engineering Online Education Coordinator olane@bagley.msstate.edu 662-325-3786 Department of Computer Science and Engineering See department page Frequently Asked Quest"
+      "Jankun-Kelly Computer Science and Engineering Graduate Coordinator tjk@cse.msstate.edu 662-325-7504 Department of Computer Science and Engineering See department page Frequently Asked Questions What if I am an unclassified student?"
      ]
     }
    ],
-   "last_changed": "2026-12-11T16:42:18+00:00"
+   "last_changed": "2026-12-15T07:39:46+00:00"
   },
   {
    "school": "Nova Southeastern University",
@@ -234,24 +234,33 @@
   }
  ],
  "brief": {
-  "date": "2026-12-13",
-  "headline": "Maryland's approval log now shows a final action of 'Recommended' for Capitol Technology University's PhD in AI Management, with a decision date of September 18, 2026, so the state approval question is settled.",
+  "date": "2026-12-14",
+  "headline": "No change today; the nearest deadline is Augusta University's Fall 2027 standard application deadline of March 31, 2027, with documents due April 14, 2027.",
   "findings": [
    {
-    "text": "The Maryland Higher Education Commission's approval log lists Capitol Technology University's PhD in Artificial Intelligence Management with an MHEC final action of 'Recommended', an objection deadline of September 5, 2026 with no objections recorded, and a final decision date of September 18, 2026. Together with the live program page and Apply links seen yesterday, this removes the main open question about the program; the remaining unknown is its first start term, which is worth asking admissions about.",
-    "url": "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451"
-   },
-   {
-    "text": "George Mason University's catalog now lists the new PhD in Cybersecurity at 72 credits (48 coursework and 24 research) and says it was approved with an initiation term of Fall 2026. The catalog still says nothing about online delivery or residency, so it stays off the list until Mason states the format.",
-    "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/cyber-security-engineering/cybersecurity-phd/"
-   },
-   {
-    "text": "The Augusta University and Capitol program pages could not be fetched today, so the Augusta Fall 2027 deadlines and the Capitol tuition were not re-verified in this run. The flagged page changes at Mississippi State (a contact block) and the University of the Cumberlands (a commencement banner) are cosmetic and do not affect the programs.",
+    "text": "Augusta University's PhD in Intelligence, Defense & Cybersecurity Policy page still lists the Fall 2027 standard application deadline as March 31, 2027 and the document deadline as April 14, 2027, and it still describes the program as online with no residency stated. The November 15, 2026 priority deadline has passed, so the March 31 date is the one that matters now.",
     "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
+   },
+   {
+    "text": "Capitol Technology University's PhD in AI Management page is unchanged: it is 100% online with no on-campus classes or residencies, costs $980 per credit plus a $55 per-credit IT fee for Fall 2026 to Summer 2027, and requires a minimum of 60 credits. The page still names no start term or deadline, so asking admissions about the first start term remains the open step.",
+    "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
+   },
+   {
+    "text": "George Mason University's announcement of its new PhD in Cybersecurity says it was approved by Virginia's higher education council in July 2026, but it states neither the delivery format nor any residency requirement. The program stays off the list until Mason says whether it can be completed fully online.",
+    "url": "https://cec.gmu.edu/news/2026-08/george-mason-prepares-launch-new-phd-cybersecurity"
    }
   ],
   "new_programs": [],
-  "next_deadlines": []
+  "next_deadlines": [
+   {
+    "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard application)",
+    "date": "2027-03-31"
+   },
+   {
+    "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 documents)",
+    "date": "2027-04-14"
+   }
+  ]
  },
- "checked_at": "2026-12-14T01:54:43+00:00"
+ "checked_at": "2026-12-15T07:39:46+00:00"
 }

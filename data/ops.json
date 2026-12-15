@@ -3433,6 +3433,56 @@
   "section": "credit"
  },
  {
+  "kind": "call",
+  "title": "AIF 2027: International Workshop on AI Forensics",
+  "host": "International Workshop on AI Forensics",
+  "url": "https://aiforensicsworkshop.com/",
+  "source": "sec-deadlines",
+  "location": "Montreal, Canada",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-02-12",
+  "deadline_note": "Paper deadline (AoE); Co-located with IEEE S&P 2027. Mandatory abstract registration by February 5, 2027 (AoE).",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: May 20, Montreal, Canada.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "ai",
+   "dfir",
+   "security"
+  ],
+  "id": "e81d119863e75fcd",
+  "standing": 60,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 19,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-15T07:39:46+00:00",
+  "section": "stage"
+ },
+ {
   "kind": "comment",
   "title": "Cybersecurity Labeling for Internet of Things",
   "host": "Federal Communications Commission",
@@ -3977,9 +4027,7 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
   "section": "stage"
  },
@@ -4733,9 +4781,7 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
   "section": "stage"
  },
@@ -4779,9 +4825,7 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
   "section": "stage"
  },
@@ -4825,9 +4869,7 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
   "section": "stage"
  },
@@ -4921,98 +4963,6 @@
   ],
   "flags": [
    "rolling"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "stage"
- },
- {
-  "kind": "call",
-  "title": "Visual Studio Live! & Artificial Intelligence Live! 2027: call for papers",
-  "host": "Visual Studio Live! & Artificial Intelligence Live! 2027",
-  "url": "https://sessionize.com/VSLAILMSHQ27/",
-  "source": "developers.events",
-  "location": "Redmond, WA (USA)",
-  "mode": "in person",
-  "opens": "",
-  "deadline": "2026-12-14",
-  "deadline_note": "CFP closes",
-  "starts": "2027-08-02",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Event site: https://vslive.com/events/microsofthq-2027/home.aspx",
-  "action": "Submit a talk abstract.",
-  "attribution": "developers.events",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "talk",
-  "reach": 2,
-  "effort": "days",
-  "tags": [
-   "ai"
-  ],
-  "id": "a0fdb0612d0b0409",
-  "standing": 52,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 18,
-   "reach": 9,
-   "fit": 8,
-   "ease": 7
-  },
-  "why": [
-   "credit: talk"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "stage"
- },
- {
-  "kind": "call",
-  "title": "TechMentor & Cybersecurity Live 2027: call for papers",
-  "host": "TechMentor & Cybersecurity Live 2027",
-  "url": "https://sessionize.com/TMCLMSHQ27/",
-  "source": "developers.events",
-  "location": "Redmond, WA (USA)",
-  "mode": "in person",
-  "opens": "",
-  "deadline": "2026-12-14",
-  "deadline_note": "CFP closes",
-  "starts": "2027-08-09",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Event site: https://techmentorevents.com/events/microsofthq-2027/home.aspx",
-  "action": "Submit a talk abstract.",
-  "attribution": "developers.events",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "talk",
-  "reach": 2,
-  "effort": "days",
-  "tags": [
-   "security"
-  ],
-  "id": "5bce08e8ebd5cd50",
-  "standing": 52,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 18,
-   "reach": 9,
-   "fit": 8,
-   "ease": 7
-  },
-  "why": [
-   "credit: talk"
-  ],
-  "flags": [
-   "closing-soon"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
@@ -6151,9 +6101,7 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
   "section": "stage"
  },
@@ -6935,9 +6883,7 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
   "section": "stage"
  },
@@ -7120,9 +7066,7 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
   "section": "stage"
  },
@@ -7309,106 +7253,6 @@
    "policy"
   ],
   "id": "44c6ee7ca0e1a300",
-  "standing": 42,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 17,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T13:52:11+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Nuclear Safeguards Expert - Red Team - AI Trainer",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/nuclear-safeguards-expert-red-team-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$65\u2013$75 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Nuclear Engineering & Safeguards Experts for Red Team Type: Contract Compensation: $65\u2013$75/hour Location",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security",
-   "policy"
-  ],
-  "id": "7f1ef10c86f59b08",
-  "standing": 42,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 17,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T13:52:11+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Energetic Materials Expert - Redteaming - AI Trainer",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/energetic-materials-expert-redteaming-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$65\u2013$75 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Energetic Materials Expert for Redteaming Type: Contract Compensation: $65\u2013$75/hour Location: Remote Rol",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security",
-   "policy"
-  ],
-  "id": "396f2a0a590fce7e",
   "standing": 42,
   "standing_parts": {
    "prestige": 10,
@@ -7971,56 +7815,6 @@
  },
  {
   "kind": "paid",
-  "title": "AI Red Team Specialist - Remote | Up to $22/hr",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ai-red-team-specialist-remote-up-to-22-hr",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-14",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$16\u2013$22 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Punjabi Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role Re",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "f102d2c75e9e71fa",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "closing-soon",
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Fraud Engineer - AI Specialist",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist",
@@ -8173,7 +7967,7 @@
   "kind": "competition",
   "title": "BSides Algiers 2026 (Jeopardy)",
   "host": "sarrus",
-  "url": "https://shellmates.club/",
+  "url": "https://bsides-algiers-2k26.shellmates.club/",
   "source": "ctftime",
   "location": "Online",
   "mode": "remote",
@@ -8197,7 +7991,7 @@
   "tags": [
    "security"
   ],
-  "id": "7fb30ad323ba2236",
+  "id": "66aa5de7c95c9bda",
   "standing": 39,
   "standing_parts": {
    "prestige": 10,
@@ -8210,9 +8004,10 @@
    "credit: ranking"
   ],
   "flags": [
-   "closing-soon"
+   "closing-soon",
+   "new-today"
   ],
-  "first_seen": "2026-12-11T13:52:11+00:00",
+  "first_seen": "2026-12-15T07:39:46+00:00",
   "section": "findings"
  },
  {
@@ -8438,6 +8233,52 @@
   "section": "findings"
  },
  {
+  "kind": "competition",
+  "title": "BearcatCTF 2027 (Jeopardy)",
+  "host": "Cyber@UC",
+  "url": "https://bearcatctf.io/",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-06",
+  "deadline_note": "Starts (register before)",
+  "starts": "2027-01-06",
+  "ends": "2027-01-07",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 0.0. This is Cyber@UC's fourth year running this cybersecurity CTF competition and we are excited for what is planned this year. We have a range of challenges suitable for all skill levels. We encourage beginners as well as h",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3542/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "85e824bba29530c5",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-15T07:39:46+00:00",
+  "section": "findings"
+ },
+ {
   "kind": "paid",
   "title": "Security Onion Specialist | Remote - Contract",
   "host": "Xperteez Technology",
@@ -8485,6 +8326,52 @@
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
+ },
+ {
+  "kind": "competition",
+  "title": "JordanSec CTF 2027 (Jeopardy)",
+  "host": "JordanSec",
+  "url": "https://ctf.jordansec.org/",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-15",
+  "deadline_note": "Starts (register before)",
+  "starts": "2027-01-15",
+  "ends": "2027-01-16",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 0.0. JordanSec CTF 2027 | Online Qualifiers Get ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team. Experience challenging real-world scenarios, realisti",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3514/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "728c5701c0db0407",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-15T07:39:46+00:00",
+  "section": "findings"
  },
  {
   "kind": "teach",
@@ -9653,55 +9540,6 @@
  },
  {
   "kind": "paid",
-  "title": "Master - Epidemiology Specialist - AI Trainer",
-  "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/master-epidemiology-specialist-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-28",
-  "deadline_note": "Posted 2026-11-29",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$8\u2013$65 an hour",
-  "eligibility": "",
-  "summary": "Are you a master of epidemiology eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, accelerate public health insights, and support evidence-based decision-making across the globe. Tha",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "1a17f7236413f667",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "AI Adversarial Specialist - Fully Remote | Upto $25/hr",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/ai-adversarial-specialist-fully-remote-upto-25-hr-1317827174",
@@ -9747,55 +9585,6 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Database & Network Specialist \u2013 AI Trainer",
-  "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/database-network-specialist-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-29",
-  "deadline_note": "Posted 2026-11-30",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$6\u2013$65 an hour",
-  "eligibility": "",
-  "summary": "Are you a database and network expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of technical understanding. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class IT knowledge, support cutting\u2011edge system design, and streamline infrastructure tasks for engineers ev",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "8b40376cba3e2ace",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
  },
  {
@@ -10042,55 +9831,6 @@
  },
  {
   "kind": "paid",
-  "title": "Healthcare Partnerships Expert - AI Trainer",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/healthcare-partnerships-expert-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$35\u2013$50 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Healthcare Business Development Contractor Type: Contract Compensation: $35\u2013$50/hour Location: Remote Co",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "c3128ccd9dee20b4",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "AI Safety Specialist - Bilingual",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-bilingual-6922577039",
@@ -10119,104 +9859,6 @@
    "security"
   ],
   "id": "16bad2bf6808b87a",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T13:52:11+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "AI Safety Expert - Bilingual",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-bilingual-4703401191",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$16\u2013$22 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Marathi Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role Re",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "2b206a12915e461b",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T13:52:11+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "AI Safety Expert - Red Team",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-red-team-5186450752",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$20\u2013$22 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Assamese Type: Contract Compensation: $20\u2013$22/hour Location: Remote Role R",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "8c11581ae760e40b",
   "standing": 39,
   "standing_parts": {
    "prestige": 10,
@@ -10379,6 +10021,55 @@
  },
  {
   "kind": "paid",
+  "title": "AI Safety Expert - Bilingual",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-bilingual-4703401191",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$16\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Marathi Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role Re",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "2b206a12915e461b",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
   "title": "AI Safety Expert - Red Team - AI Trainer",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-red-team-ai-trainer-6663728868",
@@ -10407,6 +10098,55 @@
    "security"
   ],
   "id": "8c0c9bf36a2f75a0",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Safety Expert - Red Team",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-expert-red-team-5186450752",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$20\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Assamese Type: Contract Compensation: $20\u2013$22/hour Location: Remote Role R",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "8c11581ae760e40b",
   "standing": 39,
   "standing_parts": {
    "prestige": 10,
@@ -10615,6 +10355,52 @@
  },
  {
   "kind": "paid",
+  "title": "AI Red Team Tester",
+  "host": "Alignerr",
+  "url": "https://himalayas.app/companies/alignerr/jobs/ai-red-team-tester",
+  "source": "jobs:himalayas",
+  "location": "Remote (Worldwide)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Posted 2026-12-03",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "AI Red Team Tester About the Role What if your curiosity, creativity, and knack for thinking outside the box could directly make AI safer for millions of people? We're looking for AI Red Team Testers to put cutting-edge AI systems to the ultimate test \u2014 crafting clever prompts, probing for blind spots, and uncovering the failure modes that researchers need t",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "097971554783132e",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [],
+  "first_seen": "2026-12-11T13:52:11+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
   "title": "Cybersecurity Penetration Testing Expert",
   "host": "Alignerr",
   "url": "https://himalayas.app/companies/alignerr/jobs/cybersecurity-penetration-testing-expert",
@@ -10661,21 +10447,21 @@
  },
  {
   "kind": "paid",
-  "title": "AI Red Team Tester",
-  "host": "Alignerr",
-  "url": "https://himalayas.app/companies/alignerr/jobs/ai-red-team-tester",
+  "title": "Senior Fire Officer and Pre-Incident Plan Reviewer, Remote- Contract",
+  "host": "Xperteez Technology",
+  "url": "https://himalayas.app/companies/xperteez-technology/jobs/senior-fire-officer-and-pre-incident-plan-reviewer-remote-contract",
   "source": "jobs:himalayas",
   "location": "Remote (Worldwide)",
   "mode": "remote",
   "opens": "",
-  "deadline": "2027-02-01",
-  "deadline_note": "Posted 2026-12-03",
+  "deadline": "2027-02-02",
+  "deadline_note": "Posted 2026-12-04",
   "starts": "",
   "ends": "",
   "cost": "",
-  "pay": "",
+  "pay": "$30\u2013$60 an hour",
   "eligibility": "",
-  "summary": "AI Red Team Tester About the Role What if your curiosity, creativity, and knack for thinking outside the box could directly make AI safer for millions of people? We're looking for AI Red Team Testers to put cutting-edge AI systems to the ultimate test \u2014 crafting clever prompts, probing for blind spots, and uncovering the failure modes that researchers need t",
+  "summary": "Role Title: Senior Fire Officer and Pre-Incident Plan Reviewer Role Type: Contract Location: Remote Required Skills: Pre-incident planning Fire code and NFPA Building plan review Fire protection systems Fire Inspection Plans Examination In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, ",
   "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
   "attribution": "Himalayas",
   "checked": "",
@@ -10688,7 +10474,7 @@
    "ai",
    "security"
   ],
-  "id": "097971554783132e",
+  "id": "cd886e69a87d25c6",
   "standing": 39,
   "standing_parts": {
    "prestige": 10,
@@ -10699,10 +10485,13 @@
   },
   "why": [
    "credit: pay",
-   "AI \u00d7 security"
+   "AI \u00d7 security",
+   "paid"
   ],
-  "flags": [],
-  "first_seen": "2026-12-11T13:52:11+00:00",
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
  },
  {
@@ -10752,6 +10541,56 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "CVE & Application Security AI Task Auditor - Freelance AI Trainer Project",
+  "host": "Invisible Technologies",
+  "url": "https://himalayas.app/companies/inv/jobs/cve-application-security-ai-task-auditor-freelance-ai-trainer-project",
+  "source": "jobs:himalayas",
+  "location": "Remote (Worldwide)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-03",
+  "deadline_note": "Posted 2026-12-05",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$70\u2013$100 an hour",
+  "eligibility": "",
+  "summary": "Project Overview We are sourcing experienced technical specialists in CVE and Application Security to audit tasks used to train and evaluate AI systems. The objective of this project is to ensure that AI training workflows and tasks are technically rigorous, practical, and highly accurate within your specific area of expertise. Project Deliverables & Scope T",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "b1f00199dadd4c50",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-15T07:39:46+00:00",
   "section": "side"
  },
  {
@@ -11042,6 +10881,55 @@
  },
  {
   "kind": "paid",
+  "title": "AI Red Team Specialist - Remote | Up to $22/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-red-team-specialist-remote-up-to-22-hr",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-12",
+  "deadline_note": "Posted 2026-12-14",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$16\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Punjabi Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role Re",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "f102d2c75e9e71fa",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
   "title": "Federal IT Specialist (Security & Systems)",
   "host": "micro1",
   "url": "https://himalayas.app/companies/micro1/jobs/federal-it-specialist-security-systems",
@@ -11243,7 +11131,7 @@
   "mode": "remote",
   "opens": "",
   "deadline": "2027-01-08",
-  "deadline_note": "Posted 2026-12-11",
+  "deadline_note": "Posted 2026-12-14",
   "starts": "",
   "ends": "",
   "cost": "",
@@ -11421,54 +11309,6 @@
  },
  {
   "kind": "paid",
-  "title": "Member of Legal Staff, Legal AI Product Lead",
-  "host": "micro1",
-  "url": "https://himalayas.app/companies/micro1/jobs/member-of-legal-staff-legal-ai-product-lead",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-22",
-  "deadline_note": "Posted 2026-11-23",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$340,000\u2013$390,000 a year",
-  "eligibility": "",
-  "summary": "Job Title: Member of Legal Staff, Legal AI Product Lead Job Type: Full-time Location: Remote- US Only About the role We\u2019re looking for an AI-native lawyer who loves solving legal problems and building things. At micro1 , we\u2019re rethinking how a legal function should operate in the AI era. We believe a small team of exceptional lawyers, supported by powerful A",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "policy"
-  ],
-  "id": "41b1d549e2f91f24",
-  "standing": 36,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 11,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Government Specialist - Freelance AI Trainer Project",
   "host": "Invisible Technologies",
   "url": "https://himalayas.app/companies/inv/jobs/government-specialist-freelance-ai-trainer-project",
@@ -11593,54 +11433,6 @@
    "policy"
   ],
   "id": "b8652ddec1cc711d",
-  "standing": 36,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 11,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Actuarial Science Specialist \u2013 AI Trainer",
-  "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/actuarial-science-specialist-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-29",
-  "deadline_note": "Posted 2026-11-30",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$6\u2013$65 an hour",
-  "eligibility": "",
-  "summary": "Are you an actuarial science expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of analytical insight. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with regulatory and financial complexity, and streamline actuarial workflows for profess",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "policy"
-  ],
-  "id": "9cb85dfb88d7661a",
   "standing": 36,
   "standing_parts": {
    "prestige": 10,
@@ -11948,6 +11740,54 @@
   "section": "side"
  },
  {
+  "kind": "paid",
+  "title": "AI Trainer (SWE), Remote - Contract",
+  "host": "Xperteez Technology",
+  "url": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-swe-remote-contract-3631597170",
+  "source": "jobs:himalayas",
+  "location": "Remote (Worldwide)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-02",
+  "deadline_note": "Posted 2026-12-04",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$60\u2013$120 an hour",
+  "eligibility": "",
+  "summary": "Pay: $60\u2013$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: Software engineering, AI training You will use your software engineering expertise to create challenging technical tasks, evaluate model-generated code, identify failures, and establis",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "policy"
+  ],
+  "id": "e08bd3f17772b797",
+  "standing": 36,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 11,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
   "kind": "board",
   "title": "Diligent Institute: Cyber Risk & Strategy Certification",
   "host": "Diligent Institute",
@@ -12087,6 +11927,54 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Machine Learning Researcher (MSc. or PhD), Remote- Contract",
+  "host": "Xperteez Technology",
+  "url": "https://himalayas.app/companies/xperteez-technology/jobs/machine-learning-researcher-msc-or-phd-remote-contract",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-26",
+  "deadline_note": "Posted 2026-11-28",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$60\u2013$120 an hour",
+  "eligibility": "",
+  "summary": "Role TItle: Machine Learning Researcher (MSc. or PhD) Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible\u2014you choose the hours and days you work, including weekends if desired We are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and infer",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "050afa3022ec111d",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "paid",
+   "new-today"
+  ],
+  "first_seen": "2026-12-15T07:39:46+00:00",
   "section": "side"
  },
  {
@@ -12232,97 +12120,6 @@
  },
  {
   "kind": "paid",
-  "title": "Member of Technical Staff, Cortex Lab (applied AI research)",
-  "host": "micro1",
-  "url": "https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-cortex-lab-applied-ai-research",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-06",
-  "deadline_note": "Posted 2026-11-07",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$300,000\u2013$700,000 a year",
-  "eligibility": "",
-  "summary": "Job Title: Member of Technical Staff, Cortex Lab (applied AI research) Job Type: Full-time Location: Remote The Role We're hiring a Member of Technical Staff (MTS) to develop, evaluate, and improve AI agents and LLM-powered systems operating in real-world enterprise workflows. This is a hands-on applied research and engineering role focused on agent evaluati",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "8232dbf9a9d2d2e5",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Member of Technical Staff, Realm Lab (frontier AI research)",
-  "host": "micro1",
-  "url": "https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-realm-lab-frontier-ai-research",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-06",
-  "deadline_note": "Posted 2026-11-14",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Job Title: Member of Technical Staff, Realm Lab (frontier AI research) Job Type: Full time Location: Remote The Role We're hiring a Member of Technical Staff (MTS) to join Realm Lab and drive research initiatives focused on evaluating and improving frontier AI systems. This is a hands-on technical role at the intersection of machine learning, data research, ",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "d076bb28c9df4c64",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "ML Engineer (MSc. or PhD), Remote- Contract",
   "host": "Xperteez Technology",
   "url": "https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-msc-or-phd-remote-contract-5769076085",
@@ -12370,185 +12167,6 @@
  },
  {
   "kind": "paid",
-  "title": "AI/ML Engineer - Fully Remote | Up to $140/hr Part-time",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ai-ml-engineer-fully-remote-up-to-140-hr-part-time",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-11",
-  "deadline_note": "Posted 2026-11-30",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$90\u2013$140 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Scientific / ML Engineer Type: Contract Compensation: $90\u2013$140/hour Location: Remote Role Responsibiliti",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "92f1aa5242645c9c",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "PhysioNet Competitor (Biomedical Signal Processing & ML)",
-  "host": "micro1",
-  "url": "https://himalayas.app/companies/micro1/jobs/physionet-competitor-biomedical-signal-processing-ml-173021274",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-15",
-  "deadline_note": "Posted 2026-11-16",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Role Title: PhysioNet Competitor (Biomedical Signal Processing & ML) Pay: $60\u2013$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible-you choose the hours and days you work, including weekends if desired micro1 is engaging specialists with experience in the PhysioNet Challenge or comparable biomedical signal proc",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "f261485491027ff4",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "ML Engineer",
-  "host": "micro1",
-  "url": "https://himalayas.app/companies/micro1/jobs/ml-engineer-5857868967",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-15",
-  "deadline_note": "Posted 2026-11-18",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Senior ML Engineer Pay: $60\u2013$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible\u2014you choose the hours and days you work, including weekends if desired We are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and inference systems, ",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "f0e14e3667edd8ac",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Machine Learning Researcher",
-  "host": "micro1",
-  "url": "https://himalayas.app/companies/micro1/jobs/machine-learning-researcher",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-15",
-  "deadline_note": "Posted 2026-11-16",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Machine Learning Researcher Pay: $60\u2013$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible\u2014you choose the hours and days you work, including weekends if desired We are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and inference ",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "9aef82410cf35e4e",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "AI Agent Tester",
   "host": "micro1",
   "url": "https://himalayas.app/companies/micro1/jobs/ai-agent-tester",
@@ -12588,97 +12206,6 @@
    "credit: pay"
   ],
   "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Junior Machine Learning Engineer",
-  "host": "micro1",
-  "url": "https://himalayas.app/companies/micro1/jobs/junior-machine-learning-engineer",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-16",
-  "deadline_note": "Posted 2026-11-17",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Junior Machine Learning Engineer Pay: $60\u2013$120/hour Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible\u2014you choose the hours and days you work, including weekends if desired We are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and infer",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "3cf771b0bfa30c3a",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "AI/ML Engineer - Fully Remote | Upto $85/hr",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ai-ml-engineer-fully-remote-upto-85-hr-7163925204",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-17",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$85 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: ML Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: Remote Role Respon",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "87cfd2567490b9c1",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
  },
@@ -13054,53 +12581,6 @@
  },
  {
   "kind": "paid",
-  "title": "Antibiotic Resistance Specialist - AI Trainer",
-  "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/antibiotic-resistance-specialist-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-28",
-  "deadline_note": "Posted 2026-11-29",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$8\u2013$65 an hour",
-  "eligibility": "",
-  "summary": "Are you a master of antibiotic resistance eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with cutting\u2011edge research, and streamline lab work for scientists everywhere. T",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "68e4df508e429de2",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Plant Viruses Specialist - AI Trainer",
   "host": "Invisible Technologies",
   "url": "https://himalayas.app/companies/inv/jobs/plant-viruses-specialist-ai-trainer",
@@ -13148,150 +12628,9 @@
  },
  {
   "kind": "paid",
-  "title": "Computer & Information Systems Specialist - AI Trainer",
+  "title": "Antibiotic Resistance Specialist - AI Trainer",
   "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/computer-information-systems-specialist-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-28",
-  "deadline_note": "Posted 2026-11-29",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$6\u2013$65 an hour",
-  "eligibility": "",
-  "summary": "Are you a Computer and Information Systems expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of technical insight and enterprise innovation. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, optimize business systems, and streamline workflows for IT ",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "b5258409ef06e48d",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Drone Systems Specialist \u2013 Freelance AI Trainer Project",
-  "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/drone-systems-specialist-freelance-ai-trainer-project",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-28",
-  "deadline_note": "Posted 2026-11-29",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$6\u2013$65 an hour",
-  "eligibility": "",
-  "summary": "We are seeking a highly skilled specialist with deep experience in drone systems, drone morphology, or related technical imaging domains to support the development of high-precision computer vision models. This opportunity focuses on the careful interpretation, segmentation, and annotation of drone imagery, with an emphasis on isolating structurally meaningf",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "16501781314923f4",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Health Technicians Specialist - AI Trainer",
-  "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/health-technicians-specialist-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-28",
-  "deadline_note": "Posted 2026-11-29",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$6\u2013$65 an hour",
-  "eligibility": "",
-  "summary": "Are you a health technician expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "7f9d30970bd1cbe7",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Chemical Engineering Specialist \u2013 AI Trainer",
-  "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/chemical-engineering-specialist-ai-trainer",
+  "url": "https://himalayas.app/companies/inv/jobs/antibiotic-resistance-specialist-ai-trainer",
   "source": "jobs:himalayas",
   "location": "Remote (United States)",
   "mode": "remote",
@@ -13303,7 +12642,7 @@
   "cost": "",
   "pay": "$8\u2013$65 an hour",
   "eligibility": "",
-  "summary": "Are you a chemical engineering expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with cutting\u2011edge research, and streamline lab and industrial processes for engineer",
+  "summary": "Are you a master of antibiotic resistance eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with cutting\u2011edge research, and streamline lab work for scientists everywhere. T",
   "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
   "attribution": "Himalayas",
   "checked": "",
@@ -13315,7 +12654,7 @@
   "tags": [
    "ai"
   ],
-  "id": "a1f37fbf3be2adaf",
+  "id": "68e4df508e429de2",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
@@ -13383,6 +12722,100 @@
  },
  {
   "kind": "paid",
+  "title": "Chemical Engineering Specialist \u2013 AI Trainer",
+  "host": "Invisible Technologies",
+  "url": "https://himalayas.app/companies/inv/jobs/chemical-engineering-specialist-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-28",
+  "deadline_note": "Posted 2026-11-29",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$8\u2013$65 an hour",
+  "eligibility": "",
+  "summary": "Are you a chemical engineering expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, keep pace with cutting\u2011edge research, and streamline lab and industrial processes for engineer",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "a1f37fbf3be2adaf",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Health Technicians Specialist - AI Trainer",
+  "host": "Invisible Technologies",
+  "url": "https://himalayas.app/companies/inv/jobs/health-technicians-specialist-ai-trainer",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-28",
+  "deadline_note": "Posted 2026-11-29",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$6\u2013$65 an hour",
+  "eligibility": "",
+  "summary": "Are you a health technician expert eager to shape the future of AI? Large\u2011scale language models are evolving from clever chatbots into powerful engines of scientific discovery. With high\u2011quality training data, tomorrow\u2019s AI can democratize world\u2011class education, improve healthcare workflows, and streamline clinical support for health professionals everywhere",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "7f9d30970bd1cbe7",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
   "title": "Data Science Specialist \u2013 AI Trainer",
   "host": "Invisible Technologies",
   "url": "https://himalayas.app/companies/inv/jobs/data-science-specialist-ai-trainer",
@@ -13430,11 +12863,11 @@
  },
  {
   "kind": "paid",
-  "title": "Information Specialist - Freelance AI Trainer Project",
-  "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/information-specialist-freelance-ai-trainer-project",
+  "title": "AI Developer - Fully Remote | Up to $140/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr",
   "source": "jobs:himalayas",
-  "location": "Remote (United States)",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
   "mode": "remote",
   "opens": "",
   "deadline": "2027-01-29",
@@ -13442,9 +12875,9 @@
   "starts": "",
   "ends": "",
   "cost": "",
-  "pay": "$10\u2013$30 an hour",
+  "pay": "$40\u2013$140 an hour",
   "eligibility": "",
-  "summary": "Project Overview We are sourcing independent Information Specialists to provide their expertise for an AI benchmark evaluation project. As AI models increasingly generate professional-grade data management strategies, information retrieval systems, and content architecture deliverables, their accuracy relies entirely on robust, expert-crafted training data. ",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Materials Science, Chemistry & Physics Simulation (Must own MacBook) Type: Contract Compensation: $40\u2013$1",
   "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
   "attribution": "Himalayas",
   "checked": "",
@@ -13456,7 +12889,7 @@
   "tags": [
    "ai"
   ],
-  "id": "b8a5cfd8bd2b3949",
+  "id": "49a065b632b72c6b",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
@@ -13504,97 +12937,6 @@
    "ai"
   ],
   "id": "4a7221afd05ff664",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "AI Operations Engineer",
-  "host": "Surge AI",
-  "url": "https://himalayas.app/companies/surge-ai/jobs/ai-operations-engineer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-29",
-  "deadline_note": "Posted 2026-11-30",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "About Us Our mission is to raise AGI with the richness of human intelligence \u2014 curious, witty, imaginative, and full of unexpected brilliance. Surge was founded by engineers and researchers who dreamed of building the next generation AI. We're building a platform that powers the most powerful models in the world in partnership with companies like Anthropic, ",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "254f888be2036261",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "AI Developer - Fully Remote | Up to $140/hr",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ai-developer-fully-remote-up-to-140-hr",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-29",
-  "deadline_note": "Posted 2026-11-30",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$40\u2013$140 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Materials Science, Chemistry & Physics Simulation (Must own MacBook) Type: Contract Compensation: $40\u2013$1",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "49a065b632b72c6b",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
@@ -13689,53 +13031,6 @@
    "ai"
   ],
   "id": "e28888a8735b5551",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Human Resources Consultant - AI Trainer",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/human-resources-consultant-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Human Resources Expert, Spanish (Spain) - AI Training Type: Contract Compensation: $60/hour Location: Re",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "4242ed92d40bd225",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
@@ -14015,53 +13310,6 @@
    "ai"
   ],
   "id": "4e70818312829759",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "LLM Agent Engineer - Specialist",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/llm-agent-engineer-specialist",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$100\u2013$500 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Agent Engineer Type: Contract Compensation: $100\u2013$500/hour Location: Remote Role Responsibilities Build ",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "5bd21ce2c965f73f",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
@@ -14919,50 +14167,6 @@
  },
  {
   "kind": "paid",
-  "title": "Principal Cloud Security Architect",
-  "host": "Alignerr",
-  "url": "https://himalayas.app/companies/alignerr/jobs/principal-cloud-security-architect",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-01",
-  "deadline_note": "Posted 2026-12-03",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Principal Cloud Security Architect About the Role What if your deep knowledge of cloud security could directly protect the infrastructure that millions of people and businesses depend on every day? We're looking for a Principal Cloud Security Architect to evaluate large-scale cloud environments \u2014 hunting down architectural risks, IAM vulnerabilities, and sec",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "security"
-  ],
-  "id": "8189d6b8bc3e29ec",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Software Engineer - Machine Learning",
   "host": "Alignerr",
   "url": "https://himalayas.app/companies/alignerr/jobs/software-engineer-machine-learning",
@@ -15670,53 +14874,6 @@
  },
  {
   "kind": "paid",
-  "title": "iOS Engineer - AI Model Evaluator",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ios-engineer-ai-model-evaluator-5871730042",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-07",
-  "deadline_note": "Posted 2026-12-09",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$85 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: iOS Engineer (Coding Agent Experience) Type: Contract Compensation: $85/hour Location: Remote Role Respo",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "63a1c80e577611fd",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Business Professional - Enterprise AI Agent Testing",
   "host": "micro1",
   "url": "https://himalayas.app/companies/micro1/jobs/business-professional-enterprise-ai-agent-testing",
@@ -15744,53 +14901,6 @@
    "ai"
   ],
   "id": "9825770d831b5ac1",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "AI/ML Engineer, Internal Platforms",
-  "host": "micro1",
-  "url": "https://himalayas.app/companies/micro1/jobs/ai-ml-engineer-internal-platforms-5918134720",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-08",
-  "deadline_note": "Posted 2026-12-10",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$220,000\u2013$300,000 a year",
-  "eligibility": "",
-  "summary": "Job Title: AI/ML Engineer, Internal Platforms Job Type: Full-time Location: Remote The Role Join our team to build and improve a next-generation AI recruiting agent. You'll develop new capabilities, experiment with the latest LLMs and agent frameworks, and ship production-ready AI features that make the agent smarter, more reliable, and more useful. What You",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "ebc6d919214224cd",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
