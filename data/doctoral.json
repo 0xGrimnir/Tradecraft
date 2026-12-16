@@ -172,16 +172,34 @@
    "program": "Online Doctor of Engineering in AI & Machine Learning",
    "track": "ai",
    "status": "January 2027 cohort full; applications for the September 2027 cohort open Jan 11, 2027",
-   "delivery": "Online",
-   "residency": "Confirm",
-   "cost": "Confirm",
+   "delivery": "Online; live Zoom classes on Saturdays, attendance expected",
+   "residency": "None stated on GW's program, schedule or policy pages",
+   "cost": "$1,750/credit for 2026-2027; GW publishes no program total",
    "notes": "Strong brand, but technical and math-heavy.",
    "rank": 9,
    "url": "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning",
    "watch": [
     "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
    ],
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
+   "changes": [],
+   "last_changed": ""
+  },
+  {
+   "school": "George Washington University",
+   "program": "Online Doctor of Engineering in Cybersecurity Analytics",
+   "track": "cyber",
+   "status": "January 2027 cohort full; applications for the September 2027 cohort open Jan 11, 2027",
+   "delivery": "100% live online; Saturday Zoom classes, attendance required",
+   "residency": "None stated; GW says the entire program is offered online",
+   "cost": "$1,750/credit for 2026-2027; GW publishes no program total",
+   "notes": "R1. Applied degree (praxis, designed for 24 months) with strong AI content: AI-Enabled Cyber Defense, Adversarial Machine Learning, Applied Machine Learning for Cybersecurity. Technical, and expects two college calculus courses. A D.Eng., not a PhD.",
+   "rank": 10,
+   "url": "https://online.engineering.gwu.edu/online-doctor-engineering-cybersecurity-analytics",
+   "watch": [
+    "https://online.engineering.gwu.edu/online-doctor-engineering-cybersecurity-analytics"
+   ],
+   "checked": "2026-12-16",
    "changes": [],
    "last_changed": ""
   },
@@ -194,7 +212,7 @@
    "residency": "Fails the no-residency rule",
    "cost": "Funded students receive stipends and tuition remission",
    "notes": "Kept for the Indianapolis/IU angle and CACR. Full-time study is realistically incompatible with a full-time job.",
-   "rank": 10,
+   "rank": 11,
    "url": "https://luddy.indiana.edu",
    "watch": [],
    "checked": "2026-10-17",
@@ -210,7 +228,7 @@
    "residency": "Three on-site seminars in Madison, SD",
    "cost": "",
    "notes": "Some rankings list it as fully online; DSU's own page says otherwise.",
-   "rank": 11,
+   "rank": 12,
    "url": "https://dsu.edu/programs/phdcd/",
    "watch": [
     "https://dsu.edu/programs/phdcd/"
@@ -225,15 +243,15 @@
    "track": "dba",
    "status": "Open: now accepting applications",
    "delivery": "Online (asynchronous or live Zoom); in-person classes optional",
-   "residency": "None required",
-   "cost": "Confirm",
-   "notes": "Small Michigan nonprofit business college with no research designation, so reputation is weak. The AI focus is real at the program level, but no AI courses are named on the page. Kept on the DBA watch list.",
-   "rank": 12,
+   "residency": "Unconfirmed: the catalog lists three 1-credit weekend residencies held on campus and/or by live Zoom; ask whether all three can be done by Zoom",
+   "cost": "Confirm; 60 credits",
+   "notes": "Small Michigan nonprofit business college with no research designation, so reputation is weak. The catalog names only one clearly AI-titled course in the concentration, Artificial Intelligence Strategy for Leaders. Kept on the DBA watch list.",
+   "rank": 13,
    "url": "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/",
    "watch": [
     "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/"
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-16",
    "changes": [
     {
      "url": "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/",
@@ -252,39 +270,52 @@
   }
  ],
  "brief": {
-  "date": "2026-12-15",
-  "headline": "Capitol Technology University's doctoral admissions page lists a December 21, 2026 deadline for Spring 2027, six days away, but does not say whether the new PhD in AI Management is included in that intake.",
+  "date": "2026-12-16",
+  "headline": "George Washington University's fully online Doctor of Engineering in Cybersecurity Analytics joins the list, with September 2027 applications opening January 11, and Capitol's Spring 2027 deadline is five days away on December 21.",
   "findings": [
    {
-    "text": "Capitol's doctoral admissions page lists application deadlines of December 21, 2026 for Spring 2027 (classes begin January 5) and April 19, 2027 for Summer 2027 (classes begin May 3). It does not mention the PhD in AI Management, so ask admissions which term that program first starts in, and whether the unexplained $300 Residency Activity Fee applies to a program advertised as having no residencies.",
+    "text": "George Washington University's online Doctor of Engineering in Cybersecurity Analytics is new to this list, though it is an existing program. GW describes it as entirely online with live Saturday classes, and its courses include AI-Enabled Cyber Defense and Adversarial Machine Learning; the January 2027 cohort is full, and applications for September 2027 open on January 11, 2027.",
+    "url": "https://online.engineering.gwu.edu/online-doctor-engineering-cybersecurity-analytics"
+   },
+   {
+    "text": "GW's schedule and tuition page gives $1,750 per credit for 2026-2027 and says all classes meet live on Zoom, which fills in the cost and delivery gaps for its Doctor of Engineering in AI and Machine Learning as well. None of the GW pages read today mentions a residency.",
+    "url": "https://online.engineering.gwu.edu/node/1166"
+   },
+   {
+    "text": "Walsh College's catalog says a doctorate includes three weekend residencies held on campus and/or by live Zoom, and its DBA lists all three as courses. The earlier 'none required' entry has been changed to unconfirmed until Walsh says whether all three can be done by Zoom.",
+    "url": "https://walshcollege.smartcatalogiq.com/current/walsh-college-catalog/courses/rds/800/802"
+   },
+   {
+    "text": "Walsh also offers a PhD in Technology with AI and cybersecurity concentrations that is accepting applications. It has not been added because its catalog lists the same three residency courses.",
+    "url": "https://walshcollege.smartcatalogiq.com/current/walsh-college-catalog/walsh-degree-programs/doctoral-degree-programs/doctor-of-philosophy-in-technology"
+   },
+   {
+    "text": "The University of North Dakota says its online PhD in Computer Science never requires a campus visit, with deadlines of August 1 for fall and December 1 for spring. It has not been added because it is a general computer science degree without a dedicated AI or cybersecurity track.",
+    "url": "https://und.edu/programs/computer-science-phd/online.html"
+   },
+   {
+    "text": "Capitol Technology University's December 21, 2026 deadline for Spring 2027 is unchanged, and its doctoral admissions page still does not say whether the PhD in AI Management is included. That page could not be opened directly during the sweep, so the date comes from the copy this site's daily check saved this morning.",
     "url": "https://www.captechu.edu/admissions/doctoral"
-   },
-   {
-    "text": "George Washington University's page for the online Doctor of Engineering in AI and Machine Learning says the January 2027 cohort is full and that applications for the September 2027 cohort open on January 11, 2027. The program remains technical and math-heavy.",
-    "url": "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
-   },
-   {
-    "text": "Nova Southeastern's PhD in Cybersecurity Management page contradicts itself: it says there are no residency requirements, but its delivery section describes a blend of online and Fort Lauderdale/Davie campus courses and activities. Treat it as unconfirmed against the no-residency rule until the school answers in writing.",
-    "url": "https://computing.nova.edu/doctoral/dcm/index.html"
-   },
-   {
-    "text": "New England College's DBA in Technology and AI Strategies has a fully online format whose residencies are held synchronously online, which settles the open residency question on file. Its separate Executive Hybrid format requires in-person residencies in New Hampshire and would fail the rule.",
-    "url": "https://www.nec.edu/programs/doctor-of-business-administration-in-technology-and-ai-strategies"
-   },
-   {
-    "text": "Golden Gate University, a nonprofit, offers an online DBA in Emerging Technologies with courses in responsible AI and in generative and agentic AI. It has not been added to the list because another page for the DBA describes three week-long immersion sessions in Asia and San Francisco without saying whether they are mandatory.",
-    "url": "https://ggu.edu/programs/doctor-of-business-administration/"
-   },
-   {
-    "text": "Augusta University's Fall 2027 dates are unchanged, with applications due March 31, 2027 and documents due April 14, 2027. These dates come from the copy of the page that this site's own daily check saved this morning, because the page could not be opened directly during the sweep.",
-    "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
    }
   ],
-  "new_programs": [],
+  "new_programs": [
+   {
+    "school": "George Washington University",
+    "program": "Online Doctor of Engineering in Cybersecurity Analytics",
+    "track": "cyber",
+    "delivery": "100% live online; Saturday Zoom classes",
+    "residency": "None stated; GW says the entire program is offered online",
+    "url": "https://online.engineering.gwu.edu/online-doctor-engineering-cybersecurity-analytics"
+   }
+  ],
   "next_deadlines": [
    {
     "program": "Capitol Technology University doctoral programs (Spring 2027; confirm that AI Management is included)",
     "date": "2026-12-21"
+   },
+   {
+    "program": "George Washington University online D.Eng. programs (September 2027 applications open; this is not a deadline)",
+    "date": "2027-01-11"
    },
    {
     "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard application)",
@@ -300,5 +331,5 @@
    }
   ]
  },
- "checked_at": "2026-12-16T04:44:49+00:00"
+ "checked_at": "2026-12-16T09:53:12+00:00"
 }
