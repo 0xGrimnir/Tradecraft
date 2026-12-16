@@ -62,14 +62,13 @@
    "changes": [
     {
      "url": "https://www.online.msstate.edu/phcse",
-     "changed_on": "2026-12-15T07:39:46+00:00",
+     "changed_on": "2026-12-16T04:44:49+00:00",
      "added": [
-      "Contact Us Tyranni Outlaw Online Enrollment Services Coordinator General Program Questions Assistance with Admissions Process & Requirements to283@msstate.edu 662-325-8545 Anusha Rijal Retention & Engagement Coach Current Student Inquires Academic & Support Services Assistance a.",
-      "Jankun-Kelly Computer Science and Engineering Graduate Coordinator tjk@cse.msstate.edu 662-325-7504 Department of Computer Science and Engineering See department page Frequently Asked Questions What if I am an unclassified student?"
+      "myState Access current student portal Military Benefits Access options for Military/Veterans' benefits Request Info Connect with the team Advance Your Career with a Degree from Mississippi State Ph.D."
      ]
     }
    ],
-   "last_changed": "2026-12-15T07:39:46+00:00"
+   "last_changed": "2026-12-16T04:44:49+00:00"
   },
   {
    "school": "Nova Southeastern University",
@@ -235,8 +234,21 @@
     "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/"
    ],
    "checked": "2026-12-12",
-   "changes": [],
-   "last_changed": ""
+   "changes": [
+    {
+     "url": "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/",
+     "changed_on": "2026-12-16T04:44:49+00:00",
+     "added": [
+      "REQUEST INFO SCHEDULE AN APPOINTMENT APPLY NOW Important Notice Walsh College is Transforming Our Student Experience \u00d7 Walsh College is implementing new technology systems to better serve our students and improve the overall student experience.",
+      "For immediate assistance Admissions 248-983-4849 admissions@study.walshcollege.edu Financial Aid 248-823-1665 finaid@walshcollege.edu Business Office Invoice payments and student refunds 248-823-1620 business@walshcollege.edu Thank you for your patience as we complete these impor",
+      "Saturday \u2013 Sunday: Closed 248-823-1000 Admissions Monday \u2013 Thursday: 9 a.m.",
+      "248-983-4849 admissions@study.walshcollege.edu Academic Advising Monday \u2013 Thursday: 9 a.m.",
+      "Saturday \u2013 Sunday: Unavailable 248-823-1298 studentlife@walshcollege.edu Tutoring Services Monday \u2013 Friday: Unavailable Saturday \u2013 Sunday: Unavailable 248-823-1358 tutoring@walshcollege.edu 248-689-0920 (fax) Weather Hotline \u2014 Troy: 248-823-1632 University Center (MCC): 586-445-7",
+      "Its button and menu are raised above the footer in public/legacy/overrides.css (#embedded-service)."
+     ]
+    }
+   ],
+   "last_changed": "2026-12-16T04:44:49+00:00"
   }
  ],
  "brief": {
@@ -288,5 +300,5 @@
    }
   ]
  },
- "checked_at": "2026-12-15T09:52:05+00:00"
+ "checked_at": "2026-12-16T04:44:49+00:00"
 }
