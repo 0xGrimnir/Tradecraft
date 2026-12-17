@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T10:15:13+00:00",
- "total": 1387,
- "ai_x_security": 99,
+ "generated_at": "2026-12-17T16:54:24+00:00",
+ "total": 1374,
+ "ai_x_security": 98,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 356,
-   "ai_x_security": 92,
+   "count": 355,
+   "ai_x_security": 91,
    "clearance_required": 16,
    "levels": {
     "principal": 33,
@@ -17,7 +17,7 @@
     "lead": 46,
     "manager": 9,
     "senior": 107,
-    "unknown": 102
+    "unknown": 101
    },
    "salary_disclosed": 241,
    "salary_median": 212900,
@@ -51,25 +51,25 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 472,
+   "count": 466,
    "ai_x_security": 19,
    "clearance_required": 21,
    "levels": {
     "staff": 25,
     "lead": 49,
-    "senior": 126,
-    "unknown": 140,
-    "director": 35,
-    "principal": 32,
-    "manager": 55,
+    "senior": 125,
+    "unknown": 136,
+    "director": 34,
+    "principal": 31,
+    "manager": 56,
     "executive": 10
    },
-   "salary_disclosed": 310,
+   "salary_disclosed": 307,
    "salary_median": 185000,
    "top_employers": [
     [
      "Crowdstrike",
-     12
+     11
     ],
     [
      "GuidePoint Security LLC",
@@ -96,25 +96,25 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 358,
+   "count": 353,
    "ai_x_security": 24,
    "clearance_required": 14,
    "levels": {
-    "principal": 33,
-    "director": 20,
+    "principal": 32,
+    "director": 19,
     "staff": 18,
-    "senior": 106,
-    "unknown": 105,
+    "senior": 105,
+    "unknown": 102,
     "lead": 27,
-    "manager": 43,
+    "manager": 44,
     "executive": 6
    },
-   "salary_disclosed": 242,
-   "salary_median": 182000,
+   "salary_disclosed": 239,
+   "salary_median": 184000,
    "top_employers": [
     [
      "Crowdstrike",
-     20
+     19
     ],
     [
      "GuidePoint Security LLC",
@@ -141,21 +141,21 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 265,
+   "count": 262,
    "ai_x_security": 13,
-   "clearance_required": 22,
+   "clearance_required": 20,
    "levels": {
-    "principal": 28,
+    "principal": 26,
     "staff": 12,
     "director": 15,
     "senior": 72,
-    "unknown": 90,
+    "unknown": 88,
     "lead": 18,
-    "manager": 27,
+    "manager": 28,
     "executive": 3
    },
-   "salary_disclosed": 176,
-   "salary_median": 180000,
+   "salary_disclosed": 174,
+   "salary_median": 182000,
    "top_employers": [
     [
      "Palo Alto Networks",
@@ -204,7 +204,7 @@
    "top_employers": [
     [
      "Crowdstrike",
-     20
+     19
     ],
     [
      "Blackbaud",
@@ -231,21 +231,21 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 243,
-   "ai_x_security": 30,
+   "count": 239,
+   "ai_x_security": 29,
    "clearance_required": 18,
    "levels": {
     "principal": 17,
     "staff": 17,
-    "lead": 19,
+    "lead": 18,
     "senior": 73,
-    "unknown": 85,
-    "director": 13,
+    "unknown": 83,
     "manager": 15,
+    "director": 12,
     "executive": 4
    },
-   "salary_disclosed": 164,
-   "salary_median": 187375,
+   "salary_disclosed": 161,
+   "salary_median": 187500,
    "top_employers": [
     [
      "STN Incorporated",
@@ -276,21 +276,21 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 762,
-   "ai_x_security": 55,
+   "count": 755,
+   "ai_x_security": 54,
    "clearance_required": 42,
    "levels": {
-    "principal": 47,
-    "director": 55,
+    "principal": 46,
+    "director": 53,
     "executive": 19,
     "staff": 51,
     "lead": 89,
     "senior": 189,
-    "unknown": 244,
-    "manager": 68
+    "unknown": 241,
+    "manager": 67
    },
-   "salary_disclosed": 503,
-   "salary_median": 192500,
+   "salary_disclosed": 500,
+   "salary_median": 192750,
    "top_employers": [
     [
      "GuidePoint Security LLC",
@@ -321,21 +321,21 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 513,
-   "ai_x_security": 67,
+   "count": 511,
+   "ai_x_security": 66,
    "clearance_required": 22,
    "levels": {
-    "principal": 54,
+    "principal": 53,
     "director": 19,
     "executive": 7,
     "staff": 54,
-    "lead": 69,
+    "lead": 68,
     "senior": 136,
-    "unknown": 156,
-    "manager": 18
+    "unknown": 155,
+    "manager": 19
    },
    "salary_disclosed": 345,
-   "salary_median": 218415,
+   "salary_median": 218475,
    "top_employers": [
     [
      "Bask Health",
@@ -365,9 +365,9 @@
   }
  },
  "sources": {
-  "himalayas": 1313,
-  "jobicy": 34,
-  "greenhouse": 30,
+  "himalayas": 1302,
+  "jobicy": 33,
+  "greenhouse": 29,
   "ashby": 9,
   "workable": 1
  },
