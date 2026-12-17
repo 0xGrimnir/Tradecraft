@@ -749,6 +749,58 @@
   "section": "stage"
  },
  {
+  "kind": "comment",
+  "title": "Forensic Practices in Deepfake Detection",
+  "host": "Commerce Department, National Institute of Standards and Technology",
+  "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+  "source": "federalregister",
+  "location": "United States",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-16",
+  "deadline_note": "Comments close (Notice)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434) driven technologies create for forensic examiners, including real-world experience with deepfakes, the limitations of current detection processes in achieving c",
+  "action": "File a comment as the notice directs; signed comments are public and citable.",
+  "attribution": "FederalRegister.gov",
+  "checked": "",
+  "board_type": "",
+  "tier": 1,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "dfir",
+   "policy",
+   "security"
+  ],
+  "id": "901b02825e93a744",
+  "standing": 78,
+  "standing_parts": {
+   "prestige": 30,
+   "credit": 10,
+   "reach": 9,
+   "fit": 20,
+   "ease": 9
+  },
+  "why": [
+   "flagship venue",
+   "credit: public record",
+   "AI \u00d7 security",
+   "DFIR"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-17T09:53:08+00:00",
+  "section": "credit"
+ },
+ {
   "kind": "board",
   "title": "Nurole: board and advisory roles",
   "host": "Nurole",
@@ -3747,9 +3799,7 @@
   "why": [
    "credit: paper"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-16T19:55:14+00:00",
   "section": "stage"
  },
@@ -4456,8 +4506,7 @@
    "AI \u00d7 security"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2026-12-16T19:55:14+00:00",
   "section": "findings"
@@ -5650,7 +5699,9 @@
   "why": [
    "credit: ranking"
   ],
-  "flags": [],
+  "flags": [
+   "closing-soon"
+  ],
   "first_seen": "2026-12-11T13:52:11+00:00",
   "section": "findings"
  },
@@ -7708,7 +7759,7 @@
   "kind": "competition",
   "title": "BSides Algiers 2026 (Jeopardy)",
   "host": "sarrus",
-  "url": "https://bsides-algiers-2k26.shellmates.club/",
+  "url": "https://bsides.shellmates.club/",
   "source": "ctftime",
   "location": "Online",
   "mode": "remote",
@@ -7732,7 +7783,7 @@
   "tags": [
    "security"
   ],
-  "id": "66aa5de7c95c9bda",
+  "id": "acba226162e09160",
   "standing": 39,
   "standing_parts": {
    "prestige": 10,
@@ -7745,9 +7796,10 @@
    "credit: ranking"
   ],
   "flags": [
-   "closing-soon"
+   "closing-soon",
+   "new-today"
   ],
-  "first_seen": "2026-12-15T07:39:46+00:00",
+  "first_seen": "2026-12-17T09:53:08+00:00",
   "section": "findings"
  },
  {
@@ -7791,8 +7843,7 @@
    "credit: ranking"
   ],
   "flags": [
-   "closing-soon",
-   "new-today"
+   "closing-soon"
   ],
   "first_seen": "2026-12-16T19:55:14+00:00",
   "section": "findings"
@@ -7883,7 +7934,9 @@
   "why": [
    "credit: ranking"
   ],
-  "flags": [],
+  "flags": [
+   "closing-soon"
+  ],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "findings"
  },
@@ -8116,56 +8169,6 @@
  },
  {
   "kind": "paid",
-  "title": "AI Safety Specialist - Fully Remote | Up to $22/hr",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-up-to-22-hr",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-14",
-  "deadline_note": "Posted 2026-12-16",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$16\u2013$22 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Assamese Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role R",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "0eb636fda2d779aa",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid",
-   "new-today"
-  ],
-  "first_seen": "2026-12-16T19:55:14+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "App Security Expert, Remote - Contract",
   "host": "Xperteez Technology",
   "url": "https://himalayas.app/companies/xperteez-technology/jobs/app-security-expert-remote-contract",
@@ -8307,6 +8310,55 @@
   "section": "side"
  },
  {
+  "kind": "paid",
+  "title": "AI Safety Specialist - Fully Remote | Up to $22/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-up-to-22-hr-8745502832",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-15",
+  "deadline_note": "Posted 2026-12-16",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$16\u2013$22 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Safety Experts \u2014 English & Odia Type: Contract Compensation: $16\u2013$22/hour Location: Remote Role Respo",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "487ddcf359375bc3",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security",
+   "paid"
+  ],
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
   "kind": "competition",
   "title": "Entropy CTF (Jeopardy)",
   "host": "Rare Byte Hub",
@@ -8346,9 +8398,7 @@
   "why": [
    "credit: ranking"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-16T19:55:14+00:00",
   "section": "findings"
  },
@@ -9320,9 +9370,7 @@
   "why": [
    "credit: ranking"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-16T19:55:14+00:00",
   "section": "findings"
  },
@@ -11000,55 +11048,6 @@
  },
  {
   "kind": "paid",
-  "title": "Detective & Police Officers - Freelance AI Trainer Project",
-  "host": "Invisible Technologies",
-  "url": "https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-17",
-  "deadline_note": "Posted 2026-11-28",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$6\u2013$65 an hour",
-  "eligibility": "",
-  "summary": "Are you a current or former law enforcement professional interested in helping shape the future of AI? Large-scale AI systems are increasingly used to support public safety, investigative analysis, and decision-making. High-quality training data grounded in real-world policing experience is essential to ensure these systems are accurate, responsible, and ali",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "policy"
-  ],
-  "id": "4123ef5b690cb479",
-  "standing": 36,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 11,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "closing-soon",
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Financial Institutions Specialist \u2013 Freelance AI Trainer Project",
   "host": "Invisible Technologies",
   "url": "https://himalayas.app/companies/inv/jobs/financial-institutions-specialist-freelance-ai-trainer-project",
@@ -11526,6 +11525,54 @@
   "section": "side"
  },
  {
+  "kind": "paid",
+  "title": "AI Trainer (SWE), Remote - Contract",
+  "host": "Xperteez Technology",
+  "url": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-swe-remote-contract-3631597170",
+  "source": "jobs:himalayas",
+  "location": "Remote (Worldwide)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-02",
+  "deadline_note": "Posted 2026-12-04",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$60\u2013$120 an hour",
+  "eligibility": "",
+  "summary": "Pay: $60\u2013$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: Software engineering, AI training You will use your software engineering expertise to create challenging technical tasks, evaluate model-generated code, identify failures, and establis",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "policy"
+  ],
+  "id": "e08bd3f17772b797",
+  "standing": 36,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 11,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
   "kind": "board",
   "title": "Diligent Institute: Cyber Risk & Strategy Certification",
   "host": "Diligent Institute",
@@ -11976,53 +12023,6 @@
    "ai"
   ],
   "id": "24200fb03f19ff38",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "AI Research Scientist - Fully Remote | Upto $90/hr",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ai-research-scientist-fully-remote-upto-90-hr",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-18",
-  "deadline_note": "Posted 2026-11-30",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$90 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Machine Learning Engineer \u2014 Model Evaluation & Experimentation Type: Contract Compensation: $60\u2013$90/hour",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "64040129262048d9",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,

@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-16T20:16:55+00:00",
- "total": 1375,
+ "generated_at": "2026-12-17T10:15:13+00:00",
+ "total": 1387,
  "ai_x_security": 99,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 347,
+   "count": 356,
    "ai_x_security": 92,
    "clearance_required": 16,
    "levels": {
     "principal": 33,
     "director": 15,
     "executive": 6,
-    "staff": 37,
+    "staff": 38,
     "lead": 46,
     "manager": 9,
-    "senior": 104,
-    "unknown": 97
+    "senior": 107,
+    "unknown": 102
    },
-   "salary_disclosed": 239,
+   "salary_disclosed": 241,
    "salary_median": 212900,
    "top_employers": [
     [
@@ -39,11 +39,11 @@
      5
     ],
     [
-     "SentinelOne",
-     5
+     "Zscaler",
+     4
     ],
     [
-     "Zscaler",
+     "SentinelOne",
      4
     ]
    ]
@@ -52,20 +52,20 @@
    "label": "DFIR & incident response",
    "family": "security",
    "count": 472,
-   "ai_x_security": 18,
+   "ai_x_security": 19,
    "clearance_required": 21,
    "levels": {
-    "staff": 27,
-    "lead": 48,
-    "senior": 128,
-    "unknown": 139,
+    "staff": 25,
+    "lead": 49,
+    "senior": 126,
+    "unknown": 140,
     "director": 35,
     "principal": 32,
-    "manager": 53,
+    "manager": 55,
     "executive": 10
    },
-   "salary_disclosed": 312,
-   "salary_median": 189600,
+   "salary_disclosed": 310,
+   "salary_median": 185000,
    "top_employers": [
     [
      "Crowdstrike",
@@ -74,6 +74,10 @@
     [
      "GuidePoint Security LLC",
      8
+    ],
+    [
+     "Accenture",
+     6
     ],
     [
      "Dragonfli Group",
@@ -86,46 +90,42 @@
     [
      "Peraton",
      5
-    ],
-    [
-     "Accenture",
-     5
     ]
    ]
   },
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 360,
+   "count": 358,
    "ai_x_security": 24,
    "clearance_required": 14,
    "levels": {
     "principal": 33,
     "director": 20,
-    "staff": 20,
-    "senior": 109,
-    "unknown": 104,
-    "lead": 26,
-    "manager": 42,
+    "staff": 18,
+    "senior": 106,
+    "unknown": 105,
+    "lead": 27,
+    "manager": 43,
     "executive": 6
    },
-   "salary_disclosed": 244,
-   "salary_median": 186125,
+   "salary_disclosed": 242,
+   "salary_median": 182000,
    "top_employers": [
     [
      "Crowdstrike",
-     19
+     20
     ],
     [
      "GuidePoint Security LLC",
      10
     ],
     [
-     "SentinelOne",
-     7
+     "Palo Alto Networks",
+     6
     ],
     [
-     "Palo Alto Networks",
+     "SentinelOne",
      6
     ],
     [
@@ -141,20 +141,20 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 262,
+   "count": 265,
    "ai_x_security": 13,
    "clearance_required": 22,
    "levels": {
     "principal": 28,
     "staff": 12,
     "director": 15,
-    "senior": 74,
-    "unknown": 86,
-    "lead": 17,
+    "senior": 72,
+    "unknown": 90,
+    "lead": 18,
     "manager": 27,
     "executive": 3
    },
-   "salary_disclosed": 177,
+   "salary_disclosed": 176,
    "salary_median": 180000,
    "top_employers": [
     [
@@ -162,12 +162,12 @@
      8
     ],
     [
-     "Crowdstrike",
+     "GuidePoint Security LLC",
      7
     ],
     [
-     "GuidePoint Security LLC",
-     7
+     "Crowdstrike",
+     6
     ],
     [
      "Arctic Wolf",
@@ -186,29 +186,25 @@
   "ai-governance": {
    "label": "AI governance, risk & policy",
    "family": "ai",
-   "count": 185,
-   "ai_x_security": 39,
+   "count": 184,
+   "ai_x_security": 37,
    "clearance_required": 5,
    "levels": {
     "principal": 24,
     "executive": 5,
-    "director": 19,
-    "lead": 24,
-    "senior": 48,
-    "staff": 5,
-    "unknown": 41,
-    "manager": 19
+    "director": 18,
+    "lead": 23,
+    "senior": 47,
+    "staff": 4,
+    "unknown": 43,
+    "manager": 20
    },
-   "salary_disclosed": 141,
-   "salary_median": 200000,
+   "salary_disclosed": 138,
+   "salary_median": 198395,
    "top_employers": [
     [
      "Crowdstrike",
-     19
-    ],
-    [
-     "Accenture",
-     5
+     20
     ],
     [
      "Blackbaud",
@@ -223,6 +219,10 @@
      3
     ],
     [
+     "Accenture",
+     3
+    ],
+    [
      "GuidePoint Security LLC",
      2
     ]
@@ -231,21 +231,21 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 236,
-   "ai_x_security": 29,
+   "count": 243,
+   "ai_x_security": 30,
    "clearance_required": 18,
    "levels": {
     "principal": 17,
-    "staff": 16,
+    "staff": 17,
     "lead": 19,
-    "senior": 71,
-    "unknown": 82,
-    "director": 12,
+    "senior": 73,
+    "unknown": 85,
+    "director": 13,
     "manager": 15,
     "executive": 4
    },
-   "salary_disclosed": 160,
-   "salary_median": 187500,
+   "salary_disclosed": 164,
+   "salary_median": 187375,
    "top_employers": [
     [
      "STN Incorporated",
@@ -276,32 +276,32 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 755,
+   "count": 762,
    "ai_x_security": 55,
    "clearance_required": 42,
    "levels": {
     "principal": 47,
-    "director": 54,
-    "executive": 18,
-    "staff": 52,
-    "lead": 87,
+    "director": 55,
+    "executive": 19,
+    "staff": 51,
+    "lead": 89,
     "senior": 189,
-    "unknown": 240,
+    "unknown": 244,
     "manager": 68
    },
-   "salary_disclosed": 500,
-   "salary_median": 195580,
+   "salary_disclosed": 503,
+   "salary_median": 192500,
    "top_employers": [
     [
      "GuidePoint Security LLC",
      12
     ],
     [
-     "Walmart - Internal",
-     11
+     "Accenture",
+     12
     ],
     [
-     "Accenture",
+     "Walmart - Internal",
      10
     ],
     [
@@ -321,37 +321,33 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 509,
-   "ai_x_security": 68,
+   "count": 513,
+   "ai_x_security": 67,
    "clearance_required": 22,
    "levels": {
     "principal": 54,
-    "director": 21,
+    "director": 19,
     "executive": 7,
     "staff": 54,
-    "lead": 66,
-    "senior": 135,
-    "unknown": 154,
+    "lead": 69,
+    "senior": 136,
+    "unknown": 156,
     "manager": 18
    },
-   "salary_disclosed": 348,
-   "salary_median": 218445,
+   "salary_disclosed": 345,
+   "salary_median": 218415,
    "top_employers": [
-    [
-     "Reddit",
-     10
-    ],
     [
      "Bask Health",
      10
     ],
     [
-     "Lockheed Martin Corporation",
-     8
+     "Reddit",
+     9
     ],
     [
-     "Accenture",
-     7
+     "Lockheed Martin Corporation",
+     8
     ],
     [
      "Anthropic",
@@ -360,13 +356,17 @@
     [
      "NVIDIA",
      6
+    ],
+    [
+     "GuidePoint Security LLC",
+     6
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 1296,
-  "jobicy": 39,
+  "himalayas": 1313,
+  "jobicy": 34,
   "greenhouse": 30,
   "ashby": 9,
   "workable": 1
