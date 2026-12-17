@@ -1,40 +1,52 @@
 {
-  "date": "2026-12-16",
-  "headline": "George Washington University's fully online Doctor of Engineering in Cybersecurity Analytics joins the list, with September 2027 applications opening January 11, and Capitol's Spring 2027 deadline is five days away on December 21.",
+  "date": "2026-12-17",
+  "headline": "Dakota State University's new PhD in Artificial Intelligence, offered 100% online, joins the list pending written confirmation that it has no residency, and Capitol's Spring 2027 deadline is four days away on December 21.",
   "findings": [
     {
-      "text": "George Washington University's online Doctor of Engineering in Cybersecurity Analytics is new to this list, though it is an existing program. GW describes it as entirely online with live Saturday classes, and its courses include AI-Enabled Cyber Defense and Adversarial Machine Learning; the January 2027 cohort is full, and applications for September 2027 open on January 11, 2027.",
-      "url": "https://online.engineering.gwu.edu/online-doctor-engineering-cybersecurity-analytics"
+      "text": "Dakota State University now offers a 72-credit PhD in Artificial Intelligence that students may pursue on campus or 100% online, with applications due May 1 for fall and September 15 for spring. It is technical, and one of its notable courses is Mathematics of Artificial Intelligence.",
+      "url": "https://dsu.edu/programs/phdai/"
     },
     {
-      "text": "GW's schedule and tuition page gives $1,750 per credit for 2026-2027 and says all classes meet live on Zoom, which fills in the cost and delivery gaps for its Doctor of Engineering in AI and Machine Learning as well. None of the GW pages read today mentions a residency.",
-      "url": "https://online.engineering.gwu.edu/node/1166"
+      "text": "Dakota State requires three on-campus residencies for its PhDs in computer science, cyber defense and cyber operations. That page does not mention the AI PhD, and the AI PhD's catalog entry could not be opened today, so ask the school to confirm in writing that no residency applies.",
+      "url": "https://dsu.edu/phd-residency/index.html"
     },
     {
-      "text": "Walsh College's catalog says a doctorate includes three weekend residencies held on campus and/or by live Zoom, and its DBA lists all three as courses. The earlier 'none required' entry has been changed to unconfirmed until Walsh says whether all three can be done by Zoom.",
-      "url": "https://walshcollege.smartcatalogiq.com/current/walsh-college-catalog/courses/rds/800/802"
+      "text": "Capitol Technology University's DSc in Cybersecurity fails the no-residency rule, and the earlier 'None' entry has been corrected. Capitol says the DSc has an annual residency, while its doctorates other than the DSc and a business and decision sciences PhD have none.",
+      "url": "https://www.captechu.edu/student-experience/online-classes"
     },
     {
-      "text": "Walsh also offers a PhD in Technology with AI and cybersecurity concentrations that is accepting applications. It has not been added because its catalog lists the same three residency courses.",
-      "url": "https://walshcollege.smartcatalogiq.com/current/walsh-college-catalog/walsh-degree-programs/doctoral-degree-programs/doctor-of-philosophy-in-technology"
+      "text": "Capitol's existing PhD in Artificial Intelligence has been added, because its page says it is 100% online with no on-campus classes or residencies. It costs $980 per credit plus a $55 technology fee for at least 60 credits, but its course list did not load, so the PhD in AI Management remains the closer fit.",
+      "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-phd"
     },
     {
-      "text": "The University of North Dakota says its online PhD in Computer Science never requires a campus visit, with deadlines of August 1 for fall and December 1 for spring. It has not been added because it is a general computer science degree without a dedicated AI or cybersecurity track.",
-      "url": "https://und.edu/programs/computer-science-phd/online.html"
+      "text": "Capitol's doctoral admissions page still lists December 21, 2026 for Spring 2027, with classes beginning January 5, and April 19, 2027 for Summer 2027. It does not say whether the PhD in AI Management is open for either term, so that needs a call to admissions before Monday.",
+      "url": "https://www.captechu.edu/admissions-and-financial-aid/doctoral"
     },
     {
-      "text": "Capitol Technology University's December 21, 2026 deadline for Spring 2027 is unchanged, and its doctoral admissions page still does not say whether the PhD in AI Management is included. That page could not be opened directly during the sweep, so the date comes from the copy this site's daily check saved this morning.",
-      "url": "https://www.captechu.edu/admissions/doctoral"
+      "text": "The University of the Cumberlands lists its PhD in Artificial Intelligence at $549 per credit for 60 credits, or about $32,900 before fees. This replaces the rough $30,000 estimate on file.",
+      "url": "https://www.ucumberlands.edu/academics/graduate/phd-artificial-intelligence"
+    },
+    {
+      "text": "Shaw University's new Doctor of Education in AI and Moral Agency, starting in Spring 2027, covers AI governance and public policy. It has not been added because applicants need a graduate theological degree, and the coverage read today does not state the delivery format.",
+      "url": "https://www.intrust.org/news-insights/shaw-university-divinity-school-launches-doctorate-focused-on-ai-and-moral-agency"
     }
   ],
   "new_programs": [
     {
-      "school": "George Washington University",
-      "program": "Online Doctor of Engineering in Cybersecurity Analytics",
-      "track": "cyber",
-      "delivery": "100% live online; Saturday Zoom classes",
-      "residency": "None stated; GW says the entire program is offered online",
-      "url": "https://online.engineering.gwu.edu/online-doctor-engineering-cybersecurity-analytics"
+      "school": "Dakota State University",
+      "program": "PhD in Artificial Intelligence",
+      "track": "ai",
+      "delivery": "On campus or 100% online",
+      "residency": "None stated; confirm, because three sibling PhDs require on-campus residencies",
+      "url": "https://dsu.edu/programs/phdai/"
+    },
+    {
+      "school": "Capitol Technology University",
+      "program": "PhD in Artificial Intelligence",
+      "track": "ai",
+      "delivery": "100% online",
+      "residency": "None",
+      "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-phd"
     }
   ],
   "next_deadlines": [
@@ -57,6 +69,10 @@
     {
       "program": "Capitol Technology University doctoral programs (Summer 2027; no DSc in Cybersecurity cohort)",
       "date": "2027-04-19"
+    },
+    {
+      "program": "Dakota State University PhD in Artificial Intelligence (Fall 2027)",
+      "date": "2027-05-01"
     }
   ]
 }
