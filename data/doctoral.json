@@ -316,76 +316,43 @@
   }
  ],
  "brief": {
-  "date": "2026-12-17",
-  "headline": "Dakota State University's new PhD in Artificial Intelligence, offered 100% online, joins the list pending written confirmation that it has no residency, and Capitol's Spring 2027 deadline is four days away on December 21.",
+  "date": "2026-12-18",
+  "headline": "No change to any listed program today, though the University at Buffalo, an R1, is launching a fully online DBA in Spring 2027 whose AI content is still unconfirmed; Capitol's Spring 2027 deadline of December 21 is three days away but could not be re-checked today.",
   "findings": [
    {
-    "text": "Dakota State University now offers a 72-credit PhD in Artificial Intelligence that students may pursue on campus or 100% online, with applications due May 1 for fall and September 15 for spring. It is technical, and one of its notable courses is Mathematics of Artificial Intelligence.",
-    "url": "https://dsu.edu/programs/phdai/"
+    "text": "The University at Buffalo School of Management, an R1, is taking applications for the first cohort of a fully online, part-time DBA that starts in Spring 2027 and runs about three years. The announcement mentions no residency, but it lists no courses, so it has not been added: DBAs stay on the list only if they carry real AI content, and the program page with the curriculum could not be opened today.",
+    "url": "https://www.buffalo.edu/news/news-releases.host.html/content/shared/mgt/news/ub-school-management-launches-online-doctor-business-administration-program.detail.html"
    },
    {
-    "text": "Dakota State requires three on-campus residencies for its PhDs in computer science, cyber defense and cyber operations. That page does not mention the AI PhD, and the AI PhD's catalog entry could not be opened today, so ask the school to confirm in writing that no residency applies.",
-    "url": "https://dsu.edu/phd-residency/index.html"
+    "text": "Today's run could not open the Capitol Technology University program and admissions pages, the Maryland approval log, the Augusta University page or the University of the Cumberlands page, because the page-fetch permission they needed was not answered. Capitol's December 21 Spring 2027 deadline and Augusta's Fall 2027 dates below are carried from the last successful check and were not re-verified today, so confirm Capitol's deadline, and whether the PhD in AI Management takes Spring 2027 students, directly with admissions before Monday.",
+    "url": "https://www.captechu.edu/admissions/doctoral"
    },
    {
-    "text": "Capitol Technology University's DSc in Cybersecurity fails the no-residency rule, and the earlier 'None' entry has been corrected. Capitol says the DSc has an annual residency, while its doctorates other than the DSc and a business and decision sciences PhD have none.",
-    "url": "https://www.captechu.edu/student-experience/online-classes"
+    "text": "Dakota State University's PhD in Artificial Intelligence pages still describe the program as on campus or 100% online with no residency mentioned, list 72 credits and an estimated $3,365.10 per semester, and keep the May 1 (Fall) and September 15 (Spring) deadlines. Neither page states the program's accreditation status, so written confirmation on both residency and Higher Learning Commission approval is still needed.",
+    "url": "https://dsu.edu/programs/phdai/phdai-timelines-requirements.html"
    },
    {
-    "text": "Capitol's existing PhD in Artificial Intelligence has been added, because its page says it is 100% online with no on-campus classes or residencies. It costs $980 per credit plus a $55 technology fee for at least 60 credits, but its course list did not load, so the PhD in AI Management remains the closer fit.",
-    "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-phd"
-   },
-   {
-    "text": "Capitol's doctoral admissions page still lists December 21, 2026 for Spring 2027, with classes beginning January 5, and April 19, 2027 for Summer 2027. It does not say whether the PhD in AI Management is open for either term, so that needs a call to admissions before Monday.",
-    "url": "https://www.captechu.edu/admissions-and-financial-aid/doctoral"
-   },
-   {
-    "text": "The University of the Cumberlands lists its PhD in Artificial Intelligence at $549 per credit for 60 credits, or about $32,900 before fees. This replaces the rough $30,000 estimate on file.",
-    "url": "https://www.ucumberlands.edu/academics/graduate/phd-artificial-intelligence"
-   },
-   {
-    "text": "Shaw University's new Doctor of Education in AI and Moral Agency, starting in Spring 2027, covers AI governance and public policy. It has not been added because applicants need a graduate theological degree, and the coverage read today does not state the delivery format.",
-    "url": "https://www.intrust.org/news-insights/shaw-university-divinity-school-launches-doctorate-focused-on-ai-and-moral-agency"
+    "text": "Three other new online DBAs were reviewed and not added. Excelsior University's DBA, starting January 4, 2027, requires two in-person residencies in Albany and St. Petersburg; Trine University's and Oral Roberts University's fully online DBAs mention AI only in passing and list no AI-titled courses.",
+    "url": "https://www.excelsior.edu/article/excelsior-universitys-first-doctoral-program-opens-to-enrollment/"
    }
   ],
-  "new_programs": [
-   {
-    "school": "Dakota State University",
-    "program": "PhD in Artificial Intelligence",
-    "track": "ai",
-    "delivery": "On campus or 100% online",
-    "residency": "None stated; confirm, because three sibling PhDs require on-campus residencies",
-    "url": "https://dsu.edu/programs/phdai/"
-   },
-   {
-    "school": "Capitol Technology University",
-    "program": "PhD in Artificial Intelligence",
-    "track": "ai",
-    "delivery": "100% online",
-    "residency": "None",
-    "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-phd"
-   }
-  ],
+  "new_programs": [],
   "next_deadlines": [
    {
-    "program": "Capitol Technology University doctoral programs (Spring 2027; confirm that AI Management is included)",
+    "program": "Capitol Technology University doctoral programs (Spring 2027; carried from the December 17 check, not re-verified today; confirm that AI Management is included)",
     "date": "2026-12-21"
    },
    {
-    "program": "George Washington University online D.Eng. programs (September 2027 applications open; this is not a deadline)",
+    "program": "George Washington University online D.Eng. programs (September 2027 applications open; carried from the December 16 check; this is not a deadline)",
     "date": "2027-01-11"
    },
    {
-    "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard application)",
+    "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard application; carried from the last check, not re-verified today)",
     "date": "2027-03-31"
    },
    {
-    "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 documents)",
+    "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 documents; carried from the last check, not re-verified today)",
     "date": "2027-04-14"
-   },
-   {
-    "program": "Capitol Technology University doctoral programs (Summer 2027; no DSc in Cybersecurity cohort)",
-    "date": "2027-04-19"
    },
    {
     "program": "Dakota State University PhD in Artificial Intelligence (Fall 2027)",
@@ -393,5 +360,5 @@
    }
   ]
  },
- "checked_at": "2026-12-17T16:32:50+00:00"
+ "checked_at": "2026-12-18T16:14:44+00:00"
 }

@@ -794,9 +794,7 @@
    "AI \u00d7 security",
    "DFIR"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-17T09:53:08+00:00",
   "section": "credit"
  },
@@ -2508,6 +2506,53 @@
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
+ },
+ {
+  "kind": "press",
+  "title": "Dear friends - I'm writing on AI and trust in news and advertising. I'm looking for an expert I can quote to help parse content and code of website sl\u2026",
+  "host": "ES Michelson (@esmichelson@mas.to)",
+  "url": "https://mas.to/@esmichelson/117803079313287874",
+  "source": "mastodon",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-22",
+  "deadline_note": "No deadline stated; most requests close within a few days",
+  "starts": "2026-12-17",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Dear friends - I'm writing on AI and trust in news and advertising. I'm looking for an expert I can quote to help parse content and code of website slop on native sights and social media and also offer advice to a general audience. - Thank you. Here or Signal: @esmichelson.01 ESM # JournoRequest # AISlop # trust",
+  "action": "Reply fast with two or three quotable sentences, your title and a link; offer a call.",
+  "attribution": "#journorequest on journa.host",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "quote",
+  "reach": 3,
+  "effort": "hours",
+  "tags": [
+   "ai"
+  ],
+  "id": "5ea3cf52d6b93c61",
+  "standing": 67,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 12,
+   "reach": 15,
+   "fit": 8,
+   "ease": 12
+  },
+  "why": [
+   "credit: quote"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2026-12-18T16:14:44+00:00",
+  "section": "press"
  },
  {
   "kind": "credential",
@@ -5243,6 +5288,52 @@
  },
  {
   "kind": "call",
+  "title": "2027 Applied Machine Learning Conference: call for papers",
+  "host": "2027 Applied Machine Learning Conference",
+  "url": "https://appliedml.us/2027/cfp",
+  "source": "developers.events",
+  "location": "Charlottesville, VA (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-17",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-15",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://appliedml.us",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "252bc8c55d3ccd9e",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-18T16:14:44+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
   "title": "Optimized AI Conference 2027: call for papers",
   "host": "Optimized AI Conference 2027",
   "url": "https://sessionize.com/OAIConference-2027/",
@@ -5283,6 +5374,52 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Ekoparty Security Conference 2027: call for papers",
+  "host": "Ekoparty Security Conference 2027",
+  "url": "https://sessionize.com/ekoparty-security-conference-miami-2027/",
+  "source": "developers.events",
+  "location": "Fort Lauderdale, FL (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-03-05",
+  "deadline_note": "CFP closes",
+  "starts": "2027-05-14",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.ekoparty.org/miami",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "86435f09f4e9556c",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-18T16:14:44+00:00",
   "section": "stage"
  },
  {
@@ -5520,52 +5657,6 @@
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "findings"
- },
- {
-  "kind": "call",
-  "title": "WOOT 2027: USENIX WOOT Conference on Offensive Technologies",
-  "host": "USENIX WOOT Conference on Offensive Technologies",
-  "url": "https://www.usenix.org/conference/woot27/call-for-papers",
-  "source": "sec-deadlines",
-  "location": "Denver, CO, USA",
-  "mode": "",
-  "opens": "",
-  "deadline": "2026-12-17",
-  "deadline_note": "Paper deadline (AoE); Co-located with USENIX Security",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Academic security venue. Event: August 9\u201310, Denver, CO, USA.",
-  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
-  "attribution": "sec-deadlines.github.io",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "paper",
-  "reach": 2,
-  "effort": "months",
-  "tags": [
-   "security"
-  ],
-  "id": "1018687cd5081d1c",
-  "standing": 49,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 20,
-   "reach": 9,
-   "fit": 8,
-   "ease": 2
-  },
-  "why": [
-   "credit: paper"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "stage"
  },
  {
   "kind": "call",
@@ -5822,6 +5913,50 @@
    "security"
   ],
   "id": "b93457955e25a717",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 9,
+   "fit": 8,
+   "ease": 2
+  },
+  "why": [
+   "credit: paper"
+  ],
+  "flags": [],
+  "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "WOOT 2027: USENIX WOOT Conference on Offensive Technologies",
+  "host": "USENIX WOOT Conference on Offensive Technologies",
+  "url": "https://www.usenix.org/conference/woot27/call-for-papers",
+  "source": "sec-deadlines",
+  "location": "Denver, CO, USA",
+  "mode": "",
+  "opens": "",
+  "deadline": "2027-03-02",
+  "deadline_note": "Paper deadline (AoE); Co-located with USENIX Security",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Academic security venue. Event: August 9\u201310, Denver, CO, USA.",
+  "action": "Submit a full paper; abstract registration usually closes a week earlier.",
+  "attribution": "sec-deadlines.github.io",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "paper",
+  "reach": 2,
+  "effort": "months",
+  "tags": [
+   "security"
+  ],
+  "id": "1018687cd5081d1c",
   "standing": 49,
   "standing_parts": {
    "prestige": 10,
@@ -7072,6 +7207,50 @@
  },
  {
   "kind": "call",
+  "title": "BSidesDayton 2027: call for papers",
+  "host": "BSidesDayton 2027",
+  "url": "https://bsidesdayton.com/submissions/",
+  "source": "developers.events",
+  "location": "Dayton, OH (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-03-20",
+  "deadline_note": "CFP closes",
+  "starts": "2027-05-15",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://bsidesdayton.com/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [],
+  "id": "f44d3dfd5659a9e4",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 0,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-18T16:14:44+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
   "title": "LLMday NYC 2027 Q2: call for papers",
   "host": "LLMday NYC 2027 Q2",
   "url": "https://cfp.ninja/e/llmday-2027-nyc-q2",
@@ -7757,53 +7936,6 @@
  },
  {
   "kind": "competition",
-  "title": "BSides Algiers 2026 (Jeopardy)",
-  "host": "sarrus",
-  "url": "https://bsides.shellmates.club/",
-  "source": "ctftime",
-  "location": "Online",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-17",
-  "deadline_note": "Starts (register before)",
-  "starts": "2026-12-17",
-  "ends": "2026-12-19",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "CTFtime weight 22.9. BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more. Organized by Shellmates Club. Infra sponsored b",
-  "action": "Enter solo or with a team; publish a write-up afterwards.",
-  "attribution": "CTFtime (https://ctftime.org/event/3475/)",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "ranking",
-  "reach": 1,
-  "effort": "days",
-  "tags": [
-   "security"
-  ],
-  "id": "acba226162e09160",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 8,
-   "reach": 4,
-   "fit": 8,
-   "ease": 9
-  },
-  "why": [
-   "credit: ranking"
-  ],
-  "flags": [
-   "closing-soon",
-   "new-today"
-  ],
-  "first_seen": "2026-12-17T09:53:08+00:00",
-  "section": "findings"
- },
- {
-  "kind": "competition",
   "title": "Sherlock'd CTF 2026 Qualifiers (Jeopardy)",
   "host": "GDG RVCE",
   "url": "https://sherlockdgdg.vercel.app/",
@@ -7982,7 +8114,9 @@
    "credit: pay",
    "AI \u00d7 security"
   ],
-  "flags": [],
+  "flags": [
+   "closing-soon"
+  ],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
  },
@@ -10192,52 +10326,6 @@
  },
  {
   "kind": "paid",
-  "title": "Cyber Security Engineer | Remote - Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/cyber-security-engineer-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Job Type: Contractor (~15 hrs a week) Location: Remote Schedule: Flexible, you pick the hours and days (including weekends if desired) We are selecting Cyber Security Engineers to contribute technical expertise to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models le",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "5b3fcd21ca3f5efe",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Backend Security Engineer, Remote - Contract",
   "host": "Xperteez Technology",
   "url": "https://himalayas.app/companies/xperteez-technology/jobs/backend-security-engineer-remote-contract",
@@ -10282,6 +10370,52 @@
   "flags": [
    "paid"
   ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Cyber Security Engineer | Remote - Contract",
+  "host": "Xperteez Technology",
+  "url": "https://himalayas.app/companies/xperteez-technology/jobs/cyber-security-engineer-remote-contract",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Job Type: Contractor (~15 hrs a week) Location: Remote Schedule: Flexible, you pick the hours and days (including weekends if desired) We are selecting Cyber Security Engineers to contribute technical expertise to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models le",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "5b3fcd21ca3f5efe",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
  },
@@ -11382,54 +11516,6 @@
  },
  {
   "kind": "paid",
-  "title": "Insurance Consultant - AI Trainer",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/insurance-consultant-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$75 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Insurance Expert (CL Funnel) Type: Contract Compensation: $75/hour Location: Remote Role Responsibilitie",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "policy"
-  ],
-  "id": "8d071de633cb1b25",
-  "standing": 36,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 11,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Insurance Underwriter - Risk Specialist - AI Trainer",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/insurance-underwriter-risk-specialist-ai-trainer",
@@ -11804,6 +11890,7 @@
    "paid"
   ],
   "flags": [
+   "closing-soon",
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
@@ -13065,53 +13152,6 @@
  },
  {
   "kind": "paid",
-  "title": "Bilingual Science PhD - AI Trainer",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/bilingual-science-phd-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$50\u2013$54 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Bilingual Portuguese STEM Expert (PhD) \u2014 AI Safety Type: Contract Compensation: $50\u2013$54/hour Location: R",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "18e3b04545f97102",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "English AI Safety Reviewer - AI Trainer",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/english-ai-safety-reviewer-ai-trainer",
@@ -13280,100 +13320,6 @@
    "ai"
   ],
   "id": "c84218f7203991ff",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Bilingual Chemistry PhD - AI Safety",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/bilingual-chemistry-phd-ai-safety",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$38\u2013$42 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Bilingual Arabic STEM Expert (PhD) \u2014 AI Safety Type: Contract Compensation: $38\u2013$42/hour Location: Remot",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "b251358e383dd7b5",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Biology PhD Expert - AI Trainer",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/biology-phd-expert-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$38\u2013$42 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Bilingual Arabic STEM Expert (PhD) \u2014 AI Safety Type: Contract Compensation: $38\u2013$42/hour Location: Remot",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "5884f5ece9f4c645",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
@@ -14553,9 +14499,7 @@
   "why": [
    "credit: pay"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-17T16:32:50+00:00",
   "section": "side"
  }
