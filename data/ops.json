@@ -5655,52 +5655,6 @@
  },
  {
   "kind": "competition",
-  "title": "BackdoorCTF 2026 (Jeopardy)",
-  "host": "InfoSecIITR",
-  "url": "https://backdoor.infoseciitr.in/",
-  "source": "ctftime",
-  "location": "Online",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-19",
-  "deadline_note": "Starts (register before)",
-  "starts": "2026-12-19",
-  "ends": "2026-12-20",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "CTFtime weight 77.38. BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/TFJRFCuE83 Supported by our Sponsors: Diamond Spon",
-  "action": "Enter solo or with a team; publish a write-up afterwards.",
-  "attribution": "CTFtime (https://ctftime.org/event/3472/)",
-  "checked": "",
-  "board_type": "",
-  "tier": 2,
-  "credit": "ranking",
-  "reach": 1,
-  "effort": "days",
-  "tags": [
-   "security"
-  ],
-  "id": "e3763069987c9e0c",
-  "standing": 49,
-  "standing_parts": {
-   "prestige": 20,
-   "credit": 8,
-   "reach": 4,
-   "fit": 8,
-   "ease": 9
-  },
-  "why": [
-   "credit: ranking"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-11T13:52:11+00:00",
-  "section": "findings"
- },
- {
-  "kind": "competition",
   "title": "ASIS CTF Finals 2026 (Jeopardy)",
   "host": "ASIS",
   "url": "https://asisctf.com/",
@@ -7934,7 +7888,7 @@
   "kind": "competition",
   "title": "Sherlock'd CTF 2026 Qualifiers (Jeopardy)",
   "host": "GDG RVCE",
-  "url": "https://sherlockdgdg.vercel.app/",
+  "url": "https://sherlockd.gdgrvce.club/",
   "source": "ctftime",
   "location": "Online",
   "mode": "remote",
@@ -7958,7 +7912,7 @@
   "tags": [
    "security"
   ],
-  "id": "7d95b27ca117850c",
+  "id": "212483317202d2f6",
   "standing": 39,
   "standing_parts": {
    "prestige": 10,
@@ -7971,9 +7925,10 @@
    "credit: ranking"
   ],
   "flags": [
-   "closing-soon"
+   "closing-soon",
+   "new-today"
   ],
-  "first_seen": "2026-12-16T19:55:14+00:00",
+  "first_seen": "2026-12-19T15:28:25+00:00",
   "section": "findings"
  },
  {
@@ -10226,52 +10181,6 @@
  },
  {
   "kind": "paid",
-  "title": "Cyber Security Engineer | Remote - Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/cyber-security-engineer-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Job Type: Contractor (~15 hrs a week) Location: Remote Schedule: Flexible, you pick the hours and days (including weekends if desired) We are selecting Cyber Security Engineers to contribute technical expertise to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models le",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "5b3fcd21ca3f5efe",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Backend Security Engineer, Remote - Contract",
   "host": "Xperteez Technology",
   "url": "https://himalayas.app/companies/xperteez-technology/jobs/backend-security-engineer-remote-contract",
@@ -10316,6 +10225,52 @@
   "flags": [
    "paid"
   ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "Cyber Security Engineer | Remote - Contract",
+  "host": "Xperteez Technology",
+  "url": "https://himalayas.app/companies/xperteez-technology/jobs/cyber-security-engineer-remote-contract",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Job Type: Contractor (~15 hrs a week) Location: Remote Schedule: Flexible, you pick the hours and days (including weekends if desired) We are selecting Cyber Security Engineers to contribute technical expertise to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models le",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "5b3fcd21ca3f5efe",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
  },

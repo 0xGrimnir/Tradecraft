@@ -1,19 +1,19 @@
 {
- "ran_at": "2026-12-19T09:51:14+00:00",
+ "ran_at": "2026-12-19T15:28:25+00:00",
  "jobs": {
-  "fetched": 18479,
-  "in_scope": 4235,
-  "unique": 1375,
+  "fetched": 18478,
+  "in_scope": 4260,
+  "unique": 1380,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12510",
+   "himalayas": "ok 12481",
    "remotive": "ok 572",
-   "jobicy": "ok 800",
+   "jobicy": "ok 829",
    "remoteok": "ok 99",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 726",
-   "ashby:openai": "ok 908",
+   "ashby:openai": "ok 907",
    "ashby:cohere": "ok 135",
    "greenhouse:scaleai": "ok 152",
    "ashby:lakera.ai": "ok 0",
@@ -42,14 +42,14 @@
   }
  },
  "ops": {
-  "kept": 308,
-  "fetched": 584,
+  "kept": 307,
+  "fetched": 581,
   "sources": {
    "sec-deadlines": "ok 44",
    "ai-deadlines": "ok 0",
    "confs.tech": "ok 0",
    "developers.events": "ok 27",
-   "ctftime": "ok 14",
+   "ctftime": "ok 13",
    "grantsgov": "ok 0",
    "federalregister": "ok 3",
    "github-advisories": "ok 5",
@@ -57,7 +57,7 @@
    "mastodon": "ok 1",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 387"
+   "job-feeds (teaching, advisory)": "ok 385"
   },
   "curated_problems": []
  },
