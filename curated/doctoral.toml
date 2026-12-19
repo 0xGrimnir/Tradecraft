@@ -227,3 +227,22 @@ rank = 15
 url = "https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/"
 watch = ["https://walshcollege.edu/programs/doctor-of-business-administration-artificial-intelligence-and-machine-learning-leadership/"]
 checked = "2026-12-16"
+
+[[program]]
+school = "University at Buffalo (SUNY)"
+program = "Online Doctor of Business Administration"
+track = "dba"
+status = "Open: now enrolling for the inaugural Spring 2027 cohort"
+delivery = "Fully online, synchronous; fall and spring seminars meet twice weekly, 7 to 9 a.m. Eastern, in 7-week terms"
+residency = "None required: an optional summer in-residence week (Buffalo or abroad, e.g. Singapore) can be joined live by Zoom or watched recorded"
+cost = "Spring/summer 2027 inaugural rate $565/credit out of state ($471 NYS); from fall 2027, $1,000 NYS / $1,400 out of state pending SUNY approval; 72 credits; UB's table estimates $88,275 out of state, its narrative $100,872, plus fees"
+deadline = "2027-01-10"
+deadline_note = "The admissions page gives Spring as Nov. 15 for admission and scholarship consideration, rolling until Jan. 10, and Fall as Feb. 15, rolling until Aug. 10; it does not state the year, so Jan. 10 is read as the Spring 2027 cutoff. GMAT/GRE and letters not required; a master's or 10+ years of experience strongly preferred."
+notes = "R1, public. Real AI content in the core: MGS 705 Applied AI and Machine Learning for Business Decision-Making and MGS 709 AI Deployment, Productivity Gains and Organizational Change, plus Operations and Supply Chain Analytics and Data, Models and Optimization. Three-year, part-time; 36 seminar credits plus 36 directed-research credits. DBAs are on hold; added to the watch because it passes every filter."
+rank = 16
+url = "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba.html"
+watch = ["https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba.html",
+         "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/your-program/curriculum.html",
+         "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html",
+         "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/tuition-and-financial-aid.html"]
+checked = "2026-12-19"
