@@ -4829,7 +4829,9 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [],
+  "flags": [
+   "closing-soon"
+  ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
  },
@@ -5607,52 +5609,6 @@
  },
  {
   "kind": "competition",
-  "title": "ASIS CTF Finals 2026 (Jeopardy)",
-  "host": "ASIS",
-  "url": "https://asisctf.com/",
-  "source": "ctftime",
-  "location": "Online",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-27",
-  "deadline_note": "Starts (register before)",
-  "starts": "2026-12-27",
-  "ends": "2026-12-28",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "CTFtime weight 99.38. ASIS CTF Finals 2026",
-  "action": "Enter solo or with a team; publish a write-up afterwards.",
-  "attribution": "CTFtime (https://ctftime.org/event/3062/)",
-  "checked": "",
-  "board_type": "",
-  "tier": 2,
-  "credit": "ranking",
-  "reach": 1,
-  "effort": "days",
-  "tags": [
-   "security"
-  ],
-  "id": "2868045e5dca8fc4",
-  "standing": 49,
-  "standing_parts": {
-   "prestige": 20,
-   "credit": 8,
-   "reach": 4,
-   "fit": 8,
-   "ease": 9
-  },
-  "why": [
-   "credit: ranking"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-11T13:52:11+00:00",
-  "section": "findings"
- },
- {
-  "kind": "competition",
   "title": "UofTCTF 2027 (Jeopardy)",
   "host": "UofTCTF",
   "url": "https://ctf.uoftctf.org/",
@@ -6336,94 +6292,6 @@
   "section": "side"
  },
  {
-  "kind": "call",
-  "title": "BSides San Diego 2027: call for papers",
-  "host": "BSides San Diego 2027",
-  "url": "https://sessionize.com/bsides-san-diego-2027/",
-  "source": "developers.events",
-  "location": "San Diego, CA (USA)",
-  "mode": "in person",
-  "opens": "",
-  "deadline": "2026-12-20",
-  "deadline_note": "CFP closes",
-  "starts": "2027-03-27",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Event site: https://www.bsidessd.org/",
-  "action": "Submit a talk abstract.",
-  "attribution": "developers.events",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "talk",
-  "reach": 2,
-  "effort": "days",
-  "tags": [],
-  "id": "934f2f98f45c2ff6",
-  "standing": 44,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 18,
-   "reach": 9,
-   "fit": 0,
-   "ease": 7
-  },
-  "why": [
-   "credit: talk"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "stage"
- },
- {
-  "kind": "call",
-  "title": "BSidesSF 2027: call for papers",
-  "host": "BSidesSF 2027",
-  "url": "https://pretalx.com/bsidessf-2027/cfp",
-  "source": "developers.events",
-  "location": "San Francisco, CA (USA)",
-  "mode": "in person",
-  "opens": "",
-  "deadline": "2026-12-20",
-  "deadline_note": "CFP closes",
-  "starts": "2027-04-03",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Event site: https://www.bsidessf.org/",
-  "action": "Submit a talk abstract.",
-  "attribution": "developers.events",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "talk",
-  "reach": 2,
-  "effort": "days",
-  "tags": [],
-  "id": "fb32134d12b8138d",
-  "standing": 44,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 18,
-   "reach": 9,
-   "fit": 0,
-   "ease": 7
-  },
-  "why": [
-   "credit: talk"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "stage"
- },
- {
   "kind": "paid",
   "title": "Cybersecurity Specialist - AI Systems",
   "host": "Mercor",
@@ -6511,7 +6379,9 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [],
+  "flags": [
+   "closing-soon"
+  ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
  },
@@ -6553,7 +6423,9 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [],
+  "flags": [
+   "closing-soon"
+  ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
  },
@@ -7837,7 +7709,7 @@
   "kind": "competition",
   "title": "BYPASS CTF 2026\u201327 Qualifiers (Jeopardy)",
   "host": "ISDF AIT",
-  "url": "https://bypassctf.isdf.tech/",
+  "url": "https://unstop.com/o/Yj1aRyi",
   "source": "ctftime",
   "location": "Online",
   "mode": "remote",
@@ -7861,7 +7733,7 @@
   "tags": [
    "security"
   ],
-  "id": "55ede47bb7b9421e",
+  "id": "d8e8ea39cc55804b",
   "standing": 39,
   "standing_parts": {
    "prestige": 10,
@@ -7877,7 +7749,7 @@
    "closing-soon",
    "new-today"
   ],
-  "first_seen": "2026-12-20T15:41:38+00:00",
+  "first_seen": "2026-12-21T12:41:01+00:00",
   "section": "findings"
  },
  {
@@ -8197,9 +8069,7 @@
   "why": [
    "credit: ranking"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-20T15:41:38+00:00",
   "section": "findings"
  },
@@ -11454,6 +11324,7 @@
    "paid"
   ],
   "flags": [
+   "closing-soon",
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
@@ -12977,50 +12848,6 @@
    "ai"
   ],
   "id": "ace29d80da026e1c",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Software Engineer - Machine Learning",
-  "host": "Alignerr",
-  "url": "https://himalayas.app/companies/alignerr/jobs/software-engineer-machine-learning",
-  "source": "jobs:himalayas",
-  "location": "Remote (Australia, Brazil, Canada, Germany, India, Netherlands, Poland, United Kingdom, United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-01",
-  "deadline_note": "Posted 2026-12-03",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Software Engineer \u2013 Machine Learning (AI Training) About the Role What if your machine learning expertise could directly influence how the most advanced AI systems in the world think, reason, and write code? We're looking for experienced ML engineers to evaluate AI-generated machine learning solutions \u2014 catching errors, improving quality, and helping frontie",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "4738ca62a0bd7869",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
