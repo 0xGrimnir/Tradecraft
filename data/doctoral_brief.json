@@ -1,20 +1,38 @@
 {
   "date": "2026-12-21",
-  "headline": "No change today; Capitol Technology University's Spring 2027 doctoral deadline on the watch list falls today, December 21, but its admissions page could not be opened for the fourth day running, so it remains unconfirmed and Capitol admissions should be called directly.",
+  "headline": "No change today; Capitol Technology University's Spring 2027 doctoral application deadline is today, December 21, with classes beginning January 5, and the next deadline after that is the University at Buffalo online DBA's January 10 Spring cutoff.",
   "findings": [
     {
-      "text": "Clemson University, an R1, has received South Carolina Commission on Higher Education approval for a new PhD in Artificial Intelligence starting in fall 2027, alongside new AI bachelor's and master's degrees. A December 18 news report says classes will be held in person on Clemson's main campus, and Clemson's own program page does not mention online delivery, so it fails the residency rule and has not been added.",
-      "url": "https://www.clemson.edu/cecas/departments/computing/academics/graduates/degrees/phd-ai.html"
-    },
-    {
-      "text": "For the fourth day running, the Capitol Technology University admissions, AI Management PhD and online-classes pages, the Maryland approval log, and the Augusta University, Dakota State, University at Buffalo and George Washington pages could not be opened, because the page-fetch permission they need went unanswered. As a result, no watched deadline, approval or residency fact could be re-verified today, including Augusta's March 31, 2027 standard deadline and Buffalo's January 10 Spring cutoff.",
+      "text": "Capitol Technology University's doctoral admissions page confirms that all Spring 2027 application materials must be submitted by December 21, which is today, with classes beginning January 5; the Summer 2027 deadline is April 19, with classes beginning May 3. The PhD in AI Management page still names no start term, so it is still unclear whether that program admits a Spring 2027 cohort.",
       "url": "https://www.captechu.edu/admissions/doctoral"
     },
     {
-      "text": "Capitol's PhD in Artificial Intelligence page is unchanged: it is still 100% online with no on-campus classes or residencies, at $980 per credit plus a $55 IT fee for 2026-2027 and a 60-credit minimum. It still names no start term, and its course list still does not load.",
-      "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-phd"
+      "text": "Capitol's PhD in AI Management is unchanged: it is 100% online with no on-campus classes or residencies, at $980 per credit plus a $55 IT fee with a 60-credit minimum. Capitol's online-classes page still limits annual residencies to the DSc in Cybersecurity and the PhD in business and decision sciences, but the admissions page still lists an unexplained $300 Residency Activity Fee.",
+      "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
+    },
+    {
+      "text": "The Maryland Higher Education Commission's approval log still shows a final action of Recommended, with a decision date of September 18, 2026, for Capitol's PhD in Artificial Intelligence Management.",
+      "url": "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451"
+    },
+    {
+      "text": "Augusta University's PhD in Intelligence, Defense and Cybersecurity Policy is still an online program with no residency mentioned, and its Fall 2027 standard deadline is March 31, 2027, with documents due April 14, 2027.",
+      "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
+    },
+    {
+      "text": "Dakota State University's PhD in Artificial Intelligence pages still offer the degree on campus or 100% online with no residency mentioned, but they still say nothing about Higher Learning Commission approval, so that question remains open.",
+      "url": "https://dsu.edu/programs/phdai/"
+    },
+    {
+      "text": "Clemson University, an R1, has received South Carolina Commission on Higher Education approval for a new PhD in Artificial Intelligence starting in fall 2027. A December 18 news report says classes will be held in person on Clemson's main campus, and Clemson's own program page does not mention online delivery, so it fails the residency rule and has not been added.",
+      "url": "https://www.clemson.edu/cecas/departments/computing/academics/graduates/degrees/phd-ai.html"
     }
   ],
   "new_programs": [],
-  "next_deadlines": []
+  "next_deadlines": [
+    {"program": "Capitol Technology University doctoral programs, Spring 2027", "date": "2026-12-21"},
+    {"program": "University at Buffalo Online DBA, Spring 2027 rolling cutoff (year not stated on the page)", "date": "2027-01-10"},
+    {"program": "Augusta University PhD IDCP, Fall 2027 standard deadline", "date": "2027-03-31"},
+    {"program": "Capitol Technology University doctoral programs, Summer 2027", "date": "2027-04-19"},
+    {"program": "Dakota State University PhD in AI, Fall 2027", "date": "2027-05-01"}
+  ]
 }

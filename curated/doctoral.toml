@@ -17,7 +17,7 @@ notes = "Strongest fit for boards, the C-suite and policy. Applicants must reaso
 rank = 1
 url = "https://www.augusta.edu/gradschool/phd-idcp.php"
 watch = ["https://www.augusta.edu/gradschool/phd-idcp.php"]
-checked = "2026-12-12"
+checked = "2026-12-21"
 
 [[program]]
 school = "Capitol Technology University"
@@ -36,7 +36,7 @@ watch = ["https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProg
          "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd",
          "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres",
          "https://www.captechu.edu/admissions/doctoral"]
-checked = "2026-12-17"
+checked = "2026-12-21"
 
 [[program]]
 school = "Mississippi State University"
@@ -81,7 +81,7 @@ notes = "CAE-CD. Structurally thin; best when employer-funded."
 rank = 5
 url = "https://www.captechu.edu"
 watch = ["https://www.captechu.edu/student-experience/online-classes"]
-checked = "2026-12-17"
+checked = "2026-12-21"
 
 [[program]]
 school = "Capitol Technology University"
@@ -153,7 +153,7 @@ notes = "Strong brand, but technical and math-heavy."
 rank = 10
 url = "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
 watch = ["https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"]
-checked = "2026-12-16"
+checked = "2026-12-21"
 
 [[program]]
 school = "George Washington University"
@@ -184,7 +184,7 @@ rank = 12
 url = "https://dsu.edu/programs/phdai/"
 watch = ["https://dsu.edu/programs/phdai/",
          "https://dsu.edu/programs/phdai/phdai-timelines-requirements.html"]
-checked = "2026-12-17"
+checked = "2026-12-21"
 
 [[program]]
 school = "Indiana University (Luddy School)"
@@ -245,4 +245,4 @@ watch = ["https://management.buffalo.edu/degree-programs/online/doctor-business-
          "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/your-program/curriculum.html",
          "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html",
          "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/tuition-and-financial-aid.html"]
-checked = "2026-12-19"
+checked = "2026-12-21"
