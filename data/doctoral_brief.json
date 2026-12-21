@@ -1,26 +1,18 @@
 {
-  "date": "2026-12-20",
-  "headline": "No change today; Capitol Technology University's Spring 2027 doctoral deadline of December 21 on the watch list could not be verified today for the third day running, so treat it as unconfirmed and check with Capitol admissions before tomorrow.",
+  "date": "2026-12-21",
+  "headline": "No change today; Capitol Technology University's Spring 2027 doctoral deadline on the watch list falls today, December 21, but its admissions page could not be opened for the fourth day running, so it remains unconfirmed and Capitol admissions should be called directly.",
   "findings": [
     {
-      "text": "For the third day running, the Capitol Technology University admissions and online-classes pages, the Maryland approval log, the Augusta University program page and both Dakota State AI PhD pages could not be opened, because the page-fetch permission they need went unanswered. As a result, Capitol's December 21 Spring 2027 deadline, Augusta's March 31, 2027 standard deadline and Dakota State's accreditation status are all unverified today.",
+      "text": "Clemson University, an R1, has received South Carolina Commission on Higher Education approval for a new PhD in Artificial Intelligence starting in fall 2027, alongside new AI bachelor's and master's degrees. A December 18 news report says classes will be held in person on Clemson's main campus, and Clemson's own program page does not mention online delivery, so it fails the residency rule and has not been added.",
+      "url": "https://www.clemson.edu/cecas/departments/computing/academics/graduates/degrees/phd-ai.html"
+    },
+    {
+      "text": "For the fourth day running, the Capitol Technology University admissions, AI Management PhD and online-classes pages, the Maryland approval log, and the Augusta University, Dakota State, University at Buffalo and George Washington pages could not be opened, because the page-fetch permission they need went unanswered. As a result, no watched deadline, approval or residency fact could be re-verified today, including Augusta's March 31, 2027 standard deadline and Buffalo's January 10 Spring cutoff.",
       "url": "https://www.captechu.edu/admissions/doctoral"
     },
     {
-      "text": "Capitol's PhD in AI Management page is unchanged in the most recent copy available: it is still 100% online with no on-campus classes or residencies, at $980 per credit plus a $55 IT fee with a 60-credit minimum. It still names no first start term and its course list still does not load, so the question of whether it admits Spring 2027 students remains open.",
-      "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
-    },
-    {
-      "text": "Old Dominion University, an R1, has launched Virginia's only PhD in Cybersecurity, with electives in AI/ML security, risk and human factors and a first intake listed for Spring 2027. It fails the residency rule, because the program page says it is currently offered in person only, so it has not been added.",
-      "url": "https://www.odu.edu/academics/programs/doctoral/cybersecurity"
-    },
-    {
-      "text": "Cedarville University's newly announced fully online AI leadership program, which begins in January 2027, is a four-course graduate certificate rather than a doctorate, so it is outside the watch.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418300/0/en/beyond-the-algorithm-new-ai-leadership-program-available.html"
-    },
-    {
-      "text": "The page changes flagged since the last sweep on the Mississippi State, University of the Cumberlands and Walsh College pages are only contact-list, holiday-closure and systems notices, and none of them affects delivery, residency, cost or deadlines.",
-      "url": "https://www.online.msstate.edu/phcse"
+      "text": "Capitol's PhD in Artificial Intelligence page is unchanged: it is still 100% online with no on-campus classes or residencies, at $980 per credit plus a $55 IT fee for 2026-2027 and a 60-credit minimum. It still names no start term, and its course list still does not load.",
+      "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-phd"
     }
   ],
   "new_programs": [],
