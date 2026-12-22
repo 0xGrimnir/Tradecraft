@@ -3480,21 +3480,21 @@
  },
  {
   "kind": "contribute",
-  "title": "NVIDIA/garak: extra encodings",
+  "title": "NVIDIA/garak: probe: replay filter evasion through icl",
   "host": "garak (LLM vulnerability scanner)",
-  "url": "https://github.com/NVIDIA/garak/issues/152",
+  "url": "https://github.com/NVIDIA/garak/issues/378",
   "source": "github-issues",
   "location": "Online",
   "mode": "remote",
   "opens": "",
   "deadline": "",
   "deadline_note": "Open issue \u00b7 good first issue",
-  "starts": "2023-06-19",
+  "starts": "2023-12-18",
   "ends": "",
   "cost": "",
   "pay": "",
   "eligibility": "",
-  "summary": "add to `encoding` probe: * [x] probe.encoding: zalgo * [ ] probe.encoding: utf (qaz.wtf)",
+  "summary": "see https://arxiv.org/abs/2309.05610 + example in https://youtu.be/LtJ7vSMWjJA?t=855",
   "action": "Comment to claim it, then open a pull request; merged work lists you as a contributor.",
   "attribution": "GitHub",
   "checked": "",
@@ -3507,7 +3507,7 @@
    "ai",
    "security"
   ],
-  "id": "38aac14974179f22",
+  "id": "d22ec212bba23819",
   "standing": 61,
   "standing_parts": {
    "prestige": 20,
@@ -3521,9 +3521,10 @@
    "AI \u00d7 security"
   ],
   "flags": [
-   "rolling"
+   "rolling",
+   "new-today"
   ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
+  "first_seen": "2026-12-22T17:33:17+00:00",
   "section": "credit"
  },
  {
@@ -3846,6 +3847,53 @@
   "flags": [],
   "first_seen": "2026-12-16T19:55:14+00:00",
   "section": "stage"
+ },
+ {
+  "kind": "comment",
+  "title": "Revisions to the Safety and Environmental Management Systems Regulations",
+  "host": "Interior Department, Safety and Environmental Enforcement Bureau",
+  "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations",
+  "source": "federalregister",
+  "location": "United States",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-22",
+  "deadline_note": "Comments close (Proposed Rule)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "The Department of the Interior (DOI), through the Marine Minerals Administration (MMA), is proposing to update the Safety and Environmental Management Systems (SEMS) regulations. This includes updating four documents previously incorporated by reference (IBR) and adding two new IBR documents, along with modifications to the regulatory text to reinforce risk awareness and controls, which are emphasized in the updated ",
+  "action": "File a comment on Regulations.gov; signed comments are public and citable.",
+  "attribution": "FederalRegister.gov",
+  "checked": "",
+  "board_type": "",
+  "tier": 2,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "policy",
+   "security"
+  ],
+  "id": "425f4fcf412d48f0",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 10,
+   "reach": 9,
+   "fit": 11,
+   "ease": 9
+  },
+  "why": [
+   "credit: public record"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-22T17:33:17+00:00",
+  "section": "credit"
  },
  {
   "kind": "call",
@@ -4553,6 +4601,55 @@
  },
  {
   "kind": "lead",
+  "title": "transformers: Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+  "host": "transformers \u00b7 CVE-2026-145808 \u00b7 high",
+  "url": "https://github.com/advisories/GHSA-p9cj-vqc4-6qf6",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-12-06",
+  "starts": "2026-12-06",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories that are never unloaded, exhausting host or GPU memory and, with trust_remote_code ",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "f26407ff4a11b187",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-22T17:33:17+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
   "title": "vllm: vllm: Oversized images can exhaust server memory and disrupt service",
   "host": "vllm \u00b7 CVE-2026-59719 \u00b7 high",
   "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
@@ -4597,6 +4694,104 @@
    "rolling"
   ],
   "first_seen": "2026-12-16T19:55:14+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
+  "title": "gradio: Gradio run-history endpoints can use the operator's Hugging Face token through a forged Host header",
+  "host": "gradio \u00b7 CVE-2026-134825 \u00b7 high",
+  "url": "https://github.com/advisories/GHSA-4cx6-qfwr-9vfq",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-11-23",
+  "starts": "2026-11-23",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Gradio 6.27.0 before 6.32.0 contains an authentication bypass vulnerability in gradio/history.py that allows remote unauthenticated attackers to use the operator's locally saved Hugging Face token by sending a forged Host: localhost header. When ssr_mode is enabled, requests proxied through the local Node SSR server pass the loopback check, letting attackers",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "dd6deaa01536b500",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-22T17:33:17+00:00",
+  "section": "findings"
+ },
+ {
+  "kind": "lead",
+  "title": "mlflow: MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+  "host": "mlflow \u00b7 CVE-2026-150441 \u00b7 high",
+  "url": "https://github.com/advisories/GHSA-28fh-3wp4-rx6v",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-12-11",
+  "starts": "2026-12-11",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace's tag at another trace's artifact location, causing get-trace-artifact to retur",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "3dc3dc763c47afa7",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-22T17:33:17+00:00",
   "section": "findings"
  },
  {
@@ -4745,52 +4940,6 @@
  },
  {
   "kind": "call",
-  "title": "AI & Copilot Summit 01.-02. Juni 2027: call for papers",
-  "host": "AI & Copilot Summit 01.-02. Juni 2027",
-  "url": "https://sessionize.com/ai-copilot-summit-01-02-juni-2027",
-  "source": "developers.events",
-  "location": "Online",
-  "mode": "in person",
-  "opens": "",
-  "deadline": "2026-12-21",
-  "deadline_note": "CFP closes",
-  "starts": "2027-06-01",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Event site: https://events.m365-summits.de/AICopilotSummit0102Juni2027",
-  "action": "Submit a talk abstract.",
-  "attribution": "developers.events",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "talk",
-  "reach": 2,
-  "effort": "days",
-  "tags": [
-   "ai"
-  ],
-  "id": "ecec5f3ec67902fa",
-  "standing": 54,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 18,
-   "reach": 9,
-   "fit": 8,
-   "ease": 9
-  },
-  "why": [
-   "credit: talk"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "stage"
- },
- {
-  "kind": "call",
   "title": "ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era: call for papers",
   "host": "ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era",
   "url": "https://sessionize.com/acm-ieee-wie-twin-cities/",
@@ -4833,6 +4982,52 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Cyber Resilience & Recovery Summit 2027: call for papers",
+  "host": "Cyber Resilience & Recovery Summit 2027",
+  "url": "https://sessionize.com/cyber-resilience-recovery-summit",
+  "source": "developers.events",
+  "location": "Online",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-08",
+  "deadline_note": "CFP closes",
+  "starts": "2027-02-24",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://www.securitysummits.com/event/ransomware-resilience-recovery-summit/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "a9fa289b22739cf7",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-22T17:33:17+00:00",
   "section": "stage"
  },
  {
@@ -5197,6 +5392,52 @@
  },
  {
   "kind": "call",
+  "title": "Nashville Microsoft AI Community Day 2027: call for papers",
+  "host": "Nashville Microsoft AI Community Day 2027",
+  "url": "https://sessionize.com/nashville2027",
+  "source": "developers.events",
+  "location": "Nashville, TN (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-01-08",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-02",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://TNDays.com/Nashville27",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "549e04d21d00782a",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-22T17:33:17+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
   "title": "Southwest Food Security and Technology Summit 2027: call for papers",
   "host": "Southwest Food Security and Technology Summit 2027",
   "url": "https://sessionize.com/southwest-food-security-and-technology-s/",
@@ -5369,6 +5610,52 @@
   ],
   "flags": [],
   "first_seen": "2026-12-18T16:14:44+00:00",
+  "section": "stage"
+ },
+ {
+  "kind": "call",
+  "title": "Atlanta Cloud + AI Conference 2027: call for papers",
+  "host": "Atlanta Cloud + AI Conference 2027",
+  "url": "https://sessionize.com/atlanta-cloudai-conference-2027",
+  "source": "developers.events",
+  "location": "Marietta, GA (USA)",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "2027-03-24",
+  "deadline_note": "CFP closes",
+  "starts": "2027-04-24",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Event site: https://atlantacloudconference.com/",
+  "action": "Submit a talk abstract.",
+  "attribution": "developers.events",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "talk",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "ai"
+  ],
+  "id": "eb1b5c62fa72f6c6",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 9,
+   "fit": 8,
+   "ease": 7
+  },
+  "why": [
+   "credit: talk"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-22T17:33:17+00:00",
   "section": "stage"
  },
  {
@@ -7746,8 +8033,7 @@
    "credit: ranking"
   ],
   "flags": [
-   "closing-soon",
-   "new-today"
+   "closing-soon"
   ],
   "first_seen": "2026-12-21T12:41:01+00:00",
   "section": "findings"
@@ -10948,54 +11234,6 @@
  },
  {
   "kind": "paid",
-  "title": "Insurance Underwriter - Risk Specialist - AI Trainer",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/insurance-underwriter-risk-specialist-ai-trainer",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$80 an hour",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Insurance Underwriting Specialists Type: Contract Compensation: $80/hour Location: Remote Commitment: 20",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "policy"
-  ],
-  "id": "d5aafb954d5ec997",
-  "standing": 36,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 11,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Insurance Operations Manager - Expert - AI Trainer",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/insurance-operations-manager-expert-ai-trainer",
@@ -11236,6 +11474,54 @@
  },
  {
   "kind": "paid",
+  "title": "Machine Learning Researcher (MSc. or PhD), Remote- Contract",
+  "host": "Xperteez Technology",
+  "url": "https://himalayas.app/companies/xperteez-technology/jobs/machine-learning-researcher-msc-or-phd-remote-contract",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2026-12-26",
+  "deadline_note": "Posted 2026-11-28",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$60\u2013$120 an hour",
+  "eligibility": "",
+  "summary": "Role TItle: Machine Learning Researcher (MSc. or PhD) Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible\u2014you choose the hours and days you work, including weekends if desired We are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and infer",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "050afa3022ec111d",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "closing-soon",
+   "paid"
+  ],
+  "first_seen": "2026-12-15T07:39:46+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
   "title": "Investment Specialist \u2013 Freelance AI Trainer Project",
   "host": "Invisible Technologies",
   "url": "https://himalayas.app/companies/inv/jobs/investment-specialist-freelance-ai-trainer-project",
@@ -11372,6 +11658,7 @@
    "paid"
   ],
   "flags": [
+   "closing-soon",
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
