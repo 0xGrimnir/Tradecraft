@@ -1,21 +1,21 @@
 {
- "ran_at": "2026-12-24T09:52:03+00:00",
+ "ran_at": "2026-12-24T17:15:28+00:00",
  "jobs": {
-  "fetched": 18433,
-  "in_scope": 4311,
-  "unique": 1419,
+  "fetched": 18431,
+  "in_scope": 4331,
+  "unique": 1424,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12508",
+   "himalayas": "ok 12497",
    "remotive": "ok 528",
-   "jobicy": "ok 868",
+   "jobicy": "ok 885",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 736",
-   "ashby:openai": "ok 885",
+   "ashby:openai": "ok 884",
    "ashby:cohere": "ok 139",
-   "greenhouse:scaleai": "ok 146",
+   "greenhouse:scaleai": "ok 145",
    "ashby:lakera.ai": "ok 0",
    "greenhouse:hiddenlayer": "ok 20",
    "lever:palantir": "ok 315",
@@ -25,12 +25,12 @@
    "greenhouse:expel": "ok 3",
    "greenhouse:recordedfuture": "ok 70",
    "greenhouse:coalition": "ok 33",
-   "greenhouse:atbay": "ok 1",
+   "greenhouse:atbay": "ok 2",
    "greenhouse:tines": "ok 30",
    "greenhouse:wizinc": "ok 80",
    "greenhouse:cloudflare": "ok 544",
-   "greenhouse:datadog": "ok 379",
-   "greenhouse:okta": "ok 324",
+   "greenhouse:datadog": "ok 378",
+   "greenhouse:okta": "ok 318",
    "greenhouse:elastic": "ok 316",
    "greenhouse:chainguard": "ok 84",
    "ashby:semgrep": "ok 16",
@@ -42,14 +42,14 @@
   }
  },
  "ops": {
-  "kept": 306,
-  "fetched": 616,
+  "kept": 308,
+  "fetched": 621,
   "sources": {
    "sec-deadlines": "ok 45",
    "ai-deadlines": "ok 0",
    "confs.tech": "ok 0",
    "developers.events": "ok 26",
-   "ctftime": "ok 14",
+   "ctftime": "ok 15",
    "grantsgov": "ok 0",
    "federalregister": "ok 4",
    "github-advisories": "ok 8",
@@ -57,13 +57,13 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 417"
+   "job-feeds (teaching, advisory)": "ok 421"
   },
   "curated_problems": []
  },
  "doctoral": {
   "programs": 16,
   "pages": 22,
-  "errors": 1
+  "errors": 0
  }
 }
