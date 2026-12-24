@@ -1,21 +1,21 @@
 {
- "ran_at": "2026-12-23T17:15:23+00:00",
+ "ran_at": "2026-12-24T09:52:03+00:00",
  "jobs": {
-  "fetched": 18454,
-  "in_scope": 4375,
-  "unique": 1421,
+  "fetched": 18433,
+  "in_scope": 4311,
+  "unique": 1419,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12553",
+   "himalayas": "ok 12508",
    "remotive": "ok 528",
-   "jobicy": "ok 819",
+   "jobicy": "ok 868",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
-   "greenhouse:anthropic": "ok 737",
-   "ashby:openai": "ok 888",
+   "greenhouse:anthropic": "ok 736",
+   "ashby:openai": "ok 885",
    "ashby:cohere": "ok 139",
-   "greenhouse:scaleai": "ok 151",
+   "greenhouse:scaleai": "ok 146",
    "ashby:lakera.ai": "ok 0",
    "greenhouse:hiddenlayer": "ok 20",
    "lever:palantir": "ok 315",
@@ -27,23 +27,23 @@
    "greenhouse:coalition": "ok 33",
    "greenhouse:atbay": "ok 1",
    "greenhouse:tines": "ok 30",
-   "greenhouse:wizinc": "ok 81",
-   "greenhouse:cloudflare": "ok 547",
-   "greenhouse:datadog": "ok 380",
-   "greenhouse:okta": "ok 328",
-   "greenhouse:elastic": "ok 317",
-   "greenhouse:chainguard": "ok 87",
+   "greenhouse:wizinc": "ok 80",
+   "greenhouse:cloudflare": "ok 544",
+   "greenhouse:datadog": "ok 379",
+   "greenhouse:okta": "ok 324",
+   "greenhouse:elastic": "ok 316",
+   "greenhouse:chainguard": "ok 84",
    "ashby:semgrep": "ok 16",
    "ashby:socket": "ok 27",
    "ashby:vanta": "ok 39",
-   "greenhouse:bugcrowd": "ok 15",
+   "greenhouse:bugcrowd": "ok 12",
    "greenhouse:bishopfox": "ok 10",
    "greenhouse:specterops": "ok 4"
   }
  },
  "ops": {
-  "kept": 299,
-  "fetched": 566,
+  "kept": 306,
+  "fetched": 616,
   "sources": {
    "sec-deadlines": "ok 45",
    "ai-deadlines": "ok 0",
@@ -57,13 +57,13 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 367"
+   "job-feeds (teaching, advisory)": "ok 417"
   },
   "curated_problems": []
  },
  "doctoral": {
   "programs": 16,
   "pages": 22,
-  "errors": 0
+  "errors": 1
  }
 }
