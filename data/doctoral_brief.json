@@ -1,31 +1,29 @@
 {
-  "date": "2026-12-23",
-  "headline": "No change to the listed programs today; with Capitol Technology University's Spring 2027 deadline now past, the nearest deadline confirmed today is Capitol's April 19, 2027 cutoff for Summer 2027.",
+  "date": "2026-12-24",
+  "headline": "No change to the listed programs today; the nearest deadline is the University at Buffalo online DBA's rolling Spring cutoff of January 10, 2027, followed by Augusta University's March 31, 2027 standard deadline for the PhD in Intelligence, Defense and Cybersecurity Policy.",
   "findings": [
     {
-      "text": "Capitol Technology University's doctoral admissions page, rechecked today, still lists December 21 for Spring 2027 and April 19 for Summer 2027 (classes begin May 3), at $980 per credit plus a $55 per-credit technology fee and the unexplained $300 Residency Activity Fee. The PhD in AI Management page still says the program is 100% online with no on-campus classes or residencies, so the Summer 2027 start is now the next realistic entry point.",
-      "url": "https://www.captechu.edu/admissions/doctoral"
+      "text": "The University at Buffalo's online DBA admissions page still says Spring admission is rolling until January 10, and Fall is February 15 for admission and scholarship consideration with rolling admission until August 10. The page gives no year, so January 10 is read as the last chance for the inaugural Spring 2027 cohort and the inaugural $565 per-credit out-of-state rate.",
+      "url": "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html"
     },
     {
-      "text": "The Maryland Higher Education Commission log still shows Capitol's PhD in AI Management with a final action of Recommended, dated September 18, 2026; nothing newer has been posted.",
-      "url": "https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProgInstitApprovals/APTLogObjShow.aspx?sPID=26451"
-    },
-    {
-      "text": "Golden Gate University, a nonprofit with no research designation, offers an online Doctor of Technology in Applied and Agentic AI (69 units, run with the education company upGrad) whose courses cover generative AI, multi-agent systems and production AI. It has not been added: the coursework is engineering-oriented with a math and statistics foundation, the page does not address residencies while the site advertises campus weekends for hybrid students, and Spring 2027 applications are closed with no later term named.",
-      "url": "https://ggu.edu/programs/applied-and-agentic-ai-dtech/"
-    },
-    {
-      "text": "The University of Rochester's Simon Business School, an R1, lists a new part-time DBA starting August 2027 with a course in AI and Machine Learning for Business. It has not been added because its format is described as online with intensives, and the page does not say whether the intensives require travel.",
-      "url": "https://simon.rochester.edu/doctor-business-administration/curriculum"
-    },
-    {
-      "text": "Augusta University's PhD IDCP page changed yesterday, but the new text only covers credential evaluations for foreign transcripts and does not affect the March 31, 2027 deadline. Today's sweep could not reload the Augusta, University at Buffalo, George Washington and Dakota State pages, so their deadlines stand as last verified.",
+      "text": "Augusta University's PhD IDCP page, rechecked today, still lists the Fall 2027 standard deadline as March 31, 2027 with documents due April 14, 2027. Yesterday's flagged change also tightened the letter rule: three recommendations are required, and they must come from instructors, professors, military supervisors or similar, not colleagues, friends or relatives.",
       "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
+    },
+    {
+      "text": "Harrisburg University of Science and Technology, a private nonprofit, is taking applications for a new Doctor of Digital Enterprise Leadership launching in Spring 2027 and pitched as an executive doctorate for leaders of AI-driven transformation. It has not been added because the page describes a hybrid executive-weekend format with required in-person sessions, and none of the listed courses is AI-titled.",
+      "url": "https://www.harrisburgu.edu/programs/doctor-of-digital-enterprise-leadership/"
+    },
+    {
+      "text": "Dakota State University's PhD in AI requirements page, flagged as changed yesterday, still gives May 1 for Fall and September 15 for Spring and says the program is offered online and on campus. It still does not mention the Higher Learning Commission or any residency, so written confirmation on both points remains worth getting.",
+      "url": "https://dsu.edu/programs/phdai/phdai-timelines-requirements.html"
     }
   ],
   "new_programs": [],
   "next_deadlines": [
-    {"program": "Capitol Technology University PhD in AI Management (Summer 2027)", "date": "2027-04-19"},
-    {"program": "Capitol Technology University PhD in Artificial Intelligence (Summer 2027)", "date": "2027-04-19"}
+    {"program": "University at Buffalo Online DBA (Spring 2027, rolling cutoff)", "date": "2027-01-10"},
+    {"program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard)", "date": "2027-03-31"},
+    {"program": "Capitol Technology University PhD in AI Management and PhD in Artificial Intelligence (Summer 2027)", "date": "2027-04-19"},
+    {"program": "Dakota State University PhD in Artificial Intelligence (Fall 2027)", "date": "2027-05-01"}
   ]
 }
