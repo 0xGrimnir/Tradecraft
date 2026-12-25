@@ -5334,7 +5334,9 @@
   "why": [
    "credit: talk"
   ],
-  "flags": [],
+  "flags": [
+   "closing-soon"
+  ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
  },
@@ -6010,9 +6012,7 @@
   "why": [
    "credit: ranking"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-24T09:52:03+00:00",
   "section": "findings"
  },
@@ -6798,54 +6798,6 @@
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
- },
- {
-  "kind": "paid",
-  "title": "Cyber Security Analyst | Upto $2150 Part-time",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time-2348103029",
-  "source": "jobs:himalayas",
-  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-26",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Cybersecurity Expert Type: Contract Compensation: $1,750\u2013$2,150 total Location: Remote Role Responsibili",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security",
-   "dfir"
-  ],
-  "id": "9065614c5db04bba",
-  "standing": 44,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 19,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "DFIR"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T13:52:11+00:00",
-  "section": "side"
  },
  {
   "kind": "call",
@@ -7829,15 +7781,14 @@
    "paid"
   ],
   "flags": [
-   "paid",
-   "new-today"
+   "paid"
   ],
   "first_seen": "2026-12-24T09:52:03+00:00",
   "section": "side"
  },
  {
   "kind": "competition",
-  "title": "idktheCTF 2026 (Jeopardy)",
+  "title": "idktheCTF 2026 [$40,000 in prizes!] (Jeopardy)",
   "host": "idktheflag",
   "url": "http://ctf.idktheflag.sh/",
   "source": "ctftime",
@@ -7863,7 +7814,7 @@
   "tags": [
    "security"
   ],
-  "id": "85dc69a5f0f0fa19",
+  "id": "8b74bbc12f400935",
   "standing": 39,
   "standing_parts": {
    "prestige": 10,
@@ -7876,9 +7827,10 @@
    "credit: ranking"
   ],
   "flags": [
-   "closing-soon"
+   "closing-soon",
+   "new-today"
   ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
+  "first_seen": "2026-12-25T17:14:38+00:00",
   "section": "findings"
  },
  {
@@ -8023,7 +7975,7 @@
  },
  {
   "kind": "competition",
-  "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS (Jeopardy)",
+  "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes (Jeopardy)",
   "host": "OxV01D",
   "url": "https://voidteamjo.com/",
   "source": "ctftime",
@@ -8049,7 +8001,7 @@
   "tags": [
    "security"
   ],
-  "id": "651390b4ba8cd14f",
+  "id": "4c745d854d6200b3",
   "standing": 39,
   "standing_parts": {
    "prestige": 10,
@@ -8062,9 +8014,10 @@
    "credit: ranking"
   ],
   "flags": [
-   "closing-soon"
+   "closing-soon",
+   "new-today"
   ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
+  "first_seen": "2026-12-25T17:14:38+00:00",
   "section": "findings"
  },
  {
@@ -9066,9 +9019,7 @@
   "why": [
    "credit: ranking"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-24T17:15:28+00:00",
   "section": "findings"
  },
@@ -9218,6 +9169,52 @@
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
+ },
+ {
+  "kind": "competition",
+  "title": "LNMHACKS CTF 2027 (Jeopardy)",
+  "host": "d$Und34d0g$",
+  "url": "https://lnmhacks.live/",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-22",
+  "deadline_note": "Starts (register before)",
+  "starts": "2027-01-22",
+  "ends": "2027-01-24",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 0.0. LNMHacks CTF is a Capture The Flag cybersecurity competition organized as part of LNMHacks, bringing together cybersecurity enthusiasts, ethical hackers, and aspiring security researchers to test their skills through han",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3496/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "049c945ef79537de",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-25T17:14:38+00:00",
+  "section": "findings"
  },
  {
   "kind": "competition",
@@ -10084,6 +10081,52 @@
  },
  {
   "kind": "paid",
+  "title": "Cyber Security Engineer | Remote - Contract",
+  "host": "Xperteez Technology",
+  "url": "https://himalayas.app/companies/xperteez-technology/jobs/cyber-security-engineer-remote-contract",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-30",
+  "deadline_note": "Posted 2026-12-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Job Type: Contractor (~15 hrs a week) Location: Remote Schedule: Flexible, you pick the hours and days (including weekends if desired) We are selecting Cyber Security Engineers to contribute technical expertise to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models le",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "5b3fcd21ca3f5efe",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 14,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "AI \u00d7 security"
+  ],
+  "flags": [],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
   "title": "Backend Security Engineer, Remote - Contract",
   "host": "Xperteez Technology",
   "url": "https://himalayas.app/companies/xperteez-technology/jobs/backend-security-engineer-remote-contract",
@@ -10128,52 +10171,6 @@
   "flags": [
    "paid"
   ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Cyber Security Engineer | Remote - Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/cyber-security-engineer-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Job Type: Contractor (~15 hrs a week) Location: Remote Schedule: Flexible, you pick the hours and days (including weekends if desired) We are selecting Cyber Security Engineers to contribute technical expertise to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models le",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "5b3fcd21ca3f5efe",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security"
-  ],
-  "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
  },
@@ -12132,6 +12129,53 @@
    "ai"
   ],
   "id": "b7f1ccf8f9ecdb76",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 6,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: pay",
+   "paid"
+  ],
+  "flags": [
+   "paid"
+  ],
+  "first_seen": "2026-12-11T16:42:18+00:00",
+  "section": "side"
+ },
+ {
+  "kind": "paid",
+  "title": "AI Annotation Specialist - Fully Remote | Up to $30/hr",
+  "host": "Mercor",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-up-to-30-hr",
+  "source": "jobs:himalayas",
+  "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, C\u00f4te d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-22",
+  "deadline_note": "Posted 2026-12-24",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "$30 an hour",
+  "eligibility": "",
+  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: English AI Safety Specialist Type: Contract Compensation: $30/hour Location: Remote Role Responsibilitie",
+  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "pay",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "87396bb332bb1cd1",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
@@ -14476,8 +14520,7 @@
    "paid"
   ],
   "flags": [
-   "paid",
-   "new-today"
+   "paid"
   ],
   "first_seen": "2026-12-24T09:52:03+00:00",
   "section": "side"
@@ -14524,8 +14567,7 @@
    "paid"
   ],
   "flags": [
-   "paid",
-   "new-today"
+   "paid"
   ],
   "first_seen": "2026-12-24T17:15:28+00:00",
   "section": "side"

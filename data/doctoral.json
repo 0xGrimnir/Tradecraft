@@ -357,45 +357,41 @@
   }
  ],
  "brief": {
-  "date": "2026-12-24",
-  "headline": "No change to the listed programs today; the nearest deadline is the University at Buffalo online DBA's rolling Spring cutoff of January 10, 2027, followed by Augusta University's March 31, 2027 standard deadline for the PhD in Intelligence, Defense and Cybersecurity Policy.",
+  "date": "2026-12-25",
+  "headline": "No change found today, but today's sweep could not re-read the institutions' own pages, so nothing was re-verified; the nearest deadline on file is the University at Buffalo online DBA's rolling Spring cutoff of January 10, 2027 (last verified December 24).",
   "findings": [
    {
-    "text": "The University at Buffalo's online DBA admissions page still says Spring admission is rolling until January 10, and Fall is February 15 for admission and scholarship consideration with rolling admission until August 10. The page gives no year, so January 10 is read as the last chance for the inaugural Spring 2027 cohort and the inaugural $565 per-credit out-of-state rate.",
-    "url": "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html"
-   },
-   {
-    "text": "Augusta University's PhD IDCP page, rechecked today, still lists the Fall 2027 standard deadline as March 31, 2027 with documents due April 14, 2027. Yesterday's flagged change also tightened the letter rule: three recommendations are required, and they must come from instructors, professors, military supervisors or similar, not colleagues, friends or relatives.",
+    "text": "Today's run could not open any institutional program or admissions page (Augusta, Buffalo, Capitol, Mississippi State) because the page-fetch permission was not granted during the unattended run. The deadlines below are carried forward from the last day they were verified, and no program facts were changed.",
     "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
    },
    {
-    "text": "Harrisburg University of Science and Technology, a private nonprofit, is taking applications for a new Doctor of Digital Enterprise Leadership launching in Spring 2027 and pitched as an executive doctorate for leaders of AI-driven transformation. It has not been added because the page describes a hybrid executive-weekend format with required in-person sessions, and none of the listed courses is AI-titled.",
-    "url": "https://www.harrisburgu.edu/programs/doctor-of-digital-enterprise-leadership/"
+    "text": "Web searches for newly announced fully online AI, cybersecurity and AI-focused DBA doctorates turned up no new program that passes the filters. The leads that appeared (George Mason's and Old Dominion's cybersecurity PhDs, Golden Gate's DBA and Doctor of Technology, and the Trine, Excelsior and Harrisburg doctorates) were all reviewed and set aside in earlier briefs.",
+    "url": "https://content.gmu.edu/news/2026-08/george-mason-prepares-launch-new-phd-cybersecurity"
    },
    {
-    "text": "Dakota State University's PhD in AI requirements page, flagged as changed yesterday, still gives May 1 for Fall and September 15 for Spring and says the program is offered online and on campus. It still does not mention the Higher Learning Commission or any residency, so written confirmation on both points remains worth getting.",
-    "url": "https://dsu.edu/programs/phdai/phdai-timelines-requirements.html"
+    "text": "Cedarville University announced on December 9 a fully online four-course graduate certificate in strategic AI leadership starting in January 2027. It is a certificate, not a doctorate, so it is outside the watch.",
+    "url": "https://www.globenewswire.com/news-release/2026/12/09/3418300/0/en/beyond-the-algorithm-new-ai-leadership-program-available.html"
    }
   ],
   "new_programs": [],
   "next_deadlines": [
    {
-    "program": "University at Buffalo Online DBA (Spring 2027, rolling cutoff)",
+    "program": "University at Buffalo Online DBA (Spring 2027, rolling cutoff; last verified 2026-12-24)",
     "date": "2027-01-10"
    },
    {
-    "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard)",
+    "program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard; last verified 2026-12-24)",
     "date": "2027-03-31"
    },
    {
-    "program": "Capitol Technology University PhD in AI Management and PhD in Artificial Intelligence (Summer 2027)",
+    "program": "Capitol Technology University PhD in AI Management and PhD in Artificial Intelligence (Summer 2027; last verified 2026-12-24)",
     "date": "2027-04-19"
    },
    {
-    "program": "Dakota State University PhD in Artificial Intelligence (Fall 2027)",
+    "program": "Dakota State University PhD in Artificial Intelligence (Fall 2027; last verified 2026-12-24)",
     "date": "2027-05-01"
    }
   ]
  },
- "checked_at": "2026-12-24T17:15:28+00:00"
+ "checked_at": "2026-12-25T17:14:38+00:00"
 }
