@@ -1,0 +1,1359 @@
+{
+ "ref": {
+  "skills": {
+   "doctorate": {
+    "label": "Doctorate",
+    "evidence": "Your record lists master's degrees in security; it leaves any doctorate out"
+   },
+   "masters": {
+    "label": "Master's degree",
+    "evidence": "Master's degrees in security"
+   },
+   "bachelors": {
+    "label": "Bachelor's degree",
+    "evidence": "Your master's degrees in security build on one"
+   },
+   "associate": {
+    "label": "Associate degree",
+    "evidence": "Master's degrees in security"
+   },
+   "clearance-active": {
+    "label": "Active security clearance",
+    "evidence": ""
+   },
+   "clearance-obtain": {
+    "label": "Able to obtain a clearance",
+    "evidence": ""
+   },
+   "isc2-ai": {
+    "label": "ISC2 AI Security",
+    "evidence": "Selected for ISC2's AI Security pilot exam; sitting it by 24 January 2027"
+   },
+   "cissp": {
+    "label": "CISSP",
+    "evidence": ""
+   },
+   "cism": {
+    "label": "CISM",
+    "evidence": ""
+   },
+   "ccsp": {
+    "label": "CCSP or CCSK",
+    "evidence": ""
+   },
+   "secplus": {
+    "label": "Security+ or another DoD 8140 baseline",
+    "evidence": ""
+   },
+   "giac": {
+    "label": "GIAC certification",
+    "evidence": ""
+   },
+   "oscp": {
+    "label": "OSCP",
+    "evidence": ""
+   },
+   "offsec-advanced": {
+    "label": "Advanced OffSec certification (OSEP, OSWE, OSED, OSCE3)",
+    "evidence": ""
+   },
+   "ms-sec-cert": {
+    "label": "Microsoft security certification (SC-200, AZ-500)",
+    "evidence": ""
+   },
+   "aws-cert": {
+    "label": "AWS security certification",
+    "evidence": ""
+   },
+   "audit-cert": {
+    "label": "CISA or CRISC",
+    "evidence": ""
+   },
+   "aigp": {
+    "label": "AIGP (AI governance)",
+    "evidence": ""
+   },
+   "aaism": {
+    "label": "ISACA AI certification (AAISM, AAIA)",
+    "evidence": ""
+   },
+   "pmp": {
+    "label": "PMP",
+    "evidence": ""
+   },
+   "edr": {
+    "label": "EDR (SentinelOne)",
+    "evidence": "SentinelOne subject-matter expert across a multi-tenant MSSP console"
+   },
+   "other-edr": {
+    "label": "CrowdStrike, Defender or another EDR",
+    "evidence": "SentinelOne at MSSP scale; the concepts carry over"
+   },
+   "siem": {
+    "label": "SIEM and log analysis (Sentinel, KQL)",
+    "evidence": "Investigations across Microsoft Sentinel and the SentinelOne data lake"
+   },
+   "splunk": {
+    "label": "Splunk",
+    "evidence": "You wrote SPL for the NemesIIS rules pack; your record doesn't show Splunk as a daily platform"
+   },
+   "other-siem": {
+    "label": "Elastic, Chronicle or another SIEM",
+    "evidence": "Sentinel and KQL; the query concepts carry over"
+   },
+   "soar": {
+    "label": "SOAR and security automation",
+    "evidence": "You build your own automation in Python and PowerShell"
+   },
+   "dfir-tools": {
+    "label": "Forensic tools (Velociraptor, KAPE, X-Ways, Axiom and the like)",
+    "evidence": "Fifteen years of DFIR; your record doesn't name the tools"
+   },
+   "memory-forensics": {
+    "label": "Memory forensics",
+    "evidence": "DFIR practitioner; your record doesn't name memory work"
+   },
+   "network-forensics": {
+    "label": "Network forensics and traffic analysis",
+    "evidence": "DFIR practitioner; your record doesn't name network forensics"
+   },
+   "malware-re": {
+    "label": "Malware analysis and reverse engineering",
+    "evidence": "Exploit work in your offensive years; your record doesn't name reverse engineering"
+   },
+   "detection-code": {
+    "label": "Sigma, YARA and detection-as-code",
+    "evidence": "NemesIIS ships a detection rules pack in Sigma, KQL, SPL and Suricata"
+   },
+   "python": {
+    "label": "Python",
+    "evidence": "Python security tooling since at least 2017 (apk-extractor, bec-triage, Tradecraft)"
+   },
+   "powershell": {
+    "label": "PowerShell",
+    "evidence": "PowerShell investigation tooling, including NemesIIS"
+   },
+   "scripting": {
+    "label": "Scripting (generic)",
+    "evidence": "Python and PowerShell tooling, several public repositories"
+   },
+   "low-level": {
+    "label": "C, C++ or assembly",
+    "evidence": "Exploit work in your offensive years; your record doesn't name the languages"
+   },
+   "go-rust": {
+    "label": "Go or Rust",
+    "evidence": ""
+   },
+   "web-langs": {
+    "label": "JavaScript or TypeScript",
+    "evidence": "Your public sites and tools include JavaScript"
+   },
+   "sql": {
+    "label": "SQL",
+    "evidence": "KQL and data lake queries; SQL is close kin"
+   },
+   "git": {
+    "label": "Git and GitHub",
+    "evidence": "Public repositories under 0xGrimnir"
+   },
+   "linux": {
+    "label": "Linux",
+    "evidence": "DFIR and offensive work; your record doesn't name Linux depth"
+   },
+   "azure": {
+    "label": "Azure, Entra ID and Microsoft 365",
+    "evidence": "Business email compromise investigations in Microsoft 365 and Entra ID; Microsoft Sentinel"
+   },
+   "aws": {
+    "label": "AWS",
+    "evidence": ""
+   },
+   "gcp": {
+    "label": "Google Cloud",
+    "evidence": ""
+   },
+   "containers": {
+    "label": "Kubernetes and containers",
+    "evidence": ""
+   },
+   "iac": {
+    "label": "Infrastructure as code",
+    "evidence": ""
+   },
+   "servicenow": {
+    "label": "ServiceNow",
+    "evidence": "Case work in ServiceNow"
+   },
+   "offensive-tools": {
+    "label": "Offensive tooling (Burp, Cobalt Strike, Metasploit, BloodHound)",
+    "evidence": "Eight-plus years of red team work; your record doesn't name the tools"
+   },
+   "ml": {
+    "label": "Machine learning (model training, PyTorch and the like)",
+    "evidence": ""
+   },
+   "ai-llm": {
+    "label": "LLMs and generative AI",
+    "evidence": "Primary AI subject-matter expert for an MSSP's security services department"
+   },
+   "agents": {
+    "label": "AI agents, RAG and MCP",
+    "evidence": "Builds AI-assisted tooling and MCP work in Python"
+   },
+   "ai-redteam-tools": {
+    "label": "AI red-teaming tools (garak, PyRIT, promptfoo)",
+    "evidence": ""
+   },
+   "mlops": {
+    "label": "MLOps",
+    "evidence": ""
+   },
+   "dfir": {
+    "label": "Incident response and digital forensics",
+    "evidence": "Principal DFIR contact and subject-matter expert at Clearwater; DFIR work before that"
+   },
+   "ransomware": {
+    "label": "Ransomware and intrusion response",
+    "evidence": "MSSP incident response, including business email compromise in Microsoft 365"
+   },
+   "ir-program": {
+    "label": "IR plans, playbooks and tabletop exercises",
+    "evidence": "DFIR lead at an MSSP; your record doesn't name plans or tabletops you've written"
+   },
+   "threat-hunting": {
+    "label": "Threat hunting",
+    "evidence": "Threat hunting with SentinelOne Deep Visibility across many client tenants"
+   },
+   "soc": {
+    "label": "Security operations and MSSP work",
+    "evidence": "Seven years of security operations at a managed security service provider"
+   },
+   "detection-eng": {
+    "label": "Detection engineering",
+    "evidence": "Wrote the NemesIIS detection rules pack (Sigma, KQL, SPL, Suricata); security operations at an MSSP"
+   },
+   "intel": {
+    "label": "Threat intelligence",
+    "evidence": "Threat intelligence as part of MSSP security operations"
+   },
+   "attack": {
+    "label": "MITRE ATT&CK",
+    "evidence": "Working DFIR and threat intelligence practitioner"
+   },
+   "red-team": {
+    "label": "Red teaming and penetration testing",
+    "evidence": "More than 8 years of red team, exploit and DFIR work before Clearwater"
+   },
+   "exploit": {
+    "label": "Exploit development and vulnerability research",
+    "evidence": "Exploit work during 8+ years of offensive roles"
+   },
+   "windows": {
+    "label": "Windows internals and Active Directory",
+    "evidence": "Windows and IIS investigation work; author of NemesIIS"
+   },
+   "mac-mobile": {
+    "label": "macOS or mobile forensics",
+    "evidence": "apk-extractor (Android app extraction); your record doesn't name macOS or mobile forensics"
+   },
+   "identity": {
+    "label": "Identity security and IAM",
+    "evidence": "Identity compromise investigations in Entra ID and Microsoft 365"
+   },
+   "cloud-security": {
+    "label": "Cloud security",
+    "evidence": "Azure, Entra and Microsoft 365 investigation work; no AWS or GCP on your record"
+   },
+   "appsec": {
+    "label": "Application and product security",
+    "evidence": ""
+   },
+   "threat-modeling": {
+    "label": "Threat modeling",
+    "evidence": "Red team and DFIR work; your record doesn't name threat models you've led"
+   },
+   "vuln-mgmt": {
+    "label": "Vulnerability management",
+    "evidence": "Offensive and MSSP work touch it; your record doesn't show running a program"
+   },
+   "network-security": {
+    "label": "Network security",
+    "evidence": "Offensive and DFIR work; your record doesn't name network security depth"
+   },
+   "grc": {
+    "label": "Security frameworks (NIST CSF, 800-61)",
+    "evidence": "Incident response under NIST guidance at a healthcare-focused MSSP"
+   },
+   "iso-frameworks": {
+    "label": "Compliance frameworks (ISO 27001, SOC 2, 800-53, PCI)",
+    "evidence": ""
+   },
+   "fedramp": {
+    "label": "FedRAMP, CMMC or federal frameworks",
+    "evidence": ""
+   },
+   "healthcare": {
+    "label": "Healthcare security and HIPAA",
+    "evidence": "Security operations and incident response for healthcare-sector clients"
+   },
+   "ics": {
+    "label": "OT and ICS security",
+    "evidence": ""
+   },
+   "ai-security": {
+    "label": "Securing AI systems (prompt injection, model and agent security)",
+    "evidence": "AI SME for a security department and ISC2 AI Security pilot candidate; no published AI security work yet"
+   },
+   "ai-governance": {
+    "label": "AI governance frameworks (NIST AI RMF, EU AI Act)",
+    "evidence": "Owns AI adoption questions for a security department; no governance framework work on your record"
+   },
+   "iso42001": {
+    "label": "ISO/IEC 42001",
+    "evidence": ""
+   },
+   "crypto": {
+    "label": "Cryptography and post-quantum readiness",
+    "evidence": "Author of PostCurve, an open-source post-quantum readiness scanner"
+   },
+   "automation": {
+    "label": "Security tooling and automation",
+    "evidence": "Builds and publishes security tools: NemesIIS, PostCurve, bec-triage, Chronicor"
+   },
+   "research": {
+    "label": "Research and publication",
+    "evidence": "Published the NemesIIS whitepaper; ORCID-registered researcher, HeaLSS co-author (Zenodo DOI), founder of The Silent Years Project"
+   },
+   "people-mgmt": {
+    "label": "Managing people",
+    "evidence": "Mentoring and incident leadership; your record shows no direct reports"
+   },
+   "mentoring": {
+    "label": "Mentoring and developing analysts",
+    "evidence": "Mentors Clearwater's analysts as part of the principal role"
+   },
+   "tech-lead": {
+    "label": "Technical leadership",
+    "evidence": "DFIR subject-matter expert and escalation point on client incidents"
+   },
+   "budget": {
+    "label": "Budget and vendor ownership",
+    "evidence": ""
+   },
+   "projects": {
+    "label": "Program and project management",
+    "evidence": "You run your own projects end to end (several shipped tools); frame them as programs"
+   },
+   "strategy": {
+    "label": "Security strategy",
+    "evidence": "Primary AI SME for the department; your record doesn't show a strategy you set"
+   },
+   "exec-comms": {
+    "label": "Executive and board communication",
+    "evidence": "Client incident calls with client stakeholders; your record doesn't show executive briefings"
+   },
+   "consulting": {
+    "label": "Client-facing and consulting work",
+    "evidence": "MSSP client incident calls with client stakeholders"
+   },
+   "cross-functional": {
+    "label": "Cross-functional work",
+    "evidence": "Works across analysts, clients and departments as the DFIR and AI SME"
+   },
+   "on-call": {
+    "label": "On-call and incident pressure",
+    "evidence": "Incident response at an MSSP"
+   },
+   "speaking": {
+    "label": "Public speaking and conference talks",
+    "evidence": "Public tools and a published whitepaper; no conference talks on your record"
+   },
+   "writing": {
+    "label": "Technical writing",
+    "evidence": "Investigation reports as DFIR lead; public READMEs and a co-authored study"
+   },
+   "communication": {
+    "label": "Communication",
+    "evidence": "Explains incidents to client stakeholders during active investigations"
+   }
+  },
+  "actions": {
+   "years-short": {
+    "title": "Close the years gap",
+    "effort": "long",
+    "time": "Depends on the gap",
+    "steps": "The posting asks for more years in this area than your record shows. If the area overlaps work you did under another name, say so in the application. Otherwise treat this posting as a target for later."
+   },
+   "degree-field": {
+    "title": "Bridge the degree field",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "Where a posting names a specific degree field, your master's degrees in security usually stand in, especially with 'or related field' or 'or equivalent experience'. Name the degrees plainly in education."
+   },
+   "doctorate": {
+    "title": "A doctorate is asked for",
+    "effort": "long",
+    "time": "Years",
+    "steps": "Where a doctorate is preferred, your master's degrees and 15 years of practice usually carry the screen; say so in the cover note. Where it is required (research scientist seats), treat the posting as a long-term target unless you return to doctoral study."
+   },
+   "clearance": {
+    "title": "Needs an active clearance",
+    "effort": "blocker",
+    "time": "Only an employer can sponsor one",
+    "steps": "You can't apply for a clearance yourself. Look for the same employer's roles that say 'ability to obtain', which can lead to a sponsored clearance, and skip postings that require one active on day one."
+   },
+   "clearance-obtain": {
+    "title": "Confirm you can obtain a clearance",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "These postings sponsor the clearance. Eligibility usually means U.S. citizenship and a background you are comfortable having investigated. Say in the application that you are able and willing to obtain one."
+   },
+   "isc2-ai": {
+    "title": "List ISC2 AI Security as in progress",
+    "effort": "reframe",
+    "time": "Today, then the exam by 24 January 2027",
+    "steps": "Add 'ISC2 AI Security (pilot exam candidate, January 2027)' under certifications. Being one of the pilot candidates is itself worth a line."
+   },
+   "cissp": {
+    "title": "Earn the CISSP",
+    "effort": "medium",
+    "time": "About one to three months of study",
+    "steps": "Your years clear the experience requirement several times over, so this is study and one exam. It is the certification senior security postings ask for most. Check ISC2's current exam and endorsement rules before you book."
+   },
+   "cism": {
+    "title": "Earn the CISM",
+    "effort": "medium",
+    "time": "About two to three months",
+    "steps": "ISACA's management credential. Its experience rule asks for years in security management specifically; check whether your lead and mentoring work counts before you invest in it. Worth it mainly for the manager track."
+   },
+   "ccsp": {
+    "title": "Earn a cloud security credential (CCSK first, CCSP later)",
+    "effort": "medium",
+    "time": "CCSK in a few weeks; CCSP in two to three months",
+    "steps": "The CCSK has no experience requirement and is a fast signal. The CCSP has a cloud-experience requirement; check ISC2's rules against your Azure work."
+   },
+   "secplus": {
+    "title": "Pass Security+ for DoD 8140 postings",
+    "effort": "quick",
+    "time": "A few weeks",
+    "steps": "Below your level, but federal and defense contractor postings use it as a baseline checkbox. Only worth it if you want those postings."
+   },
+   "giac": {
+    "title": "Earn a GIAC certification (GCFA or GCIH first)",
+    "effort": "medium",
+    "time": "Two to four months",
+    "steps": "GIAC is what DFIR and IR postings name most. GCFA matches your work directly. GIAC sells the exam without the SANS course; with your background, self-study for the exam alone is realistic. Check current prices; employers often pay."
+   },
+   "oscp": {
+    "title": "Earn the OSCP",
+    "effort": "medium",
+    "time": "Two to four months",
+    "steps": "Your red team years make the material familiar; the cert makes them visible to screeners. Worth it mainly if you want offensive or purple-team postings."
+   },
+   "offsec-advanced": {
+    "title": "Earn an advanced OffSec certification",
+    "effort": "long",
+    "time": "Six months or more",
+    "steps": "OSEP or OSED after the OSCP. Only worth it for senior offensive roles."
+   },
+   "sc200": {
+    "title": "Pass SC-200 (Microsoft Security Operations Analyst)",
+    "effort": "quick",
+    "time": "Two to four weeks",
+    "steps": "It tests Sentinel, Defender and KQL, which you use daily, so this is mostly exam familiarity. It puts a Microsoft badge next to work you already do. AZ-500 is the next step if Azure postings keep coming up."
+   },
+   "aws-security": {
+    "title": "Build AWS security depth",
+    "effort": "medium",
+    "time": "Two to four months",
+    "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof."
+   },
+   "gcp": {
+    "title": "Learn Google Cloud basics",
+    "effort": "medium",
+    "time": "One to two months",
+    "steps": "Lower priority than AWS. Do it only if GCP postings keep coming up in your target families."
+   },
+   "k8s": {
+    "title": "Learn container and Kubernetes security",
+    "effort": "medium",
+    "time": "Two to three months",
+    "steps": "Run a small cluster locally, attack and investigate it, and write up what the logs show. Container forensics is a sought-after niche for DFIR people."
+   },
+   "iac": {
+    "title": "Learn infrastructure as code",
+    "effort": "medium",
+    "time": "One to two months",
+    "steps": "Terraform basics. Mostly needed for security engineering and architecture postings, less for IR and intel."
+   },
+   "edr-crosswalk": {
+    "title": "Map your SentinelOne depth to the EDR they use",
+    "effort": "quick",
+    "time": "A week or two",
+    "steps": "Write 'EDR at MSSP scale (SentinelOne; working knowledge of CrowdStrike Falcon and Microsoft Defender)' only once you've used the other console. CrowdStrike and Microsoft both offer free training; a trial or a lab tenant gets you hands-on time."
+   },
+   "splunk": {
+    "title": "Learn Splunk SPL",
+    "effort": "quick",
+    "time": "Two to four weeks",
+    "steps": "You've already written SPL for the NemesIIS rules pack; say so. Splunk's free training and the Boss of the SOC datasets give you hunting time in Splunk itself, so you can list it as a platform you've used."
+   },
+   "siem-crosswalk": {
+    "title": "Learn the query language of the SIEM they use",
+    "effort": "quick",
+    "time": "One to two weeks each",
+    "steps": "Elastic, Chronicle and the others each have free training and sample data. Your KQL makes this translation rather than new learning."
+   },
+   "soar": {
+    "title": "Show your automation in SOAR terms",
+    "effort": "quick",
+    "time": "A week or two",
+    "steps": "Tines has a free community edition. Rebuild one of your Python triage flows there, and describe your scripts as automation of analyst workflows in the application."
+   },
+   "name-tools": {
+    "title": "Name the tools and platforms you actually use",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "Your record says what you do but not what you do it with. Screeners and applicant tracking systems match tool names. List the forensic, network and offensive tools you genuinely know in a skills line, and add them to profile.toml so the roadmap counts them."
+   },
+   "name-langs": {
+    "title": "Name the languages you write",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "If you write C, assembly or JavaScript in your exploit or tooling work, list them. If not, leave them off."
+   },
+   "re-proof": {
+    "title": "Make reverse-engineering work visible",
+    "effort": "reframe",
+    "time": "Today, or a few weeks for a write-up",
+    "steps": "Name the reverse-engineering work from your offensive years if it's real. If you want proof a screener can click, publish one malware teardown on GitHub or a blog. GREM is the credential version, at medium effort."
+   },
+   "detection-as-code": {
+    "title": "Publish detections you've written",
+    "effort": "quick",
+    "time": "Two to four weeks",
+    "steps": "Write a handful of Sigma and YARA rules from cases you've worked, scrubbed of client detail, and publish them on GitHub or as pull requests to SigmaHQ. Tradecraft's Opportunities tab lists SigmaHQ as a named-credit project. Then the record can say 'detection engineering' with a link."
+   },
+   "go-rust": {
+    "title": "Learn Go or Rust",
+    "effort": "medium",
+    "time": "Two to three months to working fluency",
+    "steps": "Go shows up in security engineering and detection platform roles. Port one of your Python tools as the learning project."
+   },
+   "sql": {
+    "title": "Brush up SQL",
+    "effort": "quick",
+    "time": "A week or two",
+    "steps": "KQL gets you most of the way. A short SQL course and one query-heavy write-up are enough to list it."
+   },
+   "ml-foundations": {
+    "title": "Learn machine learning foundations",
+    "effort": "medium",
+    "time": "Three to six months",
+    "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats."
+   },
+   "ai-redteam": {
+    "title": "Get hands-on with AI red-teaming tools",
+    "effort": "quick",
+    "time": "Two to three weeks",
+    "steps": "Run garak and PyRIT against a local model or one of your own MCP servers and write up the findings. Both projects are on Tradecraft's Opportunities tab for named-credit contributions."
+   },
+   "mlops": {
+    "title": "Learn MLOps basics",
+    "effort": "medium",
+    "time": "Two to three months",
+    "steps": "Mostly needed for AI engineering roles. Low priority unless applied-AI postings become a target."
+   },
+   "ir-program": {
+    "title": "Name the IR plans, playbooks and tabletops you've built",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "If you've written playbooks or run tabletop exercises for clients, say so with counts. If not, writing one public IR playbook (BEC is your strongest subject) gives you something to point to."
+   },
+   "appsec": {
+    "title": "Build application security depth",
+    "effort": "medium",
+    "time": "Three to six months",
+    "steps": "A different specialty from yours. Worth it only if product-security roles appeal; otherwise skip these postings."
+   },
+   "threat-model-frame": {
+    "title": "Frame your attacker's-eye view as threat modeling",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "Red team and DFIR experience is threat modeling in practice. If you've assessed systems or AI tools for the department, describe that work as threat models and name the method."
+   },
+   "vuln-mgmt": {
+    "title": "Show vulnerability management experience",
+    "effort": "quick",
+    "time": "A few weeks",
+    "steps": "If you've run vulnerability triage or KEV-driven response for clients, say so. NemesIIS (an IIS vulnerability triage tool) is a concrete example to cite."
+   },
+   "identity-frame": {
+    "title": "Frame BEC work as identity security",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "Business email compromise investigations are identity-compromise investigations: sign-in logs, OAuth grants and conditional access. Say it in identity terms on identity-heavy postings."
+   },
+   "frameworks-frame": {
+    "title": "Name the frameworks you work within",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "Name NIST CSF and NIST SP 800-61 where you use them. Healthcare clients mean you've worked alongside HIPAA security programs; say that too."
+   },
+   "frameworks": {
+    "title": "Learn the compliance frameworks",
+    "effort": "quick",
+    "time": "A few weeks for working knowledge",
+    "steps": "Read ISO 27001 and SOC 2 control sets and map them to incidents you've worked. Mostly needed for GRC-flavored postings; for IR and intel seats, working knowledge is enough."
+   },
+   "fedramp": {
+    "title": "Learn the federal frameworks",
+    "effort": "medium",
+    "time": "One to three months",
+    "steps": "FedRAMP and CMMC matter for federal contractors. Only worth it if you target those employers, which often also need a clearance."
+   },
+   "ics": {
+    "title": "OT and ICS security",
+    "effort": "long",
+    "time": "Six months or more",
+    "steps": "A separate specialty. Skip these postings unless OT appeals to you."
+   },
+   "ai-security-proof": {
+    "title": "Publish one piece of AI security work",
+    "effort": "quick",
+    "time": "Two to four weeks",
+    "steps": "Your record shows AI expertise and AI security study, but no public AI security work yet. Pick one: a prompt-injection test harness for MCP servers, a garak run against a local model with a write-up, or a short paper on incident response for AI agents. Put it on GitHub with your name on it. The ISC2 exam plus one public artifact turns 'AI SME' into 'AI security practitioner' for screeners."
+   },
+   "ai-gov-frameworks": {
+    "title": "Learn NIST AI RMF and the EU AI Act",
+    "effort": "quick",
+    "time": "Two to three weeks",
+    "steps": "Read the NIST AI RMF and its Generative AI Profile, and a reliable summary of the EU AI Act's obligations. Then describe the department's AI adoption decisions in those terms."
+   },
+   "iso42001": {
+    "title": "Learn ISO/IEC 42001",
+    "effort": "medium",
+    "time": "One to two months",
+    "steps": "The AI management system standard. A lead implementer or auditor course is the fast route. Worth it for AI governance postings only."
+   },
+   "aigp": {
+    "title": "Earn the AIGP",
+    "effort": "medium",
+    "time": "One to two months",
+    "steps": "IAPP's AI governance credential. It pairs well with ISC2 AI Security for governance-leaning AI roles. Check IAPP's current exam details."
+   },
+   "aaism": {
+    "title": "Earn ISACA's AAISM",
+    "effort": "long",
+    "time": "After a CISSP or CISM",
+    "steps": "ISACA's AI security management credential requires a CISSP or CISM first, so it comes after one of those."
+   },
+   "audit-cert": {
+    "title": "Earn the CISA or CRISC",
+    "effort": "medium",
+    "time": "Two to four months",
+    "steps": "Audit and risk credentials. Only worth it for GRC-track postings."
+   },
+   "pmp": {
+    "title": "Earn the PMP",
+    "effort": "medium",
+    "time": "Two to three months",
+    "steps": "Rarely required in security; listed in some program-manager postings. Check PMI's experience rules first."
+   },
+   "lead-visible": {
+    "title": "Put the leadership you already do on the page",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "Mentoring analysts, serving as the DFIR escalation point and owning the department's AI questions are leadership. Write them as leadership: who you develop, which decisions you own, which incidents you steered. Where a posting asks for people management, say plainly that you lead through mentoring and incident command."
+   },
+   "people-lead": {
+    "title": "Get formal people leadership",
+    "effort": "long",
+    "time": "Six months or more",
+    "steps": "The posting wants years of direct reports. Ask for a formal lead role (a DFIR practice lead or an analyst team lead) with named people, in writing. Until then, treat manager postings with long management asks as later targets, and apply to lead and principal seats now."
+   },
+   "budget": {
+    "title": "Own a budget line",
+    "effort": "medium",
+    "time": "A budget cycle",
+    "steps": "Ask to own the budget or vendor relationship for one tool or service (a forensic tool, an AI platform). One owned line is enough to answer the question in an interview."
+   },
+   "projects-frame": {
+    "title": "Describe your tools as programs you delivered",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "You scope, build, ship and maintain your tools alone. On program-heavy postings, describe one as a program: the problem, who used it, what it changed."
+   },
+   "strategy-frame": {
+    "title": "Show a strategy you set",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "As the department's AI SME you've likely set direction on how analysts use AI. Describe that as strategy: the decision, the options you weighed, the result."
+   },
+   "exec-brief": {
+    "title": "Show executive communication",
+    "effort": "reframe",
+    "time": "Today",
+    "steps": "If you brief client executives during incidents, say so. If you want a sample, write a one-page executive summary of a public incident in your area and keep it ready for interviews."
+   },
+   "talk": {
+    "title": "Give a conference talk",
+    "effort": "medium",
+    "time": "One CFP cycle",
+    "steps": "Turn NemesIIS, bec-triage or PostCurve into a talk and submit it. Tradecraft's Opportunities tab lists open calls for papers and talks with deadlines. Staff and principal postings read a talk as evidence of influence beyond your team."
+   }
+  },
+  "proofs": [
+   "Principal contact and subject-matter expert for digital forensics and incident response at a managed security service provider, engaged on every DFIR matter the practice handles.",
+   "Primary AI subject-matter expert for the Managed Security Services department, the point of contact for how the department adopts and uses AI.",
+   "SentinelOne subject-matter expert across a multi-tenant MSSP console covering a large number of client sites.",
+   "Hunt across client environments with SentinelOne Deep Visibility, the SentinelOne data lake and Microsoft Sentinel.",
+   "Mentor the analyst team as part of the principal role, developing analysts' investigation skills.",
+   "Serve as DFIR escalation point on client incident calls, working directly with client stakeholders during active investigations.",
+   "Investigate business email compromise and identity compromise in Microsoft 365 and Entra ID; wrote bec-triage, an open-source M365 BEC investigation kit.",
+   "More than eight years of red team, exploit and DFIR work before joining Clearwater, so investigations start from how the attacker operated.",
+   "Wrote and published NemesIIS, a read-only PowerShell triage tool for the IIS2Bleed vulnerability, with a detection rules pack (Sigma, KQL, SPL, Suricata) and a whitepaper.",
+   "Built PostCurve, a free, open-source scanner for post-quantum cryptography exposure.",
+   "Build Python and PowerShell tooling for security operations, from triage scripts to an investigation notebook (Chronicor) used during live cases.",
+   "Selected as an ISC2 AI Security pilot exam candidate (exam January 2027).",
+   "Security operations and incident response for healthcare-sector clients, working within HIPAA security requirements.",
+   "ORCID-registered independent researcher: co-author of the HeaLSS health literacy study (Zenodo DOI) and founder of The Silent Years Project, which screens museum provenance records.",
+   "Wrote infosec101, public hands-on labs and reading lists for people breaking into security.",
+   "Fifteen years in security across offensive, forensic and operational roles, holding master's degrees in security."
+  ],
+  "stories": [
+   {
+    "title": "A business email compromise from first call to scope",
+    "seed": "Pick a BEC case: the first signal, how you scoped mailbox and identity access in M365, what you told the client and when, and what changed afterwards."
+   },
+   {
+    "title": "Steering a client incident call",
+    "seed": "A call where the room was anxious and the facts were thin: how you set the order of work, what you said to the client's leadership, and how you kept analysts focused."
+   },
+   {
+    "title": "Bringing AI into a security department",
+    "seed": "What you decided as the department's AI SME, what you ruled out and why (including security risks of AI tools), and what analysts do differently now."
+   },
+   {
+    "title": "Shipping NemesIIS while a vulnerability was live",
+    "seed": "Why you built it, the design choice to keep it read-only, the detection rules pack and the whitepaper, and how your director backed releasing it under your own name."
+   },
+   {
+    "title": "An analyst you developed",
+    "seed": "One analyst you mentored: where they started, what you taught and how, what they can do now without you."
+   },
+   {
+    "title": "EDR at MSSP scale",
+    "seed": "Running SentinelOne across many tenants: a policy or detection problem that only shows at scale, and how you handled it."
+   },
+   {
+    "title": "Reading an intrusion like the attacker",
+    "seed": "A case where your red team years let you see the attacker's next move before the evidence showed it."
+   },
+   {
+    "title": "A hunt that found something",
+    "seed": "The hypothesis, the query, what came back, and what you did with it."
+   },
+   {
+    "title": "Building PostCurve",
+    "seed": "Why post-quantum readiness, how you decided what to check, and what accuracy meant for a scanner people would act on."
+   },
+   {
+    "title": "Independent research outside security",
+    "seed": "The Silent Years Project or HeaLSS: the question, the data, and how you ran it end to end. It shows you can carry research without an institution behind you."
+   }
+  ],
+  "families": {
+   "ai-security": {
+    "label": "AI security",
+    "headline": "AI security practitioner with 15 years in security: DFIR and red team background, primary AI subject-matter expert for an MSSP's security services department"
+   },
+   "ai-governance": {
+    "label": "AI governance and risk",
+    "headline": "Security practitioner bringing incident response and red team experience to AI risk and governance; ISC2 AI Security pilot candidate"
+   },
+   "dfir": {
+    "label": "Incident response and DFIR",
+    "headline": "Principal DFIR practitioner: incident response, forensics and threat hunting across a multi-tenant MSSP, 15 years in security"
+   },
+   "intel": {
+    "label": "Threat intelligence, hunting and research",
+    "headline": "Threat hunter and intelligence practitioner with DFIR and red team depth, working across many client environments"
+   },
+   "detection": {
+    "label": "Detection and security operations",
+    "headline": "Security operations and EDR specialist: SentinelOne SME at MSSP scale, with incident response and threat hunting depth"
+   },
+   "offensive": {
+    "label": "Offensive security",
+    "headline": "Offensive security practitioner with 8+ years of red team and exploit work, now leading DFIR at an MSSP"
+   },
+   "applied-ai": {
+    "label": "Applied AI and AI engineering",
+    "headline": "Security engineer who builds AI tooling: primary AI SME for an MSSP's security services department, fluent in Python and PowerShell"
+   },
+   "architecture": {
+    "label": "Security engineering and architecture",
+    "headline": "Principal security practitioner with incident response and red team depth, who builds and ships security tooling"
+   },
+   "grc": {
+    "label": "Governance, risk and compliance",
+    "headline": "Incident responder who knows which controls fail in practice: 15 years across red team, DFIR and security operations"
+   },
+   "leadership": {
+    "label": "Security leadership",
+    "headline": "Principal security practitioner and DFIR lead who mentors analysts and serves as an MSSP's AI subject-matter expert"
+   },
+   "other": {
+    "label": "Other security roles",
+    "headline": "Principal cybersecurity analyst: DFIR, threat hunting, red team and AI, 15 years in security"
+   }
+  },
+  "step_up_levels": [
+   "staff",
+   "principal",
+   "lead",
+   "manager"
+  ]
+ },
+ "total": 1441,
+ "verdicts": {
+  "apply-now": 296,
+  "build-toward": 777,
+  "unclear": 201,
+  "apply-and-close": 142,
+  "not-your-road": 25
+ },
+ "step_up_total": 499,
+ "step_up_verdicts": {
+  "build-toward": 293,
+  "apply-now": 93,
+  "apply-and-close": 42,
+  "unclear": 63,
+  "not-your-road": 8
+ },
+ "families": [
+  {
+   "id": "architecture",
+   "label": "Security engineering and architecture",
+   "headline": "Principal security practitioner with incident response and red team depth, who builds and ships security tooling",
+   "count": 132,
+   "apply_now": 19,
+   "apply_and_close": 7,
+   "median_pay": 220000,
+   "employers": [
+    "Datavant",
+    "NVIDIA",
+    "Anthropic",
+    "Peraton"
+   ],
+   "titles": [
+    "Staff Security Engineer",
+    "Security Architect",
+    "Principal Security Engineer",
+    "Staff Application Security Engineer"
+   ]
+  },
+  {
+   "id": "applied-ai",
+   "label": "Applied AI and AI engineering",
+   "headline": "Security engineer who builds AI tooling: primary AI SME for an MSSP's security services department, fluent in Python and PowerShell",
+   "count": 129,
+   "apply_now": 17,
+   "apply_and_close": 9,
+   "median_pay": 235000,
+   "employers": [
+    "Reddit",
+    "OpenAI",
+    "SentinelOne",
+    "Anthropic"
+   ],
+   "titles": [
+    "Staff Machine Learning Engineer",
+    "AI Architect",
+    "Applied AI Architect",
+    "AI Enablement Manager"
+   ]
+  },
+  {
+   "id": "detection",
+   "label": "Detection and security operations",
+   "headline": "Security operations and EDR specialist: SentinelOne SME at MSSP scale, with incident response and threat hunting depth",
+   "count": 42,
+   "apply_now": 10,
+   "apply_and_close": 9,
+   "median_pay": 210000,
+   "employers": [
+    "Agile Defense",
+    "At-Bay #2",
+    "GuidePoint Security LLC",
+    "Palo Alto Networks"
+   ],
+   "titles": [
+    "SOC Manager",
+    "\u00a0Sr. Security Operations Center (SOC) Team Lead, MDR",
+    "Senior Manager, Cybersecurity Operations",
+    "ServiceNow - SecOps Architect Manager - Tech Consulting - Open Location (Chicago"
+   ]
+  },
+  {
+   "id": "other",
+   "label": "Other security roles",
+   "headline": "Principal cybersecurity analyst: DFIR, threat hunting, red team and AI, 15 years in security",
+   "count": 29,
+   "apply_now": 7,
+   "apply_and_close": 7,
+   "median_pay": 210000,
+   "employers": [
+    "Walmart - Internal",
+    "Thrivent Financial for Lutherans",
+    "Cummins",
+    "Wilcore Technologies, Inc."
+   ],
+   "titles": [
+    "Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation",
+    "Principal Cyber Advisor",
+    "Senior Principal Information Security Analyst, Defensive Operations",
+    "(USA) Distinguished, Systems and Infrastructure Engineer, Information Security"
+   ]
+  },
+  {
+   "id": "dfir",
+   "label": "Incident response and DFIR",
+   "headline": "Principal DFIR practitioner: incident response, forensics and threat hunting across a multi-tenant MSSP, 15 years in security",
+   "count": 38,
+   "apply_now": 12,
+   "apply_and_close": 1,
+   "median_pay": 191420,
+   "employers": [
+    "Crowdstrike",
+    "GuidePoint Security LLC",
+    "Arctic Wolf",
+    "Anthropic"
+   ],
+   "titles": [
+    "Incident Response Lead",
+    "Principal Incident Response Analyst",
+    "Incident Response Engagement Manager",
+    "Senior Manager, Security Incident Response"
+   ]
+  },
+  {
+   "id": "leadership",
+   "label": "Security leadership",
+   "headline": "Principal security practitioner and DFIR lead who mentors analysts and serves as an MSSP's AI subject-matter expert",
+   "count": 32,
+   "apply_now": 8,
+   "apply_and_close": 3,
+   "median_pay": 167500,
+   "employers": [
+    "Accenture",
+    "IREN",
+    "Kelso Industries",
+    "AbbVie"
+   ],
+   "titles": [
+    "Information Security Manager",
+    "Cybersecurity Manager",
+    "Sr Cybersecurity Manager",
+    "Senior Manager, Cyber Threat Engineering"
+   ]
+  },
+  {
+   "id": "ai-security",
+   "label": "AI security",
+   "headline": "AI security practitioner with 15 years in security: DFIR and red team background, primary AI subject-matter expert for an MSSP's security services department",
+   "count": 30,
+   "apply_now": 5,
+   "apply_and_close": 2,
+   "median_pay": 240000,
+   "employers": [
+    "SentinelOne",
+    "Zscaler",
+    "Mirantis",
+    "SHI International Corp."
+   ],
+   "titles": [
+    "Manager - Microsoft AI Security & Governance",
+    "Sr. Staff Engineer, Security AI-SOC",
+    "Principal AI Security Specialist - Federal",
+    "Sr. Staff Security Software Engineer - Agentic Security Engineering"
+   ]
+  },
+  {
+   "id": "grc",
+   "label": "Governance, risk and compliance",
+   "headline": "Incident responder who knows which controls fail in practice: 15 years across red team, DFIR and security operations",
+   "count": 27,
+   "apply_now": 4,
+   "apply_and_close": 2,
+   "median_pay": 202000,
+   "employers": [
+    "Affirm",
+    "Tines",
+    "Kinetix",
+    "Faith Technologies, Inc."
+   ],
+   "titles": [
+    "GRC Manager",
+    "Staff Security GRC Engineer",
+    "Staff Data Engineer - GRC Enablement (OLTP)",
+    "Manager, GRC"
+   ]
+  },
+  {
+   "id": "intel",
+   "label": "Threat intelligence, hunting and research",
+   "headline": "Threat hunter and intelligence practitioner with DFIR and red team depth, working across many client environments",
+   "count": 17,
+   "apply_now": 6,
+   "apply_and_close": 0,
+   "median_pay": 225000,
+   "employers": [
+    "Zscaler",
+    "Palo Alto Networks",
+    "Wilson Sonsini Goodrich & Rosati",
+    "Novartis"
+   ],
+   "titles": [
+    "Principal Threat Researcher",
+    "Principal Threat Hunter",
+    "Threat Hunting Lead",
+    "Principal Threat Hunter (Unit 42)"
+   ]
+  },
+  {
+   "id": "offensive",
+   "label": "Offensive security",
+   "headline": "Offensive security practitioner with 8+ years of red team and exploit work, now leading DFIR at an MSSP",
+   "count": 17,
+   "apply_now": 4,
+   "apply_and_close": 1,
+   "median_pay": 189800,
+   "employers": [
+    "Chainguard",
+    "FIS",
+    "Stripe",
+    "STN Incorporated"
+   ],
+   "titles": [
+    "Adversary Emulation Manager",
+    "Lead Penetration Tester",
+    "Cybersecurity & Pentesting Lead",
+    "Principal Penetration Tester"
+   ]
+  },
+  {
+   "id": "ai-governance",
+   "label": "AI governance and risk",
+   "headline": "Security practitioner bringing incident response and red team experience to AI risk and governance; ISC2 AI Security pilot candidate",
+   "count": 6,
+   "apply_now": 1,
+   "apply_and_close": 1,
+   "median_pay": 267400,
+   "employers": [
+    "Accenture",
+    "Definitive Healthcare",
+    "Cambium Learning Group",
+    "OneMagnify"
+   ],
+   "titles": [
+    "Data and AI Governance Lead",
+    "Responsible AI - Advisor Manager/Senior Manager",
+    "Responsible AI Engineer Manager",
+    "AI Policy Manager"
+   ]
+  }
+ ],
+ "leverage": [
+  {
+   "id": "aws-security",
+   "title": "Build AWS security depth",
+   "effort": "medium",
+   "time": "Two to four months",
+   "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof.",
+   "jobs": 330,
+   "step_up": 122,
+   "unlocks": 81,
+   "unlocks_step_up": 27,
+   "value": 52.6,
+   "focus_value": 30.0,
+   "unlocks_outside": 56
+  },
+  {
+   "id": "ml-foundations",
+   "title": "Learn machine learning foundations",
+   "effort": "medium",
+   "time": "Three to six months",
+   "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats.",
+   "jobs": 215,
+   "step_up": 86,
+   "unlocks": 72,
+   "unlocks_step_up": 30,
+   "value": 46.4,
+   "focus_value": 24.5,
+   "unlocks_outside": 51
+  },
+  {
+   "id": "appsec",
+   "title": "Build application security depth",
+   "effort": "medium",
+   "time": "Three to six months",
+   "steps": "A different specialty from yours. Worth it only if product-security roles appeal; otherwise skip these postings.",
+   "jobs": 238,
+   "step_up": 78,
+   "unlocks": 62,
+   "unlocks_step_up": 20,
+   "value": 34.3,
+   "focus_value": 14.0,
+   "unlocks_outside": 50
+  },
+  {
+   "id": "cissp",
+   "title": "Earn the CISSP",
+   "effort": "medium",
+   "time": "About one to three months of study",
+   "steps": "Your years clear the experience requirement several times over, so this is study and one exam. It is the certification senior security postings ask for most. Check ISC2's current exam and endorsement rules before you book.",
+   "jobs": 83,
+   "step_up": 31,
+   "unlocks": 29,
+   "unlocks_step_up": 12,
+   "value": 22.3,
+   "focus_value": 15.5,
+   "unlocks_outside": 17
+  },
+  {
+   "id": "fedramp",
+   "title": "Learn the federal frameworks",
+   "effort": "medium",
+   "time": "One to three months",
+   "steps": "FedRAMP and CMMC matter for federal contractors. Only worth it if you target those employers, which often also need a clearance.",
+   "jobs": 70,
+   "step_up": 36,
+   "unlocks": 20,
+   "unlocks_step_up": 13,
+   "value": 12.2,
+   "focus_value": 4.5,
+   "unlocks_outside": 17
+  },
+  {
+   "id": "people-lead",
+   "title": "Get formal people leadership",
+   "effort": "long",
+   "time": "Six months or more",
+   "steps": "The posting wants years of direct reports. Ask for a formal lead role (a DFIR practice lead or an analyst team lead) with named people, in writing. Until then, treat manager postings with long management asks as later targets, and apply to lead and principal seats now.",
+   "jobs": 15,
+   "step_up": 9,
+   "unlocks": 9,
+   "unlocks_step_up": 5,
+   "value": 7.9,
+   "focus_value": 6.0,
+   "unlocks_outside": 4
+  },
+  {
+   "id": "k8s",
+   "title": "Learn container and Kubernetes security",
+   "effort": "medium",
+   "time": "Two to three months",
+   "steps": "Run a small cluster locally, attack and investigate it, and write up what the logs show. Container forensics is a sought-after niche for DFIR people.",
+   "jobs": 113,
+   "step_up": 42,
+   "unlocks": 10,
+   "unlocks_step_up": 3,
+   "value": 6.9,
+   "focus_value": 4.5,
+   "unlocks_outside": 6
+  },
+  {
+   "id": "budget",
+   "title": "Own a budget line",
+   "effort": "medium",
+   "time": "A budget cycle",
+   "steps": "Ask to own the budget or vendor relationship for one tool or service (a forensic tool, an AI platform). One owned line is enough to answer the question in an interview.",
+   "jobs": 26,
+   "step_up": 9,
+   "unlocks": 9,
+   "unlocks_step_up": 3,
+   "value": 6.9,
+   "focus_value": 5.0,
+   "unlocks_outside": 5
+  },
+  {
+   "id": "giac",
+   "title": "Earn a GIAC certification (GCFA or GCIH first)",
+   "effort": "medium",
+   "time": "Two to four months",
+   "steps": "GIAC is what DFIR and IR postings name most. GCFA matches your work directly. GIAC sells the exam without the SANS course; with your background, self-study for the exam alone is realistic. Check current prices; employers often pay.",
+   "jobs": 41,
+   "step_up": 12,
+   "unlocks": 11,
+   "unlocks_step_up": 2,
+   "value": 6.8,
+   "focus_value": 4.0,
+   "unlocks_outside": 7
+  },
+  {
+   "id": "iac",
+   "title": "Learn infrastructure as code",
+   "effort": "medium",
+   "time": "One to two months",
+   "steps": "Terraform basics. Mostly needed for security engineering and architecture postings, less for IR and intel.",
+   "jobs": 70,
+   "step_up": 24,
+   "unlocks": 9,
+   "unlocks_step_up": 4,
+   "value": 5.2,
+   "focus_value": 2.0,
+   "unlocks_outside": 7
+  }
+ ],
+ "top_gaps": [
+  {
+   "label": "Machine learning (model training, PyTorch and the like)",
+   "jobs": 86
+  },
+  {
+   "label": "Cloud security",
+   "jobs": 82
+  },
+  {
+   "label": "Application and product security",
+   "jobs": 78
+  },
+  {
+   "label": "AWS",
+   "jobs": 71
+  },
+  {
+   "label": "Compliance frameworks (ISO 27001, SOC 2, 800-53, PCI)",
+   "jobs": 69
+  },
+  {
+   "label": "Kubernetes and containers",
+   "jobs": 42
+  },
+  {
+   "label": "Vulnerability management",
+   "jobs": 40
+  },
+  {
+   "label": "Securing AI systems (prompt injection, model and agent security)",
+   "jobs": 38
+  },
+  {
+   "label": "FedRAMP, CMMC or federal frameworks",
+   "jobs": 36
+  },
+  {
+   "label": "AI governance frameworks (NIST AI RMF, EU AI Act)",
+   "jobs": 31
+  }
+ ],
+ "framing": [
+  {
+   "label": "Security frameworks (NIST CSF, 800-61)",
+   "jobs": 81
+  },
+  {
+   "label": "Identity security and IAM",
+   "jobs": 76
+  },
+  {
+   "label": "Executive and board communication",
+   "jobs": 48
+  },
+  {
+   "label": "Network security",
+   "jobs": 48
+  },
+  {
+   "label": "Program and project management",
+   "jobs": 43
+  },
+  {
+   "label": "Threat modeling",
+   "jobs": 38
+  },
+  {
+   "label": "Linux",
+   "jobs": 22
+  },
+  {
+   "label": "Security strategy",
+   "jobs": 17
+  }
+ ],
+ "plan": [
+  {
+   "when": "This week",
+   "items": [
+    {
+     "title": "Correct your record",
+     "why": "Your record was drafted from what Claude knew about your work. Add your certifications, the tools you actually use and any direct reports in profile.toml and roadmap.toml, then set reviewed = true. Every roadmap re-runs from it the next morning."
+    },
+    {
+     "title": "Lead every application with the headline for its job family",
+     "why": "Screeners read the top third of a r\u00e9sum\u00e9. A headline that names the function at the level of the role tells them what you are before they reach the job titles."
+    },
+    {
+     "title": "Put the leadership you already do on the page",
+     "why": "Managing people is the most common gap in your step-up postings. You mentor analysts, serve as the DFIR escalation point and own the department's AI questions; most applications show none of that as leadership."
+    },
+    {
+     "title": "Mirror each posting's own words",
+     "why": "Every roadmap lists the exact phrases from the posting that your record supports. Use them as written; applicant tracking systems match words, not meaning."
+    }
+   ]
+  },
+  {
+   "when": "By 24 January 2027",
+   "items": [
+    {
+     "title": "Sit the ISC2 AI Security pilot exam",
+     "why": "It moves every posting that asks for an AI security credential from 'in progress' to 'met', and few people will hold it yet."
+    }
+   ]
+  },
+  {
+   "when": "Next 30 days",
+   "items": [
+    {
+     "title": "Learn the compliance frameworks",
+     "why": "It comes up as a required gap in 192 of today's postings.",
+     "steps": "Read ISO 27001 and SOC 2 control sets and map them to incidents you've worked. Mostly needed for GRC-flavored postings; for IR and intel seats, working knowledge is enough."
+    },
+    {
+     "title": "Show vulnerability management experience",
+     "why": "It comes up as a required gap in 129 of today's postings.",
+     "steps": "If you've run vulnerability triage or KEV-driven response for clients, say so. NemesIIS (an IIS vulnerability triage tool) is a concrete example to cite."
+    }
+   ]
+  },
+  {
+   "when": "This quarter",
+   "items": [
+    {
+     "title": "Build AWS security depth",
+     "why": "Closing it moves 27 step-up postings (and 81 in all) from 'build toward' to apply-ready, and it is a gap in 330 today.",
+     "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof."
+    },
+    {
+     "title": "Outside your focus lanes: learn machine learning foundations",
+     "why": "It would open 51 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
+     "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats."
+    },
+    {
+     "title": "Ask for a lead role in writing",
+     "why": "You already act as the DFIR lead and mentor analysts. A written designation (DFIR practice lead, or lead for the analyst team) turns that into something a reference and a background check can confirm, and it is the shortest path to the manager postings."
+    },
+    {
+     "title": "Turn one of your tools into a talk",
+     "why": "Staff and principal postings look for influence beyond your own team. NemesIIS, bec-triage or PostCurve is a ready-made talk; Tradecraft's Opportunities tab lists the open calls."
+    }
+   ]
+  }
+ ],
+ "parsed": 1205,
+ "reviewed": false
+}
