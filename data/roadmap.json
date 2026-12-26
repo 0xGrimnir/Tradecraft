@@ -817,20 +817,20 @@
    "manager"
   ]
  },
- "total": 1441,
+ "total": 1444,
  "verdicts": {
-  "apply-now": 212,
-  "build-toward": 759,
+  "apply-now": 211,
+  "build-toward": 760,
   "unclear": 306,
-  "apply-and-close": 139,
-  "not-your-road": 25
+  "apply-and-close": 140,
+  "not-your-road": 27
  },
- "step_up_total": 499,
+ "step_up_total": 503,
  "step_up_verdicts": {
   "build-toward": 288,
-  "unclear": 95,
-  "apply-now": 67,
-  "apply-and-close": 41,
+  "unclear": 97,
+  "apply-now": 68,
+  "apply-and-close": 42,
   "not-your-road": 8
  },
  "families": [
@@ -838,8 +838,8 @@
    "id": "applied-ai",
    "label": "Applied AI and AI engineering",
    "headline": "Security engineer who builds AI tooling: primary AI SME for an MSSP's security services department, fluent in Python and PowerShell",
-   "count": 129,
-   "apply_now": 12,
+   "count": 131,
+   "apply_now": 13,
    "apply_and_close": 9,
    "median_pay": 235000,
    "employers": [
@@ -880,19 +880,19 @@
    "id": "detection",
    "label": "Detection and security operations",
    "headline": "Security operations and EDR specialist: SentinelOne SME at MSSP scale, with incident response and threat hunting depth",
-   "count": 42,
+   "count": 43,
    "apply_now": 8,
-   "apply_and_close": 9,
-   "median_pay": 210000,
+   "apply_and_close": 10,
+   "median_pay": 207500,
    "employers": [
     "Agile Defense",
     "At-Bay #2",
-    "GuidePoint Security LLC",
-    "Palo Alto Networks"
+    "At-Bay",
+    "GuidePoint Security LLC"
    ],
    "titles": [
-    "SOC Manager",
     "\u00a0Sr. Security Operations Center (SOC) Team Lead, MDR",
+    "SOC Manager",
     "Senior Manager, Cybersecurity Operations",
     "ServiceNow - SecOps Architect Manager - Tech Consulting - Open Location (Chicago"
    ]
@@ -922,10 +922,10 @@
    "id": "dfir",
    "label": "Incident response and DFIR",
    "headline": "Principal DFIR practitioner: incident response, forensics and threat hunting across a multi-tenant MSSP, 15 years in security",
-   "count": 38,
+   "count": 39,
    "apply_now": 10,
    "apply_and_close": 1,
-   "median_pay": 191420,
+   "median_pay": 188840,
    "employers": [
     "Crowdstrike",
     "GuidePoint Security LLC",
@@ -943,10 +943,10 @@
    "id": "grc",
    "label": "Governance, risk and compliance",
    "headline": "Incident responder who knows which controls fail in practice: 15 years across red team, DFIR and security operations",
-   "count": 27,
+   "count": 26,
    "apply_now": 4,
    "apply_and_close": 2,
-   "median_pay": 202000,
+   "median_pay": 210000,
    "employers": [
     "Affirm",
     "Tines",
@@ -1006,7 +1006,7 @@
    "id": "leadership",
    "label": "Security leadership",
    "headline": "Principal security practitioner and DFIR lead who mentors analysts and serves as an MSSP's AI subject-matter expert",
-   "count": 32,
+   "count": 33,
    "apply_now": 1,
    "apply_and_close": 3,
    "median_pay": 167500,
@@ -1075,11 +1075,11 @@
    "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof.",
    "jobs": 330,
    "step_up": 122,
-   "unlocks": 81,
+   "unlocks": 83,
    "unlocks_step_up": 27,
-   "value": 52.6,
+   "value": 53.3,
    "focus_value": 30.0,
-   "unlocks_outside": 56
+   "unlocks_outside": 58
   },
   {
    "id": "ml-foundations",
@@ -1087,13 +1087,13 @@
    "effort": "medium",
    "time": "Three to six months",
    "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats.",
-   "jobs": 217,
+   "jobs": 219,
    "step_up": 86,
-   "unlocks": 71,
-   "unlocks_step_up": 29,
-   "value": 45.9,
-   "focus_value": 24.5,
-   "unlocks_outside": 50
+   "unlocks": 70,
+   "unlocks_step_up": 28,
+   "value": 46.0,
+   "focus_value": 25.5,
+   "unlocks_outside": 48
   },
   {
    "id": "appsec",
@@ -1101,7 +1101,7 @@
    "effort": "medium",
    "time": "Three to six months",
    "steps": "A different specialty from yours. Worth it only if product-security roles appeal; otherwise skip these postings.",
-   "jobs": 239,
+   "jobs": 237,
    "step_up": 78,
    "unlocks": 56,
    "unlocks_step_up": 19,
@@ -1115,8 +1115,8 @@
    "effort": "medium",
    "time": "About one to three months of study",
    "steps": "Your years clear the experience requirement several times over, so this is study and one exam. It is the certification senior security postings ask for most. Check ISC2's current exam and endorsement rules before you book.",
-   "jobs": 83,
-   "step_up": 31,
+   "jobs": 84,
+   "step_up": 32,
    "unlocks": 26,
    "unlocks_step_up": 11,
    "value": 21.1,
@@ -1129,13 +1129,13 @@
    "effort": "medium",
    "time": "One to three months",
    "steps": "FedRAMP and CMMC matter for federal contractors. Only worth it if you target those employers, which often also need a clearance.",
-   "jobs": 70,
-   "step_up": 36,
-   "unlocks": 20,
-   "unlocks_step_up": 13,
-   "value": 12.2,
+   "jobs": 67,
+   "step_up": 35,
+   "unlocks": 19,
+   "unlocks_step_up": 12,
+   "value": 11.7,
    "focus_value": 4.5,
-   "unlocks_outside": 17
+   "unlocks_outside": 16
   },
   {
    "id": "budget",
@@ -1143,12 +1143,12 @@
    "effort": "medium",
    "time": "A budget cycle",
    "steps": "Ask to own the budget or vendor relationship for one tool or service (a forensic tool, an AI platform). One owned line is enough to answer the question in an interview.",
-   "jobs": 26,
-   "step_up": 9,
-   "unlocks": 9,
-   "unlocks_step_up": 3,
-   "value": 6.9,
-   "focus_value": 5.0,
+   "jobs": 28,
+   "step_up": 11,
+   "unlocks": 10,
+   "unlocks_step_up": 4,
+   "value": 8.4,
+   "focus_value": 6.5,
    "unlocks_outside": 5
   },
   {
@@ -1157,7 +1157,7 @@
    "effort": "medium",
    "time": "Two to four months",
    "steps": "GIAC is what DFIR and IR postings name most. GCFA matches your work directly. GIAC sells the exam without the SANS course; with your background, self-study for the exam alone is realistic. Check current prices; employers often pay.",
-   "jobs": 41,
+   "jobs": 39,
    "step_up": 12,
    "unlocks": 11,
    "unlocks_step_up": 2,
@@ -1227,7 +1227,7 @@
   },
   {
    "label": "Compliance frameworks (ISO 27001, SOC 2, 800-53, PCI)",
-   "jobs": 69
+   "jobs": 68
   },
   {
    "label": "Kubernetes and containers",
@@ -1239,25 +1239,25 @@
   },
   {
    "label": "Securing AI systems (prompt injection, model and agent security)",
-   "jobs": 38
+   "jobs": 37
   },
   {
    "label": "FedRAMP, CMMC or federal frameworks",
-   "jobs": 36
+   "jobs": 35
   },
   {
-   "label": "AI governance frameworks (NIST AI RMF, EU AI Act)",
-   "jobs": 31
+   "label": "CISSP",
+   "jobs": 32
   }
  ],
  "framing": [
   {
    "label": "Security frameworks (NIST CSF, 800-61)",
-   "jobs": 81
+   "jobs": 80
   },
   {
    "label": "Identity security and IAM",
-   "jobs": 78
+   "jobs": 79
   },
   {
    "label": "Executive and board communication",
@@ -1320,12 +1320,12 @@
    "items": [
     {
      "title": "Learn the compliance frameworks",
-     "why": "It comes up as a required gap in 192 of today's postings.",
+     "why": "It comes up as a required gap in 191 of today's postings.",
      "steps": "Read ISO 27001 and SOC 2 control sets and map them to incidents you've worked. Mostly needed for GRC-flavored postings; for IR and intel seats, working knowledge is enough."
     },
     {
      "title": "Show vulnerability management experience",
-     "why": "It comes up as a required gap in 129 of today's postings.",
+     "why": "It comes up as a required gap in 127 of today's postings.",
      "steps": "If you've run vulnerability triage or KEV-driven response for clients, say so. NemesIIS (an IIS vulnerability triage tool) is a concrete example to cite."
     }
    ]
@@ -1335,12 +1335,12 @@
    "items": [
     {
      "title": "Build AWS security depth",
-     "why": "Closing it moves 27 step-up postings (and 81 in all) from 'build toward' to apply-ready, and it is a gap in 330 today.",
+     "why": "Closing it moves 27 step-up postings (and 83 in all) from 'build toward' to apply-ready, and it is a gap in 330 today.",
      "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof."
     },
     {
      "title": "Outside your focus lanes: learn machine learning foundations",
-     "why": "It would open 50 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
+     "why": "It would open 48 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
      "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats."
     },
     {
@@ -1354,6 +1354,6 @@
    ]
   }
  ],
- "parsed": 1206,
+ "parsed": 1210,
  "reviewed": false
 }

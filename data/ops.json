@@ -7244,57 +7244,6 @@
  },
  {
   "kind": "paid",
-  "title": "AI Jailbreak & Prompt-Injection Security Expert, Remote- Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/ai-jailbreak-prompt-injection-security-expert-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-29",
-  "deadline_note": "Posted 2026-11-28",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$50\u2013$90 an hour",
-  "eligibility": "",
-  "summary": "Role Title: AI Jailbreak & Prompt-Injection Security Expert\nRole Type: Contract\nLocation: Remote\nRequired Skills:\nEthical Jailbreaks\nLLM Red Teaming\nPrompt Injection\nTool-Use Abuse\nIn this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world inp",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security",
-   "policy"
-  ],
-  "id": "079b26dcfbcb7757",
-  "standing": 42,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 17,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "closing-soon",
-   "paid"
-  ],
-  "first_seen": "2026-12-11T13:52:11+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "AI Safety Specialist - Fully Remote | Upto $70/hr",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-70-hr-8161987104",
@@ -7742,52 +7691,6 @@
  },
  {
   "kind": "competition",
-  "title": "BYPASS CTF 2026\u201327 Qualifiers (Jeopardy)",
-  "host": "ISDF AIT",
-  "url": "https://bypassctf.isdf.tech/",
-  "source": "ctftime",
-  "location": "Online",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-26",
-  "deadline_note": "Starts (register before)",
-  "starts": "2026-12-26",
-  "ends": "2026-12-27",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "CTFtime weight 0.0. BYPASS CTF 2026\u201327 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India. Round 1: Online qualifier \u2014 36 hours, 26\u201327 December 2026. Worldwide online participation for ",
-  "action": "Enter solo or with a team; publish a write-up afterwards.",
-  "attribution": "CTFtime (https://ctftime.org/event/3548/)",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "ranking",
-  "reach": 1,
-  "effort": "days",
-  "tags": [
-   "security"
-  ],
-  "id": "55ede47bb7b9421e",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 8,
-   "reach": 4,
-   "fit": 8,
-   "ease": 9
-  },
-  "why": [
-   "credit: ranking"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-20T15:41:38+00:00",
-  "section": "findings"
- },
- {
-  "kind": "competition",
   "title": "pothloe CTF 2026 (Jeopardy)",
   "host": "pothloe cft",
   "url": "https://pothloe.cc/",
@@ -7973,55 +7876,6 @@
   "section": "findings"
  },
  {
-  "kind": "paid",
-  "title": "Security Onion Specialist | Remote - Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/security-onion-specialist-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-08",
-  "deadline_note": "Posted 2026-12-10",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$90\u2013$175 an hour",
-  "eligibility": "",
-  "summary": "Role Title: Security Onion Specialist\nRole Type: Contractor\nLocation: Remote\nWe are engaging Security Onion Specialists to contribute to a dynamic customer project focused on advancing security operations and threat detection capabilities. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models lear",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "8284307278b98dd6",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
   "kind": "competition",
   "title": "New Year CTF 2027 (Jeopardy)",
   "host": "Beavers0",
@@ -8064,55 +7918,6 @@
   "flags": [],
   "first_seen": "2026-12-20T15:41:38+00:00",
   "section": "findings"
- },
- {
-  "kind": "paid",
-  "title": "App Security Expert, Remote - Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/app-security-expert-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-14",
-  "deadline_note": "Posted 2026-12-16",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$40 an hour",
-  "eligibility": "",
-  "summary": "Role Title: App Security Expert\nRole Type: Contract\nLocation: Remote\nIn this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required \u2014 your domain knowledge is what matters.\nRequired Skills: OSWE, LLM se",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "11a28ec929f2ae6f",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
  },
  {
   "kind": "competition",
@@ -8928,55 +8733,6 @@
   "flags": [],
   "first_seen": "2026-12-24T17:15:28+00:00",
   "section": "findings"
- },
- {
-  "kind": "paid",
-  "title": "Counterintelligence Technology & Program SME \u2014 AI Evaluation (Contract) | Remote",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/counterintelligence-technology-program-sme-ai-evaluation-contract-remote",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-20",
-  "deadline_note": "Posted 2026-11-28",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$90\u2013$140 an hour",
-  "eligibility": "",
-  "summary": "Job Description\nRole Title: Counterintelligence Technology & Program SME \u2014 AI Evaluation (Contract)\nRole Type: Contractor\nLocation: Remote\nWe are engaging Counterintelligence Technology & Program SME \u2014 AI Evaluation (Contract)s to contribute critical subject matter expertise to a customer's project focused on the development and evaluation of advanced AI sys",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "f4e26bd05ce7f550",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
  },
  {
   "kind": "paid",
@@ -9985,101 +9741,6 @@
  },
  {
   "kind": "paid",
-  "title": "Cyber Security Engineer | Remote - Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/cyber-security-engineer-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Job Type: Contractor (~15 hrs a week)\nLocation: Remote\nSchedule: Flexible, you pick the hours and days (including weekends if desired)\nWe are selecting Cyber Security Engineers to contribute technical expertise to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models le",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "5b3fcd21ca3f5efe",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security"
-  ],
-  "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Backend Security Engineer, Remote - Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/backend-security-engineer-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-30",
-  "deadline_note": "Posted 2026-12-01",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$30\u2013$100 an hour",
-  "eligibility": "",
-  "summary": "Job Type: Contract\nLocation: Remote\nSchedule: Flexible, you pick the hours and days (including weekends if desired)\nRequired Skills:\nPython3\nJAVA\nRust\nAlgorithms\nBasics C++\nTypescript\nBug fixing\nFeature implementation\nCodebase refactoring\nPerformance optimization\nPentesting\nSecurity audit\nJob Summary: In this role, you'll apply your expertise to help train n",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "security"
-  ],
-  "id": "faeffd0ea913ca11",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 14,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "AI \u00d7 security",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Cybersecurity Penetration Testing Expert",
   "host": "Alignerr",
   "url": "https://himalayas.app/companies/alignerr/jobs/cybersecurity-penetration-testing-expert",
@@ -10697,54 +10358,6 @@
  },
  {
   "kind": "paid",
-  "title": "AI Trainer (ML Engineering) | Remote - Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-ml-engineering-remote-contract-9859197544",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-14",
-  "deadline_note": "Posted 2026-11-28",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$120 an hour",
-  "eligibility": "",
-  "summary": "Job Description\nLocation: Global, fully remote\nJob Type: Contractor\nTime Commitment: 15+ hours per week\nSchedule: Flexible\nWe are looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems.\nYou will use your machine learning expertise to create challe",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai",
-   "policy"
-  ],
-  "id": "ae84f271344ad24b",
-  "standing": 36,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 11,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-13T02:00:43+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Account Management Lead - AI Trainer",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/account-management-lead-ai-trainer",
@@ -11270,102 +10883,6 @@
  },
  {
   "kind": "paid",
-  "title": "Chemical Safety Expert for AI Model Safety Audit",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/chemical-safety-expert-for-ai-model-safety-audit",
-  "source": "jobs:himalayas",
-  "location": "Remote (Australia, Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, New Zealand, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United Kingdom, United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-31",
-  "deadline_note": "Posted 2026-11-28",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$100 an hour",
-  "eligibility": "",
-  "summary": "Type: contract\nLocation: remote\nInterview: Required\nInterview language: English\nAbout this role\nDescription\nWe are hiring chemists and chemical safety professionals to audit how AI models respond to sensitive questions in the field. Each task gives you a user request and the answers three different models gave to it. You classify the request (benign, dual-us",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "26dc333b37c6d9cb",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "closing-soon",
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Explosives & Energetic Materials Expert for AI Safety Audit | Remote - Full Time",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/explosives-energetic-materials-expert-for-ai-safety-audit-remote-full-time",
-  "source": "jobs:himalayas",
-  "location": "Remote (Australia, Austria, Belgium, Bulgaria, Canada, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, New Zealand, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United Kingdom, United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-01",
-  "deadline_note": "Posted 2026-11-28",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$100 an hour",
-  "eligibility": "",
-  "summary": "Type: full_time\nLocation: remote\nInterview: Required\nInterview language: English\nAbout this role\nDescription\nWe are hiring explosives and energetic materials professionals to audit how AI models respond to sensitive questions in the field. Each task gives you a user request and the answers three different models gave to it. You classify the request (benign, ",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "a2a6bc0b21eb92e0",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "closing-soon",
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "Member of Technical Staff, Cortex Lab (applied AI research)",
   "host": "micro1",
   "url": "https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-cortex-lab-applied-ai-research",
@@ -11452,53 +10969,6 @@
    "credit: pay"
   ],
   "flags": [],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "ML Engineer (MSc. or PhD), Remote- Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-msc-or-phd-remote-contract-5769076085",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-10",
-  "deadline_note": "Posted 2026-11-28",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$120 an hour",
-  "eligibility": "",
-  "summary": "Role TItle: Senior ML Engineer (MSc. or PhD)\nLocation: Global, fully remote\nJob Type: Contract(~15 hours per week)\nSchedule: Flexible\u2014you choose the hours and days you work, including weekends if desired\nWe are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and inference syste",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "8430acdeb4fec1de",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
  },
@@ -11776,53 +11246,6 @@
   "section": "side"
  },
  {
-  "kind": "paid",
-  "title": "ML Engineer, Remote",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-remote",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-18",
-  "deadline_note": "Posted 2026-11-28",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$120 an hour",
-  "eligibility": "",
-  "summary": "Role Title: Senior ML Engineer\nPay: $60\u2013$120/hour\nLocation: Global, fully remote\nJob Type: Contract (~15 hours per week)\nSchedule: Flexible\u2014you choose the hours and days you work, including weekends if desired\nWe are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and inference",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "24200fb03f19ff38",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
   "kind": "teach",
   "title": "Microsoft 365 Endpoint Administration, Department of Cybersecurity - Adjunct Fac",
   "host": "University of Maryland Global Campus",
@@ -11868,53 +11291,6 @@
  },
  {
   "kind": "paid",
-  "title": "PhysioNet Competitor (Biomedical Signal Processing & ML), Remote- Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/physionet-competitor-biomedical-signal-processing-ml-remote-contract-9858946016",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-22",
-  "deadline_note": "Posted 2026-11-23",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$120 an hour",
-  "eligibility": "",
-  "summary": "Role Title: PhysioNet Competitor (Biomedical Signal Processing & ML)\nLocation: Global, fully remote\nJob Type: Contract (~15 hours per week)\nSchedule: Flexible-you choose the hours and days you work, including weekends if desired\nIn this role, you will apply your scientific programming, signal processing, and modeling expertise to create, solve, and evaluate ",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "b7f1ccf8f9ecdb76",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "AI Annotation Specialist - Fully Remote | Up to $30/hr",
   "host": "Mercor",
   "url": "https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-up-to-30-hr",
@@ -11942,147 +11318,6 @@
    "ai"
   ],
   "id": "87396bb332bb1cd1",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "ML Engineer, Remote- Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-remote-contract-1794009161",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-23",
-  "deadline_note": "Posted 2026-11-24",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$120 an hour",
-  "eligibility": "",
-  "summary": "Job Title: ML Engineer\nLocation: Global, fully remote\nJob Type: Contract (~15 hours per week)\nSchedule: Flexible\u2014you choose the hours and days you work, including weekends if desire\nThe work involves creating, solving, reviewing, and validating challenging machine-learning engineering tasks. A representative task may require implementing or modifying a model",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "f13214f581eb68c7",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Applied Scientists \u2014 Machine Learning ,Remote- Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/applied-scientists-machine-learning-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-24",
-  "deadline_note": "Posted 2026-11-25",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$120 an hour",
-  "eligibility": "",
-  "summary": "Location: Global, fully remote\nJob Type: Contract (~15 hours per week)\nSchedule: Flexible\u2014you choose the hours and days you work, including weekends if desired\nThe work involves creating, solving, reviewing, and validating challenging machine-learning engineering tasks. A representative task may require implementing or modifying a model, constructing a repro",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "8ea161725e474037",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Machine Learning Researcher, Remote- Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/machine-learning-researcher-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-24",
-  "deadline_note": "Posted 2026-11-25",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$120 an hour",
-  "eligibility": "",
-  "summary": "Location: Global, fully remote\nJob Type: Contract (~15 hours per week)\nSchedule: Flexible\u2014you choose the hours and days you work, including weekends if desired\nThe work involves creating, solving, reviewing, and validating challenging machine-learning engineering tasks. A representative task may require implementing or modifying a model, constructing a repro",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "77ae91e228febd15",
   "standing": 33,
   "standing_parts": {
    "prestige": 10,
@@ -13620,53 +12855,6 @@
    "paid"
   ],
   "first_seen": "2026-12-13T02:00:43+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
-  "title": "Junior Machine Learning Engineer, Remote- Contract",
-  "host": "Xperteez Technology",
-  "url": "https://himalayas.app/companies/xperteez-technology/jobs/junior-machine-learning-engineer-remote-contract",
-  "source": "jobs:himalayas",
-  "location": "Remote (Worldwide)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-13",
-  "deadline_note": "Posted 2026-12-11",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$60\u2013$120 an hour",
-  "eligibility": "",
-  "summary": "Role Title: Junior Machine Learning Engineer\nLocation: Global, fully remote\nJob Type: Contract (~15 hours per week)\nSchedule: Flexible\u2014you choose the hours and days you work, including weekends if desired\nWe are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and inference syst",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "b36458f5bfe12278",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-12T09:50:24+00:00",
   "section": "side"
  },
  {

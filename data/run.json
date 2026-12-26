@@ -1,18 +1,18 @@
 {
- "ran_at": "2026-12-26T00:54:32+00:00",
+ "ran_at": "2026-12-26T16:23:03+00:00",
  "jobs": {
-  "fetched": 18514,
-  "in_scope": 4397,
-  "unique": 1441,
+  "fetched": 18405,
+  "in_scope": 4412,
+  "unique": 1444,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12577",
-   "remotive": "ok 528",
-   "jobicy": "ok 903",
+   "himalayas": "ok 12527",
+   "remotive": "ok 484",
+   "jobicy": "ok 887",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
-   "greenhouse:anthropic": "ok 736",
+   "greenhouse:anthropic": "ok 737",
    "ashby:openai": "ok 878",
    "ashby:cohere": "ok 141",
    "greenhouse:scaleai": "ok 145",
@@ -42,31 +42,31 @@
   },
   "roadmap": {
    "verdicts": {
-    "apply-now": 212,
-    "build-toward": 759,
+    "apply-now": 211,
+    "build-toward": 760,
     "unclear": 306,
-    "apply-and-close": 139,
-    "not-your-road": 25
+    "apply-and-close": 140,
+    "not-your-road": 27
    },
    "step_up_verdicts": {
     "build-toward": 288,
-    "unclear": 95,
-    "apply-now": 67,
-    "apply-and-close": 41,
+    "unclear": 97,
+    "apply-now": 68,
+    "apply-and-close": 42,
     "not-your-road": 8
    },
-   "parsed": 1206
+   "parsed": 1210
   }
  },
  "ops": {
-  "kept": 293,
-  "fetched": 564,
+  "kept": 276,
+  "fetched": 533,
   "sources": {
    "sec-deadlines": "ok 45",
    "ai-deadlines": "ok 0",
    "confs.tech": "ok 0",
    "developers.events": "ok 26",
-   "ctftime": "ok 15",
+   "ctftime": "ok 14",
    "grantsgov": "ok 0",
    "federalregister": "ok 4",
    "github-advisories": "ok 8",
@@ -74,7 +74,7 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 364"
+   "job-feeds (teaching, advisory)": "ok 334"
   },
   "curated_problems": []
  },
