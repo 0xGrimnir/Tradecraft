@@ -94,6 +94,7 @@ _DUTY_VERB = re.compile(r"(coordinate|contribute|manage|lead|develop|support|ser
                         r"identify|collaborate|work with|act as|facilitate|respond|process|document|implement)\b", re.I)
 _UNREAD_CUE = re.compile(r"experience|degree|required|must|knowledge of|proficien|certif|licen|years|familiar", re.I)
 _NOT_REQ = re.compile(r"^(together|we |our |at |the company|this (role|position)|you will|join)|citizen|clearance|"
+                      r"compensation|salary|pay range|as required by|posted until|reasonable accommodation|"
                       r"background check|drug (test|screen)|travel|vaccinat|equal opportunity", re.I)
 _PREF_WORDS = re.compile(r"\b(preferred|a plus|desired|desirable|nice to have|bonus|ideally|helpful|"
                          r"advantageous|is a plus|not required)\b", re.I)
@@ -246,14 +247,18 @@ def _years_item(unit: str, kb: KB, required: bool) -> dict | None:
             pm = re.search(r"experience\s+(?:in|with|as|of|working (?:in|with))?\s*(?:an? |the )?([^,.;()]{3,60})", after) \
                 or re.match(r"\s*(?:of\s+)?(?:in\s+|with\s+)?([a-z][^,.;()]{3,60})", after)
             phrase = pm.group(1).strip() if pm else ""
-            phrase = re.split(r"\s+(?=[A-Z])", phrase)[0]                       # stop at the next run-on heading
+            if kb.field_rx and kb.field_rx.search(phrase[:40]):
+                phrase = phrase[:40]                    # "Information Security" is your field, capitals and all
+            else:
+                phrase = re.split(r"\s+(?=[A-Z])", phrase)[0]                   # stop at the next run-on heading
             phrase = phrase if len(phrase) <= 45 else phrase[:45].rsplit(" ", 1)[0]
             phrase = re.sub(r"^(?:or|and/or|and|of)\s+", "", phrase, flags=re.I)
             if re.match(r"(with|a|an|the|of|in)?\s*(bs|ba|b\.?s|b\.?a|hs|high school|degree|diploma|bachelor|master|associate)", phrase, re.I) \
                     or len(phrase) < 5:
                 phrase = ""                             # "2 years with a BS/BA": years of work alongside a degree
             elif re.match(r"(commensurate|equivalent|relevant|related|professional|progressive|progressively|work|"
-                          r"demonstrated|combination|similar|comparable|prior|previous|full[- ]time|industry|hands-on)\b", phrase, re.I):
+                          r"demonstrated|combination|similar|comparable|prior|previous|full[- ]time|industry|hands-on|experience|"
+                          r"required|any|overall|total|post|of service)\b", phrase, re.I):
                 phrase = ""                             # generic years: count all of your professional work
                 if kb.field_rx and kb.field_rx.search(after[:60]):
                     area, has, sid = kb.field_label, kb.field_years, "field"
