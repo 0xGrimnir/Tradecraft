@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:23:45+00:00",
+ "generated_at": "2026-12-26T00:50:22+00:00",
  "total": 1441,
  "ai_x_security": 98,
  "lanes": {
@@ -13,14 +13,14 @@
     "manager": 12,
     "staff": 36,
     "principal": 32,
-    "senior": 103,
+    "senior": 105,
     "executive": 7,
     "lead": 48,
-    "unknown": 110,
+    "unknown": 108,
     "director": 17
    },
-   "salary_disclosed": 256,
-   "salary_median": 213450,
+   "salary_disclosed": 257,
+   "salary_median": 214000,
    "top_employers": [
     [
      "NVIDIA",
@@ -327,15 +327,15 @@
    "levels": {
     "staff": 57,
     "principal": 51,
-    "senior": 131,
+    "senior": 133,
     "lead": 70,
     "manager": 20,
-    "unknown": 166,
+    "unknown": 164,
     "director": 19,
     "executive": 6
    },
-   "salary_disclosed": 358,
-   "salary_median": 218445,
+   "salary_disclosed": 359,
+   "salary_median": 218475,
    "top_employers": [
     [
      "Bask Health",
@@ -365,8 +365,8 @@
   }
  },
  "sources": {
-  "himalayas": 1359,
-  "jobicy": 32,
+  "himalayas": 1360,
+  "jobicy": 31,
   "greenhouse": 32,
   "ashby": 10,
   "remoteok": 7,

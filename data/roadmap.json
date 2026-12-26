@@ -819,10 +819,10 @@
  },
  "total": 1441,
  "verdicts": {
-  "apply-now": 296,
-  "build-toward": 777,
-  "unclear": 201,
-  "apply-and-close": 142,
+  "apply-now": 295,
+  "build-toward": 778,
+  "unclear": 200,
+  "apply-and-close": 143,
   "not-your-road": 25
  },
  "step_up_total": 499,
@@ -1087,13 +1087,13 @@
    "effort": "medium",
    "time": "Three to six months",
    "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats.",
-   "jobs": 215,
+   "jobs": 217,
    "step_up": 86,
-   "unlocks": 72,
+   "unlocks": 73,
    "unlocks_step_up": 30,
-   "value": 46.4,
+   "value": 46.7,
    "focus_value": 24.5,
-   "unlocks_outside": 51
+   "unlocks_outside": 52
   },
   {
    "id": "appsec",
@@ -1101,7 +1101,7 @@
    "effort": "medium",
    "time": "Three to six months",
    "steps": "A different specialty from yours. Worth it only if product-security roles appeal; otherwise skip these postings.",
-   "jobs": 238,
+   "jobs": 239,
    "step_up": 78,
    "unlocks": 62,
    "unlocks_step_up": 20,
@@ -1257,7 +1257,7 @@
   },
   {
    "label": "Identity security and IAM",
-   "jobs": 76
+   "jobs": 78
   },
   {
    "label": "Executive and board communication",
@@ -1340,7 +1340,7 @@
     },
     {
      "title": "Outside your focus lanes: learn machine learning foundations",
-     "why": "It would open 51 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
+     "why": "It would open 52 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
      "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats."
     },
     {
@@ -1354,6 +1354,6 @@
    ]
   }
  ],
- "parsed": 1205,
+ "parsed": 1206,
  "reviewed": false
 }

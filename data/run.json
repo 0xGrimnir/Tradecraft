@@ -1,15 +1,15 @@
 {
- "ran_at": "2026-12-26T00:01:07+00:00",
+ "ran_at": "2026-12-26T00:29:36+00:00",
  "jobs": {
-  "fetched": 18513,
-  "in_scope": 4392,
+  "fetched": 18514,
+  "in_scope": 4397,
   "unique": 1441,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
    "himalayas": "ok 12577",
    "remotive": "ok 528",
-   "jobicy": "ok 902",
+   "jobicy": "ok 903",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 736",
@@ -42,10 +42,10 @@
   },
   "roadmap": {
    "verdicts": {
-    "apply-now": 296,
-    "build-toward": 777,
-    "unclear": 201,
-    "apply-and-close": 142,
+    "apply-now": 295,
+    "build-toward": 778,
+    "unclear": 200,
+    "apply-and-close": 143,
     "not-your-road": 25
    },
    "step_up_verdicts": {
@@ -55,12 +55,12 @@
     "unclear": 63,
     "not-your-road": 8
    },
-   "parsed": 1205
+   "parsed": 1206
   }
  },
  "ops": {
-  "kept": 299,
-  "fetched": 570,
+  "kept": 294,
+  "fetched": 565,
   "sources": {
    "sec-deadlines": "ok 45",
    "ai-deadlines": "ok 0",
@@ -74,7 +74,7 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 369"
+   "job-feeds (teaching, advisory)": "ok 364"
   },
   "curated_problems": []
  },
