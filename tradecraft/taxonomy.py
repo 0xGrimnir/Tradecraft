@@ -146,15 +146,6 @@ COUNTRY_IN_TITLE = re.compile(r"\b(Brazil|Mexico|India|Canada|UK|United Kingdom|
 STAFFING_PHRASES = _rx(r"on behalf of (our|a) client", r"our client,? a", r"\bw2 contract\b",
                        r"contract[- ]to[- ]hire", r"\bc2h\b")
 
-# What Tyler brings. Hits raise fit, never gate.
-PROFILE_TERMS = _rx(
-    r"sentinelone", r"\bmssp\b", r"\bmdr\b", r"incident response", r"digital forensics", r"\bdfir\b",
-    r"threat intelligence", r"threat hunting", r"\bedr\b", r"business email compromise", r"\bbec\b",
-    r"microsoft 365", r"\bm365\b", r"entra", r"\bpython\b", r"powershell", r"\bllms?\b", r"prompt injection",
-    r"\bagents?\b", r"\bmcp\b", r"ai governance", r"nist ai rmf", r"mentor", r"\bph\.?d\b", r"physics",
-    r"post[- ]quantum", r"\bpqc\b", r"policy", r"board", r"executive", r"research",
-)
-
 # Words that mark AI work and security work; a job hitting one of each in the
 # title gets the AI x Security mark even if only one lane matched.
 AI_WORDS = re.compile(r"\b(ai|ml|llm|genai|machine learning|artificial intelligence|agentic|agents?|model)\b", re.I)

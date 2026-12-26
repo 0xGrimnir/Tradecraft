@@ -46,6 +46,10 @@ class Job:
     ai_x_security: bool = False   # lands in an AI lane and a security lane
     fit: int = 0
     fit_reasons: list = field(default_factory=list)
+    strengths: list = field(default_factory=list)       # parts of your record the posting asks for
+    gaps: list = field(default_factory=list)            # what it asks for that your record doesn't show
+    credentials_held: list = field(default_factory=list)
+    roadmap: dict = field(default_factory=dict)         # roadmap to hire (tradecraft/roadmap.py)
     flags: list = field(default_factory=list)
     also_on: list = field(default_factory=list)
     first_seen: str = ""
@@ -62,13 +66,29 @@ _WS = re.compile(r"\s+")
 
 
 def plain(text: str | None, limit: int = 6000) -> str:
-    """HTML (possibly entity-escaped twice, as Greenhouse sends it) to plain text."""
+    """HTML (possibly entity-escaped twice, as Greenhouse sends it) to one line of plain text."""
     if not text:
         return ""
     text = html.unescape(html.unescape(text))
     text = re.sub(r"<(br|/p|/li|/h\d)[^>]*>", "\n", text, flags=re.I)
     text = _TAG.sub(" ", text)
     text = _WS.sub(" ", text).strip()
+    return text[:limit]
+
+
+def body_text(text: str | None, limit: int = 10000) -> str:
+    """A posting's body as plain text that keeps its line breaks.
+
+    Paragraphs, list items and headings each start a new line, because the
+    roadmap to hire reads requirement lists line by line.
+    """
+    if not text:
+        return ""
+    text = html.unescape(html.unescape(text))
+    text = re.sub(r"<(br|/p|/li|/h\d|/div|/tr|/ul|/ol)[^>]*>|<li[^>]*>", "\n", text, flags=re.I)
+    text = _TAG.sub(" ", text)
+    text = re.sub(r"[ \t\r\f\v\u00a0]+", " ", text)
+    text = re.sub(r" *\n[ \n]*", "\n", text).strip()
     return text[:limit]
 
 

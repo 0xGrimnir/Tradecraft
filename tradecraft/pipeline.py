@@ -17,14 +17,14 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import doctoral
+from . import doctoral, fit, roadmap
 from .model import (SENIOR_PLUS, Job, annualize, infer_clearance, infer_seniority, infer_work_mode, norm_key,
                     parse_salary, stable_id)
 from .net import FetchError
 from .ops import collect as ops_collect
 from .ops.feeds import SEC_AI
 from .sources import apis, ats
-from .taxonomy import (AI_GIG_FIRMS, COUNTRY_IN_TITLE, INDY_METRO, LANE_BY_ID, PROFILE_TERMS, STAFFING_FIRMS,
+from .taxonomy import (AI_GIG_FIRMS, COUNTRY_IN_TITLE, INDY_METRO, LANE_BY_ID, STAFFING_FIRMS,
                        STAFFING_PHRASES, classify, codebook, is_ai_x_security)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,8 +35,6 @@ SOURCES = {
 }
 PRIORITY = {"greenhouse": 0, "lever": 0, "ashby": 0, "smartrecruiters": 0, "workable": 0,
             "usajobs": 1, "himalayas": 3, "remotive": 4, "jobicy": 5, "remoteok": 6, "adzuna": 7, "jooble": 8}
-LEVEL_PTS = {"executive": 12, "director": 12, "principal": 12, "staff": 10, "lead": 10, "manager": 9,
-             "senior": 8, "unknown": 3}
 _EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]")
 _CITY_ST = re.compile(r"([A-Za-z .'-]+),\s*([A-Z]{2})\b")
 _NOT_US = re.compile(r"\b(EMEA|Europe|EU only|UK only|United Kingdom|London|Canada|Toronto|LATAM|APAC|India|Philippines|"
@@ -157,39 +155,17 @@ def apply_history(jobs: list[Job], seen: dict, today: datetime) -> dict:
 
 # ------------------------------------------------------------------ fit
 
-def score(job: Job, cfg: dict) -> None:
-    prefs = cfg.get("profile", {})
-    reasons: list[str] = []
-    top = max(job.lanes, key=lambda l: LANE_BY_ID[l].weight * job.lanes[l])
-    lane_pts = LANE_BY_ID[top].weight * job.lanes[top] * 35
-    reasons.append(LANE_BY_ID[top].label)
-    mix = 12 if job.ai_x_security else 0
-    if mix:
-        reasons.append("AI × security")
-    terms = {m.group(0).lower() for m in PROFILE_TERMS.finditer(f"{job.title} {job.description}")}
-    term_pts = min(len(terms) * 3, 15)
-    if terms:
-        reasons.append("mentions " + ", ".join(sorted(terms)[:4]))
-    level = LEVEL_PTS.get(job.seniority, 3)
-    if job.seniority in SENIOR_PLUS:
-        reasons.append(f"{job.seniority} level")
-    remote = 8 if job.work_mode == "remote" else 0
-    perm = {"permanent": 8, "unknown": 4}.get(job.employment, 1)
-    pay = 0
-    floor = prefs.get("salary_floor")
-    top_pay = annualize(job.salary_max if job.salary_max else job.salary_min, job.salary_period)
-    if job.salary_min is not None and not job.salary_estimated:
-        pay += 5
-        if floor and top_pay is not None and top_pay >= floor:
-            pay += 5
-            reasons.append(f"pays to ${round(top_pay / 1000)}k")
-    if floor and top_pay is not None and top_pay < floor:
-        pay -= 15
-        job.flags.append("below-floor")
-    penalty = (5 if job.staffing_agency else 0) + (6 if job.clearance == "required" else 0) \
-        + (5 if "stale" in job.flags else 0) + (3 if "reposted" in job.flags else 0)
-    job.fit = max(0, min(100, round(lane_pts + mix + term_pts + level + remote + perm + pay - penalty)))
-    job.fit_reasons = reasons[:5]
+VERDICT_COST = {("build-toward", "Six months or more"): 8, ("build-toward", "One to six months"): 4,
+                ("not-your-road", "Needs something you can't get yourself"): 20}
+
+
+def load_profile_for(cfg: dict) -> fit.Profile:
+    return fit.load_profile(ROOT / cfg.get("profile", {}).get("file", "profile.toml"))
+
+
+def score(job: Job, cfg: dict, profile: fit.Profile | None = None) -> None:
+    """Fit against your record (tradecraft/fit.py). Kept here so callers and tests have one entry point."""
+    fit.score(job, cfg, profile or load_profile_for(cfg))
 
 
 # ------------------------------------------------------------------ market
@@ -262,8 +238,24 @@ def run_jobs(cfg: dict, out: Path, only: set[str] | None, today: datetime) -> di
     seen_path = out / "seen.json"
     seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
     seen = apply_history(jobs, seen, today)
+    profile = load_profile_for(cfg)
     for j in jobs:
-        score(j, cfg)
+        score(j, cfg, profile)
+    kb = roadmap.load_kb(ROOT / cfg.get("profile", {}).get("roadmap", "roadmap.toml"),
+                         ROOT / cfg.get("profile", {}).get("file", "profile.toml"))
+    for j in jobs:
+        j.roadmap = roadmap.analyze(j, kb, profile.step_up_levels)
+        # Fit reads the whole posting; the roadmap reads its requirement list. Let a long road lower fit.
+        j.fit = max(0, j.fit - VERDICT_COST.get((j.roadmap["verdict"], j.roadmap["ready"]), 0))
+        # A step up your record supports now: one of your next levels, and the roadmap says apply.
+        if j.seniority in profile.step_up_levels and j.roadmap["verdict"] in ("apply-now", "apply-and-close") \
+                and j.clearance != "required":
+            j.flags.append("qualified-step-up")
+    plan = roadmap.aggregate(jobs, kb, profile.step_up_levels, profile.focus_lanes)
+    plan["reviewed"] = profile.reviewed
+    for j in jobs:
+        j.roadmap.pop("_gap_actions", None)
+    (out / "roadmap.json").write_text(json.dumps(plan, indent=1))
     jobs.sort(key=lambda j: j.posted_at or "", reverse=True)
     jobs.sort(key=lambda j: -j.fit)
     (out / "jobs.json").write_text(json.dumps([j.to_dict() for j in jobs], indent=1))
@@ -272,6 +264,8 @@ def run_jobs(cfg: dict, out: Path, only: set[str] | None, today: datetime) -> di
     (out / "market.json").write_text(json.dumps(mk, indent=1))
     seen_path.write_text(json.dumps(seen))
     return {"fetched": len(raw), "in_scope": len(kept), "unique": len(jobs), "sources": status,
+            "roadmap": {"verdicts": plan["verdicts"], "step_up_verdicts": plan["step_up_verdicts"],
+                        "parsed": plan["parsed"]},
             "_summary": {"jobs": len(jobs), "ai_x_security": mk["ai_x_security"],
                          "lanes": {k: v["count"] for k, v in mk["lanes"].items()}}}
 

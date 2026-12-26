@@ -47,6 +47,10 @@ radius_km = 0            # 0: remote search only
 # Pay floor for job listings only. Jobs whose top of range annualizes below it are
 # flagged "below-floor" and ranked down. Opportunities on the desk are never filtered by pay.
 salary_floor = 125000
+# Your record (profile.toml) and the roadmap's knowledge base (roadmap.toml). Both are
+# public, like the rest of the repository, so they hold only résumé-level facts.
+file = "profile.toml"
+roadmap = "roadmap.toml"
 remote_only = true
 keep_near_home = false   # true also keeps hybrid and on-site roles in the Indianapolis metro
 

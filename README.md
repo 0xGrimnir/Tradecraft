@@ -11,7 +11,8 @@ morning:
    what it does for your name.
 2. **Jobs.** Senior-and-above remote roles in DFIR, detection, threat intelligence,
    offensive security, security leadership, AI security, AI governance and applied AI,
-   with clearance and pay-floor flags.
+   with clearance and pay-floor flags. Every job is scored against your record and gets
+   a **roadmap to hire**.
 3. **Doctoral watch.** The AI, cybersecurity and DBA programs on the list, with each
    program's key pages checked daily for changes, plus a daily research sweep written by
    a scheduled task.
@@ -43,6 +44,31 @@ Pay never filters the desk. Volunteer, nonprofit and unpaid opportunities stay i
   can be hidden with one switch. `clearance-preferred` is flagged but not penalized.
 - **AI × security:** a job that lands in an AI lane and a security lane, or whose title
   carries both, is marked and ranked up.
+
+## Fit and the roadmap to hire
+
+`profile.toml` is your record: résumé-level facts only, because the repository is
+public. `roadmap.toml` is what the roadmap reasons with: skills and their status against
+your record, the action that closes each gap with an effort estimate, résumé lines,
+interview story seeds, job families and the fixed items of the plan.
+
+- **Fit** (0–100) adds the lane, the parts of your record the posting asks for, held
+  credentials, the level against yours (next step, lateral or stretch), remote, appointment
+  type and pay, and subtracts gaps, a required clearance, recruiters and staleness. A long
+  road on the roadmap lowers it too.
+- **Roadmap to hire** (`tradecraft/roadmap.py`) reads each posting's own requirement and
+  preference lists, splits them into single requirements and marks each one met, partly
+  met, in progress, missing or a blocker. Each job gets a verdict (apply now; apply now and
+  close a gap in parallel; build toward it; not your road; read the posting), the ordered
+  moves that close its gaps, a headline, résumé lines and interview stories chosen for it,
+  the posting's own words your record supports, logistics, and any required lines the
+  engine couldn't read.
+- **The Roadmap tab** adds them up: postings at your next levels and how many are ready,
+  your next titles by kind of work, the single moves that would open the most postings,
+  the most common gaps, and a dated plan.
+
+Edit the two TOML files to correct the record; every roadmap re-runs the next morning.
+Per-job roadmaps are written beside the page as `roadmaps.json` and loaded when first opened.
 
 ## Run it
 

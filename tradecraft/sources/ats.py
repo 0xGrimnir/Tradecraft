@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 
-from ..model import Job, infer_employment, iso, plain
+from ..model import Job, body_text, infer_employment, iso, plain
 from ..net import get_json
 
 _PATTERNS = (
@@ -32,7 +32,7 @@ def detect(url: str) -> tuple[str, str] | None:
 def parse_greenhouse(payload: dict, name: str, slug: str) -> list[Job]:
     out = []
     for r in payload.get("jobs") or []:
-        body = plain(r.get("content"))
+        body = body_text(r.get("content"))
         loc = (r.get("location") or {}).get("name", "")
         out.append(Job(
             source="greenhouse", source_id=f"{slug}:{r.get('id')}", title=r.get("title", ""),
@@ -50,7 +50,7 @@ def parse_lever(payload: list, name: str, slug: str) -> list[Job]:
         cats = r.get("categories") or {}
         sal = r.get("salaryRange") or {}
         interval = (sal.get("interval") or "").lower()
-        body = r.get("descriptionPlain") or plain(r.get("description"))
+        body = r.get("descriptionPlain") or body_text(r.get("description"))
         out.append(Job(
             source="lever", source_id=f"{slug}:{r.get('id')}", title=r.get("text", ""),
             company=name, url=r.get("hostedUrl", ""), apply_url=r.get("applyUrl") or r.get("hostedUrl", ""),
@@ -60,7 +60,7 @@ def parse_lever(payload: list, name: str, slug: str) -> list[Job]:
             employment=infer_employment(r.get("text", ""), body, cats.get("commitment", "")),
             salary_min=sal.get("min"), salary_max=sal.get("max"),
             salary_period="hour" if "hour" in interval else ("year" if sal.get("min") else ""),
-            posted_at=iso(r.get("createdAt")), description=plain(body), attribution=f"{name} careers",
+            posted_at=iso(r.get("createdAt")), description=body_text(body) if '<' in body else body[:10000], attribution=f"{name} careers",
         ))
     return out
 
@@ -70,7 +70,7 @@ def parse_ashby(payload: dict, name: str, slug: str) -> list[Job]:
     for r in payload.get("jobs") or []:
         if r.get("isListed") is False:
             continue
-        body = r.get("descriptionPlain") or plain(r.get("descriptionHtml"))
+        body = r.get("descriptionPlain") or body_text(r.get("descriptionHtml"))
         wt = (r.get("workplaceType") or "").lower()
         out.append(Job(
             source="ashby", source_id=f"{slug}:{r.get('id')}", title=r.get("title", ""),
@@ -81,7 +81,7 @@ def parse_ashby(payload: dict, name: str, slug: str) -> list[Job]:
             work_mode={"remote": "remote", "hybrid": "hybrid", "onsite": "onsite"}.get(
                 wt, "remote" if r.get("isRemote") else "unknown"),
             employment=infer_employment(r.get("title", ""), body, r.get("employmentType", "")),
-            posted_at=iso(r.get("publishedAt")), description=plain(body), attribution=f"{name} careers",
+            posted_at=iso(r.get("publishedAt")), description=body_text(body) if '<' in body else body[:10000], attribution=f"{name} careers",
         ))
     return out
 
@@ -105,7 +105,7 @@ def parse_smartrecruiters(payload: dict, name: str, slug: str) -> list[Job]:
 def parse_workable(payload: dict, name: str, slug: str) -> list[Job]:
     out = []
     for r in payload.get("jobs") or []:
-        body = plain(r.get("description"))
+        body = body_text(r.get("description"))
         out.append(Job(
             source="workable", source_id=f"{slug}:{r.get('shortcode')}", title=r.get("title", ""),
             company=name, url=r.get("url", ""), apply_url=r.get("application_url") or r.get("url", ""),

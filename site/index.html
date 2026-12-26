@@ -78,6 +78,41 @@ select.memo{font:12px "IBM Plex Mono",monospace;background:var(--paper);color:va
 .legend{font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);line-height:1.7;padding:18px 0 0}
 footer{border-top:1px solid var(--rule);padding:18px 0 28px;font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer button{font:inherit;background:none;color:var(--ink);border:1px solid var(--rule);padding:8px 10px;cursor:pointer}
+/* roadmap to hire */
+.tag.v-apply-now,.tag.v-apply-and-close{border-color:var(--ink);color:var(--ink)}
+.tag.v-not-your-road{text-decoration:line-through}
+details.rm>summary{font:12.5px "IBM Plex Mono",monospace;color:var(--accent);cursor:pointer;margin-top:6px;list-style:none}
+details.rm>summary::-webkit-details-marker{display:none}
+details.rm>summary::before{content:"+ "}
+details.rm[open]>summary::before{content:"− "}
+.rmv{border-left:2px solid var(--ink);padding:4px 0 6px 16px;margin:10px 0 4px;max-width:96ch}
+.rmv .bl{font-size:17px;line-height:1.4;margin:2px 0 10px}
+.rmv .bl b{font-weight:600}
+.rmv h4{font:600 12px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin:16px 0 6px;border-top:1px solid var(--rule);padding-top:8px}
+.rmv ol,.rmv ul{margin:0;padding-left:20px}
+.rmv li{margin:0 0 7px;font-size:14.5px}
+.rmv .st{font:500 11.5px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;margin-right:6px}
+.rmv .st.missing,.rmv .st.blocker{color:var(--accent)}
+.rmv .q{display:block;color:var(--ink2);font-size:13.5px;font-style:italic;margin-top:1px}
+.rmv .ev{display:block;font-size:13.5px;margin-top:1px}
+.rmv .mono{font:12px "IBM Plex Mono",monospace;color:var(--ink2)}
+.rmv .line{display:flex;gap:10px;align-items:flex-start}
+.rmv .line span{flex:1}
+button.cp{font:12px "IBM Plex Mono",monospace;background:none;color:var(--ink);border:1px solid var(--rule);padding:3px 8px;cursor:pointer;min-height:28px}
+.draft{border:1px solid var(--accent);color:var(--ink);padding:12px 14px;margin:18px 0 0;font-size:15px;max-width:96ch}
+.draft b{color:var(--accent);font:600 12px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;margin-right:8px}
+.planrow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:24px;padding:6px 0 10px}
+.planrow .col{border-top:1px solid var(--ink);padding-top:10px}
+.planrow .when{font:600 12px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.planrow .it{margin:10px 0 0}
+.planrow .it b{display:block;font-weight:600;font-size:15.5px;line-height:1.3}
+.planrow .it p{margin:3px 0 0;font-size:14px;color:var(--ink)}
+.bignums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:24px;padding:20px 0 8px}
+.bignums div{border-top:1px solid var(--ink);padding-top:10px}
+.bignums b{display:block;font:500 34px "IBM Plex Mono",monospace;line-height:1.1}
+.bignums span{font-size:14px;color:var(--ink2)}
+.rmsec h2{font:600 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:30px 0 4px}
+@media (max-width:900px){.planrow,.bignums{grid-template-columns:1fr}.planrow .col{margin-bottom:14px}}
 @media (max-width:900px){
   .wrap{padding:0 16px}
   h1{font-size:32px}
@@ -125,6 +160,14 @@ const STATUSES = ['', 'interested', 'drafting', 'applied', 'submitted', 'accepte
 const SECTIONS = {stage: 'The stage', funding: 'Funding', findings: 'Findings & bounties', credit: 'Named credit & policy', side: 'Side work & growth'};
 const KIND = {call: 'Call for papers / talks', journal: 'Journal / DOI', grant: 'Grant', program: 'Fellowship / program', bounty: 'Bug bounty', competition: 'Competition', lead: 'Research lead', contribute: 'Named-credit contribution', comment: 'Public comment', press: 'Journalist request', byline: 'Byline', media: 'Source network', board: 'Board / committee', teach: 'Teaching / reviewing', paid: 'Paid expert work', credential: 'Credential'};
 const BOARD = {startup: 'Startup advisory', nonprofit: 'Nonprofit', corporate: 'Corporate (paid)', committee: 'Standards & program committees'};
+const RM = D.roadmap || {};
+const REF = RM.ref || {skills: {}, actions: {}, proofs: [], stories: [], families: {}, step_up_levels: []};
+const VERDICT = {'apply-now': 'Apply now', 'apply-and-close': 'Apply now, close a gap in parallel', 'build-toward': 'Build toward it', 'not-your-road': 'Not your road', 'unclear': 'Read the posting'};
+const EFFORT = {reframe: 'Today, on the application', quick: 'Up to about a month', medium: 'One to six months', long: 'Six months or more', blocker: 'Not something you can get yourself'};
+const STATUS = {have: 'Met', partial: 'Partly met', sitting: 'In progress', missing: 'Missing', blocker: 'Blocker'};
+let RMS = null;
+const loadRoadmaps = () => RMS || (RMS = fetch('roadmaps.json').then(r => r.ok ? r.json() : {}).catch(() => ({})));
+const skillLabel = i => i.label || REF.skills[i.skill]?.label || i.skill;
 const LANES = Object.fromEntries((D.market?.codebook || []).map(l => [l.id, l.label]));
 const floor = D.market?.settings?.salary_floor || 125000;
 
@@ -164,6 +207,7 @@ document.getElementById('refreshed').textContent = ran ? 'Data refreshed ' + ran
 const opsIn = secs => D.ops.filter(o => secs.includes(o.section));
 const TABS = [
   ['positions', 'Positions', () => D.jobs.length],
+  ['roadmap', 'Roadmap', () => RM.step_up_total ?? ''],
   ['opportunities', 'Opportunities', () => opsIn(Object.keys(SECTIONS)).length],
   ['press', 'Press', () => opsIn(['press']).length],
   ['boards', 'Boards', () => opsIn(['boards']).length],
@@ -196,7 +240,7 @@ function judgments(items, kind) {
 }
 
 // ---------------------------------------------------------------- positions register
-const jobState = store.get('tc-jobs', {q: '', lane: '', sort: 'fit', dir: -1, hideClear: false, hideFloor: false, mix: false, hidePassed: false, newOnly: false, hideStaffing: false});
+const jobState = Object.assign({q: '', lane: '', sort: 'fit', dir: -1, hideClear: false, hideFloor: false, mix: false, hidePassed: false, newOnly: false, hideStaffing: false, verdict: '', stepOnly: false, family: ''}, store.get('tc-jobs', {}));
 function positions() {
   const v = document.getElementById('view');
   const top = D.jobs.filter(j => !(j.flags || []).includes('below-floor') && j.clearance !== 'required').slice(0, 3);
@@ -204,6 +248,9 @@ function positions() {
     <div class="controls">
       <input type="search" id="jq" placeholder="Search title, company, location" aria-label="Search positions" value="${esc(jobState.q)}">
       <label>Lane <select id="jlane"><option value="">all</option>${Object.entries(LANES).map(([k, l]) => `<option value="${k}" ${jobState.lane === k ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label>
+      <label>Roadmap <select id="jverdict"><option value="">any verdict</option>${Object.entries(VERDICT).map(([k, l]) => `<option value="${k}" ${jobState.verdict === k ? 'selected' : ''}>${esc(l)}</option>`).join('')}<option value="ready" ${jobState.verdict === 'ready' ? 'selected' : ''}>Apply now, with or without a gap</option></select></label>
+      <label>Family <select id="jfamily"><option value="">all</option>${Object.entries(REF.families).map(([k, f]) => `<option value="${k}" ${jobState.family === k ? 'selected' : ''}>${esc(f.label)}</option>`).join('')}</select></label>
+      <label><input type="checkbox" id="jstep" ${jobState.stepOnly ? 'checked' : ''}> Your next levels only</label>
       <label><input type="checkbox" id="jmix" ${jobState.mix ? 'checked' : ''}> AI × security</label>
       <label><input type="checkbox" id="jclear" ${jobState.hideClear ? 'checked' : ''}> Hide clearance required</label>
       <label><input type="checkbox" id="jfloor" ${jobState.hideFloor ? 'checked' : ''}> Hide under $${Math.round(floor / 1000)}k</label>
@@ -222,12 +269,14 @@ function positions() {
     <div class="legend">Fit: high confidence is 80 and above, moderate 60 to 79, low below 60. Grades: A1 government or hand-checked, A2 the employer's own job board, B2 a job aggregator.</div></section>`;
   const LV = {executive: 7, director: 6, principal: 5, staff: 4, lead: 3, manager: 3, senior: 2, unknown: 0};
   const fill = () => {
-    Object.assign(jobState, {q: jq.value, lane: jlane.value, mix: jmix.checked, hideClear: jclear.checked, hideFloor: jfloor.checked, newOnly: jnew.checked, hidePassed: jpassed.checked, hideStaffing: jstaff.checked});
+    Object.assign(jobState, {verdict: jverdict.value, family: jfamily.value, stepOnly: jstep.checked, q: jq.value, lane: jlane.value, mix: jmix.checked, hideClear: jclear.checked, hideFloor: jfloor.checked, newOnly: jnew.checked, hidePassed: jpassed.checked, hideStaffing: jstaff.checked});
     store.set('tc-jobs', jobState);
     const q = jobState.q.toLowerCase();
     let xs = D.jobs.filter(j => (!q || `${j.title} ${j.company} ${j.location}`.toLowerCase().includes(q))
       && (!jobState.lane || (j.lanes && j.lanes[jobState.lane] >= 1)) && (!jobState.mix || j.ai_x_security)
       && (!jobState.hideClear || j.clearance !== 'required') && (!jobState.hideFloor || !(j.flags || []).includes('below-floor'))
+      && (!jobState.verdict || (jobState.verdict === 'ready' ? ['apply-now', 'apply-and-close'].includes(j.verdict) : j.verdict === jobState.verdict))
+      && (!jobState.family || j.family === jobState.family) && (!jobState.stepOnly || REF.step_up_levels.includes(j.seniority))
       && (!jobState.newOnly || (j.flags || []).includes('new-today')) && (!jobState.hideStaffing || !j.staffing_agency) && (!jobState.hidePassed || !['passed', 'declined'].includes(memos[j.id])));
     const key = {fit: j => j.fit, title: j => j.title.toLowerCase(), level: j => LV[j.seniority] ?? 1, pay: topPay, posted: j => j.posted_at || j.first_seen || ''}[jobState.sort];
     xs.sort((a, b) => { const x = key(a), y = key(b); return (x < y ? -1 : x > y ? 1 : 0) * jobState.dir; });
@@ -239,21 +288,93 @@ function positions() {
       return `<tr><td class="conf"><b>${j.fit}</b>${conf(j.fit)}</td>
         <td class="t"><a href="${esc(j.apply_url || j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
           <div class="sub">${esc(j.company)} · ${esc(j.location || j.work_mode)}${j.ai_x_security ? ' · AI × security' : ''}${j.staffing_agency ? ' · via recruiter' : ''}</div>
-          <div>${flags.map(f => `<span class="tag ${hot.has(f) ? 'hot' : ''}">${esc(f.replace(/-/g, ' '))}</span>`).join('')}</div>
-          <details class="more"><summary>details</summary><p>${esc((j.fit_reasons || []).join(' · '))}</p><p>${esc(j.description || '')}</p><p class="mono" style="font-size:12px;color:var(--ink2)">${esc(j.attribution || j.source)}${(j.also_on || []).length ? ' · also on ' + esc(j.also_on.join(', ')) : ''}</p></details></td>
+          <div>${j.verdict ? `<span class="tag v-${j.verdict}">${esc(VERDICT[j.verdict])}</span>` : ''}${flags.map(f => `<span class="tag ${hot.has(f) ? 'hot' : ''}">${esc(f === 'qualified-step-up' ? 'next level, ready' : f.replace(/-/g, ' '))}</span>`).join('')}</div>
+          <details class="more"><summary>details</summary><p>${esc((j.fit_reasons || []).join(' · '))}</p>${(j.gaps || []).length ? `<p>Gaps: ${esc(j.gaps.join('; '))}</p>` : ''}${(j.credentials_held || []).length ? `<p>Credentials: ${esc(j.credentials_held.join('; '))}</p>` : ''}<p>${esc(j.description || '')}</p><p class="mono" style="font-size:12px;color:var(--ink2)">${esc(j.attribution || j.source)}${(j.also_on || []).length ? ' · also on ' + esc(j.also_on.join(', ')) : ''}</p></details>
+          ${j.verdict ? `<details class="rm" data-id="${esc(j.id)}"><summary>roadmap to hire</summary><div class="rmv-slot"></div></details>` : ''}</td>
         <td class="num">${esc(j.seniority === 'unknown' ? 'unstated' : j.seniority)}</td><td class="num">${pay(j)}</td>
         <td class="date">${fmtDate(j.posted_at || j.first_seen)}</td><td class="grade">${grade(j.source)}</td><td>${memoSelect(j.id)}</td></tr>`;
     }).join('') : `<tr><td colspan="7" class="empty">No positions match these filters.</td></tr>`;
   };
+  const jverdict = document.getElementById('jverdict'), jfamily = document.getElementById('jfamily'), jstep = document.getElementById('jstep');
   const jq = document.getElementById('jq'), jlane = document.getElementById('jlane'), jmix = document.getElementById('jmix'),
     jclear = document.getElementById('jclear'), jfloor = document.getElementById('jfloor'), jnew = document.getElementById('jnew'), jpassed = document.getElementById('jpassed'), jstaff = document.getElementById('jstaff');
-  [jq, jlane, jmix, jclear, jfloor, jstaff, jnew, jpassed].forEach(el => el.addEventListener('input', fill));
+  [jverdict, jfamily, jstep, jq, jlane, jmix, jclear, jfloor, jstaff, jnew, jpassed].forEach(el => el.addEventListener('input', fill));
   v.querySelector('thead').addEventListener('click', e => {
     const b = e.target.closest('button[data-sort]'); if (!b) return;
     if (jobState.sort === b.dataset.sort) jobState.dir *= -1; else { jobState.sort = b.dataset.sort; jobState.dir = b.dataset.sort === 'title' ? 1 : -1; }
     fill();
   });
   fill();
+}
+
+// ---------------------------------------------------------------- roadmap to hire
+const LEVELNOTE = lv => REF.step_up_levels.includes(lv) ? `${lv} level, one of your next steps` : ['director', 'executive'].includes(lv) ? `${lv} level, a stretch` : lv === 'senior' ? 'senior level, a lateral move' : 'level unstated';
+function cpBtn(text) { return `<button type="button" class="cp" data-copy="${esc(text)}">copy</button>`; }
+function roadmapView(j, r) {
+  if (!r) return '<p class="mono">This roadmap could not be loaded.</p>';
+  const fam = REF.families[r.position.family_id] || {};
+  const reqLine = r.required_total ? `It meets <b>${r.required_met} of ${r.required_total}</b> required items the roadmap could read.` : 'The roadmap found no requirements list in this posting, so read it yourself.';
+  const gapLi = g => `<li><span class="st ${g.status}">${STATUS[g.status]}</span>${esc(skillLabel(g))}${g.required ? '' : ' <span class="mono">(preferred)</span>'}${g.effort ? ` <span class="mono">· ${esc(EFFORT[g.effort])}</span>` : ''}${g.evidence ? `<span class="ev">${esc(g.evidence)}</span>` : (REF.skills[g.skill]?.evidence ? `<span class="ev">${esc(REF.skills[g.skill].evidence)}</span>` : '')}<span class="q">“${esc(g.unit)}”</span></li>`;
+  const haveLi = h => `<li><span class="st have">Met</span>${esc(skillLabel(h))}<span class="ev">${esc(h.evidence || REF.skills[h.skill]?.evidence || '')}</span><span class="q">“${esc(h.unit)}”</span></li>`;
+  const moveLi = m => { const a = REF.actions[m.id] || {}; return `<li><b>${esc(a.title || m.id)}</b> <span class="mono">· ${esc(a.time || '')}${m.required ? '' : ' · for a preferred item'}</span><span class="ev">${esc(a.steps || '')}</span><span class="q">Closes: ${esc(m.covers.join('; '))}</span></li>`; };
+  return `<div class="rmv">
+    <p class="mono">ASSESSMENT · ${esc(LEVELNOTE(j.seniority))}</p>
+    <p class="bl"><b>${esc(VERDICT[r.verdict])}.</b> ${esc(r.ready)}. ${reqLine}</p>
+    ${r.have.length ? `<h4>What you bring</h4><ul>${r.have.map(haveLi).join('')}</ul>` : ''}
+    ${r.gaps.length ? `<h4>Gaps</h4><ul>${r.gaps.map(gapLi).join('')}</ul>` : ''}
+    ${r.moves.length ? `<h4>Courses of action, in order</h4><ol>${r.moves.map(moveLi).join('')}</ol>` : ''}
+    <h4>Positioning</h4>
+    ${fam.headline ? `<div class="line"><span><span class="mono">Headline for ${esc(fam.label.toLowerCase())}</span><br>${esc(fam.headline)}</span>${cpBtn(fam.headline)}</div>` : ''}
+    ${r.position.proofs.length ? `<p class="mono" style="margin:12px 0 4px">Lead with these lines from your record</p><ul>${r.position.proofs.map(n => `<li><div class="line"><span>${esc(REF.proofs[n])}</span>${cpBtn(REF.proofs[n])}</div></li>`).join('')}</ul>` : ''}
+    ${r.position.stories.length ? `<p class="mono" style="margin:12px 0 4px">Prepare these stories</p><ul>${r.position.stories.map(n => `<li><b>${esc(REF.stories[n].title)}.</b> ${esc(REF.stories[n].seed)}</li>`).join('')}</ul>` : ''}
+    ${r.position.keywords.length ? `<p class="mono" style="margin:12px 0 4px">The posting's own words your record supports</p><p>${r.position.keywords.map(k => `<span class="tag">${esc(k)}</span>`).join('')}</p>` : ''}
+    ${r.logistics.length ? `<h4>Logistics</h4><ul>${r.logistics.map(l => `<li>${esc(l)}</li>`).join('')}</ul>` : ''}
+    ${r.unread.length ? `<h4>Read these lines yourself</h4><ul>${r.unread.map(u => `<li><span class="q">“${esc(u)}”</span></li>`).join('')}</ul>` : ''}
+  </div>`;
+}
+document.getElementById('view').addEventListener('toggle', async e => {
+  const d = e.target;
+  if (!d.matches || !d.matches('details.rm') || !d.open) return;
+  const slot = d.querySelector('.rmv-slot');
+  if (slot.dataset.done) return;
+  slot.innerHTML = '<p class="mono">Loading the roadmap…</p>';
+  const all = await loadRoadmaps();
+  const j = D.jobs.find(x => x.id === d.dataset.id);
+  slot.innerHTML = roadmapView(j, all[d.dataset.id]); slot.dataset.done = '1';
+}, true);
+document.getElementById('view').addEventListener('click', e => {
+  const b = e.target.closest('button.cp[data-copy]'); if (!b) return;
+  navigator.clipboard?.writeText(b.dataset.copy).then(() => { b.textContent = 'copied'; setTimeout(() => b.textContent = 'copy', 1400); });
+});
+
+function roadmapTab() {
+  const v = document.getElementById('view');
+  if (!RM.total) { v.innerHTML = '<p class="empty">No roadmap yet. It is built on the next data run.</p>'; return; }
+  const sv = RM.step_up_verdicts || {}, n = k => sv[k] || 0;
+  const draft = RM.reviewed === false ? `<div class="draft"><b>DRAFT RECORD</b>Your record (profile.toml and roadmap.toml) was drafted from what Claude knew about your work and has not been corrected yet. Certifications, tools and direct reports are the likeliest gaps in it. Every roadmap re-runs from those files each morning.</div>` : '';
+  const plan = (RM.plan || []).map(c => `<div class="col"><div class="when">${esc(c.when)}</div>${c.items.map(i => `<div class="it"><b>${esc(i.title)}</b><p>${esc(i.why || '')}</p>${i.steps ? `<details class="more"><summary>how</summary><p>${esc(i.steps)}</p></details>` : ''}</div>`).join('') || '<p class="mono">Nothing this period.</p>'}</div>`).join('');
+  const show = (fam) => `<button type="button" class="cp" data-family="${esc(fam)}">show these</button>`;
+  const fams = (RM.families || []).map(f => `<tr><td class="t"><b>${esc(f.label)}</b><div class="sub">${esc(f.headline)}</div><div class="sub mono">${esc(f.titles.slice(0, 3).join(' · '))}</div></td>
+    <td class="num">${f.count}</td><td class="num">${f.apply_now + f.apply_and_close}</td><td class="num">${f.median_pay ? '$' + Math.round(f.median_pay / 1000) + 'k' : '—'}</td><td class="num" style="white-space:normal">${esc(f.employers.join(', '))}</td><td>${show(f.id)}</td></tr>`).join('');
+  const lev = (RM.leverage || []).map(l => `<tr><td class="t"><b>${esc(l.title)}</b><details class="more"><summary>how</summary><p>${esc(l.steps)}</p></details></td>
+    <td class="num">${esc(EFFORT[l.effort])}</td><td class="num">${l.jobs}</td><td class="num">${l.unlocks}${l.unlocks_step_up ? ` (${l.unlocks_step_up} at your next levels)` : ''}</td><td class="num">${l.unlocks_outside ? l.unlocks_outside + ' outside your focus lanes' : ''}</td></tr>`).join('');
+  const lst = xs => xs.map(x => `<li>${esc(x.label)} <span class="mono">· ${x.jobs} postings</span></li>`).join('');
+  v.innerHTML = draft + `<div class="bignums">
+      <div><b>${RM.step_up_total}</b><span>postings at your next levels (${esc(REF.step_up_levels.join(', '))}) out of ${RM.total}</span></div>
+      <div><b>${n('apply-now')}</b><span>you can apply to now</span></div>
+      <div><b>${n('apply-and-close')}</b><span>you can apply to now while closing a gap of up to a month</span></div>
+      <div><b>${n('build-toward')}</b><span>worth building toward; ${n('not-your-road')} need something you can't get yourself, and ${n('unclear')} have no list to read</span></div></div>
+    <section class="rmsec"><h2>The plan</h2><div class="planrow" style="grid-template-columns:repeat(${(RM.plan || []).length || 1},minmax(0,1fr))">${plan}</div></section>
+    <section class="rmsec"><h2>Your next titles, by kind of work</h2><table class="list"><thead><tr><th scope="col">Family and headline</th><th scope="col">Postings</th><th scope="col">Ready</th><th scope="col">Median top pay</th><th scope="col">Employers</th><th></th></tr></thead><tbody>${fams}</tbody></table></section>
+    <section class="rmsec"><h2>Courses of action that open the most doors</h2><table class="list"><thead><tr><th scope="col">Move</th><th scope="col">Effort</th><th scope="col">A gap in</th><th scope="col">Moves to apply-ready</th><th scope="col"></th></tr></thead><tbody>${lev}</tbody></table>
+      <div class="legend">Ranked by how many postings each single move would move from "build toward" to apply-ready, weighted toward your next levels and your focus lanes. Moves you can make today on the application are left out here; every roadmap lists them.</div></section>
+    <section class="rmsec" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px"><div><h2>Most common gaps at your next levels</h2><ul>${lst(RM.top_gaps || [])}</ul></div>
+      <div><h2>Gaps you can close by framing alone</h2><ul>${lst(RM.framing || [])}</ul></div></section>
+    <section class="rmsec"><h2>Method</h2><div class="prose legend" style="font-family:inherit;font-size:14.5px;color:var(--ink)">Each posting's requirement and preference lists are split into single requirements and checked against your record. Every requirement comes out as met, partly met, in progress, missing or a blocker, and each gap carries a concrete move with an honest effort estimate. ${RM.parsed} of ${RM.total} postings had a list the roadmap could read; the rest say "Read the posting". The engine reads with fixed rules rather than understanding, so treat each verdict as a strong first pass and the posting as the final word.</div></section>`;
+  v.querySelectorAll('button[data-family]').forEach(b => b.addEventListener('click', () => {
+    Object.assign(jobState, {family: b.dataset.family, stepOnly: true, verdict: ''}); store.set('tc-jobs', jobState);
+    tab = 'positions'; store.set('tc-tab', tab); drawTabs(); render(); window.scrollTo(0, 0);
+  }));
 }
 
 // ---------------------------------------------------------------- opportunity registers
@@ -351,6 +472,7 @@ function sources() {
 function render() {
   const h = document.getElementById('headline');
   if (tab === 'positions') { h.textContent = 'Key judgments: positions'; positions(); }
+  else if (tab === 'roadmap') { h.textContent = 'Roadmap to hire'; roadmapTab(); }
   else if (tab === 'opportunities') { h.textContent = 'Key judgments: opportunities'; opportunities(Object.keys(SECTIONS), 'all', 'All opportunities', 'section'); }
   else if (tab === 'press') { h.textContent = 'Key judgments: press'; opportunities(['press'], 'press', 'All press opportunities', null); }
   else if (tab === 'boards') { h.textContent = 'Key judgments: boards'; opportunities(['boards'], 'boards', 'All boards and committees', 'board'); }

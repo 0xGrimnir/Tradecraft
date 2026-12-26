@@ -1,0 +1,312 @@
+# The record Tradecraft scores jobs against, and the roadmap checks every posting against.
+#
+# The repository is public, so this file holds only résumé-level facts: roles,
+# years, skills, credentials and public work. No pay, no clients, no internal
+# process detail. Private settings stay in your browser.
+#
+# DRAFT, 18 December 2026. Claude drafted this from what it knew about your work,
+# and you said you'd correct it. Lines marked "assumed" are the ones most likely
+# to be wrong. When it's right, set reviewed = true and the site drops its draft notice.
+# Every roadmap re-runs from this file the next morning.
+
+[profile]
+reviewed = false
+current_level = "principal"                         # Principal Cybersecurity Analyst, Clearwater
+# The levels you named as your next step: staff or principal individual
+# contributor, and manager or team lead.
+step_up_levels = ["staff", "principal", "lead", "manager"]
+stretch_levels = ["director", "executive"]
+lateral_levels = ["senior"]
+# The lanes weighted highest on Tradecraft (AI security, DFIR, detection, threat
+# intelligence, AI governance). The roadmap's plan favors moves that open jobs here.
+focus_lanes = ["ai-security", "dfir", "detection", "intel", "ai-governance"]
+# Security years: 7 at Clearwater plus more than 8 of red team, exploit and DFIR work before.
+field_years = 15.0
+field_label = "security work"
+field_pattern = 'secur|cyber|infosec|incident|threat|forensic|\bsoc\b|offensive|defensive|detection|vulnerab'
+total_professional_years = 15.0
+degrees = ["Master's degrees in security"]
+# Your physics doctorate is deliberately left out of the record.
+
+# ---------------------------------------------------------------- evidence
+# Each block is one strand of your record. `pattern` is matched against a job's
+# title and description (case-insensitive). `weight` is how strongly a match
+# counts toward fit. `record` is what the site shows as the reason. `core = true`
+# marks the strands that define your field; a step-up is only marked as one your
+# record supports when a core strand is in the title or two are in the posting.
+
+[[evidence]]
+id = "dfir"
+label = "Incident response and digital forensics"
+record = "Principal DFIR contact and subject-matter expert at Clearwater, on every DFIR matter the practice handles; DFIR work before that too"
+years = 15
+weight = 10
+pattern = 'incident respon|digital forensic|\bdfir\b|forensic (analys|investigat|examin)|breach (respon|investigat)|compromise assessment|\bcsirt\b|incident handl|\bforensics?\b'
+core = true
+
+[[evidence]]
+id = "threat-hunting"
+label = "Threat hunting"
+record = "Threat hunting across a multi-tenant MSSP client base with SentinelOne Deep Visibility and the SentinelOne data lake"
+years = 7
+weight = 8
+pattern = 'threat hunt|\bhunting\b|hunt (team|operations|missions?)|proactive (hunt|detection)'
+core = true
+
+[[evidence]]
+id = "edr"
+label = "EDR at MSSP scale (SentinelOne)"
+record = "SentinelOne subject-matter expert across a multi-tenant MSSP console covering a large number of client sites"
+years = 7                                          # assumed: all 7 Clearwater years
+weight = 9
+pattern = 'sentinelone|singularity|\bedr\b|\bxdr\b|endpoint detection|endpoint (security|protection)'
+core = true
+
+[[evidence]]
+id = "mssp"
+label = "MSSP and MDR operations"
+record = "Seven years at a managed security service provider, working security operations, threat intelligence and incident response for client organizations"
+years = 7
+weight = 8
+pattern = '\bmssp\b|\bmdr\b|managed (security|detection)|security operations|\bsoc\b|security monitoring'
+core = true
+
+[[evidence]]
+id = "siem"
+label = "SIEM and log analysis (Microsoft Sentinel, KQL)"
+record = "Investigations across Microsoft Sentinel and the SentinelOne data lake"
+years = 7                                          # assumed
+weight = 6
+pattern = '\bsiem\b|microsoft sentinel|azure sentinel|\bkql\b|kusto|log analy|data lake'
+
+[[evidence]]
+id = "m365"
+label = "Microsoft 365 and business email compromise"
+record = "Business email compromise investigations in Microsoft 365 and Entra ID; author of bec-triage, an open-source M365 BEC investigation kit"
+years = 7                                          # assumed
+weight = 9
+pattern = 'business email compromise|\bbec\b|microsoft 365|\bm365\b|office 365|\bo365\b|entra|azure ad|exchange online|identity (threat|compromise)'
+core = true
+
+[[evidence]]
+id = "intel"
+label = "Threat intelligence"
+record = "Threat intelligence as part of Clearwater's security operations work"
+years = 7
+weight = 8
+pattern = 'threat intel|\bcti\b|threat actor|threat research|intelligence (analys|report)|adversary (tracking|research)'
+core = true
+
+[[evidence]]
+id = "offensive"
+label = "Red team and exploit work"
+record = "More than 8 years of red team, exploit and DFIR work before Clearwater"
+years = 8
+weight = 8
+pattern = 'red team|penetration test|\bpentest|offensive security|adversary emulation|exploit (dev|development)|ethical hack|attack simulation'
+core = true
+
+[[evidence]]
+id = "exploit"
+label = "Exploit development and vulnerability work"
+record = "Exploit work as part of 8+ years of offensive and DFIR roles before Clearwater"
+years = 8                                          # assumed: same span as the red team years
+weight = 6
+pattern = 'exploit|vulnerability research|0-?day|zero[- ]day|vulnerability (analysis|discovery)'
+
+[[evidence]]
+id = "ai"
+label = "AI adoption and tooling"
+record = "Primary AI subject-matter expert for Clearwater's Managed Security Services department"
+years = 3                                          # assumed: since about 2023
+weight = 10
+pattern = '\bllms?\b|large language model|generative ai|\bgenai\b|\bai (agents?|systems?|tooling|adoption|enablement|strategy|capabilit)|agentic|\bmcp\b|prompt engineering|ai[- ](assisted|driven|powered)|artificial intelligence'
+core = true
+
+[[evidence]]
+id = "ai-security"
+label = "AI security"
+record = "Security department's primary AI subject-matter expert; selected as an ISC2 AI Security pilot exam candidate (exam by January 2027)"
+years = 2                                          # assumed
+weight = 9
+pattern = 'ai security|llm security|security of ai|prompt injection|ai red[- ]?team|adversarial (ml|machine learning|ai)|owasp (top 10 for llm|genai|llm)|mitre atlas|model security|securing (ai|llms?|agents?)'
+core = true
+
+[[evidence]]
+id = "python"
+label = "Python"
+record = "Python tooling for security operations since at least 2017 (apk-extractor, bec-triage, Tradecraft)"
+years = 9
+weight = 6
+pattern = '\bpython\b'
+
+[[evidence]]
+id = "powershell"
+label = "PowerShell"
+record = "PowerShell triage and investigation tooling, including NemesIIS, a read-only IIS triage script"
+years = 7                                          # assumed
+weight = 6
+pattern = 'powershell'
+
+[[evidence]]
+id = "tooling"
+label = "Security tooling and automation"
+record = "Builds and publishes security tools: NemesIIS (IIS triage), PostCurve (post-quantum readiness scanner), bec-triage (M365 BEC kit) and Chronicor (DFIR case notebook)"
+years = 7                                          # assumed
+weight = 6
+pattern = 'automation|automat(e|ing) |tool(ing)? (development|build)|build(ing)? tools|scripting|\bsoar\b|security engineering'
+
+[[evidence]]
+id = "detection-rules"
+label = "Detection rules"
+record = "Wrote the NemesIIS detection rules pack in Sigma, KQL, SPL and Suricata"
+years = 1
+weight = 6
+pattern = 'detection (engineer|rules?|content|logic)|\bsigma\b|\byara\b|detection[- ]as[- ]code|\bsuricata\b'
+
+[[evidence]]
+id = "mentoring"
+label = "Mentoring analysts"
+record = "Mentors Clearwater's analysts as part of the principal role"
+years = 7                                          # assumed
+weight = 6
+pattern = 'mentor|coach|develop(ing)? (analysts|talent|junior)|train(ing)? (analysts|junior|staff|the team)|knowledge transfer|upskill'
+
+[[evidence]]
+id = "ir-lead"
+label = "Technical leadership in incidents"
+record = "DFIR escalation point and subject-matter expert on client incident calls during active investigations"
+years = 7
+weight = 7
+pattern = 'incident command|incident lead|lead (investigations|incidents?|responders?)|war room|crisis|escalation point|technical lead|subject[- ]matter expert|\bsme\b'
+
+[[evidence]]
+id = "client-facing"
+label = "Client-facing work"
+record = "Works client incident calls with client stakeholders as an MSSP practitioner"
+years = 7
+weight = 5
+pattern = 'client[- ]facing|customer[- ]facing|consult|stakeholders?|executive (briefing|communication|report)|present(ing|ations?) to (leadership|executives|clients)'
+
+[[evidence]]
+id = "healthcare"
+label = "Healthcare sector security"
+record = "Security operations and incident response for healthcare-sector clients"
+years = 7                                          # assumed
+weight = 4
+pattern = '\bhipaa\b|health ?care|\bphi\b|hitrust|hospital|health system'
+
+[[evidence]]
+id = "windows"
+label = "Windows and web server forensics"
+record = "Windows and IIS investigation work; author of NemesIIS, a read-only IIS triage script"
+years = 7                                          # assumed
+weight = 5
+pattern = 'windows (forensics|internals|event|security)|event logs?|active directory|\biis\b|registry|\bntfs\b|sysmon'
+
+[[evidence]]
+id = "research"
+label = "Research and publication"
+record = "Published the NemesIIS whitepaper; ORCID-registered independent researcher, co-author of the HeaLSS health literacy study (Zenodo DOI) and founder of The Silent Years Project"
+years = 2
+weight = 5
+pattern = 'research|publish|publication|white ?paper|\bpaper\b|conference (talk|speaker)|speak(ing|er)|open[- ]source'
+
+[[evidence]]
+id = "crypto"
+label = "Post-quantum cryptography"
+record = "Author of PostCurve, a free, open-source post-quantum cryptography readiness scanner"
+years = 1
+weight = 4
+pattern = 'post[- ]quantum|\bpqc\b|quantum[- ]safe|cryptograph'
+
+[[evidence]]
+id = "attack"
+label = "MITRE ATT&CK"
+record = "Uses ATT&CK as a working DFIR and threat intelligence practitioner"
+years = 7                                          # assumed
+weight = 4
+pattern = 'mitre att&?ck|\battack\b framework|\bttps\b|kill chain'
+
+[[evidence]]
+id = "teaching"
+label = "Teaching people new to security"
+record = "Wrote infosec101, public hands-on labs and reading lists for people breaking into security (2018-2019)"
+years = 1
+weight = 3
+pattern = 'teach|training (program|content|curriculum)|curriculum|workshop|enablement'
+
+# ---------------------------------------------------------------- credentials
+# status: held | sitting | gap. Gaps lower fit when a posting asks for them.
+# Your record lists no certifications yet because Claude didn't know which you
+# hold: add them here (status = "held") and in roadmap.toml.
+
+[[credential]]
+id = "isc2-ai"
+label = "ISC2 AI Security"
+status = "sitting"
+note = "pilot exam by 24 January 2027"
+pattern = 'isc2 ai|ai security (certification|certificate)'
+
+[[credential]]
+id = "cissp"
+label = "CISSP"
+status = "gap"
+gap_weight = 4
+pattern = '\bcissp\b'
+
+[[credential]]
+id = "giac"
+label = "GIAC certification"
+status = "gap"
+gap_weight = 3
+pattern = '\bgiac\b|\bgcih\b|\bgcfa\b|\bgcfe\b|\bgrem\b|\bgnfa\b|\bgcti\b|\bgcia\b|\bgpen\b|\bgxpn\b'
+
+[[credential]]
+id = "oscp"
+label = "OSCP or other OffSec certification"
+status = "gap"
+gap_weight = 3
+pattern = '\boscp\b|\bosce3?\b|\bosep\b|\boswe\b|\bosed\b|\boffsec\b'
+
+[[credential]]
+id = "cism"
+label = "CISM"
+status = "gap"
+gap_weight = 3
+pattern = '\bcism\b'
+
+[[credential]]
+id = "clearance"
+label = "Active security clearance"
+status = "gap"
+gap_weight = 8
+pattern = 'active (secret|ts|top secret|security) clearance|ts\s*/\s*sci|clearance required|must (hold|have) an? (active )?(secret|top secret|ts)'
+
+# ---------------------------------------------------------------- tool gaps
+# Platforms postings often ask for that your record doesn't show. Each lowers fit a little.
+
+[[tool_gap]]
+id = "aws"
+label = "AWS"
+pattern = '\baws\b|amazon web services'
+
+[[tool_gap]]
+id = "gcp"
+label = "Google Cloud"
+pattern = '\bgcp\b|google cloud'
+
+[[tool_gap]]
+id = "kubernetes"
+label = "Kubernetes and containers"
+pattern = 'kubernetes|\bk8s\b|\beks\b|\baks\b|\bgke\b'
+
+[[tool_gap]]
+id = "go-rust"
+label = "Go or Rust"
+pattern = '\bgolang\b|\bgo\b(?= (?:or|and|,|/))|\brust\b'
+
+[[tool_gap]]
+id = "terraform"
+label = "Infrastructure as code"
+pattern = 'terraform|infrastructure as code|\biac\b|cloudformation|pulumi'

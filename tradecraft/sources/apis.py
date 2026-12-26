@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import os
 
-from ..model import Job, infer_employment, iso, parse_salary, plain
+from ..model import Job, body_text, infer_employment, iso, parse_salary, plain
 from ..net import FetchError, get_json
 from ..taxonomy import ALL_USAJOBS_SERIES
 
@@ -39,7 +39,7 @@ def parse_usajobs(payload: dict) -> list[Job]:
         offering = " ".join(x.get("Name", "") for x in d.get("PositionOfferingType") or [])
         schedule = " ".join(x.get("Name", "") for x in d.get("PositionSchedule") or [])
         series = ((d.get("JobCategory") or [{}])[0] or {}).get("Code", "")
-        body = plain(" ".join([details.get("JobSummary", ""), d.get("QualificationSummary", ""),
+        body = body_text(" ".join([details.get("JobSummary", ""), d.get("QualificationSummary", ""),
                                " ".join(details.get("MajorDuties") or [])]))
         remote = details.get("RemoteIndicator") in (True, "true", "True")
         telework = details.get("TeleworkEligible") in (True, "true", "True")
@@ -106,7 +106,7 @@ def parse_adzuna(payload: dict) -> list[Job]:
             salary_min=r.get("salary_min"), salary_max=r.get("salary_max"),
             salary_period="year" if r.get("salary_min") else "",
             salary_estimated=str(r.get("salary_is_predicted")) == "1",
-            posted_at=iso(r.get("created")), description=plain(r.get("description")),
+            posted_at=iso(r.get("created")), description=body_text(r.get("description")),
             attribution=ATTRIBUTION["adzuna"],
         ))
     return out
@@ -140,7 +140,7 @@ def parse_themuse(payload: dict) -> list[Job]:
     for r in payload.get("results") or []:
         locs = ", ".join(x.get("name", "") for x in r.get("locations") or [])
         levels = " ".join(x.get("name", "") for x in r.get("levels") or [])
-        body = plain(r.get("contents"))
+        body = body_text(r.get("contents"))
         out.append(Job(
             source="themuse", source_id=str(r.get("id")), title=r.get("name", ""),
             company=(r.get("company") or {}).get("name", ""),
@@ -175,7 +175,7 @@ def parse_himalayas(payload: dict) -> list[Job]:
     out = []
     for r in payload.get("jobs") or []:
         restr = ", ".join(r.get("locationRestrictions") or []) or "Worldwide"
-        body = plain(r.get("description") or r.get("excerpt"))
+        body = body_text(r.get("description") or r.get("excerpt"))
         out.append(Job(
             source="himalayas", source_id=str(r.get("guid") or r.get("applicationLink")),
             title=r.get("title", ""), company=r.get("companyName", ""),
@@ -210,7 +210,7 @@ def fetch_himalayas(cfg: dict) -> list[Job]:
 def parse_remotive(payload: dict) -> list[Job]:
     out = []
     for r in payload.get("jobs") or []:
-        body = plain(r.get("description"))
+        body = body_text(r.get("description"))
         lo, hi, period = parse_salary(r.get("salary") or "")
         out.append(Job(
             source="remotive", source_id=str(r.get("id")), title=r.get("title", ""),
@@ -239,7 +239,7 @@ def parse_remoteok(payload: list) -> list[Job]:
     for r in payload or []:
         if not isinstance(r, dict) or "position" not in r:
             continue
-        body = plain(r.get("description"))
+        body = body_text(r.get("description"))
         out.append(Job(
             source="remoteok", source_id=str(r.get("id")), title=r.get("position", ""),
             company=r.get("company", ""), url=r.get("url", ""), apply_url=r.get("apply_url") or r.get("url", ""),
@@ -262,7 +262,7 @@ def fetch_remoteok(cfg: dict) -> list[Job]:
 def parse_jobicy(payload: dict) -> list[Job]:
     out = []
     for r in payload.get("jobs") or []:
-        body = plain(r.get("jobDescription") or r.get("jobExcerpt"))
+        body = body_text(r.get("jobDescription") or r.get("jobExcerpt"))
         out.append(Job(
             source="jobicy", source_id=str(r.get("id")), title=plain(r.get("jobTitle")),
             company=r.get("companyName", ""), url=r.get("url", ""), apply_url=r.get("url", ""),
@@ -297,7 +297,7 @@ def parse_jooble(payload: dict) -> list[Job]:
     out = []
     for r in payload.get("jobs") or []:
         lo, hi, period = parse_salary(r.get("salary") or "")
-        body = plain(r.get("snippet"))
+        body = body_text(r.get("snippet"))
         out.append(Job(
             source="jooble", source_id=str(r.get("id")), title=plain(r.get("title")),
             company=r.get("company", ""), url=r.get("link", ""), apply_url=r.get("link", ""),

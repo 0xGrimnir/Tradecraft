@@ -1,0 +1,1509 @@
+# Roadmap to hire: the knowledge the roadmap engine (tradecraft/roadmap.py) reasons with.
+#
+# Statuses are judgments against your record in profile.toml:
+#   have     your record clearly shows it
+#   partial  your record shows something adjacent; it needs framing or a small step
+#   sitting  a credential you are already scheduled to sit
+#   missing  your record doesn't show it; there is a way to get it
+#   blocker  something you can't get on your own (an active clearance needs a sponsor)
+#
+# Effort for actions: reframe (today, on the application) | quick (up to about a
+# month) | medium (one to six months) | long (six months or more) | blocker.
+# Times are estimates for part-time effort alongside a full-time job. Certification
+# rules and prices change; every certification action says to check the body's rules.
+#
+# DRAFT, 18 December 2026, like profile.toml. Many "partial" statuses below mean
+# "probably true, but your record doesn't say so". When you confirm one, change it
+# to "have" and add an evidence line.
+
+[roadmap]
+# Degree fields your master's degrees in security stand in for.
+degree_field_ok = 'related|equivalent|similar|any field|secur|cyber|information|computer|technical|engineering|stem|science|technology|mathematics|experience in lieu'
+# Skills never offered as words to mirror (too generic to help).
+keyword_skip = ["communication", "bachelors", "masters", "associate", "cross-functional"]
+
+# Which strand of profile.toml counts when a posting asks for years of a skill,
+# or a number of years where the record has no strand.
+[years_from]
+dfir = "dfir"
+ransomware = "dfir"
+threat-hunting = "threat-hunting"
+edr = "edr"
+soc = "mssp"
+detection-eng = "mssp"
+siem = "siem"
+intel = "intel"
+attack = "attack"
+red-team = "offensive"
+exploit = "exploit"
+ai-llm = "ai"
+agents = "ai"
+ai-security = "ai-security"
+python = "python"
+powershell = "powershell"
+automation = "tooling"
+mentoring = "mentoring"
+consulting = "client-facing"
+healthcare = "healthcare"
+windows = "windows"
+research = "research"
+writing = "research"
+cloud-security = 2           # assumed: Azure, Entra and M365 investigation work
+azure = "m365"
+appsec = 0
+grc = 1                      # assumed: working alongside healthcare compliance programs
+ml = 0
+iso-frameworks = 0
+network-security = 3         # assumed
+malware-re = 4               # assumed: part of the exploit and DFIR years
+
+# Years asks checked before anything else, in this order.
+[[years_rule]]
+pattern = 'people manag|direct reports|manag(e|ing|ed|ement of) (a )?(team|staff|people|analysts|engineers|responders)|supervis|managerial|management experience|leading (a )?team of|line manag'
+skill = "people-mgmt"
+evidence = "people-mgmt"     # no strand yet: your record shows no direct reports. Add one if you've had them.
+area = "managing people"
+action = "lead-visible"
+action_missing = "people-lead"
+soft = 2
+
+[[years_rule]]
+pattern = 'leadership|leading|lead role|technical lead|tech lead|lead (security|incident|engineer)'
+skill = "tech-lead"
+evidence = "ir-lead"
+area = "technical leadership"
+action = "lead-visible"
+soft = 3
+
+# ================================================================ requirements
+
+# ---- education
+[[skill]]
+id = "doctorate"
+label = "Doctorate"
+kind = "degree"
+pattern = 'doctora(te|l degree)|\bph\.?d\b'
+status = "missing"
+status_if_preferred = "partial"
+evidence = "Your record lists master's degrees in security; it leaves any doctorate out"
+action = "doctorate"
+
+[[skill]]
+id = "masters"
+label = "Master's degree"
+kind = "degree"
+pattern = '''master'?s|graduate degree|advanced degree|\bm\.?s\.? in\b'''
+status = "have"
+evidence = "Master's degrees in security"
+
+[[skill]]
+id = "bachelors"
+label = "Bachelor's degree"
+kind = "degree"
+pattern = '''bachelor'?s|\bb\.?s\.?\b|\bb\.?a\.?\b|undergraduate degree|4-year degree|four-year degree|university degree|college degree'''
+status = "have"
+evidence = "Your master's degrees in security build on one"
+superseded_by = ["masters"]
+
+[[skill]]
+id = "associate"
+label = "Associate degree"
+kind = "degree"
+pattern = '''associate'?s degree|associate degree'''
+status = "have"
+evidence = "Master's degrees in security"
+
+# ---- clearance (logistics flags these too)
+[[skill]]
+id = "clearance-active"
+label = "Active security clearance"
+kind = "clearance"
+pattern = 'active (secret|ts|top secret|security|dod) clearance|ts\s*/\s*sci|(hold|possess|maintain|have) an? (active |current )?(secret|top secret|ts|dod) (security )?clearance|clearance (is )?required|polygraph'
+status = "blocker"
+action = "clearance"
+superseded_by = ["clearance-obtain"]
+
+[[skill]]
+id = "clearance-obtain"
+label = "Able to obtain a clearance"
+kind = "clearance"
+pattern = '(ability|able|eligib\w*|willing\w*) to (obtain|get) (and maintain )?(a |an )?(\w+ )?(security )?clearance|clearance eligib'
+status = "partial"
+action = "clearance-obtain"
+
+# ---- certifications
+[[skill]]
+id = "isc2-ai"
+label = "ISC2 AI Security"
+kind = "cert"
+pattern = 'isc2 ai|ai security (certification|certificate|credential)'
+status = "sitting"
+evidence = "Selected for ISC2's AI Security pilot exam; sitting it by 24 January 2027"
+action = "isc2-ai"
+
+[[skill]]
+id = "cissp"
+label = "CISSP"
+kind = "cert"
+pattern = '\bcissp\b'
+status = "missing"
+action = "cissp"
+
+[[skill]]
+id = "cism"
+label = "CISM"
+kind = "cert"
+pattern = '\bcism\b'
+status = "missing"
+action = "cism"
+
+[[skill]]
+id = "ccsp"
+label = "CCSP or CCSK"
+kind = "cert"
+pattern = '\bccsp\b|\bccsk\b'
+status = "missing"
+action = "ccsp"
+
+[[skill]]
+id = "secplus"
+label = "Security+ or another DoD 8140 baseline"
+kind = "cert"
+pattern = 'security\+|comptia|\b8570\b|\b8140\b|iat level|iam level'
+status = "missing"
+action = "secplus"
+
+[[skill]]
+id = "giac"
+label = "GIAC certification"
+kind = "cert"
+pattern = '\bgiac\b|\bgcih\b|\bgcfa\b|\bgcfe\b|\bgrem\b|\bgnfa\b|\bgcti\b|\bgcia\b|\bgcda\b|\bgmon\b|\bgpen\b|\bgxpn\b|\bgcld\b'
+status = "missing"
+action = "giac"
+
+[[skill]]
+id = "oscp"
+label = "OSCP"
+kind = "cert"
+pattern = '\boscp\b|\boffsec\b|\bpnpt\b|\bcrto\b'
+status = "missing"
+action = "oscp"
+
+[[skill]]
+id = "offsec-advanced"
+label = "Advanced OffSec certification (OSEP, OSWE, OSED, OSCE3)"
+kind = "cert"
+pattern = '\bosep\b|\boswe\b|\bosed\b|\bosce3?\b|\bosee\b'
+status = "missing"
+action = "offsec-advanced"
+superseded_by = ["oscp"]
+
+[[skill]]
+id = "ms-sec-cert"
+label = "Microsoft security certification (SC-200, AZ-500)"
+kind = "cert"
+pattern = '\bsc-?200\b|\baz-?500\b|\bsc-?100\b|\bsc-?300\b'
+status = "missing"
+action = "sc200"
+
+[[skill]]
+id = "aws-cert"
+label = "AWS security certification"
+kind = "cert"
+pattern = 'aws certified|aws certification|aws security specialty'
+status = "missing"
+action = "aws-security"
+
+[[skill]]
+id = "audit-cert"
+label = "CISA or CRISC"
+kind = "cert"
+pattern = '\bcisa\b(?! (agency|advisor|alert|kev))|\bcrisc\b|\bcgeit\b'
+status = "missing"
+action = "audit-cert"
+
+[[skill]]
+id = "aigp"
+label = "AIGP (AI governance)"
+kind = "cert"
+pattern = '\baigp\b|iapp|\bcipp\b|\bcipt\b|\bcipm\b'
+status = "missing"
+action = "aigp"
+
+[[skill]]
+id = "aaism"
+label = "ISACA AI certification (AAISM, AAIA)"
+kind = "cert"
+pattern = '\baaism\b|\baaia\b'
+status = "missing"
+action = "aaism"
+
+[[skill]]
+id = "pmp"
+label = "PMP"
+kind = "cert"
+pattern = '\bpmp\b|project management professional'
+status = "missing"
+action = "pmp"
+
+# ---- tools and platforms
+[[skill]]
+id = "edr"
+label = "EDR (SentinelOne)"
+kind = "tool"
+pattern = 'sentinelone|singularity|\bedr\b|\bxdr\b|endpoint detection'
+status = "have"
+evidence = "SentinelOne subject-matter expert across a multi-tenant MSSP console"
+
+[[skill]]
+id = "other-edr"
+label = "CrowdStrike, Defender or another EDR"
+kind = "tool"
+pattern = 'crowdstrike|falcon|defender for endpoint|microsoft defender|defender xdr|carbon black|cortex xdr|trellix|sophos|cybereason'
+status = "partial"
+evidence = "SentinelOne at MSSP scale; the concepts carry over"
+action = "edr-crosswalk"
+
+[[skill]]
+id = "siem"
+label = "SIEM and log analysis (Sentinel, KQL)"
+kind = "tool"
+pattern = '\bsiem\b|microsoft sentinel|azure sentinel|\bkql\b|kusto|log analy'
+status = "have"
+evidence = "Investigations across Microsoft Sentinel and the SentinelOne data lake"
+
+[[skill]]
+id = "splunk"
+label = "Splunk"
+kind = "tool"
+pattern = 'splunk|\bspl\b'
+status = "partial"
+evidence = "You wrote SPL for the NemesIIS rules pack; your record doesn't show Splunk as a daily platform"
+action = "splunk"
+
+[[skill]]
+id = "other-siem"
+label = "Elastic, Chronicle or another SIEM"
+kind = "tool"
+pattern = 'elastic|\belk\b|chronicle|google secops|qradar|sumo logic|exabeam|securonix|logscale|panther'
+status = "partial"
+evidence = "Sentinel and KQL; the query concepts carry over"
+action = "siem-crosswalk"
+
+[[skill]]
+id = "soar"
+label = "SOAR and security automation"
+kind = "tool"
+pattern = '\bsoar\b|tines|xsoar|swimlane|torq|phantom|security automation|playbook automation'
+status = "partial"
+evidence = "You build your own automation in Python and PowerShell"
+action = "soar"
+
+[[skill]]
+id = "dfir-tools"
+label = "Forensic tools (Velociraptor, KAPE, X-Ways, Axiom and the like)"
+kind = "tool"
+pattern = 'velociraptor|\bkape\b|x-ways|encase|\bftk\b|axiom|autopsy|plaso|log2timeline|timesketch|cyber triage|eric zimmerman|\bredline\b|f-response|magnet'
+status = "partial"
+evidence = "Fifteen years of DFIR; your record doesn't name the tools"
+action = "name-tools"
+
+[[skill]]
+id = "memory-forensics"
+label = "Memory forensics"
+kind = "domain"
+pattern = 'memory (forensics|analysis|acquisition)|volatility|\brekall\b'
+status = "partial"
+evidence = "DFIR practitioner; your record doesn't name memory work"
+action = "name-tools"
+
+[[skill]]
+id = "network-forensics"
+label = "Network forensics and traffic analysis"
+kind = "domain"
+pattern = 'network (forensics|traffic analysis|security monitoring)|\bpcap\b|packet (capture|analysis)|wireshark|\bzeek\b|suricata|netflow|\bids\b|\bips\b'
+status = "partial"
+evidence = "DFIR practitioner; your record doesn't name network forensics"
+action = "name-tools"
+
+[[skill]]
+id = "malware-re"
+label = "Malware analysis and reverse engineering"
+kind = "domain"
+pattern = 'malware (analysis|analyst|reverse)|reverse engineer|\bida( pro)?\b|ghidra|binary ninja|x64dbg|windbg|disassembl|decompil'
+status = "partial"
+evidence = "Exploit work in your offensive years; your record doesn't name reverse engineering"
+action = "re-proof"
+
+[[skill]]
+id = "detection-code"
+label = "Sigma, YARA and detection-as-code"
+kind = "tool"
+pattern = '\bsigma\b|\byara\b|detection[- ]as[- ]code|detection rules?|\bsnort\b'
+status = "have"
+evidence = "NemesIIS ships a detection rules pack in Sigma, KQL, SPL and Suricata"
+
+[[skill]]
+id = "python"
+label = "Python"
+kind = "tool"
+pattern = '\bpython\b'
+status = "have"
+evidence = "Python security tooling since at least 2017 (apk-extractor, bec-triage, Tradecraft)"
+
+[[skill]]
+id = "powershell"
+label = "PowerShell"
+kind = "tool"
+pattern = 'powershell'
+status = "have"
+evidence = "PowerShell investigation tooling, including NemesIIS"
+
+[[skill]]
+id = "scripting"
+label = "Scripting (generic)"
+kind = "tool"
+pattern = 'scripting (language|skills|experience)|scripting languages?|programming languages?|coding (skills|experience)|write code|software development'
+status = "have"
+evidence = "Python and PowerShell tooling, several public repositories"
+
+[[skill]]
+id = "low-level"
+label = "C, C++ or assembly"
+kind = "tool"
+pattern = '\bc/c\+\+|\bc\+\+|\bc,|\bassembly\b|\basm\b|\bx86\b|\bx64\b|\barm64\b'
+status = "partial"
+evidence = "Exploit work in your offensive years; your record doesn't name the languages"
+action = "name-langs"
+
+[[skill]]
+id = "go-rust"
+label = "Go or Rust"
+kind = "tool"
+pattern = '\bgolang\b|\bgo\b(?= ?(?:,|/|or|and))|\brust\b'
+status = "missing"
+action = "go-rust"
+
+[[skill]]
+id = "web-langs"
+label = "JavaScript or TypeScript"
+kind = "tool"
+pattern = 'javascript|typescript|node\.?js'
+status = "partial"
+evidence = "Your public sites and tools include JavaScript"
+action = "name-langs"
+
+[[skill]]
+id = "sql"
+label = "SQL"
+kind = "tool"
+pattern = '\bsql\b|postgres|mysql'
+status = "partial"
+evidence = "KQL and data lake queries; SQL is close kin"
+action = "sql"
+
+[[skill]]
+id = "git"
+label = "Git and GitHub"
+kind = "tool"
+pattern = '\bgit\b|github|gitlab|version control'
+status = "have"
+evidence = "Public repositories under 0xGrimnir"
+
+[[skill]]
+id = "linux"
+label = "Linux"
+kind = "tool"
+pattern = '\blinux\b|\bbash\b|\bunix\b|shell scripting'
+status = "partial"
+evidence = "DFIR and offensive work; your record doesn't name Linux depth"
+action = "name-tools"
+
+[[skill]]
+id = "azure"
+label = "Azure, Entra ID and Microsoft 365"
+kind = "tool"
+pattern = '\bazure\b|\bentra\b|microsoft 365|\bm365\b|office 365|\bo365\b|exchange online'
+status = "have"
+evidence = "Business email compromise investigations in Microsoft 365 and Entra ID; Microsoft Sentinel"
+
+[[skill]]
+id = "aws"
+label = "AWS"
+kind = "tool"
+pattern = '\baws\b|amazon web services|cloudtrail|guardduty'
+status = "missing"
+action = "aws-security"
+
+[[skill]]
+id = "gcp"
+label = "Google Cloud"
+kind = "tool"
+pattern = '\bgcp\b|google cloud'
+status = "missing"
+action = "gcp"
+
+[[skill]]
+id = "containers"
+label = "Kubernetes and containers"
+kind = "tool"
+pattern = 'kubernetes|\bk8s\b|container security|\bdocker\b|\beks\b|\baks\b|\bgke\b'
+status = "missing"
+action = "k8s"
+
+[[skill]]
+id = "iac"
+label = "Infrastructure as code"
+kind = "tool"
+pattern = 'terraform|infrastructure as code|\biac\b|cloudformation|pulumi|ansible'
+status = "missing"
+action = "iac"
+
+[[skill]]
+id = "servicenow"
+label = "ServiceNow"
+kind = "tool"
+pattern = 'servicenow'
+status = "have"
+evidence = "Case work in ServiceNow"
+
+[[skill]]
+id = "offensive-tools"
+label = "Offensive tooling (Burp, Cobalt Strike, Metasploit, BloodHound)"
+kind = "tool"
+pattern = 'burp|cobalt strike|metasploit|bloodhound|\bsliver\b|mythic|impacket|\bc2\b|command and control framework'
+status = "partial"
+evidence = "Eight-plus years of red team work; your record doesn't name the tools"
+action = "name-tools"
+
+[[skill]]
+id = "ml"
+label = "Machine learning (model training, PyTorch and the like)"
+kind = "domain"
+pattern = 'machine learning|\bml\b(?! security)|pytorch|tensorflow|scikit|model training|train(ing)? models|deep learning|data science|neural network'
+status = "missing"
+action = "ml-foundations"
+
+[[skill]]
+id = "ai-llm"
+label = "LLMs and generative AI"
+kind = "domain"
+pattern = '\bllms?\b|large language model|generative ai|\bgenai\b|foundation models?|gpt|claude|openai|anthropic'
+status = "have"
+evidence = "Primary AI subject-matter expert for an MSSP's security services department"
+
+[[skill]]
+id = "agents"
+label = "AI agents, RAG and MCP"
+kind = "domain"
+pattern = 'agentic|ai agents?|\bagents?\b(?= (built|that|workflows?|systems?))|\brag\b|retrieval[- ]augmented|\bmcp\b|model context protocol|langchain|llamaindex|vector (database|store)'
+status = "have"
+evidence = "Builds AI-assisted tooling and MCP work in Python"
+
+[[skill]]
+id = "ai-redteam-tools"
+label = "AI red-teaming tools (garak, PyRIT, promptfoo)"
+kind = "tool"
+pattern = 'garak|pyrit|promptfoo|counterfit|art toolbox|adversarial robustness toolbox'
+status = "missing"
+action = "ai-redteam"
+
+[[skill]]
+id = "mlops"
+label = "MLOps"
+kind = "domain"
+pattern = '\bmlops\b|model (deployment|serving|pipeline)|ml pipelines?|ml platform'
+status = "missing"
+action = "mlops"
+
+# ---- domains
+[[skill]]
+id = "dfir"
+label = "Incident response and digital forensics"
+kind = "domain"
+pattern = 'incident respon|digital forensic|\bdfir\b|forensic (analys|investigat|examin)|breach (respon|investigat)|compromise assessment|incident handl'
+status = "have"
+evidence = "Principal DFIR contact and subject-matter expert at Clearwater; DFIR work before that"
+
+[[skill]]
+id = "ransomware"
+label = "Ransomware and intrusion response"
+kind = "domain"
+pattern = 'ransomware|intrusion (response|analysis)|extortion|business email compromise|\bbec\b'
+status = "have"
+evidence = "MSSP incident response, including business email compromise in Microsoft 365"
+
+[[skill]]
+id = "ir-program"
+label = "IR plans, playbooks and tabletop exercises"
+kind = "domain"
+pattern = 'tabletop|ir plans?|incident response plans?|playbooks?|runbooks?|ir program|incident response program'
+status = "partial"
+evidence = "DFIR lead at an MSSP; your record doesn't name plans or tabletops you've written"
+action = "ir-program"
+
+[[skill]]
+id = "threat-hunting"
+label = "Threat hunting"
+kind = "domain"
+pattern = 'threat hunt|\bhunting\b|hypothesis[- ]driven'
+status = "have"
+evidence = "Threat hunting with SentinelOne Deep Visibility across many client tenants"
+
+[[skill]]
+id = "soc"
+label = "Security operations and MSSP work"
+kind = "domain"
+pattern = '\bsoc\b|security operations|\bmssp\b|\bmdr\b|managed (security|detection)|security monitoring|alert triage|triage'
+status = "have"
+evidence = "Seven years of security operations at a managed security service provider"
+
+[[skill]]
+id = "detection-eng"
+label = "Detection engineering"
+kind = "domain"
+pattern = 'detection engineer|detection (content|logic|development)|writ(e|ing) detections|detection coverage|use[- ]case development|correlation rules'
+status = "have"
+evidence = "Wrote the NemesIIS detection rules pack (Sigma, KQL, SPL, Suricata); security operations at an MSSP"
+
+[[skill]]
+id = "intel"
+label = "Threat intelligence"
+kind = "domain"
+pattern = 'threat intel|\bcti\b|threat actor|threat landscape|intelligence (analys|report|lifecycle)|\bosint\b|diamond model'
+status = "have"
+evidence = "Threat intelligence as part of MSSP security operations"
+
+[[skill]]
+id = "attack"
+label = "MITRE ATT&CK"
+kind = "domain"
+pattern = 'mitre att&?ck|\bttps\b|kill chain|adversary behaviou?r'
+status = "have"
+evidence = "Working DFIR and threat intelligence practitioner"
+
+[[skill]]
+id = "red-team"
+label = "Red teaming and penetration testing"
+kind = "domain"
+pattern = 'red team|penetration test|\bpentest|offensive security|adversary emulation|ethical hack|purple team|attack simulation'
+status = "have"
+evidence = "More than 8 years of red team, exploit and DFIR work before Clearwater"
+
+[[skill]]
+id = "exploit"
+label = "Exploit development and vulnerability research"
+kind = "domain"
+pattern = 'exploit (dev|development|writing)|vulnerability research|0-?day|zero[- ]day|fuzzing|vulnerability discovery'
+status = "have"
+evidence = "Exploit work during 8+ years of offensive roles"
+
+[[skill]]
+id = "windows"
+label = "Windows internals and Active Directory"
+kind = "domain"
+pattern = 'windows (internals|forensics|event|security|artifacts)|active directory|event logs?|registry|\bntfs\b|sysmon|kerberos'
+status = "have"
+evidence = "Windows and IIS investigation work; author of NemesIIS"
+
+[[skill]]
+id = "mac-mobile"
+label = "macOS or mobile forensics"
+kind = "domain"
+pattern = 'macos|mac os|\bios\b|android|mobile (forensics|device)|cellebrite'
+status = "partial"
+evidence = "apk-extractor (Android app extraction); your record doesn't name macOS or mobile forensics"
+action = "name-tools"
+
+[[skill]]
+id = "identity"
+label = "Identity security and IAM"
+kind = "domain"
+pattern = 'identity (security|and access|threat)|\biam\b|\bokta\b|\bsso\b|privileged access|\bpam\b|conditional access|oauth'
+status = "partial"
+evidence = "Identity compromise investigations in Entra ID and Microsoft 365"
+action = "identity-frame"
+
+[[skill]]
+id = "cloud-security"
+label = "Cloud security"
+kind = "domain"
+pattern = 'cloud security|cloud (incident|forensics|detection|native)|\bcspm\b|\bcnapp\b|\bcwpp\b|multi-cloud'
+status = "partial"
+evidence = "Azure, Entra and Microsoft 365 investigation work; no AWS or GCP on your record"
+action = "aws-security"
+
+[[skill]]
+id = "appsec"
+label = "Application and product security"
+kind = "domain"
+pattern = 'application security|appsec|product security|secure (code|coding|sdlc|development)|code review|\bsast\b|\bdast\b|\bsdlc\b|software supply chain'
+status = "missing"
+action = "appsec"
+
+[[skill]]
+id = "threat-modeling"
+label = "Threat modeling"
+kind = "domain"
+pattern = 'threat model|\bstride\b|attack trees?'
+status = "partial"
+evidence = "Red team and DFIR work; your record doesn't name threat models you've led"
+action = "threat-model-frame"
+
+[[skill]]
+id = "vuln-mgmt"
+label = "Vulnerability management"
+kind = "domain"
+pattern = 'vulnerability management|tenable|qualys|nessus|rapid7|patch management|\bcvss\b|\bkev\b'
+status = "partial"
+evidence = "Offensive and MSSP work touch it; your record doesn't show running a program"
+action = "vuln-mgmt"
+
+[[skill]]
+id = "network-security"
+label = "Network security"
+kind = "domain"
+pattern = 'network security|firewalls?|palo alto|fortinet|\bvpn\b|segmentation|zero trust'
+status = "partial"
+evidence = "Offensive and DFIR work; your record doesn't name network security depth"
+action = "name-tools"
+
+[[skill]]
+id = "grc"
+label = "Security frameworks (NIST CSF, 800-61)"
+kind = "domain"
+pattern = 'nist csf|cybersecurity framework|nist 800-61|nist sp 800-61|risk (assessment|management)|security controls'
+status = "partial"
+evidence = "Incident response under NIST guidance at a healthcare-focused MSSP"
+action = "frameworks-frame"
+
+[[skill]]
+id = "iso-frameworks"
+label = "Compliance frameworks (ISO 27001, SOC 2, 800-53, PCI)"
+kind = "domain"
+pattern = 'iso 27001|iso/iec 27001|soc 2|soc2|800-53|pci[- ]dss|\bpci\b|\bnydfs\b|\bsox\b|cis controls'
+status = "missing"
+action = "frameworks"
+
+[[skill]]
+id = "fedramp"
+label = "FedRAMP, CMMC or federal frameworks"
+kind = "domain"
+pattern = 'fedramp|\bcmmc\b|800-171|\bfisma\b|\bdfars\b|\bitar\b'
+status = "missing"
+action = "fedramp"
+
+[[skill]]
+id = "healthcare"
+label = "Healthcare security and HIPAA"
+kind = "domain"
+pattern = '\bhipaa\b|health ?care|\bphi\b|hitrust|hospital|health system'
+status = "have"
+evidence = "Security operations and incident response for healthcare-sector clients"
+
+[[skill]]
+id = "ics"
+label = "OT and ICS security"
+kind = "domain"
+pattern = '\bics\b|\bot security\b|operational technology|\bscada\b|industrial control'
+status = "missing"
+action = "ics"
+
+[[skill]]
+id = "ai-security"
+label = "Securing AI systems (prompt injection, model and agent security)"
+kind = "domain"
+pattern = 'ai security|llm security|security of ai|prompt injection|jailbreak|ai red[- ]?team|adversarial (ml|machine learning|ai)|owasp (top 10 for llm|genai|llm)|mitre atlas|model (security|theft|poisoning)|data poisoning|securing (ai|llms?|agents?)|agent(ic)? security'
+status = "partial"
+evidence = "AI SME for a security department and ISC2 AI Security pilot candidate; no published AI security work yet"
+action = "ai-security-proof"
+
+[[skill]]
+id = "ai-governance"
+label = "AI governance frameworks (NIST AI RMF, EU AI Act)"
+kind = "domain"
+pattern = 'nist ai rmf|ai risk management framework|eu ai act|responsible ai|ai governance|trustworthy ai|ai (risk|policy|ethics) (framework|program)'
+status = "partial"
+evidence = "Owns AI adoption questions for a security department; no governance framework work on your record"
+action = "ai-gov-frameworks"
+
+[[skill]]
+id = "iso42001"
+label = "ISO/IEC 42001"
+kind = "domain"
+pattern = '42001'
+status = "missing"
+action = "iso42001"
+
+[[skill]]
+id = "crypto"
+label = "Cryptography and post-quantum readiness"
+kind = "domain"
+pattern = 'post[- ]quantum|\bpqc\b|quantum[- ]safe|cryptograph|\bpki\b|\btls\b'
+status = "have"
+evidence = "Author of PostCurve, an open-source post-quantum readiness scanner"
+
+[[skill]]
+id = "automation"
+label = "Security tooling and automation"
+kind = "domain"
+pattern = 'automat(e|ion|ing)|build(ing)? (internal )?tools|tool(ing)? development|security engineering'
+status = "have"
+evidence = "Builds and publishes security tools: NemesIIS, PostCurve, bec-triage, Chronicor"
+
+[[skill]]
+id = "research"
+label = "Research and publication"
+kind = "domain"
+pattern = 'publish(ed)? research|research (publications?|papers?)|white ?papers?|peer[- ]reviewed|blog posts?|original research|publications'
+status = "have"
+evidence = "Published the NemesIIS whitepaper; ORCID-registered researcher, HeaLSS co-author (Zenodo DOI), founder of The Silent Years Project"
+
+# ---- leadership and ways of working
+[[skill]]
+id = "people-mgmt"
+label = "Managing people"
+kind = "leadership"
+pattern = 'people manag|direct reports|manag(e|ing) (a )?(team|staff|analysts|engineers|responders)|performance (reviews|management)|build(ing)? and lead(ing)? (a |the )?team|hire,? (develop|train)|hiring (and|,) (developing|training|mentoring)'
+status = "partial"
+evidence = "Mentoring and incident leadership; your record shows no direct reports"
+action = "lead-visible"
+
+[[skill]]
+id = "mentoring"
+label = "Mentoring and developing analysts"
+kind = "leadership"
+pattern = 'mentor|coach|develop(ing)? (junior|analysts|talent|engineers)|grow(ing)? (the )?team|upskill|knowledge transfer'
+status = "have"
+evidence = "Mentors Clearwater's analysts as part of the principal role"
+
+[[skill]]
+id = "tech-lead"
+label = "Technical leadership"
+kind = "leadership"
+pattern = 'technical lead|tech lead|technical leadership|subject[- ]matter expert|\bsme\b|escalation point|incident command|lead investigations'
+status = "have"
+evidence = "DFIR subject-matter expert and escalation point on client incidents"
+
+[[skill]]
+id = "budget"
+label = "Budget and vendor ownership"
+kind = "leadership"
+pattern = 'budget|\bp&l\b|vendor (management|selection|relationships)|procurement'
+status = "missing"
+action = "budget"
+
+[[skill]]
+id = "projects"
+label = "Program and project management"
+kind = "leadership"
+pattern = 'project management|program management|manag(e|ing) (projects|programs|initiatives)|deliver (projects|programs)|roadmaps?'
+status = "partial"
+evidence = "You run your own projects end to end (several shipped tools); frame them as programs"
+action = "projects-frame"
+
+[[skill]]
+id = "strategy"
+label = "Security strategy"
+kind = "leadership"
+pattern = 'security strategy|strategic (planning|direction|vision)|set (the )?(technical )?direction|long[- ]term vision|strategic roadmap'
+status = "partial"
+evidence = "Primary AI SME for the department; your record doesn't show a strategy you set"
+action = "strategy-frame"
+
+[[skill]]
+id = "exec-comms"
+label = "Executive and board communication"
+kind = "leadership"
+pattern = 'executive (presence|communication|stakeholders|leadership|audiences?)|board[- ]level|c-suite|senior leadership|brief(ing)? (executives|leadership)'
+status = "partial"
+evidence = "Client incident calls with client stakeholders; your record doesn't show executive briefings"
+action = "exec-brief"
+
+[[skill]]
+id = "consulting"
+label = "Client-facing and consulting work"
+kind = "leadership"
+pattern = 'client[- ]facing|customer[- ]facing|consult(ing|ative)|advisory|engagement (lead|manager)|trusted advisor|retainer'
+status = "have"
+evidence = "MSSP client incident calls with client stakeholders"
+
+[[skill]]
+id = "cross-functional"
+label = "Cross-functional work"
+kind = "leadership"
+pattern = 'cross[- ]functional|partner (with|closely)|collaborate (with|across)|work closely with'
+status = "have"
+evidence = "Works across analysts, clients and departments as the DFIR and AI SME"
+
+[[skill]]
+id = "on-call"
+label = "On-call and incident pressure"
+kind = "leadership"
+pattern = 'on[- ]call|24x7|24/7|after[- ]hours|high[- ]pressure|fast[- ]paced'
+status = "have"
+evidence = "Incident response at an MSSP"
+
+[[skill]]
+id = "speaking"
+label = "Public speaking and conference talks"
+kind = "leadership"
+pattern = 'public speaking|conference (talks?|presentations?|speaker)|speak(ing)? at|present(ed|ing)? at (conferences|industry)|thought leadership|evangel'
+status = "partial"
+evidence = "Public tools and a published whitepaper; no conference talks on your record"
+action = "talk"
+
+[[skill]]
+id = "writing"
+label = "Technical writing"
+kind = "leadership"
+pattern = 'technical writing|written communication|report writing|writ(e|ing) (reports|documentation)|documentation'
+status = "have"
+evidence = "Investigation reports as DFIR lead; public READMEs and a co-authored study"
+
+[[skill]]
+id = "communication"
+label = "Communication"
+kind = "soft"
+pattern = 'communication skills|communicat(e|or)|interpersonal|verbal and written|written and verbal|explain (complex|technical)'
+status = "have"
+evidence = "Explains incidents to client stakeholders during active investigations"
+
+# ================================================================ actions
+
+[[action]]
+id = "years-short"
+title = "Close the years gap"
+effort = "long"
+time = "Depends on the gap"
+steps = "The posting asks for more years in this area than your record shows. If the area overlaps work you did under another name, say so in the application. Otherwise treat this posting as a target for later."
+
+[[action]]
+id = "degree-field"
+title = "Bridge the degree field"
+effort = "reframe"
+time = "Today"
+steps = "Where a posting names a specific degree field, your master's degrees in security usually stand in, especially with 'or related field' or 'or equivalent experience'. Name the degrees plainly in education."
+
+[[action]]
+id = "doctorate"
+title = "A doctorate is asked for"
+effort = "long"
+time = "Years"
+steps = "Where a doctorate is preferred, your master's degrees and 15 years of practice usually carry the screen; say so in the cover note. Where it is required (research scientist seats), treat the posting as a long-term target unless you return to doctoral study."
+
+[[action]]
+id = "clearance"
+title = "Needs an active clearance"
+effort = "blocker"
+time = "Only an employer can sponsor one"
+steps = "You can't apply for a clearance yourself. Look for the same employer's roles that say 'ability to obtain', which can lead to a sponsored clearance, and skip postings that require one active on day one."
+
+[[action]]
+id = "clearance-obtain"
+title = "Confirm you can obtain a clearance"
+effort = "reframe"
+time = "Today"
+steps = "These postings sponsor the clearance. Eligibility usually means U.S. citizenship and a background you are comfortable having investigated. Say in the application that you are able and willing to obtain one."
+
+[[action]]
+id = "isc2-ai"
+title = "List ISC2 AI Security as in progress"
+effort = "reframe"
+time = "Today, then the exam by 24 January 2027"
+steps = "Add 'ISC2 AI Security (pilot exam candidate, January 2027)' under certifications. Being one of the pilot candidates is itself worth a line."
+
+[[action]]
+id = "cissp"
+title = "Earn the CISSP"
+effort = "medium"
+time = "About one to three months of study"
+steps = "Your years clear the experience requirement several times over, so this is study and one exam. It is the certification senior security postings ask for most. Check ISC2's current exam and endorsement rules before you book."
+
+[[action]]
+id = "cism"
+title = "Earn the CISM"
+effort = "medium"
+time = "About two to three months"
+steps = "ISACA's management credential. Its experience rule asks for years in security management specifically; check whether your lead and mentoring work counts before you invest in it. Worth it mainly for the manager track."
+
+[[action]]
+id = "ccsp"
+title = "Earn a cloud security credential (CCSK first, CCSP later)"
+effort = "medium"
+time = "CCSK in a few weeks; CCSP in two to three months"
+steps = "The CCSK has no experience requirement and is a fast signal. The CCSP has a cloud-experience requirement; check ISC2's rules against your Azure work."
+
+[[action]]
+id = "secplus"
+title = "Pass Security+ for DoD 8140 postings"
+effort = "quick"
+time = "A few weeks"
+steps = "Below your level, but federal and defense contractor postings use it as a baseline checkbox. Only worth it if you want those postings."
+
+[[action]]
+id = "giac"
+title = "Earn a GIAC certification (GCFA or GCIH first)"
+effort = "medium"
+time = "Two to four months"
+steps = "GIAC is what DFIR and IR postings name most. GCFA matches your work directly. GIAC sells the exam without the SANS course; with your background, self-study for the exam alone is realistic. Check current prices; employers often pay."
+
+[[action]]
+id = "oscp"
+title = "Earn the OSCP"
+effort = "medium"
+time = "Two to four months"
+steps = "Your red team years make the material familiar; the cert makes them visible to screeners. Worth it mainly if you want offensive or purple-team postings."
+
+[[action]]
+id = "offsec-advanced"
+title = "Earn an advanced OffSec certification"
+effort = "long"
+time = "Six months or more"
+steps = "OSEP or OSED after the OSCP. Only worth it for senior offensive roles."
+
+[[action]]
+id = "sc200"
+title = "Pass SC-200 (Microsoft Security Operations Analyst)"
+effort = "quick"
+time = "Two to four weeks"
+steps = "It tests Sentinel, Defender and KQL, which you use daily, so this is mostly exam familiarity. It puts a Microsoft badge next to work you already do. AZ-500 is the next step if Azure postings keep coming up."
+
+[[action]]
+id = "aws-security"
+title = "Build AWS security depth"
+effort = "medium"
+time = "Two to four months"
+steps = "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof."
+
+[[action]]
+id = "gcp"
+title = "Learn Google Cloud basics"
+effort = "medium"
+time = "One to two months"
+steps = "Lower priority than AWS. Do it only if GCP postings keep coming up in your target families."
+
+[[action]]
+id = "k8s"
+title = "Learn container and Kubernetes security"
+effort = "medium"
+time = "Two to three months"
+steps = "Run a small cluster locally, attack and investigate it, and write up what the logs show. Container forensics is a sought-after niche for DFIR people."
+
+[[action]]
+id = "iac"
+title = "Learn infrastructure as code"
+effort = "medium"
+time = "One to two months"
+steps = "Terraform basics. Mostly needed for security engineering and architecture postings, less for IR and intel."
+
+[[action]]
+id = "edr-crosswalk"
+title = "Map your SentinelOne depth to the EDR they use"
+effort = "quick"
+time = "A week or two"
+steps = "Write 'EDR at MSSP scale (SentinelOne; working knowledge of CrowdStrike Falcon and Microsoft Defender)' only once you've used the other console. CrowdStrike and Microsoft both offer free training; a trial or a lab tenant gets you hands-on time."
+
+[[action]]
+id = "splunk"
+title = "Learn Splunk SPL"
+effort = "quick"
+time = "Two to four weeks"
+steps = "You've already written SPL for the NemesIIS rules pack; say so. Splunk's free training and the Boss of the SOC datasets give you hunting time in Splunk itself, so you can list it as a platform you've used."
+
+[[action]]
+id = "siem-crosswalk"
+title = "Learn the query language of the SIEM they use"
+effort = "quick"
+time = "One to two weeks each"
+steps = "Elastic, Chronicle and the others each have free training and sample data. Your KQL makes this translation rather than new learning."
+
+[[action]]
+id = "soar"
+title = "Show your automation in SOAR terms"
+effort = "quick"
+time = "A week or two"
+steps = "Tines has a free community edition. Rebuild one of your Python triage flows there, and describe your scripts as automation of analyst workflows in the application."
+
+[[action]]
+id = "name-tools"
+title = "Name the tools and platforms you actually use"
+effort = "reframe"
+time = "Today"
+steps = "Your record says what you do but not what you do it with. Screeners and applicant tracking systems match tool names. List the forensic, network and offensive tools you genuinely know in a skills line, and add them to profile.toml so the roadmap counts them."
+
+[[action]]
+id = "name-langs"
+title = "Name the languages you write"
+effort = "reframe"
+time = "Today"
+steps = "If you write C, assembly or JavaScript in your exploit or tooling work, list them. If not, leave them off."
+
+[[action]]
+id = "re-proof"
+title = "Make reverse-engineering work visible"
+effort = "reframe"
+time = "Today, or a few weeks for a write-up"
+steps = "Name the reverse-engineering work from your offensive years if it's real. If you want proof a screener can click, publish one malware teardown on GitHub or a blog. GREM is the credential version, at medium effort."
+
+[[action]]
+id = "detection-as-code"
+title = "Publish detections you've written"
+effort = "quick"
+time = "Two to four weeks"
+steps = "Write a handful of Sigma and YARA rules from cases you've worked, scrubbed of client detail, and publish them on GitHub or as pull requests to SigmaHQ. Tradecraft's Opportunities tab lists SigmaHQ as a named-credit project. Then the record can say 'detection engineering' with a link."
+
+[[action]]
+id = "go-rust"
+title = "Learn Go or Rust"
+effort = "medium"
+time = "Two to three months to working fluency"
+steps = "Go shows up in security engineering and detection platform roles. Port one of your Python tools as the learning project."
+
+[[action]]
+id = "sql"
+title = "Brush up SQL"
+effort = "quick"
+time = "A week or two"
+steps = "KQL gets you most of the way. A short SQL course and one query-heavy write-up are enough to list it."
+
+[[action]]
+id = "ml-foundations"
+title = "Learn machine learning foundations"
+effort = "medium"
+time = "Three to six months"
+steps = "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats."
+
+[[action]]
+id = "ai-redteam"
+title = "Get hands-on with AI red-teaming tools"
+effort = "quick"
+time = "Two to three weeks"
+steps = "Run garak and PyRIT against a local model or one of your own MCP servers and write up the findings. Both projects are on Tradecraft's Opportunities tab for named-credit contributions."
+
+[[action]]
+id = "mlops"
+title = "Learn MLOps basics"
+effort = "medium"
+time = "Two to three months"
+steps = "Mostly needed for AI engineering roles. Low priority unless applied-AI postings become a target."
+
+[[action]]
+id = "ir-program"
+title = "Name the IR plans, playbooks and tabletops you've built"
+effort = "reframe"
+time = "Today"
+steps = "If you've written playbooks or run tabletop exercises for clients, say so with counts. If not, writing one public IR playbook (BEC is your strongest subject) gives you something to point to."
+
+[[action]]
+id = "appsec"
+title = "Build application security depth"
+effort = "medium"
+time = "Three to six months"
+steps = "A different specialty from yours. Worth it only if product-security roles appeal; otherwise skip these postings."
+
+[[action]]
+id = "threat-model-frame"
+title = "Frame your attacker's-eye view as threat modeling"
+effort = "reframe"
+time = "Today"
+steps = "Red team and DFIR experience is threat modeling in practice. If you've assessed systems or AI tools for the department, describe that work as threat models and name the method."
+
+[[action]]
+id = "vuln-mgmt"
+title = "Show vulnerability management experience"
+effort = "quick"
+time = "A few weeks"
+steps = "If you've run vulnerability triage or KEV-driven response for clients, say so. NemesIIS (an IIS vulnerability triage tool) is a concrete example to cite."
+
+[[action]]
+id = "identity-frame"
+title = "Frame BEC work as identity security"
+effort = "reframe"
+time = "Today"
+steps = "Business email compromise investigations are identity-compromise investigations: sign-in logs, OAuth grants and conditional access. Say it in identity terms on identity-heavy postings."
+
+[[action]]
+id = "frameworks-frame"
+title = "Name the frameworks you work within"
+effort = "reframe"
+time = "Today"
+steps = "Name NIST CSF and NIST SP 800-61 where you use them. Healthcare clients mean you've worked alongside HIPAA security programs; say that too."
+
+[[action]]
+id = "frameworks"
+title = "Learn the compliance frameworks"
+effort = "quick"
+time = "A few weeks for working knowledge"
+steps = "Read ISO 27001 and SOC 2 control sets and map them to incidents you've worked. Mostly needed for GRC-flavored postings; for IR and intel seats, working knowledge is enough."
+
+[[action]]
+id = "fedramp"
+title = "Learn the federal frameworks"
+effort = "medium"
+time = "One to three months"
+steps = "FedRAMP and CMMC matter for federal contractors. Only worth it if you target those employers, which often also need a clearance."
+
+[[action]]
+id = "ics"
+title = "OT and ICS security"
+effort = "long"
+time = "Six months or more"
+steps = "A separate specialty. Skip these postings unless OT appeals to you."
+
+[[action]]
+id = "ai-security-proof"
+title = "Publish one piece of AI security work"
+effort = "quick"
+time = "Two to four weeks"
+steps = "Your record shows AI expertise and AI security study, but no public AI security work yet. Pick one: a prompt-injection test harness for MCP servers, a garak run against a local model with a write-up, or a short paper on incident response for AI agents. Put it on GitHub with your name on it. The ISC2 exam plus one public artifact turns 'AI SME' into 'AI security practitioner' for screeners."
+
+[[action]]
+id = "ai-gov-frameworks"
+title = "Learn NIST AI RMF and the EU AI Act"
+effort = "quick"
+time = "Two to three weeks"
+steps = "Read the NIST AI RMF and its Generative AI Profile, and a reliable summary of the EU AI Act's obligations. Then describe the department's AI adoption decisions in those terms."
+
+[[action]]
+id = "iso42001"
+title = "Learn ISO/IEC 42001"
+effort = "medium"
+time = "One to two months"
+steps = "The AI management system standard. A lead implementer or auditor course is the fast route. Worth it for AI governance postings only."
+
+[[action]]
+id = "aigp"
+title = "Earn the AIGP"
+effort = "medium"
+time = "One to two months"
+steps = "IAPP's AI governance credential. It pairs well with ISC2 AI Security for governance-leaning AI roles. Check IAPP's current exam details."
+
+[[action]]
+id = "aaism"
+title = "Earn ISACA's AAISM"
+effort = "long"
+time = "After a CISSP or CISM"
+steps = "ISACA's AI security management credential requires a CISSP or CISM first, so it comes after one of those."
+
+[[action]]
+id = "audit-cert"
+title = "Earn the CISA or CRISC"
+effort = "medium"
+time = "Two to four months"
+steps = "Audit and risk credentials. Only worth it for GRC-track postings."
+
+[[action]]
+id = "pmp"
+title = "Earn the PMP"
+effort = "medium"
+time = "Two to three months"
+steps = "Rarely required in security; listed in some program-manager postings. Check PMI's experience rules first."
+
+[[action]]
+id = "lead-visible"
+title = "Put the leadership you already do on the page"
+effort = "reframe"
+time = "Today"
+steps = "Mentoring analysts, serving as the DFIR escalation point and owning the department's AI questions are leadership. Write them as leadership: who you develop, which decisions you own, which incidents you steered. Where a posting asks for people management, say plainly that you lead through mentoring and incident command."
+
+[[action]]
+id = "people-lead"
+title = "Get formal people leadership"
+effort = "long"
+time = "Six months or more"
+steps = "The posting wants years of direct reports. Ask for a formal lead role (a DFIR practice lead or an analyst team lead) with named people, in writing. Until then, treat manager postings with long management asks as later targets, and apply to lead and principal seats now."
+
+[[action]]
+id = "budget"
+title = "Own a budget line"
+effort = "medium"
+time = "A budget cycle"
+steps = "Ask to own the budget or vendor relationship for one tool or service (a forensic tool, an AI platform). One owned line is enough to answer the question in an interview."
+
+[[action]]
+id = "projects-frame"
+title = "Describe your tools as programs you delivered"
+effort = "reframe"
+time = "Today"
+steps = "You scope, build, ship and maintain your tools alone. On program-heavy postings, describe one as a program: the problem, who used it, what it changed."
+
+[[action]]
+id = "strategy-frame"
+title = "Show a strategy you set"
+effort = "reframe"
+time = "Today"
+steps = "As the department's AI SME you've likely set direction on how analysts use AI. Describe that as strategy: the decision, the options you weighed, the result."
+
+[[action]]
+id = "exec-brief"
+title = "Show executive communication"
+effort = "reframe"
+time = "Today"
+steps = "If you brief client executives during incidents, say so. If you want a sample, write a one-page executive summary of a public incident in your area and keep it ready for interviews."
+
+[[action]]
+id = "talk"
+title = "Give a conference talk"
+effort = "medium"
+time = "One CFP cycle"
+steps = "Turn NemesIIS, bec-triage or PostCurve into a talk and submit it. Tradecraft's Opportunities tab lists open calls for papers and talks with deadlines. Staff and principal postings read a talk as evidence of influence beyond your team."
+
+# ================================================================ positioning
+
+# Résumé lines, true to your record as Claude knows it. Check each before you send it.
+# tags: skill ids each line answers. level: "step-up" lines lead for staff,
+# principal, lead and manager postings.
+
+[[proof]]
+text = "Principal contact and subject-matter expert for digital forensics and incident response at a managed security service provider, engaged on every DFIR matter the practice handles."
+tags = ["dfir", "tech-lead", "soc", "consulting", "ransomware"]
+level = "step-up"
+
+[[proof]]
+text = "Primary AI subject-matter expert for the Managed Security Services department, the point of contact for how the department adopts and uses AI."
+tags = ["ai-llm", "agents", "strategy", "ai-security", "ai-governance", "tech-lead"]
+level = "step-up"
+
+[[proof]]
+text = "SentinelOne subject-matter expert across a multi-tenant MSSP console covering a large number of client sites."
+tags = ["edr", "other-edr", "soc", "threat-hunting", "tech-lead"]
+level = "any"
+
+[[proof]]
+text = "Hunt across client environments with SentinelOne Deep Visibility, the SentinelOne data lake and Microsoft Sentinel."
+tags = ["threat-hunting", "siem", "edr", "attack", "intel"]
+level = "any"
+
+[[proof]]
+text = "Mentor the analyst team as part of the principal role, developing analysts' investigation skills."
+tags = ["mentoring", "people-mgmt", "tech-lead", "communication"]
+level = "step-up"
+
+[[proof]]
+text = "Serve as DFIR escalation point on client incident calls, working directly with client stakeholders during active investigations."
+tags = ["dfir", "consulting", "exec-comms", "on-call", "communication", "tech-lead", "cross-functional"]
+level = "step-up"
+
+[[proof]]
+text = "Investigate business email compromise and identity compromise in Microsoft 365 and Entra ID; wrote bec-triage, an open-source M365 BEC investigation kit."
+tags = ["ransomware", "azure", "identity", "dfir", "automation", "python", "cloud-security"]
+level = "any"
+
+[[proof]]
+text = "More than eight years of red team, exploit and DFIR work before joining Clearwater, so investigations start from how the attacker operated."
+tags = ["red-team", "exploit", "dfir", "threat-modeling", "offensive-tools", "malware-re"]
+level = "any"
+
+[[proof]]
+text = "Wrote and published NemesIIS, a read-only PowerShell triage tool for the IIS2Bleed vulnerability, with a detection rules pack (Sigma, KQL, SPL, Suricata) and a whitepaper."
+tags = ["powershell", "windows", "automation", "vuln-mgmt", "dfir", "intel", "detection-code", "detection-eng", "splunk", "research", "writing"]
+level = "any"
+
+[[proof]]
+text = "Built PostCurve, a free, open-source scanner for post-quantum cryptography exposure."
+tags = ["crypto", "python", "automation", "research", "projects"]
+level = "any"
+
+[[proof]]
+text = "Build Python and PowerShell tooling for security operations, from triage scripts to an investigation notebook (Chronicor) used during live cases."
+tags = ["python", "powershell", "automation", "scripting", "soar", "projects", "git"]
+level = "any"
+
+[[proof]]
+text = "Selected as an ISC2 AI Security pilot exam candidate (exam January 2027)."
+tags = ["isc2-ai", "ai-security", "ai-governance"]
+level = "any"
+
+[[proof]]
+text = "Security operations and incident response for healthcare-sector clients, working within HIPAA security requirements."
+tags = ["healthcare", "soc", "grc", "dfir"]
+level = "any"
+
+[[proof]]
+text = "ORCID-registered independent researcher: co-author of the HeaLSS health literacy study (Zenodo DOI) and founder of The Silent Years Project, which screens museum provenance records."
+tags = ["research", "writing", "projects"]
+level = "step-up"
+
+[[proof]]
+text = "Wrote infosec101, public hands-on labs and reading lists for people breaking into security."
+tags = ["mentoring", "writing", "speaking"]
+level = "any"
+
+[[proof]]
+text = "Fifteen years in security across offensive, forensic and operational roles, holding master's degrees in security."
+tags = ["dfir", "red-team", "soc", "masters"]
+level = "any"
+
+# Interview story seeds. Each is a prompt for a story you tell in your own words.
+[[story]]
+title = "A business email compromise from first call to scope"
+seed = "Pick a BEC case: the first signal, how you scoped mailbox and identity access in M365, what you told the client and when, and what changed afterwards."
+tags = ["ransomware", "azure", "identity", "dfir", "consulting"]
+
+[[story]]
+title = "Steering a client incident call"
+seed = "A call where the room was anxious and the facts were thin: how you set the order of work, what you said to the client's leadership, and how you kept analysts focused."
+tags = ["tech-lead", "exec-comms", "consulting", "on-call", "people-mgmt", "communication"]
+
+[[story]]
+title = "Bringing AI into a security department"
+seed = "What you decided as the department's AI SME, what you ruled out and why (including security risks of AI tools), and what analysts do differently now."
+tags = ["ai-llm", "agents", "strategy", "ai-security", "ai-governance"]
+
+[[story]]
+title = "Shipping NemesIIS while a vulnerability was live"
+seed = "Why you built it, the design choice to keep it read-only, the detection rules pack and the whitepaper, and how your director backed releasing it under your own name."
+tags = ["powershell", "windows", "automation", "vuln-mgmt", "intel", "projects"]
+
+[[story]]
+title = "An analyst you developed"
+seed = "One analyst you mentored: where they started, what you taught and how, what they can do now without you."
+tags = ["mentoring", "people-mgmt", "communication"]
+
+[[story]]
+title = "EDR at MSSP scale"
+seed = "Running SentinelOne across many tenants: a policy or detection problem that only shows at scale, and how you handled it."
+tags = ["edr", "other-edr", "soc", "detection-eng", "threat-hunting"]
+
+[[story]]
+title = "Reading an intrusion like the attacker"
+seed = "A case where your red team years let you see the attacker's next move before the evidence showed it."
+tags = ["red-team", "exploit", "threat-hunting", "dfir", "attack", "threat-modeling"]
+
+[[story]]
+title = "A hunt that found something"
+seed = "The hypothesis, the query, what came back, and what you did with it."
+tags = ["threat-hunting", "siem", "intel", "detection-eng", "attack"]
+
+[[story]]
+title = "Building PostCurve"
+seed = "Why post-quantum readiness, how you decided what to check, and what accuracy meant for a scanner people would act on."
+tags = ["crypto", "research", "python", "projects"]
+
+[[story]]
+title = "Independent research outside security"
+seed = "The Silent Years Project or HeaLSS: the question, the data, and how you ran it end to end. It shows you can carry research without an institution behind you."
+tags = ["research", "writing", "projects", "strategy"]
+
+# Job families: the next titles, grouped by kind of work. First pattern that
+# matches the title wins; the last family catches everything else.
+[[family]]
+id = "ai-security"
+label = "AI security"
+pattern = '\b(ai|ml|llm|genai|agentic|agents?|models?|machine learning)\b.{0,40}(secur|red team|safety|threat|trust)|(secur|red team|threat|safety).{0,40}\b(ai|ml|llm|genai|agentic|agents?|models?)\b|\bai safety\b|prompt injection'
+headline = "AI security practitioner with 15 years in security: DFIR and red team background, primary AI subject-matter expert for an MSSP's security services department"
+
+[[family]]
+id = "ai-governance"
+label = "AI governance and risk"
+pattern = 'ai (governance|risk|policy|ethics|assurance|compliance|audit|trust)|responsible ai|model risk|trustworthy ai|chief ai|\bcaio\b'
+headline = "Security practitioner bringing incident response and red team experience to AI risk and governance; ISC2 AI Security pilot candidate"
+
+[[family]]
+id = "dfir"
+label = "Incident response and DFIR"
+pattern = 'incident respon|\bdfir\b|forensic|\bir\b|\bcsirt\b|breach|compromise|malware|reverse engineer'
+headline = "Principal DFIR practitioner: incident response, forensics and threat hunting across a multi-tenant MSSP, 15 years in security"
+
+[[family]]
+id = "intel"
+label = "Threat intelligence, hunting and research"
+pattern = 'threat (intel|hunt|research)|\bcti\b|intelligence|security research|vulnerability research|hunter'
+headline = "Threat hunter and intelligence practitioner with DFIR and red team depth, working across many client environments"
+
+[[family]]
+id = "detection"
+label = "Detection and security operations"
+pattern = 'detection|\bsoc\b|security operations|\bmdr\b|\bedr\b|\bxdr\b|\bsiem\b|\bsoar\b|secops|blue team|purple team|cyber defen'
+headline = "Security operations and EDR specialist: SentinelOne SME at MSSP scale, with incident response and threat hunting depth"
+
+[[family]]
+id = "offensive"
+label = "Offensive security"
+pattern = 'red team|penetration|pentest|offensive|exploit|adversary emulation|ethical hack'
+headline = "Offensive security practitioner with 8+ years of red team and exploit work, now leading DFIR at an MSSP"
+
+[[family]]
+id = "applied-ai"
+label = "Applied AI and AI engineering"
+pattern = '\b(ai|ml|llm|genai|machine learning)\b|agentic|generative|forward deployed'
+headline = "Security engineer who builds AI tooling: primary AI SME for an MSSP's security services department, fluent in Python and PowerShell"
+
+[[family]]
+id = "architecture"
+label = "Security engineering and architecture"
+pattern = 'architect|security engineer|cloud security|product security|application security|appsec|platform security|infrastructure security'
+headline = "Principal security practitioner with incident response and red team depth, who builds and ships security tooling"
+
+[[family]]
+id = "grc"
+label = "Governance, risk and compliance"
+pattern = '\bgrc\b|governance|risk|compliance|audit|privacy'
+headline = "Incident responder who knows which controls fail in practice: 15 years across red team, DFIR and security operations"
+
+[[family]]
+id = "leadership"
+label = "Security leadership"
+pattern = 'ciso|chief|head of|director|\bvp\b|vice president|security manager|program manager|manager'
+headline = "Principal security practitioner and DFIR lead who mentors analysts and serves as an MSSP's AI subject-matter expert"
+
+[[family]]
+id = "other"
+label = "Other security roles"
+pattern = '.'
+headline = "Principal cybersecurity analyst: DFIR, threat hunting, red team and AI, 15 years in security"
+
+# ================================================================ the plan
+# Fixed items, in column order. slot = "quick" or "medium" inserts the computed
+# leverage moves there. if_gap shows an item only when that many step-up
+# postings carry a matching gap. unless_reviewed drops an item once profile.toml
+# says reviewed = true.
+
+[[plan]]
+when = "This week"
+title = "Correct your record"
+why = "Your record was drafted from what Claude knew about your work. Add your certifications, the tools you actually use and any direct reports in profile.toml and roadmap.toml, then set reviewed = true. Every roadmap re-runs from it the next morning."
+unless_reviewed = true
+
+[[plan]]
+when = "This week"
+title = "Lead every application with the headline for its job family"
+why = "Screeners read the top third of a résumé. A headline that names the function at the level of the role tells them what you are before they reach the job titles."
+
+[[plan]]
+when = "This week"
+title = "Put the leadership you already do on the page"
+why = "Managing people is the most common gap in your step-up postings. You mentor analysts, serve as the DFIR escalation point and own the department's AI questions; most applications show none of that as leadership."
+if_gap = 'managing people|people'
+min_jobs = 3
+
+[[plan]]
+when = "This week"
+title = "Mirror each posting's own words"
+why = "Every roadmap lists the exact phrases from the posting that your record supports. Use them as written; applicant tracking systems match words, not meaning."
+
+[[plan]]
+when = "By 24 January 2027"
+title = "Sit the ISC2 AI Security pilot exam"
+why = "It moves every posting that asks for an AI security credential from 'in progress' to 'met', and few people will hold it yet."
+
+[[plan]]
+when = "Next 30 days"
+slot = "quick"
+count = 2
+
+[[plan]]
+when = "This quarter"
+slot = "medium"
+count = 1
+
+[[plan]]
+when = "This quarter"
+title = "Ask for a lead role in writing"
+why = "You already act as the DFIR lead and mentor analysts. A written designation (DFIR practice lead, or lead for the analyst team) turns that into something a reference and a background check can confirm, and it is the shortest path to the manager postings."
+
+[[plan]]
+when = "This quarter"
+title = "Turn one of your tools into a talk"
+why = "Staff and principal postings look for influence beyond your own team. NemesIIS, bec-triage or PostCurve is a ready-made talk; Tradecraft's Opportunities tab lists the open calls."

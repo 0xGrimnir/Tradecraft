@@ -348,6 +348,83 @@ class EndToEnd(unittest.TestCase):
             again = json.loads((out / "ops.json").read_text())
             self.assertTrue(all(first.get(o["id"], o["first_seen"]) == o["first_seen"] for o in again))
             self.assertEqual(len((out / "history.jsonl").read_text().splitlines()), 1)
+            plan = json.loads((out / "roadmap.json").read_text())
+            self.assertEqual(plan["total"], 2)
+            self.assertTrue(all(j["roadmap"]["verdict"] for j in jl))
+
+
+class Fit(unittest.TestCase):
+    def setUp(self):
+        self.profile = pipeline.load_profile_for(CFG)
+
+    def test_record_loads(self):
+        self.assertEqual(self.profile.current_level, "principal")
+        self.assertIn("manager", self.profile.step_up_levels)
+        self.assertTrue(any(e.get("core") for e in self.profile.evidence))
+
+    def test_strengths_and_gaps(self):
+        j = job("Principal Incident Responder", description="Lead DFIR for business email compromise in Microsoft 365. "
+                "SentinelOne experience. CISSP required. AWS a plus.")
+        j.lanes, j.seniority = classify(j.title, j.description), "principal"
+        pipeline.score(j, CFG, self.profile)
+        ids = {s["id"] for s in j.strengths}
+        self.assertTrue({"dfir", "m365", "edr"} <= ids)
+        self.assertTrue(any("CISSP" in g for g in j.gaps))
+        self.assertTrue(any("next steps" in r for r in j.fit_reasons))
+
+
+class Roadmap(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from tradecraft import roadmap
+        cls.rm = roadmap
+        cls.profile = pipeline.load_profile_for(CFG)
+        cls.kb = roadmap.load_kb(ROOT / "roadmap.toml", ROOT / "profile.toml")
+
+    def analyze(self, title, body, seniority="principal"):
+        j = job(title, description=body)
+        j.seniority = seniority
+        j.lanes = classify(title, body) or {"dfir": 1.0}
+        return self.rm.analyze(j, self.kb, self.profile.step_up_levels)
+
+    def test_ready_posting(self):
+        r = self.analyze("Principal Incident Response Analyst",
+                         "Requirements:\n7+ years of experience in information security\nExperience with incident response and digital forensics\n"
+                         "Proficiency in Python or PowerShell\nExperience with EDR tools such as SentinelOne or CrowdStrike")
+        self.assertEqual(r["verdict"], "apply-now", r)
+        self.assertEqual(r["required_met"], r["required_total"])
+
+    def test_either_or_lists(self):
+        r = self.analyze("Staff Security Engineer", "Qualifications:\nStrong Python and at least one of Go, Java, TypeScript, or C/C++\n"
+                         "Certifications such as GCIH, GCFA, CISSP or CISM")
+        gaps = {g["skill"] for g in r["gaps"]}
+        self.assertNotIn("go-rust", gaps)
+        self.assertLessEqual(len(gaps & {"giac", "cissp", "cism"}), 1)
+
+    def test_clearance_and_people(self):
+        r = self.analyze("Manager, Incident Response", "Requirements:\nActive TS/SCI clearance\n5+ years of people management experience", "manager")
+        self.assertEqual(r["verdict"], "not-your-road")
+        labels = [g.get("label", "") for g in r["gaps"]]
+        self.assertTrue(any("managing people" in l for l in labels), labels)
+        r = self.analyze("Lead Threat Hunter", "Requirements:\nAbility to obtain a security clearance\nThreat hunting experience", "lead")
+        self.assertIn("clearance-obtain", {g["skill"] for g in r["gaps"]})
+        self.assertNotIn("clearance-active", {g["skill"] for g in r["gaps"]})
+
+    def test_years_with_alternatives(self):
+        r = self.analyze("Senior Staff AI Security Architect", "Requirements:\n8+ years in security engineering, solutions architecture, or applied ML")
+        self.assertFalse(any(g["skill"].startswith("years-") for g in r["gaps"]), r["gaps"])
+
+    def test_plan_and_reference(self):
+        jobs = []
+        for t in ("Principal Detection Engineer", "Staff AI Security Engineer"):
+            j = job(t, description="Requirements:\n5+ years of experience with AWS\nCISSP required")
+            j.seniority, j.lanes = "staff", classify(t)
+            j.roadmap = self.rm.analyze(j, self.kb, self.profile.step_up_levels)
+            jobs.append(j)
+        agg = self.rm.aggregate(jobs, self.kb, self.profile.step_up_levels, self.profile.focus_lanes)
+        self.assertEqual(agg["step_up_total"], 2)
+        self.assertTrue(agg["plan"] and agg["plan"][0]["items"])
+        self.assertIn("cissp", agg["ref"]["actions"])
 
 
 if __name__ == "__main__":
