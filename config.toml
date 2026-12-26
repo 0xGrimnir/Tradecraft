@@ -124,3 +124,6 @@ hashtags = ["journorequest", "journorequests", "sourcerequest", "prrequest"]
 
 [doctoral]
 file = "curated/doctoral.toml"
+
+[adjunct]
+file = "curated/adjunct.toml"

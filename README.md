@@ -1,6 +1,6 @@
 # Tradecraft
 
-A private desk for building a name in security and AI. It does three things every
+A private desk for building a name in security and AI. It does four things every
 morning:
 
 1. **The opportunity desk.** Calls for papers and talks, journals and DOIs, grants and
@@ -16,6 +16,11 @@ morning:
 3. **Doctoral watch.** The AI, cybersecurity and DBA programs on the list, with each
    program's key pages checked daily for changes, plus a daily research sweep written by
    a scheduled task.
+4. **Adjunct watch.** Part-time teaching posts in cybersecurity and AI security that pass
+   the filters at the top of `curated/adjunct.toml`: remote posts at public and nonprofit
+   secular schools, and on-campus posts only at IU Indianapolis and Purdue in Indianapolis.
+   A second scheduled task searches for new and closed postings each day and keeps the
+   list current.
 
 ## Standing
 
@@ -81,6 +86,7 @@ $env:GITHUB_TOKEN = "..."                       # raises GitHub API limits for a
 python -m tradecraft.pipeline                   # everything
 python -m tradecraft.pipeline --only ops        # the desk only
 python -m tradecraft.pipeline --only himalayas,employers
+python -m tradecraft.pipeline --only adjunct    # the adjunct list only
 python -m unittest discover -s tests -t .
 python site/build.py data _site
 ```
@@ -95,6 +101,9 @@ Any source that fails or lacks a key is skipped and named in `data/run.json`.
   date. Past deadlines drop off on their own; `opens` holds a call that isn't open yet.
 - **A doctoral program:** add a `[[program]]` to `curated/doctoral.toml`; every URL in
   `watch` is checked daily.
+- **An adjunct post:** add a `[[position]]` to `curated/adjunct.toml` with a `checked`
+  date. Use `kind = "lead"` for a school worth approaching that has nothing posted. A
+  posting whose `deadline` has passed is marked on the page and removed by the next sweep.
 
 ## Hosting on GitHub
 

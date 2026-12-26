@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from tradecraft import doctoral, pipeline
+from tradecraft import adjunct, doctoral, pipeline
 from tradecraft.model import Job, infer_clearance, infer_seniority, parse_salary
 from tradecraft.ops import collect, feeds
 from tradecraft.ops.model import KINDS, Opportunity, standing
@@ -278,6 +278,27 @@ class Curated(unittest.TestCase):
         self.assertTrue(all(p["url"].startswith("https://") for p in progs))
         self.assertEqual({p["track"] for p in progs}, {"ai", "cyber", "dba"})
 
+    def test_adjunct_list(self):
+        ps = adjunct.load_positions(ROOT / CFG["adjunct"]["file"])
+        self.assertTrue(ps)
+        self.assertTrue(all(p["url"].startswith("https://") for p in ps))
+        self.assertTrue(all(p["kind"] in adjunct.KINDS for p in ps))
+        self.assertTrue(all(p.get(k) for p in ps for k in ("school", "role", "mode", "status", "checked")))
+        self.assertEqual(len({p["id"] for p in ps}), len(ps))
+        self.assertEqual([p["rank"] for p in ps], sorted(p["rank"] for p in ps))
+
+    def test_adjunct_run(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d)
+            (out / "adjunct_brief.json").write_text(json.dumps({"date": "2026-12-26", "headline": "h", "findings": []}))
+            info = adjunct.run(CFG, ROOT, out, pipeline.now().replace(year=2030))
+            doc = json.loads((out / "adjunct.json").read_text())
+            self.assertEqual(info["positions"], len(doc["positions"]))
+            self.assertEqual(info["postings"] + info["leads"], info["positions"])
+            self.assertEqual(doc["brief"]["headline"], "h")
+            dated = [p for p in doc["positions"] if p.get("deadline")]
+            self.assertTrue(dated and all(p["closed"] for p in dated))
+
     def test_changed_sentences(self):
         old = "The deadline is March 31, 2027 for all applicants. Classes meet online."
         new = "The deadline is April 15, 2027 for all applicants. Classes meet online."
@@ -334,6 +355,8 @@ class EndToEnd(unittest.TestCase):
             jl = json.loads((out / "jobs.json").read_text())
             ops = json.loads((out / "ops.json").read_text())
             doc = json.loads((out / "doctoral.json").read_text())
+            self.assertTrue(json.loads((out / "adjunct.json").read_text())["positions"])
+            self.assertIn("adjunct", info)
             self.assertEqual(sorted(j["title"] for j in jl), ["Senior Incident Response Consultant", "Staff AI Security Engineer"])
             self.assertEqual(jl[0]["title"], "Staff AI Security Engineer")
             kinds = {o["kind"] for o in ops}

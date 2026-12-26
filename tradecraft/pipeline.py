@@ -1,5 +1,5 @@
 """Fetch → normalize → classify → de-duplicate → score → write, then the
-opportunity desk (research, press, boards, side work) and the doctoral watch.
+opportunity desk (research, press, boards, side work), the doctoral watch and the adjunct watch.
 
     python -m tradecraft.pipeline                    # everything, writes data/
     python -m tradecraft.pipeline --only himalayas,employers
@@ -17,7 +17,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import doctoral, fit, roadmap
+from . import adjunct, doctoral, fit, roadmap
 from .model import (SENIOR_PLUS, Job, annualize, infer_clearance, infer_seniority, infer_work_mode, norm_key,
                     parse_salary, stable_id)
 from .net import FetchError
@@ -300,6 +300,10 @@ def run(cfg: dict, out: Path, only: set[str] | None = None) -> dict:
         info["doctoral"] = doctoral.run(cfg, ROOT, out, today)
     elif "doctoral" in prev:
         info["doctoral"] = prev["doctoral"]
+    if "adjunct" in cfg and (not only or "adjunct" in only):
+        info["adjunct"] = adjunct.run(cfg, ROOT, out, today)
+    elif "adjunct" in prev:
+        info["adjunct"] = prev["adjunct"]
     append_history(out, summary)
     (out / "run.json").write_text(json.dumps(info, indent=1))
     return info
@@ -314,7 +318,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="tradecraft")
     ap.add_argument("--config", default=str(ROOT / "config.toml"))
     ap.add_argument("--out", default=str(ROOT / "data"))
-    ap.add_argument("--only", help="comma-separated: job source names, 'employers', 'ops', 'doctoral'")
+    ap.add_argument("--only", help="comma-separated: job source names, 'employers', 'ops', 'doctoral', 'adjunct'")
     a = ap.parse_args(argv)
     info = run(load_config(Path(a.config)), Path(a.out), set(a.only.split(",")) if a.only else None)
     json.dump(info, sys.stdout, indent=1)

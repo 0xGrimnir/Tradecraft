@@ -46,3 +46,12 @@ listed as source networks to join; their queries arrive by email and are not rep
 `curated/doctoral.toml` lists the programs; each `watch` URL is fetched once a day and
 compared with the previous day's text. The daily research sweep is written by a
 scheduled task to `data/doctoral_brief.json`.
+
+## Adjunct watch
+
+`curated/adjunct.toml` lists the adjunct and part-time lecturer posts that pass the
+filters. Most university job pages refuse automated readers, so the pipeline fetches
+none of them. A scheduled task searches each day, rechecks every row against the
+posting itself where the page can be read, and writes what changed to
+`data/adjunct_brief.json`. Each row carries the date it was last checked and what was
+seen.

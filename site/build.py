@@ -2,7 +2,7 @@
 
     python site/build.py data _site
 
-Jobs, the opportunity desk, the doctoral watch, the roadmap plan, run status
+Jobs, the opportunity desk, the doctoral watch, the adjunct watch, the roadmap plan, run status
 and history are inlined as JSON at build time. The per-job roadmaps to hire are
 the one exception: they are written beside the page as roadmaps.json and fetched
 the first time a roadmap is opened, which keeps the page itself light.
@@ -39,6 +39,7 @@ def main(data_dir="data", out_dir="_site"):
     hist_path = data / "history.jsonl"
     history = [json.loads(l) for l in hist_path.read_text().splitlines() if l.strip()] if hist_path.exists() else []
     payload = {"jobs": jobs, "ops": load(data / "ops.json", []), "doctoral": load(data / "doctoral.json", {}),
+               "adjunct": load(data / "adjunct.json", {}),
                "market": load(data / "market.json", {}), "run": load(data / "run.json", {}), "history": history[-120:],
                "roadmap": load(data / "roadmap.json", {})}
     blob = json.dumps(payload, separators=(",", ":")).replace("<", "\\u003c")

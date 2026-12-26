@@ -24,3 +24,10 @@ The site is at `https://0xgrimnir.github.io/tradecraft/`.
 
 A scheduled task runs the doctoral research sweep each day and commits its findings to
 `data/doctoral_brief.json`, which the next refresh publishes.
+
+## The daily adjunct sweep
+
+A second scheduled task runs at 04:07 Eastern. It searches for adjunct and part-time
+lecturer posts in cybersecurity and AI security, rechecks the postings already on the
+list, updates `curated/adjunct.toml` and commits the day's findings to
+`data/adjunct_brief.json`. The refresh at 05:17 publishes both on the Adjunct tab.

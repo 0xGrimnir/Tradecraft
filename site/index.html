@@ -148,7 +148,7 @@ button.cp{font:12px "IBM Plex Mono",monospace;background:none;color:var(--ink);b
 <div class="banner">TRADECRAFT DAILY BRIEF · PREPARED FOR T. L. JONES · PERSONAL</div>
 <!--TRADECRAFT_DATA-->
 <script>
-const D = JSON.parse(document.getElementById('tc-data')?.textContent || '{"jobs":[],"ops":[],"doctoral":{},"market":{},"run":{},"history":[]}');
+const D = JSON.parse(document.getElementById('tc-data')?.textContent || '{"jobs":[],"ops":[],"doctoral":{},"adjunct":{},"market":{},"run":{},"history":[]}');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const today = new Date().toISOString().slice(0, 10);
 const store = {
@@ -212,6 +212,7 @@ const TABS = [
   ['press', 'Press', () => opsIn(['press']).length],
   ['boards', 'Boards', () => opsIn(['boards']).length],
   ['doctoral', 'Doctoral', () => (D.doctoral?.programs || []).length],
+  ['adjunct', 'Adjunct', () => (D.adjunct?.positions || []).length],
   ['sources', 'Sources', () => '']
 ];
 let tab = store.get('tc-tab', 'positions');
@@ -458,6 +459,27 @@ function doctoral() {
       <td class="date">${p.last_changed ? `<span class="tag hot">${fmtDate(p.last_changed)}</span>${(p.changes || []).flatMap(c => c.added).slice(0, 3).map(x => `<p style="font-family:'Source Serif 4',serif;white-space:normal;margin:6px 0 0">+ ${esc(x)}</p>`).join('')}` : '<span style="color:var(--ink2)">no change</span>'}</td></tr>`).join('')}</tbody></table></section>`;
 }
 
+// ---------------------------------------------------------------- adjunct
+function adjunct() {
+  const d = D.adjunct || {}, b = d.brief || {}, ps = (d.positions || []).slice().sort((a, x) => a.rank - x.rank);
+  const open = ps.filter(p => p.kind !== 'lead'), leads = ps.filter(p => p.kind === 'lead');
+  const H = 'font:600 13px \'IBM Plex Sans Condensed\',sans-serif;letter-spacing:.14em;color:var(--ink2)';
+  const row = p => `<tr><td class="num">${p.rank}</td>
+      <td class="t"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.school)}</a><div class="sub">${esc(p.role)}</div>
+        <details class="more"><summary>requirements and notes</summary><p>${esc(p.requires || '')}</p><p>${esc(p.notes || '')}</p><p class="mono" style="font-size:12px;color:var(--ink2)">${p.posting_id ? esc(p.posting_id) + ' · ' : ''}checked ${esc(p.checked || '')}</p></details></td>
+      <td style="font-size:14.5px">${esc(p.focus || '')}</td>
+      <td style="font-size:14.5px">${esc(p.mode || '')}<div style="color:var(--ink2)">${esc(p.level || '')}</div></td>
+      <td style="font-size:14.5px">${esc(p.pay || '')}</td>
+      <td style="font-size:14.5px">${esc(p.status || '')}${p.deadline ? `<div class="mono" style="font-size:12.5px">${p.closed ? '<span class="tag hot">past deadline</span>' : fmtDate(p.deadline) + ' · ' + days(p.deadline) + ' days'}</div>` : ''}</td>
+      <td>${memoSelect(p.id)}</td></tr>`;
+  const table = list => `<table class="list"><thead><tr><th scope="col">#</th><th scope="col">School and role</th><th scope="col">Focus</th><th scope="col">Mode and level</th><th scope="col">Pay</th><th scope="col">Posting status</th><th scope="col">Mine</th></tr></thead><tbody>${list.map(row).join('')}</tbody></table>`;
+  document.getElementById('view').innerHTML = `<section class="reg"><h2 style="${H};margin:0 0 8px">TODAY'S ADJUNCT SWEEP</h2>
+    <div class="prose">${b.date ? `<p style="margin:0;font-size:19px;font-weight:600">${esc(b.headline || '')}</p><p class="mono" style="font-size:12.5px;color:var(--ink2)">${esc(b.date)}</p>${(b.findings || []).map(f => `<p>${esc(f.text || f)}${f.url ? ` <a href="${esc(f.url)}" target="_blank" rel="noopener">Source</a>` : ''}</p>`).join('')}` : '<p class="empty">The first daily sweep runs at 4:07 a.m. Eastern and appears here after the next refresh.</p>'}
+    <p style="color:var(--ink2);font-size:14.5px">The list keeps remote posts at public and nonprofit secular schools, and on-campus posts only at IU Indianapolis and Purdue in Indianapolis. Undergraduate teaching counts. University job pages often refuse automated readers, so each row says what was seen and when.</p></div>
+    <h2 style="${H};margin:28px 0 0">ALL POSTINGS (${open.length})</h2>${open.length ? table(open) : '<p class="empty">No posting passes the filters today.</p>'}
+    ${leads.length ? `<h2 style="${H};margin:28px 0 0">INDIANAPOLIS LEADS, NOTHING POSTED (${leads.length})</h2>${table(leads)}` : ''}</section>`;
+}
+
 // ---------------------------------------------------------------- sources
 function sources() {
   const r = D.run || {};
@@ -465,7 +487,8 @@ function sources() {
   document.getElementById('view').innerHTML = `<section class="reg"><div class="prose"><p>Every list on this site is complete: the pipeline reads each source to the end and keeps everything that passes the rules (senior level and above, remote, US, in a security or AI lane). Nothing is cut for length. Sources that failed or need a key are listed below.</p></div>
     <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">JOB SOURCES</h2><table class="list"><tbody>${rows(r.jobs?.sources)}</tbody></table>
     <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">OPPORTUNITY FEEDS</h2><table class="list"><tbody>${rows(r.ops?.sources)}</tbody></table>
-    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">DOCTORAL WATCH</h2><table class="list"><tbody>${rows(r.doctoral)}</tbody></table></section>`;
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">DOCTORAL WATCH</h2><table class="list"><tbody>${rows(r.doctoral)}</tbody></table>
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">ADJUNCT WATCH</h2><table class="list"><tbody>${rows(r.adjunct)}</tbody></table></section>`;
 }
 
 // ---------------------------------------------------------------- shell
@@ -477,6 +500,7 @@ function render() {
   else if (tab === 'press') { h.textContent = 'Key judgments: press'; opportunities(['press'], 'press', 'All press opportunities', null); }
   else if (tab === 'boards') { h.textContent = 'Key judgments: boards'; opportunities(['boards'], 'boards', 'All boards and committees', 'board'); }
   else if (tab === 'doctoral') { h.textContent = 'Doctoral watch'; doctoral(); }
+  else if (tab === 'adjunct') { h.textContent = 'Adjunct watch'; adjunct(); }
   else { h.textContent = 'Sources and run status'; sources(); }
 }
 document.getElementById('view').addEventListener('change', e => {

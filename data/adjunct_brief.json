@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-26",
+ "headline": "The list opens with 16 postings and two Indianapolis leads. The strongest are UC Berkeley's online cybersecurity lecturer pool, which takes applications until March 4, 2027, and the Johns Hopkins Engineering for Professionals pool, whose listing expires February 25, 2027.",
+ "findings": [
+  {
+   "text": "UC Berkeley's School of Information is taking applications for part-time lecturers in its online Master of Information and Cybersecurity program. The posting pays about $8,181 per section, allows US-based remote work and names AI and machine learning in cybersecurity among its core areas. It asks for four years in the field and two years of teaching in higher education or professional development by the start date.",
+   "url": "https://aprecruit.berkeley.edu/JPF05271"
+  },
+  {
+   "text": "Northeastern's Khoury College lists a part-time lecturer post for its MS in Cybersecurity, with courses in AI and machine learning in cybersecurity and in threat hunting and incident response. A master's degree is required and the rate is $3,939.50 per credit for an instructor with a master's.",
+   "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Part-Time-Lecturer---MS-in-Cybersecurity--Khoury-College-of-Computer-Sciences_R141718"
+  },
+  {
+   "text": "The University of Maryland Global Campus has remote adjunct openings in Digital Forensics and Cyber Investigation and in Cyber Operations. Its SecurityX and AI adjunct posting may have lapsed, so that row is marked for a manual check.",
+   "url": "https://careers.umgc.edu/jobs/north-america-remote/"
+  },
+  {
+   "text": "Neither IU Indianapolis nor Purdue in Indianapolis has an adjunct cybersecurity posting that could be found. IU's academic jobs site refuses automated readers, so posting IU-101691-2026, a new cyber-physical systems security program starting January 1, 2027, needs to be opened by hand.",
+   "url": "https://indiana.peopleadmin.com/postings/35224"
+  },
+  {
+   "text": "Several rows rest on job-board listings because the university's own page could not be read: Arizona, Angelo State, New England College, Excelsior, Park and the two Texas colleges. Their status says so, and the sweep will try the primary pages again tomorrow.",
+   "url": "https://talent.arizona.edu"
+  }
+ ],
+ "added": [],
+ "removed": [],
+ "next_deadlines": [
+  {
+   "position": "Johns Hopkins Engineering for Professionals part-time lecturer listing expires",
+   "date": "2027-02-25"
+  },
+  {
+   "position": "UC Berkeley MICS lecturer pool closes",
+   "date": "2027-03-04"
+  }
+ ]
+}
