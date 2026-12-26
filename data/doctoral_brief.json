@@ -1,22 +1,18 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "headline": "No change today; the nearest deadline is the University at Buffalo online DBA's rolling Spring cutoff of January 10, 2027, followed by Augusta University's March 31, 2027 standard deadline for the PhD in Intelligence, Defense and Cybersecurity Policy.",
   "findings": [
     {
-      "text": "The University at Buffalo's online DBA admissions page, rechecked today, still says Spring admission is rolling until January 10 and gives no year. January 10 therefore remains the likely last chance to join the inaugural Spring 2027 cohort at the inaugural per-credit rate, and the page lists som-apps@buffalo.edu for confirmation.",
+      "text": "The University at Buffalo's online DBA admissions page, rechecked today, still says Spring admission is rolling until January 10, which leaves about two weeks to apply for the inaugural Spring 2027 cohort at the inaugural per-credit rate. Letters of recommendation and GMAT/GRE scores are still not required.",
       "url": "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html"
     },
     {
-      "text": "Mississippi State's online CS PhD page was flagged as changed yesterday, but the change was only to the contact block. Rechecked today, it still lists June 1 for Fall and November 1 for Spring, $602.50 per credit plus a $25 per-credit fee, 55 credits, in-state rates for all online students, and no residency requirement.",
-      "url": "https://www.online.msstate.edu/phcse"
+      "text": "The University of Maryland Global Campus relaunched its online DBA for Fall 2026, but it does not pass the DBA filter. Its program page shows no AI coursework, gives $1,087 per credit for 51 credits, mentions an optional on-site workshop, and lists Spring 2027 deadlines that have already passed.",
+      "url": "https://www.umgc.edu/online-degrees/doctoral/dba-business-administration"
     },
     {
-      "text": "Capitol Technology University's doctoral admissions page still lists a $300 Residency Activity Fee with no explanation, while the PhD in AI Management page still says the program is 100% online with no on-campus classes or residencies required. Ask admissions whether the fee applies before applying for the Summer 2027 term (deadline April 19, 2027).",
-      "url": "https://www.captechu.edu/admissions/doctoral"
-    },
-    {
-      "text": "Web searches found no new fully online AI, cybersecurity or AI-focused DBA doctorate that passes the filters; the leads that surfaced had all been reviewed in earlier briefs. Cedarville University's newly announced online AI leadership offering, starting January 2027, is a graduate certificate, not a doctorate.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418300/0/en/beyond-the-algorithm-new-ai-leadership-program-available.html"
+      "text": "No other page on the watch list was flagged as changed since yesterday's brief. Web searches turned up no new fully online AI, cybersecurity or AI-focused DBA doctorate that passes the filters; the other leads that surfaced, including George Mason's and Old Dominion's cybersecurity PhDs, had been reviewed in earlier briefs.",
+      "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
     }
   ],
   "new_programs": [],
