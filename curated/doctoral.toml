@@ -17,7 +17,7 @@ notes = "Strongest fit for boards, the C-suite and policy. Applicants must reaso
 rank = 1
 url = "https://www.augusta.edu/gradschool/phd-idcp.php"
 watch = ["https://www.augusta.edu/gradschool/phd-idcp.php"]
-checked = "2026-12-24"
+checked = "2026-12-25"
 
 [[program]]
 school = "Capitol Technology University"
@@ -28,7 +28,7 @@ delivery = "100% online"
 residency = "None (\"no on-campus classes or residencies required\")"
 cost = "$980/credit plus $55/credit IT fee (Fall 2026–Summer 2027); minimum 60 credits (~$62k)"
 deadline = "2027-04-19"
-deadline_note = "Capitol's general doctoral admissions page (rechecked 2026-12-24): Apr 19, 2027 for Summer 2027 (classes begin May 3); the Dec 21, 2026 Spring 2027 deadline has passed. Neither that page nor the program page says which term this PhD first starts in, so confirm with admissions."
+deadline_note = "Capitol's general doctoral admissions page (rechecked 2026-12-25): Apr 19, 2027 for Summer 2027 (classes begin May 3); the Dec 21, 2026 Spring 2027 deadline has passed. Neither that page nor the program page says which term this PhD first starts in, so confirm with admissions."
 notes = "The one non-math AI doctorate on the horizon. The doctoral admissions page lists a $300 Residency Activity Fee without explaining it; ask whether it applies, since the program page says no residencies and Capitol's online-classes page gives residencies only to its DSc in Cybersecurity and its business and decision sciences PhD. Capitol's companion master's is marketed for Spring 2027."
 rank = 2
 url = "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd"
@@ -36,7 +36,7 @@ watch = ["https://mhec.maryland.gov/institutions_training/Pages/acadaff/AcadProg
          "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-management-phd",
          "https://www.captechu.edu/degrees-and-programs/masters-degrees/artificial-intelligence-management-mres",
          "https://www.captechu.edu/admissions/doctoral"]
-checked = "2026-12-24"
+checked = "2026-12-25"
 
 [[program]]
 school = "Mississippi State University"
@@ -51,7 +51,7 @@ notes = "Strongest brand in fully online cyber (CAE-CD, CAE-R, CAE-CO). A real C
 rank = 3
 url = "https://www.online.msstate.edu/phcse"
 watch = ["https://www.online.msstate.edu/phcse"]
-checked = "2026-12-15"
+checked = "2026-12-25"
 
 [[program]]
 school = "Nova Southeastern University"
@@ -184,7 +184,7 @@ rank = 12
 url = "https://dsu.edu/programs/phdai/"
 watch = ["https://dsu.edu/programs/phdai/",
          "https://dsu.edu/programs/phdai/phdai-timelines-requirements.html"]
-checked = "2026-12-24"
+checked = "2026-12-25"
 
 [[program]]
 school = "Indiana University (Luddy School)"
@@ -245,4 +245,4 @@ watch = ["https://management.buffalo.edu/degree-programs/online/doctor-business-
          "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/your-program/curriculum.html",
          "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html",
          "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/tuition-and-financial-aid.html"]
-checked = "2026-12-24"
+checked = "2026-12-25"
