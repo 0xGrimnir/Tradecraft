@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:50:22+00:00",
+ "generated_at": "2026-12-26T01:15:23+00:00",
  "total": 1441,
  "ai_x_security": 98,
  "lanes": {
@@ -284,8 +284,8 @@
     "senior": 195,
     "lead": 92,
     "manager": 71,
-    "unknown": 261,
     "director": 53,
+    "unknown": 261,
     "principal": 56,
     "executive": 19
    },

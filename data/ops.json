@@ -7742,52 +7742,6 @@
  },
  {
   "kind": "competition",
-  "title": "idktheCTF 2026 [$40,000 in prizes!] (Jeopardy)",
-  "host": "idktheflag",
-  "url": "http://ctf.idktheflag.sh/",
-  "source": "ctftime",
-  "location": "Online",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2026-12-26",
-  "deadline_note": "Starts (register before)",
-  "starts": "2026-12-26",
-  "ends": "2026-12-28",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "CTFtime weight 0.0. Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year! idktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill leve",
-  "action": "Enter solo or with a team; publish a write-up afterwards.",
-  "attribution": "CTFtime (https://ctftime.org/event/3429/)",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "ranking",
-  "reach": 1,
-  "effort": "days",
-  "tags": [
-   "security"
-  ],
-  "id": "8b74bbc12f400935",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 8,
-   "reach": 4,
-   "fit": 8,
-   "ease": 9
-  },
-  "why": [
-   "credit: ranking"
-  ],
-  "flags": [
-   "closing-soon"
-  ],
-  "first_seen": "2026-12-25T17:14:38+00:00",
-  "section": "findings"
- },
- {
-  "kind": "competition",
   "title": "BYPASS CTF 2026\u201327 Qualifiers (Jeopardy)",
   "host": "ISDF AIT",
   "url": "https://bypassctf.isdf.tech/",

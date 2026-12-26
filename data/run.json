@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-26T00:29:36+00:00",
+ "ran_at": "2026-12-26T00:54:32+00:00",
  "jobs": {
   "fetched": 18514,
   "in_scope": 4397,
@@ -42,31 +42,31 @@
   },
   "roadmap": {
    "verdicts": {
-    "apply-now": 295,
-    "build-toward": 778,
-    "unclear": 200,
-    "apply-and-close": 143,
+    "apply-now": 212,
+    "build-toward": 759,
+    "unclear": 306,
+    "apply-and-close": 139,
     "not-your-road": 25
    },
    "step_up_verdicts": {
-    "build-toward": 293,
-    "apply-now": 93,
-    "apply-and-close": 42,
-    "unclear": 63,
+    "build-toward": 288,
+    "unclear": 95,
+    "apply-now": 67,
+    "apply-and-close": 41,
     "not-your-road": 8
    },
    "parsed": 1206
   }
  },
  "ops": {
-  "kept": 294,
-  "fetched": 565,
+  "kept": 293,
+  "fetched": 564,
   "sources": {
    "sec-deadlines": "ok 45",
    "ai-deadlines": "ok 0",
    "confs.tech": "ok 0",
    "developers.events": "ok 26",
-   "ctftime": "ok 16",
+   "ctftime": "ok 15",
    "grantsgov": "ok 0",
    "federalregister": "ok 4",
    "github-advisories": "ok 8",

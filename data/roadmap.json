@@ -819,48 +819,27 @@
  },
  "total": 1441,
  "verdicts": {
-  "apply-now": 295,
-  "build-toward": 778,
-  "unclear": 200,
-  "apply-and-close": 143,
+  "apply-now": 212,
+  "build-toward": 759,
+  "unclear": 306,
+  "apply-and-close": 139,
   "not-your-road": 25
  },
  "step_up_total": 499,
  "step_up_verdicts": {
-  "build-toward": 293,
-  "apply-now": 93,
-  "apply-and-close": 42,
-  "unclear": 63,
+  "build-toward": 288,
+  "unclear": 95,
+  "apply-now": 67,
+  "apply-and-close": 41,
   "not-your-road": 8
  },
  "families": [
-  {
-   "id": "architecture",
-   "label": "Security engineering and architecture",
-   "headline": "Principal security practitioner with incident response and red team depth, who builds and ships security tooling",
-   "count": 132,
-   "apply_now": 19,
-   "apply_and_close": 7,
-   "median_pay": 220000,
-   "employers": [
-    "Datavant",
-    "NVIDIA",
-    "Anthropic",
-    "Peraton"
-   ],
-   "titles": [
-    "Staff Security Engineer",
-    "Security Architect",
-    "Principal Security Engineer",
-    "Staff Application Security Engineer"
-   ]
-  },
   {
    "id": "applied-ai",
    "label": "Applied AI and AI engineering",
    "headline": "Security engineer who builds AI tooling: primary AI SME for an MSSP's security services department, fluent in Python and PowerShell",
    "count": 129,
-   "apply_now": 17,
+   "apply_now": 12,
    "apply_and_close": 9,
    "median_pay": 235000,
    "employers": [
@@ -877,11 +856,32 @@
    ]
   },
   {
+   "id": "architecture",
+   "label": "Security engineering and architecture",
+   "headline": "Principal security practitioner with incident response and red team depth, who builds and ships security tooling",
+   "count": 132,
+   "apply_now": 14,
+   "apply_and_close": 6,
+   "median_pay": 220000,
+   "employers": [
+    "Datavant",
+    "NVIDIA",
+    "Anthropic",
+    "Peraton"
+   ],
+   "titles": [
+    "Staff Security Engineer",
+    "Security Architect",
+    "Principal Security Engineer",
+    "Staff Application Security Engineer"
+   ]
+  },
+  {
    "id": "detection",
    "label": "Detection and security operations",
    "headline": "Security operations and EDR specialist: SentinelOne SME at MSSP scale, with incident response and threat hunting depth",
    "count": 42,
-   "apply_now": 10,
+   "apply_now": 8,
    "apply_and_close": 9,
    "median_pay": 210000,
    "employers": [
@@ -902,7 +902,7 @@
    "label": "Other security roles",
    "headline": "Principal cybersecurity analyst: DFIR, threat hunting, red team and AI, 15 years in security",
    "count": 29,
-   "apply_now": 7,
+   "apply_now": 5,
    "apply_and_close": 7,
    "median_pay": 210000,
    "employers": [
@@ -923,7 +923,7 @@
    "label": "Incident response and DFIR",
    "headline": "Principal DFIR practitioner: incident response, forensics and threat hunting across a multi-tenant MSSP, 15 years in security",
    "count": 38,
-   "apply_now": 12,
+   "apply_now": 10,
    "apply_and_close": 1,
    "median_pay": 191420,
    "employers": [
@@ -937,48 +937,6 @@
     "Principal Incident Response Analyst",
     "Incident Response Engagement Manager",
     "Senior Manager, Security Incident Response"
-   ]
-  },
-  {
-   "id": "leadership",
-   "label": "Security leadership",
-   "headline": "Principal security practitioner and DFIR lead who mentors analysts and serves as an MSSP's AI subject-matter expert",
-   "count": 32,
-   "apply_now": 8,
-   "apply_and_close": 3,
-   "median_pay": 167500,
-   "employers": [
-    "Accenture",
-    "IREN",
-    "Kelso Industries",
-    "AbbVie"
-   ],
-   "titles": [
-    "Information Security Manager",
-    "Cybersecurity Manager",
-    "Sr Cybersecurity Manager",
-    "Senior Manager, Cyber Threat Engineering"
-   ]
-  },
-  {
-   "id": "ai-security",
-   "label": "AI security",
-   "headline": "AI security practitioner with 15 years in security: DFIR and red team background, primary AI subject-matter expert for an MSSP's security services department",
-   "count": 30,
-   "apply_now": 5,
-   "apply_and_close": 2,
-   "median_pay": 240000,
-   "employers": [
-    "SentinelOne",
-    "Zscaler",
-    "Mirantis",
-    "SHI International Corp."
-   ],
-   "titles": [
-    "Manager - Microsoft AI Security & Governance",
-    "Sr. Staff Engineer, Security AI-SOC",
-    "Principal AI Security Specialist - Federal",
-    "Sr. Staff Security Software Engineer - Agentic Security Engineering"
    ]
   },
   {
@@ -1024,11 +982,53 @@
    ]
   },
   {
+   "id": "ai-security",
+   "label": "AI security",
+   "headline": "AI security practitioner with 15 years in security: DFIR and red team background, primary AI subject-matter expert for an MSSP's security services department",
+   "count": 30,
+   "apply_now": 3,
+   "apply_and_close": 2,
+   "median_pay": 240000,
+   "employers": [
+    "SentinelOne",
+    "Zscaler",
+    "Mirantis",
+    "SHI International Corp."
+   ],
+   "titles": [
+    "Manager - Microsoft AI Security & Governance",
+    "Sr. Staff Engineer, Security AI-SOC",
+    "Principal AI Security Specialist - Federal",
+    "Sr. Staff Security Software Engineer - Agentic Security Engineering"
+   ]
+  },
+  {
+   "id": "leadership",
+   "label": "Security leadership",
+   "headline": "Principal security practitioner and DFIR lead who mentors analysts and serves as an MSSP's AI subject-matter expert",
+   "count": 32,
+   "apply_now": 1,
+   "apply_and_close": 3,
+   "median_pay": 167500,
+   "employers": [
+    "Accenture",
+    "IREN",
+    "Kelso Industries",
+    "AbbVie"
+   ],
+   "titles": [
+    "Information Security Manager",
+    "Cybersecurity Manager",
+    "Sr Cybersecurity Manager",
+    "Senior Manager, Cyber Threat Engineering"
+   ]
+  },
+  {
    "id": "offensive",
    "label": "Offensive security",
    "headline": "Offensive security practitioner with 8+ years of red team and exploit work, now leading DFIR at an MSSP",
    "count": 17,
-   "apply_now": 4,
+   "apply_now": 3,
    "apply_and_close": 1,
    "median_pay": 189800,
    "employers": [
@@ -1089,11 +1089,11 @@
    "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats.",
    "jobs": 217,
    "step_up": 86,
-   "unlocks": 73,
-   "unlocks_step_up": 30,
-   "value": 46.7,
+   "unlocks": 71,
+   "unlocks_step_up": 29,
+   "value": 45.9,
    "focus_value": 24.5,
-   "unlocks_outside": 52
+   "unlocks_outside": 50
   },
   {
    "id": "appsec",
@@ -1103,11 +1103,11 @@
    "steps": "A different specialty from yours. Worth it only if product-security roles appeal; otherwise skip these postings.",
    "jobs": 239,
    "step_up": 78,
-   "unlocks": 62,
-   "unlocks_step_up": 20,
-   "value": 34.3,
+   "unlocks": 56,
+   "unlocks_step_up": 19,
+   "value": 32.0,
    "focus_value": 14.0,
-   "unlocks_outside": 50
+   "unlocks_outside": 44
   },
   {
    "id": "cissp",
@@ -1117,11 +1117,11 @@
    "steps": "Your years clear the experience requirement several times over, so this is study and one exam. It is the certification senior security postings ask for most. Check ISC2's current exam and endorsement rules before you book.",
    "jobs": 83,
    "step_up": 31,
-   "unlocks": 29,
-   "unlocks_step_up": 12,
-   "value": 22.3,
+   "unlocks": 26,
+   "unlocks_step_up": 11,
+   "value": 21.1,
    "focus_value": 15.5,
-   "unlocks_outside": 17
+   "unlocks_outside": 14
   },
   {
    "id": "fedramp",
@@ -1136,34 +1136,6 @@
    "value": 12.2,
    "focus_value": 4.5,
    "unlocks_outside": 17
-  },
-  {
-   "id": "people-lead",
-   "title": "Get formal people leadership",
-   "effort": "long",
-   "time": "Six months or more",
-   "steps": "The posting wants years of direct reports. Ask for a formal lead role (a DFIR practice lead or an analyst team lead) with named people, in writing. Until then, treat manager postings with long management asks as later targets, and apply to lead and principal seats now.",
-   "jobs": 15,
-   "step_up": 9,
-   "unlocks": 9,
-   "unlocks_step_up": 5,
-   "value": 7.9,
-   "focus_value": 6.0,
-   "unlocks_outside": 4
-  },
-  {
-   "id": "k8s",
-   "title": "Learn container and Kubernetes security",
-   "effort": "medium",
-   "time": "Two to three months",
-   "steps": "Run a small cluster locally, attack and investigate it, and write up what the logs show. Container forensics is a sought-after niche for DFIR people.",
-   "jobs": 113,
-   "step_up": 42,
-   "unlocks": 10,
-   "unlocks_step_up": 3,
-   "value": 6.9,
-   "focus_value": 4.5,
-   "unlocks_outside": 6
   },
   {
    "id": "budget",
@@ -1194,18 +1166,46 @@
    "unlocks_outside": 7
   },
   {
-   "id": "iac",
-   "title": "Learn infrastructure as code",
+   "id": "k8s",
+   "title": "Learn container and Kubernetes security",
    "effort": "medium",
-   "time": "One to two months",
-   "steps": "Terraform basics. Mostly needed for security engineering and architecture postings, less for IR and intel.",
-   "jobs": 70,
-   "step_up": 24,
-   "unlocks": 9,
-   "unlocks_step_up": 4,
-   "value": 5.2,
-   "focus_value": 2.0,
-   "unlocks_outside": 7
+   "time": "Two to three months",
+   "steps": "Run a small cluster locally, attack and investigate it, and write up what the logs show. Container forensics is a sought-after niche for DFIR people.",
+   "jobs": 113,
+   "step_up": 42,
+   "unlocks": 8,
+   "unlocks_step_up": 2,
+   "value": 6.1,
+   "focus_value": 4.5,
+   "unlocks_outside": 4
+  },
+  {
+   "id": "people-lead",
+   "title": "Get formal people leadership",
+   "effort": "long",
+   "time": "Six months or more",
+   "steps": "The posting wants years of direct reports. Ask for a formal lead role (a DFIR practice lead or an analyst team lead) with named people, in writing. Until then, treat manager postings with long management asks as later targets, and apply to lead and principal seats now.",
+   "jobs": 15,
+   "step_up": 9,
+   "unlocks": 7,
+   "unlocks_step_up": 5,
+   "value": 5.9,
+   "focus_value": 4.0,
+   "unlocks_outside": 4
+  },
+  {
+   "id": "doctorate",
+   "title": "A doctorate is asked for",
+   "effort": "long",
+   "time": "Years",
+   "steps": "Where a doctorate is preferred, your master's degrees and 15 years of practice usually carry the screen; say so in the cover note. Where it is required (research scientist seats), treat the posting as a long-term target unless you return to doctoral study.",
+   "jobs": 35,
+   "step_up": 13,
+   "unlocks": 6,
+   "unlocks_step_up": 3,
+   "value": 4.9,
+   "focus_value": 3.5,
+   "unlocks_outside": 3
   }
  ],
  "top_gaps": [
@@ -1340,7 +1340,7 @@
     },
     {
      "title": "Outside your focus lanes: learn machine learning foundations",
-     "why": "It would open 52 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
+     "why": "It would open 50 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
      "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats."
     },
     {
