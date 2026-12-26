@@ -342,8 +342,11 @@ def _match_unit(unit: str, kb: KB, required: bool) -> list[dict]:
 
 
 def _verdict(reqs: list[dict]) -> tuple[str, str]:
-    if not any(i["required"] for i in reqs):
+    n = sum(i["required"] for i in reqs)
+    if not n:
         return "unclear", "No requirements list to check against"
+    if n < 3 and not any(i["required"] and i["status"] == "blocker" for i in reqs):
+        return "unclear", f"Only {n} requirement{'s' if n > 1 else ''} the roadmap could read"
     gaps = [i for i in reqs if i["required"] and i["status"] != "have"]
     if not gaps:
         return "apply-now", "Ready now"
