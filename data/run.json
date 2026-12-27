@@ -1,8 +1,8 @@
 {
- "ran_at": "2026-12-27T09:34:48+00:00",
+ "ran_at": "2026-12-27T10:01:10+00:00",
  "jobs": {
   "fetched": 18359,
-  "in_scope": 4397,
+  "in_scope": 4390,
   "unique": 1441,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
@@ -79,9 +79,9 @@
   "curated_problems": []
  },
  "doctoral": {
-  "programs": 16,
-  "pages": 22,
-  "errors": 0
+  "programs": 17,
+  "pages": 23,
+  "errors": 1
  },
  "adjunct": {
   "positions": 22,
