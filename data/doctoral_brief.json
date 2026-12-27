@@ -1,25 +1,38 @@
 {
-  "date": "2026-12-26",
-  "headline": "No change today; the nearest deadline is the University at Buffalo online DBA's rolling Spring cutoff of January 10, 2027, followed by Augusta University's March 31, 2027 standard deadline for the PhD in Intelligence, Defense and Cybersecurity Policy.",
+  "date": "2026-12-27",
+  "headline": "Marymount University's D.Sc. in Cybersecurity, which can be taken fully online with no in-person residency, was added to the watch list; the nearest deadline is still the University at Buffalo online DBA's rolling Spring cutoff of January 10, 2027.",
   "findings": [
     {
-      "text": "The University at Buffalo's online DBA admissions page, rechecked today, still says Spring admission is rolling until January 10, which leaves about two weeks to apply for the inaugural Spring 2027 cohort at the inaugural per-credit rate. Letters of recommendation and GMAT/GRE scores are still not required.",
-      "url": "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html"
+      "text": "Marymount University, a private nonprofit in Arlington, Virginia, offers a D.Sc. in Cybersecurity that its program page says can be earned fully online, hybrid or in person, with sessions beginning in May and September. The catalog's doctoral residency rule is academic and can be met by taking classes online, so it passes the filters, but AI content is limited to a machine learning elective and no tuition is published.",
+      "url": "https://discover.marymount.edu/programs/cybersecurity-d-sc"
     },
     {
-      "text": "The University of Maryland Global Campus relaunched its online DBA for Fall 2026, but it does not pass the DBA filter. Its program page shows no AI coursework, gives $1,087 per credit for 51 credits, mentions an optional on-site workshop, and lists Spring 2027 deadlines that have already passed.",
-      "url": "https://www.umgc.edu/online-degrees/doctoral/dba-business-administration"
+      "text": "Gwynedd Mercy University's new online EdD in Organizational and Nonprofit Leadership, AI, and Innovation, which began in Fall 2026, does not pass the filters. Its page lists two on-campus residencies and one international residency alongside the online coursework, and it has only one AI-titled course.",
+      "url": "https://sites.gmercyu.edu/academics/programs/online-edd-nonprofit-leadership-ai"
     },
     {
-      "text": "No other page on the watch list was flagged as changed since yesterday's brief. Web searches turned up no new fully online AI, cybersecurity or AI-focused DBA doctorate that passes the filters; the other leads that surfaced, including George Mason's and Old Dominion's cybersecurity PhDs, had been reviewed in earlier briefs.",
+      "text": "Dakota State University's August announcement of its PhD in Artificial Intelligence says it is offered online and on campus, but neither it nor DSU's accreditation page says whether the Higher Learning Commission has approved the program. The open questions about HLC approval and residency remain.",
+      "url": "https://dsu.edu/news/2026/08/ai-phd-2026.html"
+    },
+    {
+      "text": "This run could not refetch the Augusta, Capitol, Buffalo and Nova pages, so their deadlines below come from earlier checks (December 25 and 26). The automated page monitor's last pass, late on December 26, flagged no change on any watched page except a contact-list edit on Mississippi State's page.",
       "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
     }
   ],
-  "new_programs": [],
+  "new_programs": [
+    {
+      "school": "Marymount University",
+      "program": "D.Sc. in Cybersecurity",
+      "track": "cyber",
+      "delivery": "Fully online, hybrid or in person",
+      "residency": "None in person; the academic residency rule can be met online",
+      "url": "https://discover.marymount.edu/programs/cybersecurity-d-sc"
+    }
+  ],
   "next_deadlines": [
-    {"program": "University at Buffalo Online DBA (Spring 2027, rolling cutoff)", "date": "2027-01-10"},
-    {"program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard)", "date": "2027-03-31"},
-    {"program": "Capitol Technology University PhD in AI Management and PhD in Artificial Intelligence (Summer 2027)", "date": "2027-04-19"},
-    {"program": "Dakota State University PhD in Artificial Intelligence (Fall 2027)", "date": "2027-05-01"}
+    {"program": "University at Buffalo Online DBA (Spring 2027, rolling cutoff; last verified 2026-12-26)", "date": "2027-01-10"},
+    {"program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard; last verified 2026-12-25)", "date": "2027-03-31"},
+    {"program": "Capitol Technology University PhD in AI Management and PhD in Artificial Intelligence (Summer 2027; last verified 2026-12-25)", "date": "2027-04-19"},
+    {"program": "Dakota State University PhD in Artificial Intelligence (Fall 2027; last verified 2026-12-25)", "date": "2027-05-01"}
   ]
 }

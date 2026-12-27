@@ -246,3 +246,18 @@ watch = ["https://management.buffalo.edu/degree-programs/online/doctor-business-
          "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html",
          "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/tuition-and-financial-aid.html"]
 checked = "2026-12-25"
+
+[[program]]
+school = "Marymount University"
+program = "D.Sc. in Cybersecurity"
+track = "cyber"
+status = "Open: sessions begin May and September"
+delivery = "Fully online, hybrid or in person; students may combine formats"
+residency = "None in person: the catalog's doctoral residency rule is academic (18 credits over three consecutive semesters) and can be met by participating in class online"
+cost = "Confirm; neither the program page nor the 2024-25 catalog gives tuition. 36 credits post-master's, 72 post-bachelor's (includes a 36-credit M.S.)"
+deadline_note = "No application deadline published; sessions begin May and September."
+notes = "Private nonprofit (Arlington, VA). Applied, management-leaning courses such as Managing Cybersecurity Risk and Cyber Threat Intelligence; AI content is thin, with only an elective, IT 745 Machine Learning in Cybersecurity, in the 2024-25 catalog. Post-master's entry needs a 3.5 GPA or considerable work experience plus a college statistics course. Confirm the current catalog and cost."
+rank = 17
+url = "https://discover.marymount.edu/programs/cybersecurity-d-sc"
+watch = ["https://discover.marymount.edu/programs/cybersecurity-d-sc"]
+checked = "2026-12-27"
