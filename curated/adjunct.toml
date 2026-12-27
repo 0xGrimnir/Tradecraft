@@ -17,6 +17,16 @@
 #     Purdue Global, University of Arizona Global Campus, Bryant & Stratton, Global
 #     College of America, Educate 360, Claim Academy;
 #   on campus outside the two Indianapolis schools: Ivy Tech, Indiana Tech.
+#
+# Left out on 2026-12-27:
+#   on campus or hybrid outside the two Indianapolis schools: Excelsior (its
+#     instructors lead on-site labs in St. Petersburg, Florida), Champlain College
+#     (its adjunct pool is on campus only), Penn State University Park (College of
+#     IST CYBER courses taught in person);
+#   closed or out of date when read: Syracuse CSE643 (expired in 2023), Dakota State
+#     adjunct in computer and cyber sciences (expired in 2022), UC Berkeley adjunct
+#     professor in cybersecurity (closed in 2021), Arizona State digital forensics
+#     faculty associate pool (2025-2026 only), Brandeis RITM 120 (Fall 2026 session).
 
 [[position]]
 kind = "posting"
@@ -43,14 +53,14 @@ focus = "AI and cybersecurity"
 mode = "Remote"
 level = "Graduate"
 pay = "$10,152 per section"
-requires = "A doctorate is strongly preferred; a master's degree with industry experience is enough for some courses."
+requires = "A master's degree with industry experience is enough for some courses; a doctorate and teaching experience are strongly preferred. The program's Teach for Us page asks for five to ten years of work experience in the field."
 posting_id = "A-183034-3"
-status = "Listed; the listing expires Feb 25, 2027 and review is rolling"
+status = "Listed; the Chronicle listing expires Feb 25, 2027 and review is rolling. The same posting was live on Inside Higher Ed on Dec 27, 2026."
 deadline = "2027-02-25"
-notes = "One pool covers more than 25 master's programs. The listing names artificial intelligence but not cybersecurity, so ask the Cybersecurity program chair which sections need instructors. Apply with a CV and cover letter through Interfolio."
+notes = "One pool covers more than 25 master's programs. The listing names artificial intelligence but not cybersecurity, so ask the Cybersecurity program chair which sections need instructors. Apply with a CV and cover letter through Interfolio at apply.interfolio.com/183034."
 rank = 2
 url = "https://jobs.chronicle.com/job/37962285/part-time-lecturer/"
-checked = "2026-12-26"
+checked = "2026-12-27"
 
 [[position]]
 kind = "posting"
@@ -62,7 +72,7 @@ level = "Graduate"
 pay = "$3,939.50 per credit with a master's"
 requires = "Master's degree required; a PhD or industry experience is preferred."
 posting_id = "R141718"
-status = "Listed; the Workday page shows no closing date"
+status = "Listed; the Workday page shows no closing date. The copy of the page read on Dec 27, 2026 was dated Oct 3, 2026, so the posting needs a manual check."
 notes = "Course topics named in the posting are AI and machine learning in cybersecurity, threat hunting and incident response, and data privacy. Confirm that online-only teaching is available. Apply with a CV and cover letter."
 rank = 3
 url = "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Part-Time-Lecturer---MS-in-Cybersecurity--Khoury-College-of-Computer-Sciences_R141718"
@@ -70,19 +80,35 @@ checked = "2026-12-26"
 
 [[position]]
 kind = "posting"
-school = "University of Arizona"
-role = "Adjunct Instructor, Advanced Cyber Operations and AI Cyber"
-focus = "AI security and cyber operations"
-mode = "Remote (US)"
+school = "Drexel University (College of Computing and Informatics)"
+role = "Adjunct, College of Computing and Informatics (pool)"
+focus = "Computer security and AI"
+mode = "Online and on-campus courses (Philadelphia); confirm online-only teaching"
 level = "Not stated"
-pay = "$46.88 to $56.25 an hour"
-requires = "Not read; the university's posting page was not reachable."
-posting_id = "req25867"
-status = "Listed on job boards; posted Apr 30, 2026 for Fall 2026 and Spring 2027"
-notes = "Search the careers site for req25867. Spring 2027 sections may already be staffed, so ask about the following terms."
+pay = "Not stated"
+requires = "Bachelor's degree in computer science or a related field. A graduate degree or equivalent work experience is preferred, along with teaching or training experience."
+posting_id = "504545"
+status = "Listed on Drexel's careers site with no posting or closing date. It was read on Dec 27, 2026 from a stored copy of the page whose date the reader did not give."
+notes = "The college names computer security and privacy and AI and machine learning among its areas of need. Ask whether an online section can be taught from Indiana before applying."
 rank = 4
-url = "https://talent.arizona.edu"
-checked = "2026-12-26"
+url = "https://careers.drexel.edu/en-us/job/504545/adjunct-college-of-computing-and-informatics-cci"
+checked = "2026-12-27"
+
+[[position]]
+kind = "posting"
+school = "University at Albany, SUNY (College of Emergency Preparedness, Homeland Security and Cybersecurity)"
+role = "Adjunct Lecturer, Cybersecurity (continuous posting)"
+focus = "AI security and cyber threat intelligence"
+mode = "In-person and online courses (Albany); confirm online-only teaching"
+level = "Undergraduate and graduate"
+pay = "Not stated"
+requires = "MA or MS in cybersecurity, computer science or a closely related field, with three or more years of academic teaching or professional training experience. A PhD is preferred."
+posting_id = "JOBID 199953"
+status = "Listed on the Chronicle's job board since Apr 28, 2026 as a continuous posting, in a copy dated Dec 8, 2026; the listing runs to Feb 6, 2027. The university's own posting page could not be read."
+notes = "Subject areas named include data analytics and AI in cybersecurity, trustworthy AI, cyber threats and intelligence, and reverse engineering and malware analysis. The posting asks for teaching across in-person, online and hybrid formats, so ask whether an online-only load is possible. The university's application page is albany.interviewexchange.com, job 199953."
+rank = 5
+url = "https://jobs.chronicle.com/job/37980854/adjunct-lecturer-cybersecurity-continuous-posting-/"
+checked = "2026-12-08"
 
 [[position]]
 kind = "posting"
@@ -91,13 +117,60 @@ role = "Adjunct Faculty, Digital Forensics and Cyber Investigation"
 focus = "Digital forensics and incident response"
 mode = "Remote"
 level = "Undergraduate and graduate"
-pay = "Per credit hour, set by rank and step"
-requires = "Professional experience in the field; the degree line was not read."
+pay = "$806 to $1,050 per credit hour at the instructor rank without a terminal degree; higher ranks pay more"
+requires = "Master's degree in digital forensics or a related field, with professional experience in the field. Experience teaching adults online is strongly preferred."
 posting_id = "10023422"
-status = "Listed on UMGC's remote jobs page"
-notes = "Courses cover incident response, evidence collection, network forensics and Windows investigations. New faculty complete a two-week online orientation before teaching."
-rank = 5
-url = "https://careers.umgc.edu/jobs/north-america-remote/"
+status = "Open until filled, according to a stored copy of UMGC's posting page read on Dec 27, 2026. The copy's date is unknown, and UMGC's job listing now redirects to a Workday site that was not read."
+notes = "The named courses are DFCS 605 to 645, which cover evidence collection, Windows forensics, Linux forensics, and cloud and network forensics. A second posting under the same title, 10026224, adds the undergraduate courses CMIT 424 and CMIT 460. New faculty complete a two-week online orientation before teaching."
+rank = 6
+url = "https://careers.umgc.edu/job/digital-forensics-cyber-investigation-department-of-cybersecurity-adjunct-faculty-adjunct-faculty-remote-10023422"
+checked = "2026-12-26"
+
+[[position]]
+kind = "posting"
+school = "University of Maryland Global Campus"
+role = "Adjunct Faculty, Cyber Operations"
+focus = "Defensive and offensive cyber operations"
+mode = "Remote"
+level = "Undergraduate and graduate"
+pay = "$806 to $1,050 per credit hour at the instructor rank without a terminal degree; higher ranks pay more"
+requires = "Master's degree in cyber operations or a related field, with professional experience in the field. Experience teaching adults online is strongly preferred."
+posting_id = "10023421"
+status = "Open until filled, according to a stored copy of UMGC's posting page read on Dec 27, 2026. The copy's date is unknown, and UMGC's job listing now redirects to a Workday site that was not read."
+notes = "The posting is for online teaching only. Its courses include Defensive Cyberspace Operations (CYOP 380) and Offensive Cyberspace Operations (CYOP 420) for undergraduates, and four graduate courses numbered CYOP 605 to 635."
+rank = 7
+url = "https://careers.umgc.edu/job/cyber-operations-department-of-cybersecurity-adjunct-faculty-adjunct-faculty-remote-10023421"
+checked = "2026-12-26"
+
+[[position]]
+kind = "posting"
+school = "University of Missouri-Kansas City (School of Science and Engineering)"
+role = "Adjunct Instructor, Cybersecurity and AI"
+focus = "AI and cybersecurity"
+mode = "Online; two evening sessions a week over eight weeks"
+level = "Not stated"
+pay = "Not stated"
+requires = "Bachelor's degree in computer science, information technology, cybersecurity or a related field, and at least three years of teaching experience."
+posting_id = "59655"
+status = "Open until filled, according to a job-board copy of unknown date read on Dec 27, 2026. The university's own posting page could not be read."
+notes = "The posting sits in the Division of Computing, Analytics and Mathematics. The three-year teaching requirement may rule out an application, so ask how the division counts professional training. Apply through umkc.edu/hr/careers and search for job 59655."
+rank = 8
+url = "https://www.careerbuilder.com/job-details/adjunct-instructor-cybersecurity-and-ai-division-of-computing-analytics-and-mathematics-umkc-school-of-science-engineering-kansas-city-mo--457394bd-7016-4c1b-b924-fb8ca65a5bd7"
+checked = "2026-12-27"
+
+[[position]]
+kind = "posting"
+school = "George Washington University (College of Professional Studies)"
+role = "Part-time faculty pool"
+focus = "Cybersecurity is one of the college's areas of study"
+mode = "Not stated; confirm online teaching"
+level = "Not stated"
+pay = "Not stated"
+requires = "Not stated on the page."
+status = "Open pool; the page says part-time faculty are hired on an ongoing basis from a prospective faculty pool. It was read on Dec 27, 2026 in a copy dated Dec 26, 2026."
+notes = "The page lists no individual opening. The pool is joined through a form linked from the page, so name the cybersecurity program in the form and ask whether its courses can be taught online."
+rank = 9
+url = "https://cps.gwu.edu/open-positions"
 checked = "2026-12-26"
 
 [[position]]
@@ -110,26 +183,26 @@ level = "Not stated"
 pay = "Per credit hour, set by rank and step"
 requires = "Professional experience in cybersecurity or a related field."
 posting_id = "10025462"
-status = "May have lapsed; one aggregator dated it to Jul 30, 2026 and the UMGC page did not load"
-notes = "The role teaches in the Cybersecurity Management and Policy program. Check the UMGC careers site for a current posting under the same title."
-rank = 6
+status = "May have lapsed; one aggregator dated it to Jul 30, 2026 and the UMGC page returned an error again on Dec 27, 2026"
+notes = "The role teaches in the Cybersecurity Management and Policy program. UMGC's job listing now redirects to a Workday site, so look there for a current posting under the same title."
+rank = 10
 url = "https://careers.umgc.edu/job/cybersecurity-technology-securityx-ai-department-of-cybersecurity-adjunct-faculty-adjunct-faculty-remote-10025462/"
 checked = "2026-12-26"
 
 [[position]]
 kind = "posting"
-school = "University of Maryland Global Campus"
-role = "Adjunct Faculty, Cyber Operations"
-focus = "Defensive cyber operations"
-mode = "Remote"
-level = "Undergraduate"
-pay = "Per credit hour, set by rank and step"
-requires = "Professional experience in the field; the degree line was not read."
-posting_id = "10023421"
-status = "Listed on UMGC's remote jobs page"
-notes = "The named course is Defensive Cyberspace Operations (CYOP 380), a lab-intensive course on threat intelligence, detection, incident response and SIEM."
-rank = 7
-url = "https://careers.umgc.edu/jobs/north-america-remote/"
+school = "University of Arizona"
+role = "Adjunct Instructor, Advanced Cyber Operations and AI Cyber"
+focus = "AI security and cyber operations"
+mode = "Remote (US); the assignment may be classroom-based, virtual or both"
+level = "Undergraduate and graduate"
+pay = "$46.88 to $56.25 an hour"
+requires = "Master's degree in a related field for undergraduate teaching. Graduate teaching needs a PhD and three years as a professional in the field."
+posting_id = "req25867"
+status = "Probably closed. A job-board copy says the application window was expected to close on May 26, 2026, and a second board marks the posting as no longer accepting applications. The university's own page was not read."
+notes = "The posting covered Fall 2026 and Spring 2027 and said candidates anywhere in the US may be considered for a remote assignment. Search the careers site for req25867, or write to HR-Infosci@arizona.edu to ask about later terms."
+rank = 11
+url = "https://talent.arizona.edu"
 checked = "2026-12-26"
 
 [[position]]
@@ -142,9 +215,9 @@ level = "Graduate"
 pay = "$222.27 per contact hour"
 requires = "MS or PhD in cybersecurity or a related field, with practical industry experience."
 posting_id = "HigherEdJobs 179302143"
-status = "Likely closed; posted Nov 2025 for a Jan 2026 start"
-notes = "The course teaches offensive security through capture-the-flag challenges. Watch for the next term's posting, and confirm that the section can be taught online."
-rank = 8
+status = "Likely closed; posted Nov 2025 for a Jan 2026 start. NYU Tandon's adjunct positions page listed no cybersecurity opening in a copy dated Dec 17, 2026, and the HigherEdJobs page sits behind a bot check."
+notes = "The course teaches offensive security through capture-the-flag challenges. Watch for the next term's posting at engineering.nyu.edu/human-resources/careers-nyu-tandon/adjunct-positions, and confirm that the section can be taught online."
+rank = 12
 url = "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179302143"
 checked = "2026-12-26"
 
@@ -156,13 +229,13 @@ focus = "Cybersecurity"
 mode = "Campus, hybrid and online; remote work is not guaranteed"
 level = "Undergraduate"
 pay = "Not stated"
-requires = "Not read in full."
+requires = "Not read; the page text was cut off before the requirements."
 posting_id = "REQ_0000062999"
-status = "Listed"
+status = "Listed; the Workday page loaded on Dec 27, 2026. The part of the page that could be read gives no closing date."
 notes = "Upper-division courses in the Cybersecurity Analytics and Operations degree. Ask whether an online section can be taught from Indiana before applying."
-rank = 9
+rank = 13
 url = "https://psu.wd1.myworkdayjobs.com/en-US/PSU_Academic/job/Part-Time---IST-Cybersecurity---Adjunct-Lecturer_REQ_0000062999-3"
-checked = "2026-12-26"
+checked = "2026-12-27"
 
 [[position]]
 kind = "posting"
@@ -174,9 +247,9 @@ level = "Undergraduate and graduate"
 pay = "Not stated"
 requires = "Master's degree in cybersecurity, digital forensics or a related field."
 posting_id = "201201277P"
-status = "Pool; the posting says the university may not be hiring now"
+status = "Pool; the posting says the university may not be hiring now. Stevenson's applicant portal refused automated reading on Dec 27, 2026."
 notes = "The courses sit in the online BS and MS in Cybersecurity and Digital Forensics."
-rank = 10
+rank = 14
 url = "https://stevenson.peopleadmin.com/postings/11433"
 checked = "2026-12-26"
 
@@ -188,13 +261,13 @@ focus = "Cybersecurity"
 mode = "Marked remote; online and face-to-face formats"
 level = "Undergraduate and graduate"
 pay = "Commensurate"
-requires = "Not read; the posting page blocks automated reading."
+requires = "Master's degree in computer science or a closely related field."
 posting_id = "Posting 7811"
-status = "Listed for a Fall 2026 start; may be out of date"
-notes = "The department also offers bachelor's and master's degrees in artificial intelligence."
-rank = 11
+status = "Open until filled, according to the Inside Higher Ed copy of the posting read on Dec 27, 2026. The university's own page refuses automated reading."
+notes = "The posting, numbered F162P, opened on Jun 15, 2026 for a Fall 2026 start, and its Inside Higher Ed listing runs to Jan 6, 2027. Ask whether an online-only load is possible. The department also offers bachelor's and master's degrees in artificial intelligence."
+rank = 15
 url = "https://employment.angelo.edu/postings/7811"
-checked = "2026-12-26"
+checked = "2026-12-27"
 
 [[position]]
 kind = "posting"
@@ -205,26 +278,27 @@ mode = "Remote"
 level = "Graduate"
 pay = "Not stated"
 requires = "Master's degree."
-status = "Listed on Indeed"
+status = "Listed on Indeed when last read. A job-board copy of the listing returned a bot check on Dec 27, 2026."
 notes = "One pool covers four graduate programs. No direct posting link was found, so apply through the college's careers page."
-rank = 12
+rank = 16
 url = "https://www.indeed.com/q-remote-adjunct-faculty-cyber-security-jobs.html"
 checked = "2026-12-26"
 
 [[position]]
 kind = "posting"
-school = "Excelsior University"
-role = "Part-time faculty and lab instructor pool, cybersecurity"
-focus = "Cybersecurity"
-mode = "Hybrid programs; confirm remote teaching"
-level = "Undergraduate and graduate"
-pay = "Not stated"
-requires = "Not read."
-status = "Listed on Glassdoor"
-notes = "The pool supports the undergraduate program, the master's in cybersecurity and certification-prep courses."
-rank = 13
-url = "https://www.glassdoor.com/Job/digital-forensics-instructor-jobs-SRCH_KO0,28.htm"
-checked = "2026-12-26"
+school = "Southern New Hampshire University"
+role = "Online Adjunct Faculty, Cybersecurity"
+focus = "Network security and network defense"
+mode = "Remote; every US state except California"
+level = "Not stated; the named courses are numbered 220 to 310"
+pay = "$2,200 per eight-week undergraduate course and $2,500 per ten-week graduate course"
+requires = "Master's degree in information technology, cybersecurity or a related field, with three or more years of industry experience and college-level teaching experience. The posting also lists security certifications such as CISSP and CEH."
+posting_id = "R0012131"
+status = "Seen on a job board in a stored copy of unknown date, read on Dec 27, 2026. SNHU's own listing page showed three other adjunct roles that day and the full list could not be read."
+notes = "The named courses are CYB-220 Network Security, CYB-230 Operating System Security, CYB-300 System and Communication Security and CYB-310 Network Defense. SNHU's own site also lists a graduate computer science adjunct pool, r0014331, whose courses include CS-550 Networking and Cybersecurity."
+rank = 17
+url = "https://www.talentify.io/job/online-adjunct-faculty-cybersecurity---southern-new-hampshire-university-r0012131"
+checked = "2026-12-27"
 
 [[position]]
 kind = "posting"
@@ -234,10 +308,10 @@ focus = "Security operations"
 mode = "Remote, asynchronous"
 level = "Undergraduate"
 pay = "Not stated"
-requires = "Master's degree in the relevant field, with related work or academic experience."
-status = "Seen on Glassdoor in an April 2026 snapshot; may be out of date"
-notes = "The posting's skills list includes incident response and network protocols."
-rank = 14
+requires = "Master's degree in the discipline and a Cisco instructor certification for CCNA Cybersecurity Operations. Online instructors also need prior college teaching experience."
+status = "Seen on a job board in a stored copy of unknown date, read on Dec 27, 2026, which showed the posting as four months old. Park's own posting was not found."
+notes = "The posting's skills list includes incident response and network protocols. Park does not take online adjunct applications from California residents."
+rank = 18
 url = "https://www.glassdoor.com/Job/remote-online-cybersecurity-adjunct-faculty-jobs-SRCH_IL.0,6_IS11047_KO7,43.htm"
 checked = "2026-12-26"
 
@@ -250,9 +324,9 @@ mode = "Remote in Texas; confirm out-of-state eligibility"
 level = "Undergraduate (two-year)"
 pay = "Not stated"
 requires = "Not read."
-status = "Listed on Indeed"
+status = "Listed on Indeed when last read. A job-board copy of the posting returned an error on Dec 27, 2026."
 notes = "A public two-year college. Ask whether instructors outside Texas are eligible."
-rank = 15
+rank = 19
 url = "https://www.indeed.com/q-Online-Part-Time-Cybersecurity-Instructor-jobs.html"
 checked = "2026-12-26"
 
@@ -265,9 +339,9 @@ mode = "Remote in Texas; confirm out-of-state eligibility"
 level = "Undergraduate (two-year)"
 pay = "Not stated"
 requires = "Not read."
-status = "Listed on Indeed"
+status = "May have lapsed; a job-board copy of the posting was no longer available on Dec 27, 2026. The college's own page was not read."
 notes = "A public two-year college. Ask whether instructors outside Texas are eligible."
-rank = 16
+rank = 20
 url = "https://www.indeed.com/q-adjunct-faculty-cyber-security-l-remote%5B%5B%5B%5D%5D-jobs.html"
 checked = "2026-12-26"
 
@@ -279,13 +353,13 @@ focus = "Cybersecurity and informatics"
 mode = "Indianapolis campus"
 level = "Undergraduate and graduate"
 pay = "Not posted"
-requires = "Not posted."
+requires = "A master's degree or greater from an accredited university; college teaching experience is preferred."
 posting_id = "IU-101691-2026 (to check)"
-status = "Lead; IU's academic jobs site blocks automated reading"
-notes = "Open posting IU-101691-2026 by hand: it describes a new cyber-physical systems security program with a Jan 1, 2027 start, and its campus and rank could not be read. Luddy Indianapolis lists many adjunct lecturers, so a note to the department chair is the other route."
-rank = 17
-url = "https://indiana.peopleadmin.com/postings/35224"
-checked = "2026-12-26"
+status = "Lead; the school's openings page listed no adjunct opening in a copy dated Dec 27, 2026. IU's academic jobs site refuses automated reading."
+notes = "The Luddy openings page invites adjunct interest at any time and asks for a resume or CV sent to LuddyHR@iu.edu. Posting IU-101691-2026 still needs to be opened by hand at indiana.peopleadmin.com/postings/35224: it describes a new cyber-physical systems security program with a Jan 1, 2027 start, and its campus and rank could not be read."
+rank = 21
+url = "https://luddy.indianapolis.iu.edu/about/openings.html"
+checked = "2026-12-27"
 
 [[position]]
 kind = "lead"
@@ -296,8 +370,8 @@ mode = "Indianapolis campus"
 level = "Undergraduate and graduate"
 pay = "Not posted"
 requires = "Not posted."
-status = "Lead; no open posting found"
+status = "Lead; no open posting found. Two lecturer postings on Purdue's careers site that came up in search were no longer available on Dec 27, 2026."
 notes = "Purdue teaches the BS in Cybersecurity and the MS in Cybersecurity and Trusted Systems in Indianapolis, and its computer science department lists limited-term lecturers there. Write to the school's Indianapolis site director to ask about part-time teaching."
-rank = 18
+rank = 22
 url = "https://polytechnic.purdue.edu/purdue-in-indianapolis"
 checked = "2026-12-26"
