@@ -1,18 +1,18 @@
 {
- "ran_at": "2026-12-26T16:23:03+00:00",
+ "ran_at": "2026-12-26T23:50:29+00:00",
  "jobs": {
-  "fetched": 18405,
-  "in_scope": 4412,
-  "unique": 1444,
+  "fetched": 18443,
+  "in_scope": 4413,
+  "unique": 1449,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12527",
+   "himalayas": "ok 12530",
    "remotive": "ok 484",
-   "jobicy": "ok 887",
+   "jobicy": "ok 922",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
-   "greenhouse:anthropic": "ok 737",
+   "greenhouse:anthropic": "ok 738",
    "ashby:openai": "ok 878",
    "ashby:cohere": "ok 141",
    "greenhouse:scaleai": "ok 145",
@@ -30,7 +30,7 @@
    "greenhouse:wizinc": "ok 80",
    "greenhouse:cloudflare": "ok 542",
    "greenhouse:datadog": "ok 375",
-   "greenhouse:okta": "ok 314",
+   "greenhouse:okta": "ok 313",
    "greenhouse:elastic": "ok 316",
    "greenhouse:chainguard": "ok 84",
    "ashby:semgrep": "ok 16",
@@ -42,25 +42,25 @@
   },
   "roadmap": {
    "verdicts": {
-    "apply-now": 211,
-    "build-toward": 760,
-    "unclear": 306,
+    "apply-now": 210,
+    "build-toward": 765,
+    "unclear": 307,
     "apply-and-close": 140,
     "not-your-road": 27
    },
    "step_up_verdicts": {
-    "build-toward": 288,
-    "unclear": 97,
-    "apply-now": 68,
+    "build-toward": 289,
+    "unclear": 98,
+    "apply-now": 67,
     "apply-and-close": 42,
     "not-your-road": 8
    },
-   "parsed": 1210
+   "parsed": 1216
   }
  },
  "ops": {
-  "kept": 276,
-  "fetched": 533,
+  "kept": 275,
+  "fetched": 532,
   "sources": {
    "sec-deadlines": "ok 45",
    "ai-deadlines": "ok 0",
@@ -74,7 +74,7 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 334"
+   "job-feeds (teaching, advisory)": "ok 333"
   },
   "curated_problems": []
  },
@@ -82,5 +82,11 @@
   "programs": 16,
   "pages": 22,
   "errors": 0
+ },
+ "adjunct": {
+  "positions": 18,
+  "postings": 16,
+  "leads": 2,
+  "past_deadline": 0
  }
 }

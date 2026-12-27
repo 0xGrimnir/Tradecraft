@@ -817,19 +817,19 @@
    "manager"
   ]
  },
- "total": 1444,
+ "total": 1449,
  "verdicts": {
-  "apply-now": 211,
-  "build-toward": 760,
-  "unclear": 306,
+  "apply-now": 210,
+  "build-toward": 765,
+  "unclear": 307,
   "apply-and-close": 140,
   "not-your-road": 27
  },
- "step_up_total": 503,
+ "step_up_total": 504,
  "step_up_verdicts": {
-  "build-toward": 288,
-  "unclear": 97,
-  "apply-now": 68,
+  "build-toward": 289,
+  "unclear": 98,
+  "apply-now": 67,
   "apply-and-close": 42,
   "not-your-road": 8
  },
@@ -838,7 +838,7 @@
    "id": "applied-ai",
    "label": "Applied AI and AI engineering",
    "headline": "Security engineer who builds AI tooling: primary AI SME for an MSSP's security services department, fluent in Python and PowerShell",
-   "count": 131,
+   "count": 132,
    "apply_now": 13,
    "apply_and_close": 9,
    "median_pay": 235000,
@@ -860,7 +860,7 @@
    "label": "Security engineering and architecture",
    "headline": "Principal security practitioner with incident response and red team depth, who builds and ships security tooling",
    "count": 132,
-   "apply_now": 14,
+   "apply_now": 13,
    "apply_and_close": 6,
    "median_pay": 220000,
    "employers": [
@@ -1073,8 +1073,8 @@
    "effort": "medium",
    "time": "Two to four months",
    "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof.",
-   "jobs": 330,
-   "step_up": 122,
+   "jobs": 331,
+   "step_up": 123,
    "unlocks": 83,
    "unlocks_step_up": 27,
    "value": 53.3,
@@ -1087,7 +1087,7 @@
    "effort": "medium",
    "time": "Three to six months",
    "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats.",
-   "jobs": 219,
+   "jobs": 220,
    "step_up": 86,
    "unlocks": 70,
    "unlocks_step_up": 28,
@@ -1101,12 +1101,12 @@
    "effort": "medium",
    "time": "Three to six months",
    "steps": "A different specialty from yours. Worth it only if product-security roles appeal; otherwise skip these postings.",
-   "jobs": 237,
-   "step_up": 78,
-   "unlocks": 56,
+   "jobs": 240,
+   "step_up": 79,
+   "unlocks": 57,
    "unlocks_step_up": 19,
-   "value": 32.0,
-   "focus_value": 14.0,
+   "value": 33.0,
+   "focus_value": 15.0,
    "unlocks_outside": 44
   },
   {
@@ -1129,13 +1129,13 @@
    "effort": "medium",
    "time": "One to three months",
    "steps": "FedRAMP and CMMC matter for federal contractors. Only worth it if you target those employers, which often also need a clearance.",
-   "jobs": 67,
+   "jobs": 69,
    "step_up": 35,
-   "unlocks": 19,
+   "unlocks": 20,
    "unlocks_step_up": 12,
-   "value": 11.7,
+   "value": 12.0,
    "focus_value": 4.5,
-   "unlocks_outside": 16
+   "unlocks_outside": 17
   },
   {
    "id": "budget",
@@ -1171,8 +1171,8 @@
    "effort": "medium",
    "time": "Two to three months",
    "steps": "Run a small cluster locally, attack and investigate it, and write up what the logs show. Container forensics is a sought-after niche for DFIR people.",
-   "jobs": 113,
-   "step_up": 42,
+   "jobs": 114,
+   "step_up": 43,
    "unlocks": 8,
    "unlocks_step_up": 2,
    "value": 6.1,
@@ -1199,7 +1199,7 @@
    "effort": "long",
    "time": "Years",
    "steps": "Where a doctorate is preferred, your master's degrees and 15 years of practice usually carry the screen; say so in the cover note. Where it is required (research scientist seats), treat the posting as a long-term target unless you return to doctoral study.",
-   "jobs": 35,
+   "jobs": 36,
    "step_up": 13,
    "unlocks": 6,
    "unlocks_step_up": 3,
@@ -1219,11 +1219,11 @@
   },
   {
    "label": "Application and product security",
-   "jobs": 78
+   "jobs": 79
   },
   {
    "label": "AWS",
-   "jobs": 71
+   "jobs": 72
   },
   {
    "label": "Compliance frameworks (ISO 27001, SOC 2, 800-53, PCI)",
@@ -1231,7 +1231,7 @@
   },
   {
    "label": "Kubernetes and containers",
-   "jobs": 42
+   "jobs": 43
   },
   {
    "label": "Vulnerability management",
@@ -1265,7 +1265,7 @@
   },
   {
    "label": "Network security",
-   "jobs": 48
+   "jobs": 47
   },
   {
    "label": "Program and project management",
@@ -1273,7 +1273,7 @@
   },
   {
    "label": "Threat modeling",
-   "jobs": 38
+   "jobs": 39
   },
   {
    "label": "Linux",
@@ -1320,12 +1320,12 @@
    "items": [
     {
      "title": "Learn the compliance frameworks",
-     "why": "It comes up as a required gap in 191 of today's postings.",
+     "why": "It comes up as a required gap in 193 of today's postings.",
      "steps": "Read ISO 27001 and SOC 2 control sets and map them to incidents you've worked. Mostly needed for GRC-flavored postings; for IR and intel seats, working knowledge is enough."
     },
     {
      "title": "Show vulnerability management experience",
-     "why": "It comes up as a required gap in 127 of today's postings.",
+     "why": "It comes up as a required gap in 128 of today's postings.",
      "steps": "If you've run vulnerability triage or KEV-driven response for clients, say so. NemesIIS (an IIS vulnerability triage tool) is a concrete example to cite."
     }
    ]
@@ -1335,7 +1335,7 @@
    "items": [
     {
      "title": "Build AWS security depth",
-     "why": "Closing it moves 27 step-up postings (and 83 in all) from 'build toward' to apply-ready, and it is a gap in 330 today.",
+     "why": "Closing it moves 27 step-up postings (and 83 in all) from 'build toward' to apply-ready, and it is a gap in 331 today.",
      "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof."
     },
     {
@@ -1354,6 +1354,6 @@
    ]
   }
  ],
- "parsed": 1210,
+ "parsed": 1216,
  "reviewed": false
 }

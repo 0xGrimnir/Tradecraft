@@ -10974,53 +10974,6 @@
  },
  {
   "kind": "paid",
-  "title": "AI/ML Engineer - Fully Remote | Up to $140/hr Part-time",
-  "host": "Mercor",
-  "url": "https://himalayas.app/companies/mercor/jobs/ai-ml-engineer-fully-remote-up-to-140-hr-part-time",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-11",
-  "deadline_note": "Posted 2026-11-30",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "$90\u2013$140 an hour",
-  "eligibility": "",
-  "summary": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey .\nPosition: Scientific / ML Engineer\nType: Contract\nCompensation: $90\u2013$140/hour\nLocation: Remote\nRole Responsibiliti",
-  "action": "Apply; these are short paid projects writing or grading security tasks for AI labs.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "tier": 3,
-  "credit": "pay",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "ai"
-  ],
-  "id": "92f1aa5242645c9c",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 6,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
-  },
-  "why": [
-   "credit: pay",
-   "paid"
-  ],
-  "flags": [
-   "paid"
-  ],
-  "first_seen": "2026-12-11T16:42:18+00:00",
-  "section": "side"
- },
- {
-  "kind": "paid",
   "title": "PhysioNet Competitor (Biomedical Signal Processing & ML)",
   "host": "micro1",
   "url": "https://himalayas.app/companies/micro1/jobs/physionet-competitor-biomedical-signal-processing-ml-173021274",

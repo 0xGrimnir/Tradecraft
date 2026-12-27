@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-26T16:44:38+00:00",
- "total": 1444,
- "ai_x_security": 99,
+ "generated_at": "2026-12-27T00:10:42+00:00",
+ "total": 1449,
+ "ai_x_security": 100,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 367,
-   "ai_x_security": 94,
+   "count": 371,
+   "ai_x_security": 95,
    "clearance_required": 16,
    "levels": {
     "manager": 11,
     "staff": 37,
     "principal": 32,
-    "senior": 107,
+    "senior": 108,
     "executive": 7,
     "lead": 47,
-    "unknown": 110,
-    "director": 16
+    "unknown": 112,
+    "director": 17
    },
-   "salary_disclosed": 259,
+   "salary_disclosed": 262,
    "salary_median": 215000,
    "top_employers": [
     [
@@ -28,7 +28,7 @@
     ],
     [
      "Accenture",
-     7
+     8
     ],
     [
      "Zscaler",
@@ -51,20 +51,20 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 516,
+   "count": 520,
    "ai_x_security": 20,
    "clearance_required": 21,
    "levels": {
-    "staff": 27,
+    "staff": 28,
     "manager": 59,
     "principal": 40,
     "lead": 47,
     "executive": 11,
-    "director": 33,
-    "senior": 131,
-    "unknown": 168
+    "director": 34,
+    "senior": 132,
+    "unknown": 169
    },
-   "salary_disclosed": 341,
+   "salary_disclosed": 344,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -96,7 +96,7 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 384,
+   "count": 385,
    "ai_x_security": 29,
    "clearance_required": 13,
    "levels": {
@@ -104,12 +104,12 @@
     "principal": 39,
     "manager": 47,
     "lead": 25,
-    "senior": 111,
+    "senior": 112,
     "executive": 7,
     "director": 19,
     "unknown": 116
    },
-   "salary_disclosed": 267,
+   "salary_disclosed": 268,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -141,7 +141,7 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 305,
+   "count": 306,
    "ai_x_security": 18,
    "clearance_required": 19,
    "levels": {
@@ -151,10 +151,10 @@
     "lead": 19,
     "unknown": 105,
     "executive": 4,
-    "director": 17,
+    "director": 18,
     "senior": 80
    },
-   "salary_disclosed": 208,
+   "salary_disclosed": 209,
    "salary_median": 180000,
    "top_employers": [
     [
@@ -231,7 +231,7 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 255,
+   "count": 256,
    "ai_x_security": 30,
    "clearance_required": 18,
    "levels": {
@@ -242,10 +242,10 @@
     "lead": 16,
     "manager": 16,
     "executive": 5,
-    "director": 11
+    "director": 12
    },
-   "salary_disclosed": 174,
-   "salary_median": 187375,
+   "salary_disclosed": 175,
+   "salary_median": 187500,
    "top_employers": [
     [
      "STN Incorporated",
@@ -276,25 +276,25 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 795,
-   "ai_x_security": 54,
+   "count": 798,
+   "ai_x_security": 55,
    "clearance_required": 41,
    "levels": {
-    "staff": 51,
-    "senior": 195,
-    "lead": 92,
+    "staff": 52,
+    "senior": 196,
+    "lead": 91,
     "manager": 71,
-    "director": 51,
-    "unknown": 261,
+    "director": 52,
+    "unknown": 262,
     "principal": 56,
     "executive": 18
    },
-   "salary_disclosed": 533,
+   "salary_disclosed": 537,
    "salary_median": 195100,
    "top_employers": [
     [
      "Accenture",
-     15
+     16
     ],
     [
      "GuidePoint Security LLC",
@@ -321,21 +321,21 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 522,
+   "count": 526,
    "ai_x_security": 67,
    "clearance_required": 22,
    "levels": {
-    "staff": 59,
+    "staff": 60,
     "principal": 51,
-    "senior": 135,
+    "senior": 136,
     "lead": 70,
     "manager": 19,
-    "unknown": 164,
-    "director": 18,
+    "unknown": 165,
+    "director": 19,
     "executive": 6
    },
-   "salary_disclosed": 362,
-   "salary_median": 218488,
+   "salary_disclosed": 365,
+   "salary_median": 218900,
    "top_employers": [
     [
      "Bask Health",
@@ -365,8 +365,8 @@
   }
  },
  "sources": {
-  "himalayas": 1361,
-  "jobicy": 32,
+  "himalayas": 1363,
+  "jobicy": 35,
   "greenhouse": 32,
   "remoteok": 8,
   "ashby": 10,
