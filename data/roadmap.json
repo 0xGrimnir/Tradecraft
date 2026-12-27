@@ -817,19 +817,19 @@
    "manager"
   ]
  },
- "total": 1449,
+ "total": 1441,
  "verdicts": {
-  "apply-now": 210,
-  "build-toward": 765,
-  "unclear": 307,
-  "apply-and-close": 140,
+  "apply-now": 207,
+  "build-toward": 764,
+  "unclear": 304,
+  "apply-and-close": 139,
   "not-your-road": 27
  },
- "step_up_total": 504,
+ "step_up_total": 499,
  "step_up_verdicts": {
-  "build-toward": 289,
-  "unclear": 98,
-  "apply-now": 67,
+  "build-toward": 287,
+  "unclear": 96,
+  "apply-now": 66,
   "apply-and-close": 42,
   "not-your-road": 8
  },
@@ -841,7 +841,7 @@
    "count": 132,
    "apply_now": 13,
    "apply_and_close": 9,
-   "median_pay": 235000,
+   "median_pay": 234100,
    "employers": [
     "Reddit",
     "OpenAI",
@@ -859,7 +859,7 @@
    "id": "architecture",
    "label": "Security engineering and architecture",
    "headline": "Principal security practitioner with incident response and red team depth, who builds and ships security tooling",
-   "count": 132,
+   "count": 130,
    "apply_now": 13,
    "apply_and_close": 6,
    "median_pay": 220000,
@@ -880,10 +880,10 @@
    "id": "detection",
    "label": "Detection and security operations",
    "headline": "Security operations and EDR specialist: SentinelOne SME at MSSP scale, with incident response and threat hunting depth",
-   "count": 43,
+   "count": 42,
    "apply_now": 8,
    "apply_and_close": 10,
-   "median_pay": 207500,
+   "median_pay": 205000,
    "employers": [
     "Agile Defense",
     "At-Bay #2",
@@ -922,10 +922,10 @@
    "id": "dfir",
    "label": "Incident response and DFIR",
    "headline": "Principal DFIR practitioner: incident response, forensics and threat hunting across a multi-tenant MSSP, 15 years in security",
-   "count": 39,
+   "count": 38,
    "apply_now": 10,
    "apply_and_close": 1,
-   "median_pay": 188840,
+   "median_pay": 186920,
    "employers": [
     "Crowdstrike",
     "GuidePoint Security LLC",
@@ -982,27 +982,6 @@
    ]
   },
   {
-   "id": "ai-security",
-   "label": "AI security",
-   "headline": "AI security practitioner with 15 years in security: DFIR and red team background, primary AI subject-matter expert for an MSSP's security services department",
-   "count": 30,
-   "apply_now": 3,
-   "apply_and_close": 2,
-   "median_pay": 240000,
-   "employers": [
-    "SentinelOne",
-    "Zscaler",
-    "Mirantis",
-    "SHI International Corp."
-   ],
-   "titles": [
-    "Manager - Microsoft AI Security & Governance",
-    "Sr. Staff Engineer, Security AI-SOC",
-    "Principal AI Security Specialist - Federal",
-    "Sr. Staff Security Software Engineer - Agentic Security Engineering"
-   ]
-  },
-  {
    "id": "leadership",
    "label": "Security leadership",
    "headline": "Principal security practitioner and DFIR lead who mentors analysts and serves as an MSSP's AI subject-matter expert",
@@ -1021,6 +1000,27 @@
     "Cybersecurity Manager",
     "Sr Cybersecurity Manager",
     "Senior Manager, Cyber Threat Engineering"
+   ]
+  },
+  {
+   "id": "ai-security",
+   "label": "AI security",
+   "headline": "AI security practitioner with 15 years in security: DFIR and red team background, primary AI subject-matter expert for an MSSP's security services department",
+   "count": 29,
+   "apply_now": 2,
+   "apply_and_close": 2,
+   "median_pay": 245000,
+   "employers": [
+    "SentinelOne",
+    "Zscaler",
+    "Mirantis",
+    "SHI International Corp."
+   ],
+   "titles": [
+    "Manager - Microsoft AI Security & Governance",
+    "Sr. Staff Engineer, Security AI-SOC",
+    "Principal AI Security Specialist - Federal",
+    "Sr. Staff Security Software Engineer - Agentic Security Engineering"
    ]
   },
   {
@@ -1073,13 +1073,13 @@
    "effort": "medium",
    "time": "Two to four months",
    "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof.",
-   "jobs": 331,
-   "step_up": 123,
-   "unlocks": 83,
+   "jobs": 333,
+   "step_up": 122,
+   "unlocks": 84,
    "unlocks_step_up": 27,
-   "value": 53.3,
+   "value": 53.6,
    "focus_value": 30.0,
-   "unlocks_outside": 58
+   "unlocks_outside": 59
   },
   {
    "id": "ml-foundations",
@@ -1101,7 +1101,7 @@
    "effort": "medium",
    "time": "Three to six months",
    "steps": "A different specialty from yours. Worth it only if product-security roles appeal; otherwise skip these postings.",
-   "jobs": 240,
+   "jobs": 239,
    "step_up": 79,
    "unlocks": 57,
    "unlocks_step_up": 19,
@@ -1115,13 +1115,13 @@
    "effort": "medium",
    "time": "About one to three months of study",
    "steps": "Your years clear the experience requirement several times over, so this is study and one exam. It is the certification senior security postings ask for most. Check ISC2's current exam and endorsement rules before you book.",
-   "jobs": 84,
-   "step_up": 32,
-   "unlocks": 26,
-   "unlocks_step_up": 11,
-   "value": 21.1,
+   "jobs": 83,
+   "step_up": 31,
+   "unlocks": 25,
+   "unlocks_step_up": 10,
+   "value": 20.6,
    "focus_value": 15.5,
-   "unlocks_outside": 14
+   "unlocks_outside": 13
   },
   {
    "id": "fedramp",
@@ -1157,7 +1157,7 @@
    "effort": "medium",
    "time": "Two to four months",
    "steps": "GIAC is what DFIR and IR postings name most. GCFA matches your work directly. GIAC sells the exam without the SANS course; with your background, self-study for the exam alone is realistic. Check current prices; employers often pay.",
-   "jobs": 39,
+   "jobs": 41,
    "step_up": 12,
    "unlocks": 11,
    "unlocks_step_up": 2,
@@ -1185,7 +1185,7 @@
    "effort": "long",
    "time": "Six months or more",
    "steps": "The posting wants years of direct reports. Ask for a formal lead role (a DFIR practice lead or an analyst team lead) with named people, in writing. Until then, treat manager postings with long management asks as later targets, and apply to lead and principal seats now.",
-   "jobs": 15,
+   "jobs": 14,
    "step_up": 9,
    "unlocks": 7,
    "unlocks_step_up": 5,
@@ -1199,7 +1199,7 @@
    "effort": "long",
    "time": "Years",
    "steps": "Where a doctorate is preferred, your master's degrees and 15 years of practice usually carry the screen; say so in the cover note. Where it is required (research scientist seats), treat the posting as a long-term target unless you return to doctoral study.",
-   "jobs": 36,
+   "jobs": 35,
    "step_up": 13,
    "unlocks": 6,
    "unlocks_step_up": 3,
@@ -1215,7 +1215,7 @@
   },
   {
    "label": "Cloud security",
-   "jobs": 82
+   "jobs": 81
   },
   {
    "label": "Application and product security",
@@ -1223,7 +1223,7 @@
   },
   {
    "label": "AWS",
-   "jobs": 72
+   "jobs": 71
   },
   {
    "label": "Compliance frameworks (ISO 27001, SOC 2, 800-53, PCI)",
@@ -1247,7 +1247,7 @@
   },
   {
    "label": "CISSP",
-   "jobs": 32
+   "jobs": 31
   }
  ],
  "framing": [
@@ -1257,15 +1257,15 @@
   },
   {
    "label": "Identity security and IAM",
-   "jobs": 79
+   "jobs": 78
   },
   {
    "label": "Executive and board communication",
-   "jobs": 48
+   "jobs": 47
   },
   {
    "label": "Network security",
-   "jobs": 47
+   "jobs": 46
   },
   {
    "label": "Program and project management",
@@ -1273,7 +1273,7 @@
   },
   {
    "label": "Threat modeling",
-   "jobs": 39
+   "jobs": 38
   },
   {
    "label": "Linux",
@@ -1281,7 +1281,7 @@
   },
   {
    "label": "Security strategy",
-   "jobs": 17
+   "jobs": 16
   }
  ],
  "plan": [
@@ -1320,12 +1320,12 @@
    "items": [
     {
      "title": "Learn the compliance frameworks",
-     "why": "It comes up as a required gap in 193 of today's postings.",
+     "why": "It comes up as a required gap in 192 of today's postings.",
      "steps": "Read ISO 27001 and SOC 2 control sets and map them to incidents you've worked. Mostly needed for GRC-flavored postings; for IR and intel seats, working knowledge is enough."
     },
     {
      "title": "Show vulnerability management experience",
-     "why": "It comes up as a required gap in 128 of today's postings.",
+     "why": "It comes up as a required gap in 131 of today's postings.",
      "steps": "If you've run vulnerability triage or KEV-driven response for clients, say so. NemesIIS (an IIS vulnerability triage tool) is a concrete example to cite."
     }
    ]
@@ -1335,7 +1335,7 @@
    "items": [
     {
      "title": "Build AWS security depth",
-     "why": "Closing it moves 27 step-up postings (and 83 in all) from 'build toward' to apply-ready, and it is a gap in 331 today.",
+     "why": "Closing it moves 27 step-up postings (and 84 in all) from 'build toward' to apply-ready, and it is a gap in 333 today.",
      "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof."
     },
     {
@@ -1354,6 +1354,6 @@
    ]
   }
  ],
- "parsed": 1216,
+ "parsed": 1210,
  "reviewed": false
 }

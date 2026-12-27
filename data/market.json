@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-27T00:10:42+00:00",
- "total": 1449,
- "ai_x_security": 100,
+ "generated_at": "2026-12-27T09:56:40+00:00",
+ "total": 1441,
+ "ai_x_security": 96,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 371,
-   "ai_x_security": 95,
+   "count": 367,
+   "ai_x_security": 91,
    "clearance_required": 16,
    "levels": {
     "manager": 11,
     "staff": 37,
-    "principal": 32,
-    "senior": 108,
+    "principal": 31,
+    "senior": 107,
     "executive": 7,
     "lead": 47,
-    "unknown": 112,
+    "unknown": 110,
     "director": 17
    },
-   "salary_disclosed": 262,
-   "salary_median": 215000,
+   "salary_disclosed": 257,
+   "salary_median": 214000,
    "top_employers": [
     [
      "NVIDIA",
@@ -28,7 +28,7 @@
     ],
     [
      "Accenture",
-     8
+     7
     ],
     [
      "Zscaler",
@@ -51,20 +51,20 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 520,
-   "ai_x_security": 20,
-   "clearance_required": 21,
+   "count": 517,
+   "ai_x_security": 18,
+   "clearance_required": 20,
    "levels": {
     "staff": 28,
-    "manager": 59,
+    "manager": 57,
     "principal": 40,
     "lead": 47,
     "executive": 11,
     "director": 34,
     "senior": 132,
-    "unknown": 169
+    "unknown": 168
    },
-   "salary_disclosed": 344,
+   "salary_disclosed": 339,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -96,20 +96,20 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 385,
-   "ai_x_security": 29,
+   "count": 383,
+   "ai_x_security": 27,
    "clearance_required": 13,
    "levels": {
     "staff": 20,
-    "principal": 39,
-    "manager": 47,
+    "principal": 38,
+    "manager": 45,
     "lead": 25,
-    "senior": 112,
+    "senior": 113,
     "executive": 7,
     "director": 19,
     "unknown": 116
    },
-   "salary_disclosed": 268,
+   "salary_disclosed": 264,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -141,20 +141,20 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 306,
-   "ai_x_security": 18,
+   "count": 304,
+   "ai_x_security": 17,
    "clearance_required": 19,
    "levels": {
     "staff": 16,
-    "principal": 32,
-    "manager": 32,
+    "principal": 31,
+    "manager": 31,
     "lead": 19,
     "unknown": 105,
     "executive": 4,
     "director": 18,
     "senior": 80
    },
-   "salary_disclosed": 209,
+   "salary_disclosed": 207,
    "salary_median": 180000,
    "top_employers": [
     [
@@ -187,7 +187,7 @@
    "label": "AI governance, risk & policy",
    "family": "ai",
    "count": 191,
-   "ai_x_security": 40,
+   "ai_x_security": 39,
    "clearance_required": 4,
    "levels": {
     "principal": 19,
@@ -199,8 +199,8 @@
     "director": 16,
     "unknown": 51
    },
-   "salary_disclosed": 144,
-   "salary_median": 195500,
+   "salary_disclosed": 143,
+   "salary_median": 195000,
    "top_employers": [
     [
      "Crowdstrike",
@@ -209,6 +209,10 @@
     [
      "Accenture",
      6
+    ],
+    [
+     "CrowdStrike",
+     4
     ],
     [
      "Blackbaud",
@@ -221,31 +225,27 @@
     [
      "CDW",
      3
-    ],
-    [
-     "CrowdStrike",
-     3
     ]
    ]
   },
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 256,
-   "ai_x_security": 30,
-   "clearance_required": 18,
+   "count": 257,
+   "ai_x_security": 29,
+   "clearance_required": 20,
    "levels": {
     "staff": 18,
-    "principal": 20,
-    "senior": 76,
-    "unknown": 93,
+    "principal": 19,
+    "senior": 79,
+    "unknown": 92,
     "lead": 16,
     "manager": 16,
     "executive": 5,
     "director": 12
    },
-   "salary_disclosed": 175,
-   "salary_median": 187500,
+   "salary_disclosed": 176,
+   "salary_median": 186125,
    "top_employers": [
     [
      "STN Incorporated",
@@ -276,21 +276,21 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 798,
-   "ai_x_security": 55,
+   "count": 795,
+   "ai_x_security": 53,
    "clearance_required": 41,
    "levels": {
     "staff": 52,
-    "senior": 196,
-    "lead": 91,
+    "senior": 197,
+    "lead": 90,
     "manager": 71,
     "director": 52,
-    "unknown": 262,
-    "principal": 56,
+    "unknown": 260,
+    "principal": 55,
     "executive": 18
    },
-   "salary_disclosed": 537,
-   "salary_median": 195100,
+   "salary_disclosed": 535,
+   "salary_median": 195000,
    "top_employers": [
     [
      "Accenture",
@@ -321,21 +321,21 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 526,
-   "ai_x_security": 67,
+   "count": 521,
+   "ai_x_security": 63,
    "clearance_required": 22,
    "levels": {
     "staff": 60,
-    "principal": 51,
-    "senior": 136,
+    "principal": 50,
+    "senior": 134,
     "lead": 70,
     "manager": 19,
-    "unknown": 165,
+    "unknown": 163,
     "director": 19,
     "executive": 6
    },
-   "salary_disclosed": 365,
-   "salary_median": 218900,
+   "salary_disclosed": 358,
+   "salary_median": 218488,
    "top_employers": [
     [
      "Bask Health",
@@ -343,10 +343,6 @@
     ],
     [
      "NVIDIA",
-     8
-    ],
-    [
-     "Accenture",
      8
     ],
     [
@@ -360,15 +356,19 @@
     [
      "Lockheed Martin Corporation",
      7
+    ],
+    [
+     "Accenture",
+     7
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 1363,
-  "jobicy": 35,
+  "himalayas": 1357,
   "greenhouse": 32,
-  "remoteok": 8,
+  "remoteok": 9,
+  "jobicy": 32,
   "ashby": 10,
   "workable": 1
  },
