@@ -1,15 +1,15 @@
 {
- "ran_at": "2026-12-27T10:01:10+00:00",
+ "ran_at": "2026-12-27T16:58:04+00:00",
  "jobs": {
-  "fetched": 18359,
-  "in_scope": 4390,
-  "unique": 1441,
+  "fetched": 18081,
+  "in_scope": 4224,
+  "unique": 1424,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12513",
+   "himalayas": "ok 12227",
    "remotive": "ok 484",
-   "jobicy": "ok 851",
+   "jobicy": "ok 860",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 738",
@@ -27,7 +27,7 @@
    "greenhouse:coalition": "ok 33",
    "greenhouse:atbay": "ok 2",
    "greenhouse:tines": "ok 30",
-   "greenhouse:wizinc": "ok 80",
+   "greenhouse:wizinc": "ok 79",
    "greenhouse:cloudflare": "ok 541",
    "greenhouse:datadog": "ok 375",
    "greenhouse:okta": "ok 313",
@@ -42,20 +42,20 @@
   },
   "roadmap": {
    "verdicts": {
-    "apply-now": 207,
-    "build-toward": 764,
-    "unclear": 304,
-    "apply-and-close": 139,
+    "apply-now": 202,
+    "build-toward": 759,
+    "unclear": 299,
+    "apply-and-close": 137,
     "not-your-road": 27
    },
    "step_up_verdicts": {
     "build-toward": 287,
     "unclear": 96,
     "apply-now": 66,
-    "apply-and-close": 42,
+    "apply-and-close": 41,
     "not-your-road": 8
    },
-   "parsed": 1210
+   "parsed": 1199
   }
  },
  "ops": {

@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-27T10:21:13+00:00",
- "total": 1441,
- "ai_x_security": 96,
+ "generated_at": "2026-12-27T17:19:55+00:00",
+ "total": 1424,
+ "ai_x_security": 95,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 367,
+   "count": 364,
    "ai_x_security": 91,
    "clearance_required": 16,
    "levels": {
     "manager": 11,
     "staff": 37,
     "principal": 31,
-    "senior": 107,
+    "senior": 106,
     "executive": 7,
     "lead": 47,
-    "unknown": 110,
+    "unknown": 108,
     "director": 17
    },
-   "salary_disclosed": 257,
+   "salary_disclosed": 255,
    "salary_median": 214000,
    "top_employers": [
     [
@@ -51,8 +51,8 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 517,
-   "ai_x_security": 18,
+   "count": 507,
+   "ai_x_security": 17,
    "clearance_required": 20,
    "levels": {
     "staff": 28,
@@ -61,10 +61,10 @@
     "lead": 47,
     "executive": 11,
     "director": 34,
-    "senior": 132,
-    "unknown": 168
+    "senior": 128,
+    "unknown": 162
    },
-   "salary_disclosed": 339,
+   "salary_disclosed": 335,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -96,20 +96,20 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 383,
+   "count": 376,
    "ai_x_security": 27,
    "clearance_required": 13,
    "levels": {
-    "staff": 20,
+    "staff": 19,
     "principal": 38,
     "manager": 45,
     "lead": 25,
-    "senior": 113,
+    "senior": 112,
     "executive": 7,
     "director": 19,
-    "unknown": 116
+    "unknown": 111
    },
-   "salary_disclosed": 264,
+   "salary_disclosed": 259,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -141,20 +141,20 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 304,
-   "ai_x_security": 17,
+   "count": 294,
+   "ai_x_security": 16,
    "clearance_required": 19,
    "levels": {
-    "staff": 16,
+    "staff": 15,
     "principal": 31,
     "manager": 31,
     "lead": 19,
-    "unknown": 105,
+    "unknown": 99,
     "executive": 4,
     "director": 18,
-    "senior": 80
+    "senior": 77
    },
-   "salary_disclosed": 207,
+   "salary_disclosed": 203,
    "salary_median": 180000,
    "top_employers": [
     [
@@ -231,21 +231,21 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 257,
-   "ai_x_security": 29,
+   "count": 254,
+   "ai_x_security": 28,
    "clearance_required": 20,
    "levels": {
     "staff": 18,
     "principal": 19,
-    "senior": 79,
-    "unknown": 92,
+    "senior": 78,
+    "unknown": 90,
     "lead": 16,
     "manager": 16,
     "executive": 5,
     "director": 12
    },
-   "salary_disclosed": 176,
-   "salary_median": 186125,
+   "salary_disclosed": 175,
+   "salary_median": 187250,
    "top_employers": [
     [
      "STN Incorporated",
@@ -276,20 +276,20 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 795,
+   "count": 784,
    "ai_x_security": 53,
    "clearance_required": 41,
    "levels": {
-    "staff": 52,
-    "senior": 197,
+    "staff": 51,
+    "senior": 191,
     "lead": 90,
     "manager": 71,
     "director": 52,
-    "unknown": 260,
+    "unknown": 256,
     "principal": 55,
     "executive": 18
    },
-   "salary_disclosed": 535,
+   "salary_disclosed": 530,
    "salary_median": 195000,
    "top_employers": [
     [
@@ -321,21 +321,21 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 521,
+   "count": 517,
    "ai_x_security": 63,
    "clearance_required": 22,
    "levels": {
     "staff": 60,
     "principal": 50,
-    "senior": 134,
+    "senior": 132,
     "lead": 70,
     "manager": 19,
-    "unknown": 163,
+    "unknown": 161,
     "director": 19,
     "executive": 6
    },
-   "salary_disclosed": 358,
-   "salary_median": 218488,
+   "salary_disclosed": 355,
+   "salary_median": 218500,
    "top_employers": [
     [
      "Bask Health",
@@ -365,10 +365,10 @@
   }
  },
  "sources": {
-  "himalayas": 1357,
+  "himalayas": 1342,
   "greenhouse": 32,
   "remoteok": 9,
-  "jobicy": 32,
+  "jobicy": 30,
   "ashby": 10,
   "workable": 1
  },
