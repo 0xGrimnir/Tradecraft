@@ -1,70 +1,62 @@
 {
- "date": "2026-12-27",
- "headline": "Five postings were added today, led by Drexel's computing adjunct pool and the University at Albany's cybersecurity adjunct posting, and Excelsior was removed because its instructors lead on-site labs in Florida. Most pages could only be read as stored copies or not at all, so few rows carry today's date.",
+ "date": "2026-12-28",
+ "headline": "Three rows were added today, led by Boston University's standing form for online part-time lecturers in computer science, whose course list includes digital forensics and AI and cybersecurity. No row was removed, and most existing rows could again be read only as stored copies.",
  "findings": [
   {
-   "text": "Drexel's College of Computing and Informatics keeps an adjunct pool that names computer security and privacy and AI and machine learning among its areas of need. The minimum is a bachelor's degree, and teaching covers both online and on-campus courses, so ask whether an online section can be taught from Indiana. The page was read from a stored copy of unknown date.",
-   "url": "https://careers.drexel.edu/en-us/job/504545/adjunct-college-of-computing-and-informatics-cci"
+   "text": "Boston University's Metropolitan College keeps a standing form for people who want to teach computer science part time, with separate choices for online part-time lecturer and online course facilitator. Its course list includes Digital Forensics and Investigations, Mobile Forensics and Security, Network Security and AI and Cybersecurity. The form asks for a master's degree or a PhD and United States residence, and it gives no pay figure or closing date.",
+   "url": "https://www.bu.edu/csmet/careers/teach-at-boston-university/"
   },
   {
-   "text": "The University at Albany has a continuous posting for adjunct lecturers in cybersecurity whose subject areas include AI in cybersecurity and trustworthy AI. It asks for a master's degree and three or more years of teaching or professional training experience, and it mentions both in-person and online courses. The details come from a Chronicle listing copy dated December 8, 2026, because the university's own page could not be read.",
-   "url": "https://jobs.chronicle.com/job/37980854/adjunct-lecturer-cybersecurity-continuous-posting-/"
+   "text": "The University of North Carolina at Pembroke has an adjunct pool for 2026-2027 whose subject list includes Digital Forensics, Network Security and Web Security. It accepts a master's degree with at least 18 graduate hours, and the work location covers online, hybrid and campus teaching, so ask whether an online-only load is possible. The details come from a Chronicle listing copy dated December 7, 2026; that listing runs to January 3, 2027, and the university's own page could not be read.",
+   "url": "https://jobs.chronicle.com/job/38060596/computer-science-it-cybersecurity-adjuncts-2026-2027-/"
   },
   {
-   "text": "The University of Missouri-Kansas City is looking for an adjunct instructor to teach online cybersecurity and AI courses in two evening sessions a week over eight weeks. The posting asks for a bachelor's degree and at least three years of teaching experience, which may rule out an application.",
-   "url": "https://www.careerbuilder.com/job-details/adjunct-instructor-cybersecurity-and-ai-division-of-computing-analytics-and-mathematics-umkc-school-of-science-engineering-kansas-city-mo--457394bd-7016-4c1b-b924-fb8ca65a5bd7"
+   "text": "Pensacola State College has an open adjunct pool in cybersecurity for the 2026-2027 academic year that pays $35.00 an hour with a master's degree. The posting covers face-to-face and asynchronous online courses, so the same question about an online-only load applies. The details come from a Chronicle listing copy dated December 2, 2026.",
+   "url": "https://jobs.chronicle.com/job/38006155/adjunct-faculty-cybersecurity-academic-year-2026-2027-/"
   },
   {
-   "text": "UMGC's two open adjunct postings both require a master's degree and pay $806 to $1,050 per credit hour at the instructor rank without a terminal degree. UMGC's job listing now redirects to a Workday site that was not read, so the posting pages on the old site may be out of date.",
-   "url": "https://careers.umgc.edu/job/digital-forensics-cyber-investigation-department-of-cybersecurity-adjunct-faculty-adjunct-faculty-remote-10023422"
+   "text": "The UC Berkeley lecturer pool's review date of November 24, 2026 has passed. The posting says applications received after that date are considered only if the position has not been filled, and it still accepts applications until March 4, 2027, so an earlier application is better than a later one.",
+   "url": "https://aprecruit.berkeley.edu/JPF05271"
   },
   {
-   "text": "The University of Arizona posting for Advanced Cyber Operations and AI Cyber is probably closed. One job-board copy says its application window was expected to close on May 26, 2026, and another marks it as no longer accepting applications. The row stays on the list until the university's own page can be read.",
-   "url": "https://www.academicjobs.com/university-jobs/adjunct-instructor-advanced-cyber-operations-and-ai-cyber/655544"
+   "text": "George Washington University's College of Professional Studies states its requirement for the part-time faculty pool: a master's degree for undergraduate programs and a terminal degree for graduate programs. A master's degree would therefore qualify for undergraduate teaching only.",
+   "url": "https://cps.gwu.edu/open-positions"
   },
   {
-   "text": "The Luddy School's Indianapolis openings page lists no adjunct opening. It invites adjunct interest at any time from people with a master's degree or greater and asks for a resume or CV sent to LuddyHR@iu.edu.",
-   "url": "https://luddy.indianapolis.iu.edu/about/openings.html"
+   "text": "A second page on the Luddy School's Indianapolis site lists adjunct openings for informatics courses, including Web Services in Information Systems and Applied Cloud Computing, and some of them are taught online. None is in cybersecurity, and the page was read as a stored copy of unknown date, while the school's main openings page lists no adjunct opening.",
+   "url": "https://luddy.indianapolis.iu.edu/about/faculty-openings.html"
   },
   {
-   "text": "Several pages were not opened today because the read needed an approval that no one was present to give: the Indeed and Glassdoor listing pages behind four rows, Arizona's careers site, UMGC's new Workday site, and the University at Albany and UMKC posting pages. The Northeastern page came back as a copy dated October 3, 2026. Those rows keep their earlier values and say so in their status.",
+   "text": "Purdue's careers site had a posting titled Lecturer, Purdue Indianapolis that is no longer available. The School of Applied and Creative Computing's employment page lists only full-time professor posts in West Lafayette, so Purdue in Indianapolis stays a lead.",
+   "url": "https://polytechnic.purdue.edu/academic-areas/sacc/about/employment"
+  },
+  {
+   "text": "Two older job-board listings for Angelo State's cybersecurity adjunct role now show as expired, while the Inside Higher Ed listing read yesterday runs to January 6, 2027. The university's own page refuses automated reading, so the row stays and should be confirmed by hand before applying.",
+   "url": "https://jobs.chronicle.com/job/37959287/adjunct-cybersecurity-/"
+  },
+  {
+   "text": "Today a page could be opened only when a web search returned its link, because other reads needed an approval that no one was present to give. The Northeastern Workday page, the UMGC SecurityX and AI page, Stevenson's applicant portal, the UNC Pembroke posting page and the Indeed and Glassdoor listing pages were not read, and those rows keep their earlier values.",
    "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Part-Time-Lecturer---MS-in-Cybersecurity--Khoury-College-of-Computer-Sciences_R141718"
   }
  ],
  "added": [
   {
-   "school": "Drexel University (College of Computing and Informatics)",
-   "role": "Adjunct, College of Computing and Informatics (pool)",
-   "url": "https://careers.drexel.edu/en-us/job/504545/adjunct-college-of-computing-and-informatics-cci"
+   "school": "Boston University (Metropolitan College, Department of Computer Science)",
+   "role": "Part-time lecturer and online course facilitator pool",
+   "url": "https://www.bu.edu/csmet/careers/teach-at-boston-university/"
   },
   {
-   "school": "University at Albany, SUNY (College of Emergency Preparedness, Homeland Security and Cybersecurity)",
-   "role": "Adjunct Lecturer, Cybersecurity (continuous posting)",
-   "url": "https://jobs.chronicle.com/job/37980854/adjunct-lecturer-cybersecurity-continuous-posting-/"
+   "school": "University of North Carolina at Pembroke",
+   "role": "Computer Science, IT and Cybersecurity Adjuncts (2026-2027 pool)",
+   "url": "https://jobs.chronicle.com/job/38060596/computer-science-it-cybersecurity-adjuncts-2026-2027-/"
   },
   {
-   "school": "University of Missouri-Kansas City (School of Science and Engineering)",
-   "role": "Adjunct Instructor, Cybersecurity and AI",
-   "url": "https://www.careerbuilder.com/job-details/adjunct-instructor-cybersecurity-and-ai-division-of-computing-analytics-and-mathematics-umkc-school-of-science-engineering-kansas-city-mo--457394bd-7016-4c1b-b924-fb8ca65a5bd7"
-  },
-  {
-   "school": "George Washington University (College of Professional Studies)",
-   "role": "Part-time faculty pool",
-   "url": "https://cps.gwu.edu/open-positions"
-  },
-  {
-   "school": "Southern New Hampshire University",
-   "role": "Online Adjunct Faculty, Cybersecurity",
-   "url": "https://www.talentify.io/job/online-adjunct-faculty-cybersecurity---southern-new-hampshire-university-r0012131"
+   "school": "Pensacola State College",
+   "role": "Adjunct Faculty, Cybersecurity (Academic Year 2026-2027 pool)",
+   "url": "https://jobs.chronicle.com/job/38006155/adjunct-faculty-cybersecurity-academic-year-2026-2027-/"
   }
  ],
- "removed": [
-  {
-   "school": "Excelsior University",
-   "role": "Part-time faculty and lab instructor pool, cybersecurity",
-   "reason": "Excelsior's own posting places the role in St. Petersburg, Florida and says instructors teach online while leading on-site lab sessions, so it fails the remote-only filter. Its graduate courses also require a doctorate."
-  }
- ],
+ "removed": [],
  "next_deadlines": [
   {
    "position": "Johns Hopkins Engineering for Professionals part-time lecturer listing expires",
