@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-28",
-  "headline": "No change today; the nearest deadline is the University at Buffalo online DBA's rolling Spring 2027 cutoff of January 10, 2027, last verified December 26 because today's run could not refetch that page.",
+  "date": "2026-12-29",
+  "headline": "No change today; the nearest deadline is the University at Buffalo online DBA's rolling Spring 2027 cutoff of January 10, which its admissions page still shows today.",
   "findings": [
     {
-      "text": "Today's searches turned up no new fully online AI, cybersecurity or AI-focused DBA doctorate at a US nonprofit. The only unfamiliar lead was OPIT (Open Institute of Technology)'s fully online Professional Doctorate in Applied Artificial Intelligence, but OPIT is a European institution accredited through Malta's MFHEA, so it fails the US-only filter.",
-      "url": "https://pressreleases.responsesource.com/news/107245/new-online-doctorate-in-ai-launches-focused-on-real-world-impact/"
+      "text": "The University at Buffalo's online DBA admissions page, read fresh today, still gives Spring admission as rolling until Jan. 10 after the Nov. 15 priority date, and Fall as Feb. 15 with rolling admission until Aug. 10. The page states no years, so Jan. 10 is read as the Spring 2027 cutoff; anyone weighing this program has about twelve days left.",
+      "url": "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html"
     },
     {
-      "text": "Capitol Technology University's PhD in Artificial Intelligence page still says the program is 100% online with no on-campus classes or residencies required, and still lists $980 per credit plus a $55 per credit IT fee for Fall 2026 through Summer 2027. The fetch tool served a stored copy from December 27, so this confirms nothing has changed but is not a fresh read.",
-      "url": "https://www.captechu.edu/degrees-and-programs/doctoral-degrees/artificial-intelligence-phd"
-    },
-    {
-      "text": "For the second day running, the Augusta, Buffalo, Capitol admissions, Capitol AI Management, Maryland MHEC, Dakota State and Nova pages could not be refetched, so none of their deadlines or approval statuses were re-verified today. The deadlines below come from the dates shown, and the page monitor has flagged no new changes on these pages since December 27.",
+      "text": "Augusta University's Fall 2027 standard deadlines for the PhD in Intelligence, Defense and Cybersecurity Policy are unchanged at March 31, 2027 for the application and April 14, 2027 for documents, and Capitol Technology University's doctoral admissions page still lists April 19, 2027 for Summer 2027 (classes begin May 3) and the $300 Residency Activity Fee. Augusta's page was served as a copy stored early this morning.",
       "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
+    },
+    {
+      "text": "Today's searches found no new fully online AI, cybersecurity or AI-focused DBA doctorate that passes the filters. UCCS's Executive DBA in Cybersecurity Management surfaced for the first time, but its program page says it is not currently accepting applications and requires in-person residency weekends three times per semester, so it fails the no-residency rule; Florida Coastal University's online Doctorate of Computer Science in AI was also set aside because its page cites only a Florida state license and says that licensure does not constitute accreditation.",
+      "url": "https://business.uccs.edu/academics/edba-cybersecurity-management0"
     }
   ],
   "new_programs": [],
   "next_deadlines": [
-    {"program": "University at Buffalo Online DBA (Spring 2027, rolling cutoff; last verified 2026-12-26, not re-verified today)", "date": "2027-01-10"},
-    {"program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard; last verified 2026-12-25, not re-verified today)", "date": "2027-03-31"},
-    {"program": "Capitol Technology University PhD in AI Management and PhD in Artificial Intelligence (Summer 2027; last verified 2026-12-25, not re-verified today)", "date": "2027-04-19"},
-    {"program": "Dakota State University PhD in Artificial Intelligence (Fall 2027; last verified 2026-12-25, not re-verified today)", "date": "2027-05-01"}
+    {"program": "University at Buffalo Online DBA (Spring 2027, rolling cutoff; page states no year)", "date": "2027-01-10"},
+    {"program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard)", "date": "2027-03-31"},
+    {"program": "Capitol Technology University PhD in AI Management and PhD in Artificial Intelligence (Summer 2027)", "date": "2027-04-19"},
+    {"program": "Dakota State University PhD in Artificial Intelligence (Fall 2027)", "date": "2027-05-01"}
   ]
 }
