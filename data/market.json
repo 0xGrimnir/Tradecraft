@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-29T09:52:15+00:00",
- "total": 1424,
- "ai_x_security": 95,
+ "generated_at": "2026-12-29T18:21:11+00:00",
+ "total": 1420,
+ "ai_x_security": 94,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 358,
-   "ai_x_security": 90,
+   "count": 361,
+   "ai_x_security": 89,
    "clearance_required": 13,
    "levels": {
-    "manager": 11,
+    "manager": 12,
     "staff": 36,
-    "principal": 32,
-    "senior": 103,
+    "principal": 33,
+    "senior": 105,
     "executive": 7,
-    "lead": 46,
+    "lead": 45,
     "unknown": 107,
     "director": 16
    },
-   "salary_disclosed": 251,
-   "salary_median": 212000,
+   "salary_disclosed": 254,
+   "salary_median": 212450,
    "top_employers": [
     [
      "NVIDIA",
@@ -43,7 +43,7 @@
      4
     ],
     [
-     "Humana",
+     "Walmart - Internal",
      4
     ]
    ]
@@ -51,21 +51,21 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 515,
+   "count": 513,
    "ai_x_security": 18,
-   "clearance_required": 21,
+   "clearance_required": 23,
    "levels": {
-    "staff": 28,
-    "manager": 57,
+    "staff": 29,
+    "manager": 58,
     "principal": 40,
     "lead": 47,
-    "unknown": 164,
+    "unknown": 162,
     "executive": 11,
-    "director": 35,
-    "senior": 133
+    "director": 34,
+    "senior": 132
    },
-   "salary_disclosed": 344,
-   "salary_median": 180900,
+   "salary_disclosed": 343,
+   "salary_median": 180000,
    "top_employers": [
     [
      "Crowdstrike",
@@ -77,7 +77,7 @@
     ],
     [
      "GuidePoint Security LLC",
-     8
+     7
     ],
     [
      "Dragonfli Group",
@@ -96,7 +96,7 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 378,
+   "count": 373,
    "ai_x_security": 26,
    "clearance_required": 13,
    "levels": {
@@ -104,12 +104,12 @@
     "principal": 38,
     "manager": 45,
     "lead": 25,
-    "senior": 109,
+    "senior": 108,
     "executive": 7,
-    "director": 20,
-    "unknown": 115
+    "director": 19,
+    "unknown": 112
    },
-   "salary_disclosed": 261,
+   "salary_disclosed": 259,
    "salary_median": 184000,
    "top_employers": [
     [
@@ -118,7 +118,7 @@
     ],
     [
      "GuidePoint Security LLC",
-     8
+     7
     ],
     [
      "Zscaler",
@@ -129,11 +129,11 @@
      6
     ],
     [
-     "Palo Alto Networks",
+     "Accenture",
      5
     ],
     [
-     "Accenture",
+     "True Zero Technologies",
      5
     ]
    ]
@@ -141,21 +141,21 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 294,
+   "count": 288,
    "ai_x_security": 16,
    "clearance_required": 19,
    "levels": {
     "staff": 15,
-    "principal": 31,
+    "principal": 30,
     "manager": 31,
     "lead": 19,
-    "unknown": 98,
+    "unknown": 95,
     "executive": 4,
-    "director": 18,
-    "senior": 78
+    "director": 17,
+    "senior": 77
    },
-   "salary_disclosed": 200,
-   "salary_median": 178884,
+   "salary_disclosed": 197,
+   "salary_median": 178250,
    "top_employers": [
     [
      "Crowdstrike",
@@ -163,11 +163,11 @@
     ],
     [
      "Palo Alto Networks",
-     7
+     6
     ],
     [
      "GuidePoint Security LLC",
-     7
+     6
     ],
     [
      "At-Bay",
@@ -186,21 +186,21 @@
   "ai-governance": {
    "label": "AI governance, risk & policy",
    "family": "ai",
-   "count": 188,
-   "ai_x_security": 38,
+   "count": 190,
+   "ai_x_security": 37,
    "clearance_required": 4,
    "levels": {
-    "principal": 18,
+    "principal": 19,
     "executive": 6,
     "staff": 5,
-    "manager": 21,
-    "senior": 43,
+    "manager": 22,
+    "senior": 44,
     "director": 17,
-    "lead": 27,
+    "lead": 26,
     "unknown": 51
    },
-   "salary_disclosed": 141,
-   "salary_median": 196000,
+   "salary_disclosed": 142,
+   "salary_median": 198395,
    "top_employers": [
     [
      "Crowdstrike",
@@ -223,29 +223,29 @@
      3
     ],
     [
-     "AHEAD",
-     2
+     "Walmart - Internal",
+     3
     ]
    ]
   },
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 255,
+   "count": 250,
    "ai_x_security": 30,
-   "clearance_required": 19,
+   "clearance_required": 20,
    "levels": {
     "staff": 18,
-    "principal": 20,
-    "senior": 78,
-    "unknown": 90,
+    "principal": 19,
+    "senior": 77,
+    "unknown": 87,
     "lead": 16,
     "manager": 16,
     "executive": 5,
     "director": 12
    },
-   "salary_disclosed": 177,
-   "salary_median": 185000,
+   "salary_disclosed": 173,
+   "salary_median": 187250,
    "top_employers": [
     [
      "STN Incorporated",
@@ -277,20 +277,20 @@
    "label": "Security leadership & architecture",
    "family": "security",
    "count": 794,
-   "ai_x_security": 54,
-   "clearance_required": 43,
+   "ai_x_security": 53,
+   "clearance_required": 46,
    "levels": {
     "staff": 51,
     "senior": 198,
-    "lead": 90,
+    "lead": 88,
     "manager": 68,
-    "unknown": 260,
+    "unknown": 261,
     "director": 52,
-    "principal": 57,
+    "principal": 58,
     "executive": 18
    },
-   "salary_disclosed": 538,
-   "salary_median": 192350,
+   "salary_disclosed": 537,
+   "salary_median": 192500,
    "top_employers": [
     [
      "Accenture",
@@ -322,20 +322,20 @@
    "label": "Applied AI & AI engineering",
    "family": "ai",
    "count": 512,
-   "ai_x_security": 64,
+   "ai_x_security": 63,
    "clearance_required": 19,
    "levels": {
-    "staff": 59,
-    "principal": 49,
-    "senior": 132,
-    "lead": 69,
-    "manager": 16,
-    "unknown": 161,
+    "staff": 57,
+    "principal": 48,
+    "senior": 134,
+    "lead": 67,
+    "manager": 18,
+    "unknown": 162,
     "director": 20,
     "executive": 6
    },
    "salary_disclosed": 351,
-   "salary_median": 218000,
+   "salary_median": 217400,
    "top_employers": [
     [
      "Bask Health",
@@ -354,21 +354,21 @@
      8
     ],
     [
-     "Reddit",
+     "Anthropic",
      8
     ],
     [
-     "Anthropic",
-     8
+     "Reddit",
+     6
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 1351,
+  "himalayas": 1346,
   "greenhouse": 29,
   "remoteok": 9,
-  "jobicy": 24,
+  "jobicy": 25,
   "ashby": 10,
   "workable": 1
  },

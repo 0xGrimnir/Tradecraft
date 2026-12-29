@@ -1,15 +1,15 @@
 {
- "ran_at": "2026-12-29T09:30:46+00:00",
+ "ran_at": "2026-12-29T17:58:52+00:00",
  "jobs": {
-  "fetched": 18307,
-  "in_scope": 4381,
-  "unique": 1424,
+  "fetched": 18287,
+  "in_scope": 4366,
+  "unique": 1420,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12444",
+   "himalayas": "ok 12402",
    "remotive": "ok 440",
-   "jobicy": "ok 947",
+   "jobicy": "ok 987",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 737",
@@ -23,20 +23,20 @@
    "greenhouse:sentinellabs": "ok 155",
    "greenhouse:huntress": "ok 43",
    "greenhouse:expel": "ok 3",
-   "greenhouse:recordedfuture": "ok 69",
+   "greenhouse:recordedfuture": "ok 68",
    "greenhouse:coalition": "ok 31",
    "greenhouse:atbay": "ok 2",
    "greenhouse:tines": "ok 28",
    "greenhouse:wizinc": "ok 78",
-   "greenhouse:cloudflare": "ok 536",
+   "greenhouse:cloudflare": "ok 534",
    "greenhouse:datadog": "ok 375",
-   "greenhouse:okta": "ok 308",
-   "greenhouse:elastic": "ok 311",
+   "greenhouse:okta": "ok 309",
+   "greenhouse:elastic": "ok 298",
    "greenhouse:chainguard": "ok 87",
    "ashby:semgrep": "ok 16",
    "ashby:socket": "ok 27",
    "ashby:vanta": "ok 37",
-   "greenhouse:bugcrowd": "ok 12",
+   "greenhouse:bugcrowd": "ok 9",
    "greenhouse:bishopfox": "ok 10",
    "greenhouse:specterops": "ok 3"
   },
@@ -44,23 +44,23 @@
    "verdicts": {
     "apply-now": 209,
     "build-toward": 755,
-    "unclear": 300,
-    "apply-and-close": 135,
-    "not-your-road": 25
+    "unclear": 294,
+    "apply-and-close": 136,
+    "not-your-road": 26
    },
    "step_up_verdicts": {
-    "build-toward": 284,
-    "unclear": 93,
-    "apply-now": 65,
+    "build-toward": 283,
+    "unclear": 92,
+    "apply-now": 64,
     "apply-and-close": 41,
     "not-your-road": 8
    },
-   "parsed": 1196
+   "parsed": 1191
   }
  },
  "ops": {
-  "kept": 267,
-  "fetched": 512,
+  "kept": 266,
+  "fetched": 507,
   "sources": {
    "sec-deadlines": "ok 47",
    "ai-deadlines": "ok 0",
@@ -74,7 +74,7 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 312"
+   "job-feeds (teaching, advisory)": "ok 307"
   },
   "curated_problems": []
  },
