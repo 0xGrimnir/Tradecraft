@@ -1,38 +1,38 @@
 {
- "ran_at": "2026-12-28T20:50:01+00:00",
+ "ran_at": "2026-12-29T09:30:46+00:00",
  "jobs": {
-  "fetched": 18342,
-  "in_scope": 4386,
-  "unique": 1432,
+  "fetched": 18307,
+  "in_scope": 4381,
+  "unique": 1424,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12484",
+   "himalayas": "ok 12444",
    "remotive": "ok 440",
-   "jobicy": "ok 938",
+   "jobicy": "ok 947",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
-   "greenhouse:anthropic": "ok 738",
-   "ashby:openai": "ok 875",
+   "greenhouse:anthropic": "ok 737",
+   "ashby:openai": "ok 874",
    "ashby:cohere": "ok 141",
    "greenhouse:scaleai": "ok 151",
    "ashby:lakera.ai": "ok 0",
    "greenhouse:hiddenlayer": "ok 20",
    "lever:palantir": "ok 315",
    "workable:huggingface": "ok 7",
-   "greenhouse:sentinellabs": "ok 156",
-   "greenhouse:huntress": "ok 44",
+   "greenhouse:sentinellabs": "ok 155",
+   "greenhouse:huntress": "ok 43",
    "greenhouse:expel": "ok 3",
    "greenhouse:recordedfuture": "ok 69",
-   "greenhouse:coalition": "ok 33",
+   "greenhouse:coalition": "ok 31",
    "greenhouse:atbay": "ok 2",
    "greenhouse:tines": "ok 28",
    "greenhouse:wizinc": "ok 78",
    "greenhouse:cloudflare": "ok 536",
-   "greenhouse:datadog": "ok 374",
-   "greenhouse:okta": "ok 309",
-   "greenhouse:elastic": "ok 312",
-   "greenhouse:chainguard": "ok 84",
+   "greenhouse:datadog": "ok 375",
+   "greenhouse:okta": "ok 308",
+   "greenhouse:elastic": "ok 311",
+   "greenhouse:chainguard": "ok 87",
    "ashby:semgrep": "ok 16",
    "ashby:socket": "ok 27",
    "ashby:vanta": "ok 37",
@@ -43,26 +43,26 @@
   "roadmap": {
    "verdicts": {
     "apply-now": 209,
-    "build-toward": 762,
-    "unclear": 298,
-    "apply-and-close": 137,
-    "not-your-road": 26
+    "build-toward": 755,
+    "unclear": 300,
+    "apply-and-close": 135,
+    "not-your-road": 25
    },
    "step_up_verdicts": {
-    "build-toward": 287,
-    "unclear": 94,
-    "apply-now": 66,
-    "apply-and-close": 42,
+    "build-toward": 284,
+    "unclear": 93,
+    "apply-now": 65,
+    "apply-and-close": 41,
     "not-your-road": 8
    },
-   "parsed": 1202
+   "parsed": 1196
   }
  },
  "ops": {
-  "kept": 268,
+  "kept": 267,
   "fetched": 512,
   "sources": {
-   "sec-deadlines": "ok 46",
+   "sec-deadlines": "ok 47",
    "ai-deadlines": "ok 0",
    "confs.tech": "ok 0",
    "developers.events": "ok 26",
@@ -74,7 +74,7 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 90",
-   "job-feeds (teaching, advisory)": "ok 313"
+   "job-feeds (teaching, advisory)": "ok 312"
   },
   "curated_problems": []
  },
@@ -84,8 +84,8 @@
   "errors": 1
  },
  "adjunct": {
-  "positions": 25,
-  "postings": 23,
+  "positions": 26,
+  "postings": 24,
   "leads": 2,
   "past_deadline": 0
  }
