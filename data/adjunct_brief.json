@@ -1,49 +1,37 @@
 {
- "date": "2026-12-29",
- "headline": "One row was added today: Brandeis Online's standing application for part-time online instructors. No row was removed, the Albany and Pensacola State pools were confirmed open on live listings, and the nearest date is January 3, 2027, when UNC Pembroke's Chronicle listing runs out.",
+ "date": "2026-12-30",
+ "headline": "One row was added today: the College of Southern Nevada's part-time cybersecurity instructor pool, whose posting closes on June 30, 2027. No row was removed, and the nearest date is January 3, 2027, when UNC Pembroke's Chronicle listing runs out.",
  "findings": [
   {
-   "text": "Brandeis Online takes applications from part-time instructors on an ongoing basis. Its page says instructors work fully online with no requirement to appear on campus, and it asks for a master's degree or higher and current professional employment in the field. The page was read as a stored copy of unknown date and names no individual opening; the one security course seen advertised, RITM 120, was for the Fall 2026 session.",
-   "url": "https://brandeis.edu/gps/community/teach-for-GPS.html"
+   "text": "The College of Southern Nevada is taking applications for part-time cybersecurity instructors for fiscal year 2027 at $925.00 per instructional unit. The posting asks for a bachelor's degree and teaching experience, prefers a master's degree, and names incident response, ethical hacking and security operations among its preferred areas. It offers classroom courses at three campuses or a remote course depending on availability, so the question about a fully online load from Indiana has to be asked first; the college's own Workday page could not be read, and the details come from the Chronicle listing.",
+   "url": "https://jobs.chronicle.com/job/38074464/part-time-instructor-cybersecurity-fy-2027/"
   },
   {
-   "text": "Northeastern's part-time lecturer post in the MS in Cybersecurity was listed again on the Chronicle on November 20, 2026, and that listing runs to January 19, 2027. The copy read was dated November 26, 2026, and it gives per-credit rates of $3,939.50 with a master's degree and $4,924.50 with a PhD. The Workday page itself was not opened today.",
-   "url": "https://jobs.chronicle.com/job/38069366/part-time-lecturer-ms-in-cybersecurity-khoury-college-of-computer-sciences/"
+   "text": "Northeastern's part-time lecturer post in the MS in Cybersecurity is still shown with an Apply button on the MassCyberCenter jobs board, which was read today. The posting asks the lecturer to deliver and design online or in-person courses, so an online-only load still has to be confirmed. The Workday page was again not opened.",
+   "url": "https://jobs.masscybercenter.org/companies/northeastern-university-2-37ae23ac-2df9-47e6-8f37-cd79d1fd04bf/jobs/90678067-part-time-lecturer-ms-in-cybersecurity-khoury-college-of-computer-sciences"
   },
   {
-   "text": "The University at Albany's continuous adjunct posting in cybersecurity and Pensacola State College's adjunct pool were both read on live Chronicle listings today and are open. Pensacola State pays $35.00 an hour with a master's degree and $38.00 an hour with a doctorate. Both postings cover in-person as well as online courses, so the question about an online-only load still applies.",
-   "url": "https://jobs.chronicle.com/job/37980854/adjunct-lecturer-cybersecurity-continuous-posting-/"
+   "text": "The rows that could be read show no change. UC Berkeley's lecturer pool was read in a copy dated December 29 and still closes on March 4, 2027, and UMGC's digital forensics and cyber operations posts still say open until filled at $806 to $1,050 per credit hour for an instructor without a terminal degree. The Luddy School's openings page, in a copy made today, lists no adjunct opening, so IU Indianapolis remains a lead.",
+   "url": "https://aprecruit.berkeley.edu/JPF05271"
   },
   {
-   "text": "Boston University's teaching interest form was read live today. It marks AI and Cybersecurity (MET CS 787) with the label OC only, which appears to mean on campus only, so the courses to tick for online teaching are the ones in digital forensics, network security and security policy.",
-   "url": "https://www.bu.edu/csmet/careers/teach-at-boston-university/"
+   "text": "Several new finds were left out and recorded in the header. Cal State San Marcos has a cybersecurity lecturer pool open to May 31, 2027, but the posting says working in California is a condition of employment. UC Berkeley's second lecturer pool, in information management, is primarily in person, and the University of Louisville's part-time lecturer post in cybersecurity workforce development is marked inactive.",
+   "url": "https://csucareers.calstate.edu/en-us/job/561490/lecturer-pool-computer-science-and-information-systems-cybersecurity-ay-202627"
   },
   {
-   "text": "Angelo State's adjunct listing on Inside Higher Ed now reads as expired, with an expiry date of August 16, 2026. That conflicts with the January 6, 2027 date recorded on December 27, and the university's own page refuses automated reading, so the row stays with a status of may have lapsed until it is checked by hand. The one job-board copy of Texas Southmost College's posting that could be read today says the posting is not available.",
-   "url": "https://careers.insidehighered.com/job/3518274/adjunct-cybersecurity-/"
+   "text": "Two listings on Glassdoor's results could not be opened and still need a look: a Minnesota State post titled Community Faculty, Computer Science and Cybersecurity, and a Union County College adjunct post in computer science and cybersecurity for Spring 2027 evening courses. Neither is on the list, because neither could be read.",
+   "url": "https://www.glassdoor.com/Job/us-online-cybersecurity-adjunct-faculty-jobs-SRCH_IL.0,2_KO3,39.htm"
   },
   {
-   "text": "The Indiana University posting IU-101691-2026, which was waiting for a manual check, is not an Indianapolis adjunct post. A job-board copy shows a full-time lecturer-track post at IU Columbus that is no longer accepting applications, so IU Indianapolis remains a lead.",
-   "url": "https://jobs.anitab.org/companies/indiana-university-2-acb9900e-1fd4-4a5d-a864-7bac628b2e81/jobs/94270993-open-rank-lecturer-track-in-cybersecurity-for-cyber-physical-systems-and-founding-program-director"
-  },
-  {
-   "text": "Two requirement lines were filled in from job-board copies. New England College's online adjunct pool asks for a PhD, or a master's degree with five years of professional experience. UMGC's SecurityX and AI post asks for a master's degree and a certification such as SecurityX or SecAI+, and its UMGC page returned an error again today.",
-   "url": "https://www.simplyhired.com/search?q=digital+forensics+online+adjunct+faculty"
-  },
-  {
-   "text": "UNC Pembroke's Chronicle listing runs out on January 3, 2027, although the posting itself is open until filled. Two other job boards still listed it today, and the university's applicant portal refuses automated reading.",
-   "url": "https://jobs.chronicle.com/job/38060596/computer-science-it-cybersecurity-adjuncts-2026-2027-/"
-  },
-  {
-   "text": "Pages could again be opened only when a web search returned their link. The Northeastern Workday page, Stevenson's applicant portal, the University of Arizona careers site and UMGC's Workday listing were not read, HigherEdJobs returned a bot check, and those rows keep their earlier values.",
+   "text": "Page reading was limited again today. The first pass over every row failed because the page reader asked for an approval that nobody was present to give, and after that pages opened only when a web search returned their link. The Workday pages for Northeastern, Penn State York and the College of Southern Nevada, the Chronicle listings for Albany, UNC Pembroke and Johns Hopkins, and Stevenson's applicant portal were not read, and those rows keep their earlier values and dates.",
    "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Part-Time-Lecturer---MS-in-Cybersecurity--Khoury-College-of-Computer-Sciences_R141718"
   }
  ],
  "added": [
   {
-   "school": "Brandeis University (Brandeis Online, Graduate Professional Studies)",
-   "role": "Part-time online instructor (standing application)",
-   "url": "https://brandeis.edu/gps/community/teach-for-GPS.html"
+   "school": "College of Southern Nevada",
+   "role": "Part-Time Instructor, Cybersecurity (FY 2027 pool)",
+   "url": "https://jobs.chronicle.com/job/38074464/part-time-instructor-cybersecurity-fy-2027/"
   }
  ],
  "removed": [],
@@ -63,6 +51,10 @@
   {
    "position": "UC Berkeley MICS lecturer pool closes",
    "date": "2027-03-04"
+  },
+  {
+   "position": "College of Southern Nevada part-time cybersecurity instructor pool: documents are due the day before the June 30 close date",
+   "date": "2027-06-29"
   }
  ]
 }
