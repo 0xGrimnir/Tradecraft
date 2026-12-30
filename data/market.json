@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-30T09:54:32+00:00",
- "total": 1444,
- "ai_x_security": 97,
+ "generated_at": "2026-12-30T18:01:40+00:00",
+ "total": 1433,
+ "ai_x_security": 96,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 374,
-   "ai_x_security": 92,
+   "count": 366,
+   "ai_x_security": 91,
    "clearance_required": 15,
    "levels": {
     "manager": 12,
-    "staff": 40,
-    "principal": 33,
-    "senior": 108,
+    "staff": 37,
+    "principal": 34,
+    "senior": 106,
     "executive": 7,
     "lead": 47,
-    "unknown": 110,
-    "director": 17
+    "unknown": 107,
+    "director": 16
    },
-   "salary_disclosed": 262,
+   "salary_disclosed": 257,
    "salary_median": 215000,
    "top_employers": [
     [
@@ -35,11 +35,11 @@
      5
     ],
     [
-     "Zscaler",
-     4
+     "Crowdstrike",
+     5
     ],
     [
-     "Crowdstrike",
+     "Zscaler",
      4
     ],
     [
@@ -51,25 +51,25 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 518,
-   "ai_x_security": 19,
-   "clearance_required": 22,
+   "count": 512,
+   "ai_x_security": 18,
+   "clearance_required": 19,
    "levels": {
-    "staff": 29,
+    "staff": 27,
+    "principal": 41,
     "manager": 57,
-    "principal": 42,
     "lead": 46,
-    "unknown": 164,
-    "executive": 11,
+    "senior": 134,
     "director": 34,
-    "senior": 135
+    "unknown": 163,
+    "executive": 10
    },
-   "salary_disclosed": 347,
+   "salary_disclosed": 344,
    "salary_median": 185000,
    "top_employers": [
     [
      "Crowdstrike",
-     11
+     12
     ],
     [
      "Accenture",
@@ -88,7 +88,7 @@
      5
     ],
     [
-     "Palo Alto Networks",
+     "Sygnia Consulting Ltd.",
      5
     ]
    ]
@@ -96,33 +96,29 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 379,
+   "count": 372,
    "ai_x_security": 27,
    "clearance_required": 11,
    "levels": {
-    "staff": 19,
-    "principal": 39,
+    "staff": 16,
+    "principal": 40,
     "manager": 44,
     "lead": 24,
-    "senior": 114,
-    "executive": 7,
-    "director": 19,
-    "unknown": 113
+    "senior": 112,
+    "director": 18,
+    "unknown": 112,
+    "executive": 6
    },
-   "salary_disclosed": 264,
+   "salary_disclosed": 263,
    "salary_median": 185000,
    "top_employers": [
     [
      "Crowdstrike",
-     19
+     21
     ],
     [
      "GuidePoint Security LLC",
      9
-    ],
-    [
-     "Palo Alto Networks",
-     6
     ],
     [
      "Zscaler",
@@ -133,6 +129,10 @@
      6
     ],
     [
+     "Palo Alto Networks",
+     5
+    ],
+    [
      "Accenture",
      5
     ]
@@ -141,28 +141,28 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 294,
+   "count": 287,
    "ai_x_security": 16,
    "clearance_required": 18,
    "levels": {
-    "staff": 15,
+    "staff": 13,
     "principal": 31,
     "manager": 31,
     "lead": 18,
-    "unknown": 98,
-    "executive": 4,
-    "director": 17,
-    "senior": 80
+    "unknown": 97,
+    "senior": 78,
+    "director": 16,
+    "executive": 3
    },
-   "salary_disclosed": 204,
-   "salary_median": 178884,
+   "salary_disclosed": 202,
+   "salary_median": 179500,
    "top_employers": [
     [
-     "Palo Alto Networks",
+     "Crowdstrike",
      8
     ],
     [
-     "Crowdstrike",
+     "Palo Alto Networks",
      7
     ],
     [
@@ -186,11 +186,11 @@
   "ai-governance": {
    "label": "AI governance, risk & policy",
    "family": "ai",
-   "count": 198,
-   "ai_x_security": 38,
+   "count": 200,
+   "ai_x_security": 39,
    "clearance_required": 4,
    "levels": {
-    "principal": 21,
+    "principal": 23,
     "executive": 6,
     "staff": 5,
     "manager": 22,
@@ -199,20 +199,16 @@
     "lead": 28,
     "unknown": 51
    },
-   "salary_disclosed": 146,
+   "salary_disclosed": 149,
    "salary_median": 200000,
    "top_employers": [
     [
      "Crowdstrike",
-     19
+     21
     ],
     [
      "Accenture",
      6
-    ],
-    [
-     "CrowdStrike",
-     4
     ],
     [
      "Blackbaud",
@@ -225,31 +221,43 @@
     [
      "CDW",
      3
+    ],
+    [
+     "CrowdStrike",
+     3
     ]
    ]
   },
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 251,
-   "ai_x_security": 30,
+   "count": 246,
+   "ai_x_security": 29,
    "clearance_required": 19,
    "levels": {
-    "staff": 18,
+    "staff": 15,
     "principal": 20,
-    "senior": 78,
-    "unknown": 87,
-    "lead": 15,
+    "senior": 77,
+    "unknown": 85,
+    "lead": 16,
     "manager": 16,
     "executive": 5,
     "director": 12
    },
-   "salary_disclosed": 174,
-   "salary_median": 187375,
+   "salary_disclosed": 171,
+   "salary_median": 187250,
    "top_employers": [
     [
      "STN Incorporated",
      5
+    ],
+    [
+     "CACI International Inc",
+     5
+    ],
+    [
+     "Crowdstrike",
+     4
     ],
     [
      "NVIDIA",
@@ -260,14 +268,6 @@
      4
     ],
     [
-     "CACI International Inc",
-     4
-    ],
-    [
-     "Crowdstrike",
-     3
-    ],
-    [
      "Chainguard",
      3
     ]
@@ -276,21 +276,21 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 800,
-   "ai_x_security": 55,
-   "clearance_required": 45,
+   "count": 793,
+   "ai_x_security": 54,
+   "clearance_required": 42,
    "levels": {
-    "staff": 50,
-    "senior": 202,
-    "lead": 88,
+    "staff": 46,
+    "senior": 200,
+    "lead": 89,
     "manager": 67,
-    "unknown": 264,
-    "director": 53,
-    "principal": 58,
-    "executive": 18
+    "director": 54,
+    "unknown": 263,
+    "principal": 55,
+    "executive": 19
    },
-   "salary_disclosed": 543,
-   "salary_median": 195100,
+   "salary_disclosed": 540,
+   "salary_median": 194500,
    "top_employers": [
     [
      "Accenture",
@@ -321,25 +321,25 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 528,
+   "count": 525,
    "ai_x_security": 64,
    "clearance_required": 21,
    "levels": {
-    "staff": 62,
-    "principal": 50,
+    "staff": 59,
+    "principal": 52,
     "senior": 139,
     "lead": 69,
     "manager": 19,
-    "unknown": 163,
+    "unknown": 161,
     "director": 20,
     "executive": 6
    },
    "salary_disclosed": 363,
-   "salary_median": 218475,
+   "salary_median": 218000,
    "top_employers": [
     [
      "Bask Health",
-     9
+     10
     ],
     [
      "Lockheed Martin Corporation",
@@ -365,12 +365,11 @@
   }
  },
  "sources": {
-  "himalayas": 1368,
+  "himalayas": 1359,
   "greenhouse": 29,
-  "remoteok": 9,
+  "remoteok": 8,
   "jobicy": 27,
-  "ashby": 10,
-  "workable": 1
+  "ashby": 10
  },
  "codebook": [
   {
