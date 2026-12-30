@@ -1,25 +1,20 @@
 {
-  "date": "2026-12-29",
-  "headline": "No change today; the nearest deadline is the University at Buffalo online DBA's rolling Spring 2027 cutoff of January 10, which its admissions page still shows today.",
+  "date": "2026-12-30",
+  "headline": "No verified change today: this run could not open any institution or state approval page, so no deadline, approval or cost was rechecked, and the dates on the program list stand as last confirmed between December 25 and 29.",
   "findings": [
     {
-      "text": "The University at Buffalo's online DBA admissions page, read fresh today, still gives Spring admission as rolling until Jan. 10 after the Nov. 15 priority date, and Fall as Feb. 15 with rolling admission until Aug. 10. The page states no years, so Jan. 10 is read as the Spring 2027 cutoff; anyone weighing this program has about twelve days left.",
+      "text": "Every page fetch in today's sweep was blocked before it reached the site, including the Augusta, Capitol, Buffalo and Dakota State pages. Nothing in this brief has been confirmed against an institution's own page today, and the next run should recheck them.",
       "url": "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html"
     },
     {
-      "text": "Augusta University's Fall 2027 standard deadlines for the PhD in Intelligence, Defense and Cybersecurity Policy are unchanged at March 31, 2027 for the application and April 14, 2027 for documents, and Capitol Technology University's doctoral admissions page still lists April 19, 2027 for Summer 2027 (classes begin May 3) and the $300 Residency Activity Fee. Augusta's page was served as a copy stored early this morning.",
-      "url": "https://www.augusta.edu/gradschool/phd-idcp.php"
+      "text": "The page monitor flagged one added sentence on Dakota State's PhD in Artificial Intelligence page late on December 29, saying the program builds on the university's strengths in computer science, cybersecurity, cyber operations, data science and applied research. This is marketing copy and does not change delivery, residency or deadlines; the open questions about on-campus residencies and Higher Learning Commission approval remain unanswered.",
+      "url": "https://dsu.edu/programs/phdai/"
     },
     {
-      "text": "Today's searches found no new fully online AI, cybersecurity or AI-focused DBA doctorate that passes the filters. UCCS's Executive DBA in Cybersecurity Management surfaced for the first time, but its program page says it is not currently accepting applications and requires in-person residency weekends three times per semester, so it fails the no-residency rule; Florida Coastal University's online Doctorate of Computer Science in AI was also set aside because its page cites only a Florida state license and says that licensure does not constitute accreditation.",
-      "url": "https://business.uccs.edu/academics/edba-cybersecurity-management0"
+      "text": "Web searches turned up no new fully online AI, cybersecurity or AI-focused DBA doctorate. The leads that surfaced, including George Mason's and Old Dominion's cybersecurity PhDs and Golden Gate's and Trine's DBAs, were reviewed and set aside in earlier briefs.",
+      "url": "https://content.gmu.edu/news/2026-08/george-mason-prepares-launch-new-phd-cybersecurity"
     }
   ],
   "new_programs": [],
-  "next_deadlines": [
-    {"program": "University at Buffalo Online DBA (Spring 2027, rolling cutoff; page states no year)", "date": "2027-01-10"},
-    {"program": "Augusta University PhD in Intelligence, Defense & Cybersecurity Policy (Fall 2027 standard)", "date": "2027-03-31"},
-    {"program": "Capitol Technology University PhD in AI Management and PhD in Artificial Intelligence (Summer 2027)", "date": "2027-04-19"},
-    {"program": "Dakota State University PhD in Artificial Intelligence (Fall 2027)", "date": "2027-05-01"}
-  ]
+  "next_deadlines": []
 }
