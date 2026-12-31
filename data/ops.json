@@ -4892,6 +4892,55 @@
   "section": "findings"
  },
  {
+  "kind": "lead",
+  "title": "sglang: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+  "host": "sglang \u00b7 CVE-2026-15978 \u00b7 critical",
+  "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+  "source": "github-advisories",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Published 2026-12-30",
+  "starts": "2026-12-30",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "### Summary SGLang's weight-transfer endpoints let an HTTP caller do two things: - enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model weight to it; - push weights into the served model. Before 1.0.0 these endpoints needed no credential on servers started without API keys (the default), s",
+  "action": "Variant-hunt the same bug class in sibling projects; write up the root cause and the fix.",
+  "attribution": "GitHub Advisory Database (CC BY 4.0)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "cve",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "3558db7ce18d8bff",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 18,
+   "reach": 4,
+   "fit": 14,
+   "ease": 9
+  },
+  "why": [
+   "credit: cve",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2026-12-31T09:29:13+00:00",
+  "section": "findings"
+ },
+ {
   "kind": "call",
   "title": "ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era: call for papers",
   "host": "ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era",
@@ -9887,9 +9936,7 @@
   "why": [
    "credit: ranking"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-30T17:40:44+00:00",
   "section": "findings"
  },
@@ -9938,6 +9985,52 @@
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
   "section": "side"
+ },
+ {
+  "kind": "competition",
+  "title": "EHAX CTF 2027 (Jeopardy)",
+  "host": "EHAX",
+  "url": "https://ctf.ehax.in/",
+  "source": "ctftime",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-27",
+  "deadline_note": "Starts (register before)",
+  "starts": "2027-02-27",
+  "ends": "2027-02-28",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "CTFtime weight 31.47. EHAX CTF 2027 is a 36 hour long jeopardy style capture the flag competition. Team size: no limit The challenges cover various topics such as: Cryptography, Web Security, Reverse Engineering, Binary Exploitation, Forensic",
+  "action": "Enter solo or with a team; publish a write-up afterwards.",
+  "attribution": "CTFtime (https://ctftime.org/event/3522/)",
+  "checked": "",
+  "board_type": "",
+  "tier": 3,
+  "credit": "ranking",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "04012a0337aaeb3d",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 8,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [
+   "credit: ranking"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2026-12-31T09:29:13+00:00",
+  "section": "findings"
  },
  {
   "kind": "competition",

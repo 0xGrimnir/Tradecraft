@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-30T18:01:40+00:00",
- "total": 1433,
- "ai_x_security": 96,
+ "generated_at": "2026-12-31T09:50:11+00:00",
+ "total": 1422,
+ "ai_x_security": 95,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 366,
-   "ai_x_security": 91,
+   "count": 358,
+   "ai_x_security": 90,
    "clearance_required": 15,
    "levels": {
-    "manager": 12,
+    "manager": 13,
     "staff": 37,
-    "principal": 34,
-    "senior": 106,
+    "senior": 104,
     "executive": 7,
-    "lead": 47,
-    "unknown": 107,
+    "principal": 33,
+    "lead": 44,
+    "unknown": 104,
     "director": 16
    },
-   "salary_disclosed": 257,
+   "salary_disclosed": 250,
    "salary_median": 215000,
    "top_employers": [
     [
@@ -36,14 +36,14 @@
     ],
     [
      "Crowdstrike",
-     5
-    ],
-    [
-     "Zscaler",
      4
     ],
     [
      "SentinelOne",
+     4
+    ],
+    [
+     "OpenAI",
      4
     ]
    ]
@@ -57,14 +57,14 @@
    "levels": {
     "staff": 27,
     "principal": 41,
-    "manager": 57,
-    "lead": 46,
-    "senior": 134,
-    "director": 34,
+    "manager": 55,
+    "lead": 44,
+    "senior": 138,
+    "director": 35,
     "unknown": 163,
-    "executive": 10
+    "executive": 9
    },
-   "salary_disclosed": 344,
+   "salary_disclosed": 341,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -101,20 +101,20 @@
    "clearance_required": 11,
    "levels": {
     "staff": 16,
-    "principal": 40,
-    "manager": 44,
+    "principal": 41,
+    "manager": 41,
     "lead": 24,
-    "senior": 112,
+    "senior": 113,
     "director": 18,
-    "unknown": 112,
+    "unknown": 113,
     "executive": 6
    },
-   "salary_disclosed": 263,
+   "salary_disclosed": 262,
    "salary_median": 185000,
    "top_employers": [
     [
      "Crowdstrike",
-     21
+     20
     ],
     [
      "GuidePoint Security LLC",
@@ -141,25 +141,25 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 287,
+   "count": 279,
    "ai_x_security": 16,
-   "clearance_required": 18,
+   "clearance_required": 17,
    "levels": {
     "staff": 13,
-    "principal": 31,
-    "manager": 31,
-    "lead": 18,
-    "unknown": 97,
-    "senior": 78,
+    "principal": 30,
+    "manager": 29,
+    "lead": 17,
+    "unknown": 94,
+    "senior": 77,
     "director": 16,
     "executive": 3
    },
-   "salary_disclosed": 202,
-   "salary_median": 179500,
+   "salary_disclosed": 195,
+   "salary_median": 180000,
    "top_employers": [
     [
      "Crowdstrike",
-     8
+     7
     ],
     [
      "Palo Alto Networks",
@@ -186,25 +186,25 @@
   "ai-governance": {
    "label": "AI governance, risk & policy",
    "family": "ai",
-   "count": 200,
-   "ai_x_security": 39,
+   "count": 197,
+   "ai_x_security": 38,
    "clearance_required": 4,
    "levels": {
     "principal": 23,
     "executive": 6,
     "staff": 5,
     "manager": 22,
-    "senior": 47,
+    "senior": 46,
     "director": 18,
-    "lead": 28,
+    "lead": 26,
     "unknown": 51
    },
-   "salary_disclosed": 149,
+   "salary_disclosed": 147,
    "salary_median": 200000,
    "top_employers": [
     [
      "Crowdstrike",
-     21
+     20
     ],
     [
      "Accenture",
@@ -231,21 +231,21 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 246,
+   "count": 244,
    "ai_x_security": 29,
    "clearance_required": 19,
    "levels": {
     "staff": 15,
     "principal": 20,
-    "senior": 77,
+    "senior": 76,
     "unknown": 85,
-    "lead": 16,
-    "manager": 16,
+    "lead": 15,
+    "manager": 15,
     "executive": 5,
-    "director": 12
+    "director": 13
    },
-   "salary_disclosed": 171,
-   "salary_median": 187250,
+   "salary_disclosed": 168,
+   "salary_median": 187500,
    "top_employers": [
     [
      "STN Incorporated",
@@ -276,21 +276,21 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 793,
+   "count": 791,
    "ai_x_security": 54,
-   "clearance_required": 42,
+   "clearance_required": 43,
    "levels": {
     "staff": 46,
-    "senior": 200,
-    "lead": 89,
-    "manager": 67,
-    "director": 54,
-    "unknown": 263,
-    "principal": 55,
-    "executive": 19
+    "senior": 205,
+    "lead": 85,
+    "manager": 66,
+    "director": 55,
+    "unknown": 260,
+    "principal": 56,
+    "executive": 18
    },
-   "salary_disclosed": 540,
-   "salary_median": 194500,
+   "salary_disclosed": 537,
+   "salary_median": 192200,
    "top_employers": [
     [
      "Accenture",
@@ -321,21 +321,21 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 525,
-   "ai_x_security": 64,
-   "clearance_required": 21,
+   "count": 518,
+   "ai_x_security": 63,
+   "clearance_required": 20,
    "levels": {
-    "staff": 59,
-    "principal": 52,
-    "senior": 139,
-    "lead": 69,
+    "staff": 58,
+    "senior": 138,
+    "principal": 50,
+    "lead": 67,
     "manager": 19,
-    "unknown": 161,
+    "unknown": 160,
     "director": 20,
     "executive": 6
    },
-   "salary_disclosed": 363,
-   "salary_median": 218000,
+   "salary_disclosed": 356,
+   "salary_median": 217000,
    "top_employers": [
     [
      "Bask Health",
@@ -365,11 +365,12 @@
   }
  },
  "sources": {
-  "himalayas": 1359,
+  "himalayas": 1349,
   "greenhouse": 29,
   "remoteok": 8,
-  "jobicy": 27,
-  "ashby": 10
+  "jobicy": 25,
+  "ashby": 10,
+  "workable": 1
  },
  "codebook": [
   {
