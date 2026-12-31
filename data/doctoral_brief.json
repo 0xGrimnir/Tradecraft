@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-30",
-  "headline": "No verified change today: this run could not open any institution or state approval page, so no deadline, approval or cost was rechecked, and the dates on the program list stand as last confirmed between December 25 and 29.",
+  "date": "2026-12-31",
+  "headline": "No verified change today: for the second day running, page fetches to the Augusta, Capitol, Maryland approval-log, Buffalo and Dakota State pages were blocked, so nothing was rechecked. The nearest deadline on file is Buffalo's online DBA Spring 2027 cutoff of January 10, last confirmed on December 25.",
   "findings": [
     {
-      "text": "Every page fetch in today's sweep was blocked before it reached the site, including the Augusta, Capitol, Buffalo and Dakota State pages. Nothing in this brief has been confirmed against an institution's own page today, and the next run should recheck them.",
+      "text": "Today's fetches of the Augusta, Capitol Technology, Maryland MHEC, Buffalo and Dakota State pages were refused before reaching the sites, as they were yesterday. The deadlines, approval status and costs on the program list therefore stand as last confirmed between December 21 and 27, and none of them has been reconfirmed today.",
       "url": "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html"
     },
     {
-      "text": "The page monitor flagged one added sentence on Dakota State's PhD in Artificial Intelligence page late on December 29, saying the program builds on the university's strengths in computer science, cybersecurity, cyber operations, data science and applied research. This is marketing copy and does not change delivery, residency or deadlines; the open questions about on-campus residencies and Higher Learning Commission approval remain unanswered.",
-      "url": "https://dsu.edu/programs/phdai/"
+      "text": "Southwest Baptist University offers a Ph.D. in Technology in Artificial Intelligence with applied, management-leaning core courses such as Applied AI for Problem Solving in Organizations and IT Governance, Ethics, and Policy Implementation. It was set aside because the program page requires three on-campus weekend residencies per year in Springfield, Missouri, which fails the no-residency rule.",
+      "url": "https://www.sbuniv.edu/academics/programs/phd-artificial-intelligence.php"
     },
     {
-      "text": "Web searches turned up no new fully online AI, cybersecurity or AI-focused DBA doctorate. The leads that surfaced, including George Mason's and Old Dominion's cybersecurity PhDs and Golden Gate's and Trine's DBAs, were reviewed and set aside in earlier briefs.",
-      "url": "https://content.gmu.edu/news/2026-08/george-mason-prepares-launch-new-phd-cybersecurity"
+      "text": "A December 30 copy of George Washington's online Doctor of Engineering in AI and Machine Learning page still says the January 2027 cohort is full and that applications for the September 2027 cohort open on January 11, 2027. The page monitor's only other flag, on Mississippi State's online CS PhD page, was a reworked contact block with no change to deadlines, cost or delivery.",
+      "url": "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
     }
   ],
   "new_programs": [],
