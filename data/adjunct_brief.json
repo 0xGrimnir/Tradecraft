@@ -1,37 +1,37 @@
 {
- "date": "2026-12-30",
- "headline": "One row was added today: the College of Southern Nevada's part-time cybersecurity instructor pool, whose posting closes on June 30, 2027. No row was removed, and the nearest date is January 3, 2027, when UNC Pembroke's Chronicle listing runs out.",
+ "date": "2026-12-31",
+ "headline": "One row was added today: Boise State University's adjunct instructor post in its Cyber Operations and Resilience program, which is taught fully online. No row was removed, and the nearest date is January 3, 2027, when UNC Pembroke's Chronicle listing runs out.",
  "findings": [
   {
-   "text": "The College of Southern Nevada is taking applications for part-time cybersecurity instructors for fiscal year 2027 at $925.00 per instructional unit. The posting asks for a bachelor's degree and teaching experience, prefers a master's degree, and names incident response, ethical hacking and security operations among its preferred areas. It offers classroom courses at three campuses or a remote course depending on availability, so the question about a fully online load from Indiana has to be asked first; the college's own Workday page could not be read, and the details come from the Chronicle listing.",
-   "url": "https://jobs.chronicle.com/job/38074464/part-time-instructor-cybersecurity-fy-2027/"
+   "text": "Boise State University lists an adjunct instructor post for its Cyber Operations and Resilience program on its own careers site, and the posting says adjuncts teach fully online courses. It welcomes expertise in fields that include digital forensics and cyber operations, and applications go through an interest form that shows the course offerings. The posting gives no pay, degree requirement, closing date or residency rule, and it was read in a stored copy of unknown date, so the live page and Indiana eligibility both need to be confirmed.",
+   "url": "https://jobs.boisestate.edu/cw/en-us/job/499168/adjunct-instructor-cyber-operations-and-resilience-core"
   },
   {
-   "text": "Northeastern's part-time lecturer post in the MS in Cybersecurity is still shown with an Apply button on the MassCyberCenter jobs board, which was read today. The posting asks the lecturer to deliver and design online or in-person courses, so an online-only load still has to be confirmed. The Workday page was again not opened.",
-   "url": "https://jobs.masscybercenter.org/companies/northeastern-university-2-37ae23ac-2df9-47e6-8f37-cd79d1fd04bf/jobs/90678067-part-time-lecturer-ms-in-cybersecurity-khoury-college-of-computer-sciences"
+   "text": "Four rows now look closed on every copy that could be read, and they stay on the list only because the institutions' own pages could not be opened. The AnitaB.org jobs board says the University of Arizona post is no longer accepting applications, and the Inside Higher Ed listing for Angelo State says the job has expired. The Texas Southmost College copy says the posting is not available, and UMGC's page for the SecurityX and AI post returned an error for the third time, although two job boards still carry that post.",
+   "url": "https://jobs.anitab.org/companies/national-institute-for-civil-discourse-2-9b0df2ea-20f3-49aa-a52a-59c1d765b74a/jobs/76980800-adjunct-instructor-advanced-cyber-operations-and-ai-cyber-updated"
   },
   {
-   "text": "The rows that could be read show no change. UC Berkeley's lecturer pool was read in a copy dated December 29 and still closes on March 4, 2027, and UMGC's digital forensics and cyber operations posts still say open until filled at $806 to $1,050 per credit hour for an instructor without a terminal degree. The Luddy School's openings page, in a copy made today, lists no adjunct opening, so IU Indianapolis remains a lead.",
+   "text": "The other rows that could be read show no change. UC Berkeley's lecturer pool, in a copy dated December 30, still closes on March 4, 2027, and UMGC's digital forensics and cyber operations posts still say open until filled. A job-board copy dated December 30 still carries UNC Pembroke's adjunct pool, and a Simplify copy of Penn State York's post says it was confirmed live within a day of that copy.",
    "url": "https://aprecruit.berkeley.edu/JPF05271"
   },
   {
-   "text": "Several new finds were left out and recorded in the header. Cal State San Marcos has a cybersecurity lecturer pool open to May 31, 2027, but the posting says working in California is a condition of employment. UC Berkeley's second lecturer pool, in information management, is primarily in person, and the University of Louisville's part-time lecturer post in cybersecurity workforce development is marked inactive.",
-   "url": "https://csucareers.calstate.edu/en-us/job/561490/lecturer-pool-computer-science-and-information-systems-cybersecurity-ay-202627"
+   "text": "Neither Indianapolis school has a part-time security opening. The Luddy School's openings page, in a copy dated December 30, lists no adjunct opening, and Purdue's School of Applied and Creative Computing page, in a copy dated December 29, lists no lecturer post. Five lecturer postings on Purdue's careers site that searches returned, including one titled Lecturer, Purdue Indianapolis, all say the job is not available.",
+   "url": "https://luddy.indianapolis.iu.edu/about/openings.html"
   },
   {
-   "text": "Two listings on Glassdoor's results could not be opened and still need a look: a Minnesota State post titled Community Faculty, Computer Science and Cybersecurity, and a Union County College adjunct post in computer science and cybersecurity for Spring 2027 evening courses. Neither is on the list, because neither could be read.",
-   "url": "https://www.glassdoor.com/Job/us-online-cybersecurity-adjunct-faculty-jobs-SRCH_IL.0,2_KO3,39.htm"
+   "text": "Several new finds were left out and recorded in the header. Penn State Harrisburg's part-time cybersecurity adjunct post teaches on campus, and Shoreline Community College's online post does not take applicants from Indiana. The University of Maine at Presque Isle's remote cyber security post closed in June 2025. The Minnesota State post flagged yesterday is at Metropolitan State University and closed on August 17, 2026, and the Union County College post flagged yesterday was left out because the only copy that opened describes evening courses in Cranford.",
+   "url": "https://freehire.me/jobs/part-time-cybersecurity-adjunct-instructor-psu-whultw7o"
   },
   {
-   "text": "Page reading was limited again today. The first pass over every row failed because the page reader asked for an approval that nobody was present to give, and after that pages opened only when a web search returned their link. The Workday pages for Northeastern, Penn State York and the College of Southern Nevada, the Chronicle listings for Albany, UNC Pembroke and Johns Hopkins, and Stevenson's applicant portal were not read, and those rows keep their earlier values and dates.",
+   "text": "Page reading was limited again. The first pass over every row failed because the page reader asked for an approval that nobody was present to give, and after that pages opened only when a web search returned their exact link, mostly as stored copies. Northeastern's Workday page and its MassCyberCenter listing were not read, and neither were the Chronicle listings for Johns Hopkins, Albany, UNC Pembroke and the College of Southern Nevada, so those rows keep their earlier values and dates.",
    "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Part-Time-Lecturer---MS-in-Cybersecurity--Khoury-College-of-Computer-Sciences_R141718"
   }
  ],
  "added": [
   {
-   "school": "College of Southern Nevada",
-   "role": "Part-Time Instructor, Cybersecurity (FY 2027 pool)",
-   "url": "https://jobs.chronicle.com/job/38074464/part-time-instructor-cybersecurity-fy-2027/"
+   "school": "Boise State University",
+   "role": "Adjunct Instructor, Cyber Operations and Resilience (CORe)",
+   "url": "https://jobs.boisestate.edu/cw/en-us/job/499168/adjunct-instructor-cyber-operations-and-resilience-core"
   }
  ],
  "removed": [],
