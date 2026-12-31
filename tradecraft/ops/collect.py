@@ -10,7 +10,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from ..model import norm_key, stable_id
-from . import feeds
+from . import boards, feeds
 from .model import KINDS, Opportunity, standing
 
 CURATED_KEYS = set(Opportunity.__dataclass_fields__) - {"id", "standing", "standing_parts", "why", "flags", "first_seen"}
@@ -35,12 +35,12 @@ def load_curated(folder: Path) -> tuple[list[Opportunity], list[str]]:
 
 
 def from_jobs(rows: list[dict]) -> list[Opportunity]:
-    """Remote teaching and advisory-board postings that the job feeds carry but the
-    job lanes exclude (they're side work, not a next job)."""
+    """Teaching posts, paid expert work and board seats that the job feeds carry but
+    the job lanes exclude (they're side work, not a next job)."""
     out = []
     for j in rows:
         title = j.get("title", "")
-        board = re.search(r"advisory board|board (member|director|of directors)|\badvisor\b", title, re.I)
+        board = bool(j.get("board"))
         kind = "paid" if j.get("gig") else ("board" if board else "teach")
         out.append(Opportunity(
             kind=kind, title=title, host=j.get("company", ""), url=j.get("url", ""), source=f"jobs:{j.get('source')}",
@@ -48,8 +48,10 @@ def from_jobs(rows: list[dict]) -> list[Opportunity]:
             deadline=(j.get("closes_at") or "")[:10], deadline_note="Posted " + (j.get("posted_at") or "")[:10],
             pay=j.get("pay", ""), summary=(j.get("description") or "")[:360],
             action=("Apply; these are short paid projects writing or grading security tasks for AI labs." if j.get("gig")
-                    else "Apply with a short teaching or advisory statement and your CV."),
-            attribution=j.get("attribution", ""), board_type="startup" if board and not j.get("gig") else "",
+                    else "Confirm the seat on the organization's own page, then apply with a short board statement and your CV." if board
+                    else "Apply with a short teaching statement and your CV."),
+            attribution=j.get("attribution", ""),
+            **({k: j.get(k, "") for k in ("board_type", "compensation", "giving", "eligibility")} | {"listing": "seat"} if kind == "board" else {}),
             tier=3, credit="title" if board else "pay", reach=1, effort="ongoing",
             tags=feeds.tags_for(f"{title} {j.get('description', '')[:600]}")))
     return out
@@ -74,6 +76,8 @@ def screen(o: Opportunity, today: str) -> Opportunity | None:
         o.flags.append("rolling")
     if o.pay:
         o.flags.append("paid")
+    if o.giving:
+        o.flags.append("donation-expected")
     if o.cost and not o.cost.lower().startswith(("free", "no cost", "none", "$0")):
         o.flags.append("costs-money")
     o.id = stable_id(o.kind, o.url or o.title, o.title)
@@ -81,11 +85,18 @@ def screen(o: Opportunity, today: str) -> Opportunity | None:
 
 
 def dedupe(items: list[Opportunity]) -> list[Opportunity]:
+    """One entry per opportunity, hand-checked entries first. A board seat is the same seat only
+    when the organization and the role match, because "Board member" is a title many share, and
+    one organization can list several seats on one page."""
     best: dict[str, Opportunity] = {}
+    link = lambda x: re.sub(r"^https?://(www\.)?|/$", "", x.url or "").lower()
     for o in sorted(items, key=lambda x: 0 if x.source == "curated" else 1):
-        k = norm_key(o.kind, re.sub(r"\b20\d\d\b|call for (papers|speakers|presentations)", "", o.title.split(":")[0]))
-        url_k = re.sub(r"^https?://(www\.)?|/$", "", o.url or "").lower()
-        hit = best.get(k) or next((b for b in best.values() if url_k and re.sub(r"^https?://(www\.)?|/$", "", b.url or "").lower() == url_k), None)
+        if o.kind == "board":
+            k = boards.seat_key(o.host, o.title)
+        else:
+            k = norm_key(o.kind, re.sub(r"\b20\d\d\b|call for (papers|speakers|presentations)", "", o.title.split(":")[0]))
+        hit = best.get(k) or next((b for b in best.values() if link(o) and link(b) == link(o)
+                                   and not (o.kind == b.kind == "board" and o.source == b.source)), None)
         if hit:
             if o.deadline and not hit.deadline:
                 hit.deadline, hit.deadline_note = o.deadline, o.deadline_note
@@ -131,6 +142,13 @@ def run(cfg: dict, root: Path, out: Path, today_dt: datetime) -> dict:
     (out / "ops.json").write_text(json.dumps([o.to_dict() for o in items], indent=1))
     seen_path.write_text(json.dumps(seen))
     by_kind = Counter(o.kind for o in items)
+    seats = [o for o in items if o.kind == "board"]
+    brief_path = out / "boards_brief.json"
+    brief = json.loads(brief_path.read_text()) if brief_path.exists() else {}
+    board_info = {"open_seats": sum(o.listing == "seat" for o in seats),
+                  "resources": sum(o.listing != "seat" for o in seats),
+                  "from_job_feeds": sum(o.source != "curated" for o in seats),
+                  "last_swept": brief.get("date", "")}
     by_section = Counter(KINDS[o.kind][0] for o in items)
-    return {"kept": len(items), "fetched": len(raw), "sources": status, "curated_problems": problems,
+    return {"kept": len(items), "fetched": len(raw), "sources": status, "curated_problems": problems, "boards": board_info,
             "_summary": {"ops": len(items), "ops_sections": dict(by_section), "ops_kinds": dict(by_kind)}}

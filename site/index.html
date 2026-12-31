@@ -74,6 +74,12 @@ details.more .act{color:var(--ink)}
 details.more .act::before{content:"Next: ";color:var(--accent);font-family:"IBM Plex Mono",monospace;font-size:12.5px}
 select.memo{font:12px "IBM Plex Mono",monospace;background:var(--paper);color:var(--ink);border:1px solid var(--rule);padding:5px 6px;min-height:32px}
 .empty{padding:28px 0;color:var(--ink2)}
+table.list tr.grp th{font:600 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);padding:26px 0 8px;border-bottom:1px solid var(--ink);white-space:normal}
+.req{margin:6px 0 0;font-size:14.5px;max-width:78ch}
+.req b{font:600 12px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-right:6px}
+.sweep{padding:22px 0 0}
+.sweep h2{font:600 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:0 0 8px}
+.sweep p{margin:0 0 6px}
 .prose{max-width:78ch}
 .legend{font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);line-height:1.7;padding:18px 0 0}
 footer{border-top:1px solid var(--rule);padding:18px 0 28px;font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -160,6 +166,7 @@ const STATUSES = ['', 'interested', 'drafting', 'applied', 'submitted', 'accepte
 const SECTIONS = {stage: 'The stage', funding: 'Funding', findings: 'Findings & bounties', credit: 'Named credit & policy', side: 'Side work & growth'};
 const KIND = {call: 'Call for papers / talks', journal: 'Journal / DOI', grant: 'Grant', program: 'Fellowship / program', bounty: 'Bug bounty', competition: 'Competition', lead: 'Research lead', contribute: 'Named-credit contribution', comment: 'Public comment', press: 'Journalist request', byline: 'Byline', media: 'Source network', board: 'Board / committee', teach: 'Teaching / reviewing', paid: 'Paid expert work', credential: 'Credential'};
 const BOARD = {startup: 'Startup advisory', nonprofit: 'Nonprofit', corporate: 'Corporate (paid)', committee: 'Standards & program committees'};
+const SWEEP_LATE_DAYS = 2;
 const RM = D.roadmap || {};
 const REF = RM.ref || {skills: {}, actions: {}, proofs: [], stories: [], families: {}, step_up_levels: []};
 const VERDICT = {'apply-now': 'Apply now', 'apply-and-close': 'Apply now, close a gap in parallel', 'build-toward': 'Build toward it', 'not-your-road': 'Not your road', 'unclear': 'Read the posting'};
@@ -378,21 +385,41 @@ function roadmapTab() {
   }));
 }
 
+// ---------------------------------------------------------------- board sweep status
+// The scheduled task writes data/boards_brief.json every day, even when nothing changed.
+function boardSweep() {
+  const b = D.boards?.brief || {};
+  const age = b.date ? -days(b.date) : null;
+  const late = age != null && age > SWEEP_LATE_DAYS;
+  const warn = late ? `<div class="draft" role="status" style="margin:0 0 12px"><b>OUT OF DATE</b>The daily board sweep last reported ${age} days ago, on ${fmtDate(b.date)}. Seats below may have closed, and new ones may be missing.</div>` : '';
+  return `<section class="sweep" aria-label="Daily board sweep"><h2>Daily board sweep</h2>${warn}<div class="prose">${b.date
+    ? `<p style="font-size:19px;font-weight:600">${esc(b.headline || '')}</p><p class="mono" style="font-size:12.5px;color:var(--ink2)">Last swept ${fmtDate(b.date)}</p>${(b.findings || []).map(f => `<p>${esc(f.text || f)}${/^https:/.test(f.url || '') ? ` <a href="${esc(f.url)}" target="_blank" rel="noopener">Source</a>` : ''}</p>`).join('')}`
+    : '<p style="color:var(--ink2)">No sweep has reported yet. The daily sweep runs at 5:31 a.m. Eastern, and its report appears here after the next refresh.</p>'}</div></section>`;
+}
+const isIndy = o => (o.tags || []).includes('local') || /indianapolis|\bindiana\b/i.test(o.location || '');
+const isRemote = o => o.mode === 'remote' || /^(online|remote)/i.test(o.location || '');
+
 // ---------------------------------------------------------------- opportunity registers
 const opState = store.get('tc-ops', {});
 function opportunities(sections, stateKey, title, chipsFrom) {
-  const st = opState[stateKey] = Object.assign({q: '', chip: '', kind: '', sort: 'standing', dir: -1, mix: false, hidePassed: false, rolling: true}, opState[stateKey] || {});
-  const pool = opsIn(sections);
+  const st = opState[stateKey] = Object.assign({q: '', chip: '', kind: '', sort: 'standing', dir: -1, mix: false, hidePassed: false, rolling: true, place: '', comp: '', noGiving: false}, opState[stateKey] || {});
+  const pool = opsIn(sections), isBoards = chipsFrom === 'board';
   const v = document.getElementById('view');
-  const chips = chipsFrom === 'board' ? Object.entries(BOARD) : chipsFrom === 'section' ? Object.entries(SECTIONS).filter(([k]) => sections.includes(k)) : [];
+  const chips = isBoards ? [...Object.entries(BOARD), ...(pool.some(o => !o.board_type) ? [['none', 'Kind not stated']] : [])] : chipsFrom === 'section' ? Object.entries(SECTIONS).filter(([k]) => sections.includes(k)) : [];
   const kinds = [...new Set(pool.map(o => o.kind))];
   // Key judgments: the strongest items with a real deadline in the next 60 days.
   const top = pool.filter(o => o.deadline && days(o.deadline) <= 60 && !(o.opens && days(o.opens) > 0)).sort((a, b) => b.standing - a.standing);
-  v.innerHTML = judgments(top.length >= 3 ? top : pool, 'op') + `<section class="reg" aria-label="${esc(title)}"><h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:0">${esc(title.toUpperCase())}</h2>
+  // On the boards page an open seat always outranks a standing resource.
+  const lead = isBoards ? pool.slice().sort((a, b) => (b.listing === 'seat') - (a.listing === 'seat') || b.standing - a.standing) : top.length >= 3 ? top : pool;
+  const pick = (id, label, cur, opts) => `<label>${label} <select id="${id}">${opts.map(([k, l]) => `<option value="${k}" ${cur === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>`;
+  v.innerHTML = (isBoards ? boardSweep() : '') + judgments(lead, 'op') + `<section class="reg" aria-label="${esc(title)}"><h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:0">${esc(title.toUpperCase())}</h2>
     <div class="controls">
       <input type="search" id="oq" placeholder="Search title, host, summary" aria-label="Search" value="${esc(st.q)}">
       ${chips.length ? `<div class="chips" role="group" aria-label="Filter">${[['', 'All'], ...chips].map(([k, l]) => `<button type="button" data-chip="${k}" aria-pressed="${st.chip === k}">${esc(l)}</button>`).join('')}</div>` : ''}
       ${kinds.length > 1 ? `<label>Kind <select id="okind"><option value="">all</option>${kinds.map(k => `<option value="${k}" ${st.kind === k ? 'selected' : ''}>${esc(KIND[k])}</option>`).join('')}</select></label>` : ''}
+      ${isBoards ? pick('oplace', 'Where', st.place, [['', 'anywhere'], ['remote', 'remote'], ['indy', 'Indianapolis']])
+        + pick('ocomp', 'Pay', st.comp, [['', 'any'], ['paid', 'paid or equity'], ['volunteer', 'volunteer']])
+        + `<label><input type="checkbox" id="ogive" ${st.noGiving ? 'checked' : ''}> Hide seats that expect donations</label>` : ''}
       <label><input type="checkbox" id="omix" ${st.mix ? 'checked' : ''}> AI × security</label>
       <label><input type="checkbox" id="oroll" ${st.rolling ? 'checked' : ''}> Include rolling</label>
       <label><input type="checkbox" id="opassed" ${st.hidePassed ? 'checked' : ''}> Hide passed</label>
@@ -406,13 +433,17 @@ function opportunities(sections, stateKey, title, chipsFrom) {
       <th scope="col">Credit</th><th scope="col">Grade</th><th scope="col">Status</th></tr></thead><tbody id="orows"></tbody></table>
     <div class="legend">Standing adds prestige (up to 30), the credit you can cite (20), reach (15), fit with AI and security (20) and ease (12). Grades: A1 government or hand-checked, A2 the publisher's own system, B2 an aggregator, C3 an unverified public post.</div></section>`;
   const oq = document.getElementById('oq'), okind = document.getElementById('okind'), omix = document.getElementById('omix'),
-    oroll = document.getElementById('oroll'), opassed = document.getElementById('opassed');
+    oroll = document.getElementById('oroll'), opassed = document.getElementById('opassed'),
+    oplace = document.getElementById('oplace'), ocomp = document.getElementById('ocomp'), ogive = document.getElementById('ogive');
   const fill = () => {
-    Object.assign(st, {q: oq.value, kind: okind ? okind.value : '', mix: omix.checked, rolling: oroll.checked, hidePassed: opassed.checked});
+    Object.assign(st, {q: oq.value, kind: okind ? okind.value : '', mix: omix.checked, rolling: oroll.checked, hidePassed: opassed.checked,
+      place: oplace ? oplace.value : '', comp: ocomp ? ocomp.value : '', noGiving: ogive ? ogive.checked : false});
     store.set('tc-ops', opState);
     const q = st.q.toLowerCase();
     let xs = pool.filter(o => (!q || `${o.title} ${o.host} ${o.summary}`.toLowerCase().includes(q))
-      && (!st.chip || (chipsFrom === 'board' ? (o.board_type || 'startup') === st.chip : o.section === st.chip))
+      && (!st.chip || (isBoards ? (o.board_type || 'none') === st.chip : o.section === st.chip))
+      && (!st.place || (st.place === 'indy' ? isIndy(o) : isRemote(o)))
+      && (!st.comp || (st.comp === 'paid' ? ['paid', 'equity'].includes(o.compensation) : o.compensation === st.comp)) && !(st.noGiving && o.giving)
       && (!st.kind || o.kind === st.kind) && (!st.mix || ((o.tags || []).includes('ai') && (o.tags || []).includes('security')))
       && (st.rolling || o.deadline) && (!st.hidePassed || !['passed', 'declined'].includes(memos[o.id])));
     const key = {standing: o => o.standing, title: o => o.title.toLowerCase(), kind: o => o.kind, deadline: o => o.deadline || (st.dir > 0 ? '9999' : '0000')}[st.sort];
@@ -420,22 +451,30 @@ function opportunities(sections, stateKey, title, chipsFrom) {
     v.querySelectorAll('th button[data-sort]').forEach(b => { if (b.dataset.sort === st.sort) b.dataset.dir = st.dir > 0 ? '↑' : '↓'; else delete b.dataset.dir; });
     v.querySelectorAll('.chips button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.chip === st.chip)));
     document.getElementById('ocount').textContent = `Showing ${xs.length} of ${pool.length}`;
-    document.getElementById('orows').innerHTML = xs.length ? xs.map(o => {
+    const row = o => {
       const d = days(o.deadline), opensIn = days(o.opens);
       const when = o.opens && opensIn > 0 ? `opens ${fmtDate(o.opens)}` : o.deadline ? `${fmtDate(o.deadline)}<br><span style="color:var(--ink2)">${d === 0 ? 'today' : d + ' days'}</span>` : 'rolling';
-      const hot = new Set(['closing-soon', 'new-today', 'paid']);
+      const hot = new Set(['closing-soon', 'new-today', 'paid', 'donation-expected']);
       const flags = (o.flags || []).filter(f => !['rolling', 'not-open-yet'].includes(f));
-      const kindLabel = o.kind === 'board' ? (BOARD[o.board_type] || 'Board') : KIND[o.kind];
+      const kindLabel = o.kind === 'board' ? (BOARD[o.board_type] || 'Kind not stated') : KIND[o.kind];
+      const comp = o.compensation && !flags.includes(o.compensation) ? [o.compensation] : [];
       return `<tr><td class="conf"><b>${o.standing}</b>${conf(o.standing)}</td>
         <td class="t"><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>
           <div class="sub">${esc(o.host)}${o.location ? ' · ' + esc(o.location) : ''}${o.pay ? ' · ' + esc(o.pay) : ''}${o.cost ? ' · ' + esc(o.cost) : ''}</div>
-          <div>${flags.map(f => `<span class="tag ${hot.has(f) ? 'hot' : ''}">${esc(f.replace(/-/g, ' '))}</span>`).join('')}</div>
+          <div>${[...comp, ...flags].map(f => `<span class="tag ${hot.has(f) ? 'hot' : ''}">${esc(f.replace(/-/g, ' '))}</span>`).join('')}</div>
+          ${o.eligibility ? `<p class="req"><b>Requires</b>${esc(o.eligibility)}</p>` : ''}${o.giving ? `<p class="req"><b>Donations</b>${esc(o.giving)}</p>` : ''}
           <details class="more"><summary>details</summary>${o.summary ? `<p>${esc(o.summary)}</p>` : ''}${o.action ? `<p class="act">${esc(o.action)}</p>` : ''}${o.deadline_note ? `<p class="mono" style="font-size:12.5px;color:var(--ink2)">${esc(o.deadline_note)}</p>` : ''}<p class="mono" style="font-size:12px;color:var(--ink2)">${esc(o.attribution || o.source)}${o.checked ? ' · checked ' + esc(o.checked) : ''}</p></details></td>
         <td class="num" style="white-space:normal;max-width:160px">${esc(kindLabel)}</td><td class="date">${when}</td>
         <td class="num">${esc(o.credit)}</td><td class="grade">${grade(o.source)}</td><td>${memoSelect(o.id)}</td></tr>`;
-    }).join('') : `<tr><td colspan="7" class="empty">Nothing matches these filters.</td></tr>`;
+    };
+    const none = msg => `<tr><td colspan="7" class="empty">${msg}</td></tr>`;
+    const group = (label, list, msg) => `<tr class="grp"><th colspan="7" scope="colgroup">${label} (${list.length})</th></tr>${list.length ? list.map(row).join('') : none(msg)}`;
+    document.getElementById('orows').innerHTML = isBoards
+      ? group('Open seats', xs.filter(o => o.listing === 'seat'), pool.some(o => o.listing === 'seat') ? 'No open seat matches these filters.' : 'No open seat is on the list today.')
+        + group('Standing routes and resources', xs.filter(o => o.listing !== 'seat'), 'No resource matches these filters.')
+      : xs.length ? xs.map(row).join('') : none('Nothing matches these filters.');
   };
-  [oq, okind, omix, oroll, opassed].filter(Boolean).forEach(el => el.addEventListener('input', fill));
+  [oq, okind, omix, oroll, opassed, oplace, ocomp, ogive].filter(Boolean).forEach(el => el.addEventListener('input', fill));
   v.querySelector('.chips')?.addEventListener('click', e => { const b = e.target.closest('button[data-chip]'); if (!b) return; st.chip = b.dataset.chip; fill(); });
   v.querySelector('thead').addEventListener('click', e => {
     const b = e.target.closest('button[data-sort]'); if (!b) return;
@@ -488,7 +527,8 @@ function sources() {
     <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">JOB SOURCES</h2><table class="list"><tbody>${rows(r.jobs?.sources)}</tbody></table>
     <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">OPPORTUNITY FEEDS</h2><table class="list"><tbody>${rows(r.ops?.sources)}</tbody></table>
     <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">DOCTORAL WATCH</h2><table class="list"><tbody>${rows(r.doctoral)}</tbody></table>
-    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">ADJUNCT WATCH</h2><table class="list"><tbody>${rows(r.adjunct)}</tbody></table></section>`;
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">ADJUNCT WATCH</h2><table class="list"><tbody>${rows(r.adjunct)}</tbody></table>
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">BOARDS</h2><table class="list"><tbody>${rows(r.ops?.boards)}</tbody></table></section>`;
 }
 
 // ---------------------------------------------------------------- shell

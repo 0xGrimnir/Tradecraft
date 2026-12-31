@@ -35,7 +35,7 @@ API; terms prohibit scraping).
 | GitHub issues | GitHub REST API | `help wanted` and `good first issue` issues in AI-security and DFIR tools |
 | Mastodon | Public hashtag timelines | `#journorequest`, `#journorequests`, `#sourcerequest`, `#prrequest` on journa.host, mastodon.social, infosec.exchange and newsie.social, filtered to security, AI and tech |
 | Bluesky | `app.bsky.feed.searchPosts`, signed in with an app password | The same hashtags; skipped without `BSKY_HANDLE` and `BSKY_APP_PASSWORD` |
-| Job feeds | As above | Remote adjunct, instructor and advisory-board postings in security and AI, routed to the desk as side work and boards |
+| Job feeds | As above | Remote adjunct and instructor postings in security and AI, routed to the desk as side work. Board seats on any subject, remote or in the Indianapolis area, routed to Boards; Himalayas, Remotive, Adzuna and Jooble are also searched by board titles (`search.board_terms`) |
 | `curated/*.toml` | Hand-checked | Calls without feeds, journals, funding, bounties, named-credit programs, source networks, bylines, boards in four kinds, teaching, paid expert work and credentials. Each entry carries its `checked` date |
 
 Journalist-request newsletters (HARO, Qwoted, MentionMatch, SourceBottle, Featured) are
@@ -55,3 +55,11 @@ none of them. A scheduled task searches each day, rechecks every row against the
 posting itself where the page can be read, and writes what changed to
 `data/adjunct_brief.json`. Each row carries the date it was last checked and what was
 seen.
+
+## Board sweep
+
+`curated/boards.toml` lists open seats and the standing routes to them. A scheduled task
+searches each day, rechecks the entries against the organizations' own pages where they
+can be read, and writes what changed to `data/boards_brief.json`, including on days when
+nothing changed, so the page can tell when the sweep has stopped. Seats that require a
+statement of faith or a payment to sit are left out.

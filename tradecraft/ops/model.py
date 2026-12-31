@@ -64,6 +64,9 @@ class Opportunity:
     attribution: str = ""
     checked: str = ""           # date a hand-checked entry was verified
     board_type: str = ""        # boards only: startup | nonprofit | corporate | committee
+    listing: str = ""           # boards only: seat (a named opening) | resource (a route to seats)
+    compensation: str = ""      # boards only: paid | equity | volunteer | "" when not stated
+    giving: str = ""            # boards only: donation or fundraising expected of members
     # Standing inputs
     tier: int = 3               # 1 flagship · 2 strong · 3 community
     credit: str = "none"        # key of CREDIT_PTS

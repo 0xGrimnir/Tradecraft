@@ -133,6 +133,19 @@ def fetch_adzuna(cfg: dict) -> list[Job]:
     return jobs
 
 
+def fetch_adzuna_boards(cfg: dict) -> list[Job]:
+    """Board seats: one page per term, remote and near home."""
+    app_id, app_key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
+    if not (app_id and app_key):
+        raise FetchError("adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY")
+    base = {"app_id": app_id, "app_key": app_key, "results_per_page": 50, "max_days_old": 60}
+    jobs: list[Job] = []
+    for term in cfg["search"]["board_terms"]:
+        for place in ({"what": f"{term} remote"}, {"what": term, "where": cfg["home"]["adzuna_where"]}):
+            jobs += parse_adzuna(get_json("https://api.adzuna.com/v1/api/jobs/us/search/1", {**base, **place}))
+    return jobs
+
+
 # ---------------------------------------------------------------- The Muse
 
 def parse_themuse(payload: dict) -> list[Job]:
@@ -203,6 +216,19 @@ def fetch_himalayas(cfg: dict) -> list[Job]:
     return jobs
 
 
+def fetch_himalayas_boards(cfg: dict) -> list[Job]:
+    """Board seats, best match first, because the search reads more than the title."""
+    jobs: list[Job] = []
+    for term in cfg["search"]["board_terms"]:
+        for page in range(1, cfg["search"].get("himalayas_board_pages", 5) + 1):
+            batch = parse_himalayas(get_json("https://himalayas.app/jobs/api/search",
+                                             {"q": term, "country": "US", "sort": "relevant", "page": page}))
+            jobs += batch
+            if not batch:
+                break
+    return jobs
+
+
 # ---------------------------------------------------------------- Remotive
 # Remote only, 24 h delayed by design. Terms: link to the Remotive URL and name
 # Remotive; never gate a listing behind a signup.
@@ -227,6 +253,13 @@ def parse_remotive(payload: dict) -> list[Job]:
 def fetch_remotive(cfg: dict) -> list[Job]:
     jobs: list[Job] = []
     for term in cfg["search"]["terms"]:
+        jobs += parse_remotive(get_json("https://remotive.com/api/remote-jobs", {"search": term}))
+    return jobs
+
+
+def fetch_remotive_boards(cfg: dict) -> list[Job]:
+    jobs: list[Job] = []
+    for term in cfg["search"]["board_terms"]:
         jobs += parse_remotive(get_json("https://remotive.com/api/remote-jobs", {"search": term}))
     return jobs
 
@@ -314,6 +347,18 @@ def fetch_jooble(cfg: dict) -> list[Job]:
         raise FetchError("jooble: no JOOBLE_API_KEY (optional source)")
     jobs: list[Job] = []
     for term in cfg["search"]["terms"][: cfg["search"].get("jooble_max_terms", 6)]:
+        jobs += parse_jooble(get_json(f"https://jooble.org/api/{key}",
+                                      body={"keywords": term, "location": cfg["home"]["adzuna_where"]}))
+    return jobs
+
+
+def fetch_jooble_boards(cfg: dict) -> list[Job]:
+    """Board seats near home; Jooble carries local nonprofit seats that the remote feeds do not."""
+    key = os.environ.get("JOOBLE_API_KEY")
+    if not key:
+        raise FetchError("jooble: no JOOBLE_API_KEY (optional source)")
+    jobs: list[Job] = []
+    for term in cfg["search"]["board_terms"][: cfg["search"].get("jooble_max_terms", 6)]:
         jobs += parse_jooble(get_json(f"https://jooble.org/api/{key}",
                                       body={"keywords": term, "location": cfg["home"]["adzuna_where"]}))
     return jobs

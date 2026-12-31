@@ -1,11 +1,66 @@
 # Boards and committees, in four kinds: startup advisory, nonprofit, corporate
 # (paid) and standards/program committees. Checked on the date in `checked`.
+#
+# `listing` is "seat" for a named opening that is taking applications, and
+# "resource" for a route to seats: matching sites, mentor networks, credentials
+# and elections whose window is not open. The page lists seats first.
+# Seats also carry `compensation` (paid, equity or volunteer), `giving` (any
+# donation or fundraising expected of members) and `eligibility`.
+# A daily scheduled task keeps this file current and writes data/boards_brief.json.
+
+# ---------------------------------------------------------------- open seats
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "WeVote: board member, 501(c)(3)"
+host = "WeVote"
+url = "https://wevote.applytojob.com/apply/v5cDVmqbQ5/Board-Member-501c3"
+location = "Remote (United States)"
+mode = "remote"
+deadline = "2027-02-21"
+deadline_note = "Listed as open on WeVote's own portal. The deadline and terms come from the BoardSeek listing."
+compensation = "volunteer"
+giving = "$5,000 a year, given personally or raised from others."
+eligibility = "Registered U.S. voter with budget and financial-review skills. One to three years of nonprofit board experience is preferred."
+summary = "Governing board of a nonpartisan nonprofit that builds voter-information software. Four to eight hours a month, with quarterly meetings and optional subcommittees."
+action = "Decide whether the $5,000 yearly expectation works for you, then send a resume and short cover letter through WeVote's portal."
+checked = "2026-12-31"
+tier = 3
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["governance", "policy"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "Disaster Accountability Project: board member, tech sector background"
+host = "Disaster Accountability Project"
+url = "https://www.idealist.org/en/volunteer-opportunity/d6c1b5e8679640e3acc5c9d479fb906a-board-member-tech-sector-background-disaster-accountability-project-smartresponse-rockville"
+location = "Remote"
+mode = "remote"
+deadline_note = "No deadline given. Two openings listed."
+compensation = "volunteer"
+giving = "The listing sets a give-or-raise requirement and does not state the amount."
+eligibility = "A technology-sector background is wanted. No other criteria are listed."
+summary = "Board seat at a disaster-relief oversight nonprofit that is recruiting from the technology sector. About three hours a month, with three phone meetings and one in-person meeting a year."
+action = "Ask what the yearly giving requirement is before applying through the Idealist form."
+checked = "2026-12-31"
+tier = 3
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["governance"]
 
 # ---------------------------------------------------------------- startup advisory
 
 [[item]]
 kind = "board"
 board_type = "startup"
+listing = "resource"
 title = "Elevate Ventures: Indiana startup mentor and advisor network"
 host = "Elevate Ventures"
 url = "https://elevateventures.com"
@@ -24,6 +79,7 @@ tags = ["ai", "security", "local"]
 [[item]]
 kind = "board"
 board_type = "startup"
+listing = "resource"
 title = "gener8tor Indianapolis: mentor for accelerator cohorts"
 host = "gener8tor"
 url = "https://www.gener8tor.com"
@@ -42,6 +98,7 @@ tags = ["ai", "security", "local"]
 [[item]]
 kind = "board"
 board_type = "startup"
+listing = "resource"
 title = "Techstars mentor network"
 host = "Techstars"
 url = "https://www.techstars.com"
@@ -60,6 +117,7 @@ tags = ["ai", "security"]
 [[item]]
 kind = "board"
 board_type = "startup"
+listing = "resource"
 title = "Nurole: board and advisory roles"
 host = "Nurole"
 url = "https://www.nurole.com"
@@ -79,6 +137,7 @@ tags = ["ai", "security", "governance"]
 [[item]]
 kind = "board"
 board_type = "startup"
+listing = "resource"
 title = "BoardProspects: board and advisory listings"
 host = "BoardProspects"
 url = "https://www.boardprospects.com"
@@ -98,6 +157,7 @@ tags = ["ai", "security", "governance"]
 [[item]]
 kind = "board"
 board_type = "startup"
+listing = "resource"
 title = "AdvisoryCloud: paid advisory-board marketplace"
 host = "AdvisoryCloud"
 url = "https://www.advisorycloud.com"
@@ -119,6 +179,7 @@ tags = ["ai", "security"]
 [[item]]
 kind = "board"
 board_type = "nonprofit"
+listing = "resource"
 title = "Get on Board (Leadership Indianapolis)"
 host = "Leadership Indianapolis"
 url = "https://www.leadershipindianapolis.org"
@@ -138,6 +199,7 @@ tags = ["local", "governance"]
 [[item]]
 kind = "board"
 board_type = "nonprofit"
+listing = "resource"
 title = "Idealist: board openings in Indianapolis"
 host = "Idealist"
 url = "https://www.idealist.org/en/volunteer?q=board&locationString=Indianapolis%2C%20IN"
@@ -156,6 +218,7 @@ tags = ["local", "governance"]
 [[item]]
 kind = "board"
 board_type = "nonprofit"
+listing = "resource"
 title = "BoardnetUSA: nonprofit board matching"
 host = "BoardnetUSA"
 url = "https://www.boardnetusa.org"
@@ -175,6 +238,7 @@ tags = ["governance"]
 [[item]]
 kind = "board"
 board_type = "nonprofit"
+listing = "resource"
 title = "Catchafire: skills-based volunteering and board matching"
 host = "Catchafire"
 url = "https://www.catchafire.org"
@@ -194,6 +258,7 @@ tags = ["security", "local"]
 [[item]]
 kind = "board"
 board_type = "nonprofit"
+listing = "resource"
 title = "CyberPeace Builders: volunteer security for NGOs"
 host = "CyberPeace Institute"
 url = "https://cyberpeaceinstitute.org"
@@ -214,6 +279,7 @@ tags = ["security"]
 [[item]]
 kind = "board"
 board_type = "committee"
+listing = "resource"
 title = "Indiana Executive Council on Cybersecurity: advisory member"
 host = "State of Indiana (IDHS, IOT, ISP, Indiana National Guard)"
 url = "https://www.in.gov/cybersecurity/executive-council/index"
@@ -232,6 +298,7 @@ tags = ["security", "ai", "local", "policy"]
 [[item]]
 kind = "board"
 board_type = "committee"
+listing = "resource"
 title = "TechPoint Mira Awards: category judge"
 host = "TechPoint"
 url = "https://techpoint.org/mira-judges/mira-awards-judges/"
@@ -250,6 +317,7 @@ tags = ["ai", "security", "local"]
 [[item]]
 kind = "board"
 board_type = "committee"
+listing = "resource"
 title = "OWASP Global Board of Directors"
 host = "OWASP Foundation"
 url = "https://owasp.org/board/elections/"
@@ -268,15 +336,17 @@ tags = ["security", "ai", "governance"]
 [[item]]
 kind = "board"
 board_type = "committee"
+listing = "resource"
 title = "ISACA Board of Directors and chapter boards"
 host = "ISACA"
 url = "https://www.isaca.org/why-isaca/leadership-and-governance/board-of-directors/nominations"
 location = "Online"
 mode = "remote"
-deadline_note = "Nominations for 2026–27 are closed; chapter boards (Central Indiana) elect locally"
+deadline_note = "The 2027–28 window has closed. Applications for the 2028–29 board are due January 1, 2028. Chapter boards (Central Indiana) elect locally."
+eligibility = "International board: ISACA membership, or joining if selected, plus a CV and at least one recommendation letter."
 summary = "The international board is a long-run target; a Central Indiana chapter board seat is reachable within a year."
 action = "Start with the Central Indiana chapter: volunteer, then stand for its board."
-checked = "2026-12-10"
+checked = "2026-12-31"
 tier = 2
 credit = "title"
 reach = 1
@@ -286,6 +356,7 @@ tags = ["security", "governance", "local"]
 [[item]]
 kind = "board"
 board_type = "committee"
+listing = "resource"
 title = "Coalition for Secure AI (CoSAI): workstreams"
 host = "OASIS Open"
 url = "https://www.coalitionforsecureai.org"
@@ -304,6 +375,7 @@ tags = ["ai", "security", "governance"]
 [[item]]
 kind = "board"
 board_type = "committee"
+listing = "resource"
 title = "Conference program committees and artifact evaluation"
 host = "USENIX, ACSAC, DFRWS/DFC"
 url = "https://www.usenix.org"
@@ -324,6 +396,7 @@ tags = ["security", "dfir", "ai"]
 [[item]]
 kind = "board"
 board_type = "corporate"
+listing = "resource"
 title = "NACD: membership and the Directorship Certification"
 host = "National Association of Corporate Directors"
 url = "https://nacdonline.org/nacd-credentials"
@@ -343,6 +416,7 @@ tags = ["security", "governance"]
 [[item]]
 kind = "board"
 board_type = "corporate"
+listing = "resource"
 title = "Digital Directors Network: Qualified Technology Expert (QTE)"
 host = "Digital Directors Network"
 url = "https://www.digitaldirectors.network"
@@ -362,6 +436,7 @@ tags = ["security", "ai", "governance"]
 [[item]]
 kind = "board"
 board_type = "corporate"
+listing = "resource"
 title = "Diligent Institute: Cyber Risk & Strategy Certification"
 host = "Diligent Institute"
 url = "https://diligent.com/solutions/cyber-risk-strategy-leadership-certification"
@@ -381,6 +456,7 @@ tags = ["security", "governance"]
 [[item]]
 kind = "board"
 board_type = "corporate"
+listing = "resource"
 title = "Private Directors Association: found an Indianapolis chapter"
 host = "Private Directors Association"
 url = "https://privatedirectors.org/chapters"

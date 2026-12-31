@@ -1,6 +1,6 @@
 # Tradecraft
 
-A private desk for building a name in security and AI. It does four things every
+A private desk for building a name in security and AI. It does five things every
 morning:
 
 1. **The opportunity desk.** Calls for papers and talks, journals and DOIs, grants and
@@ -21,6 +21,12 @@ morning:
    secular schools, and on-campus posts only at IU Indianapolis and Purdue in Indianapolis.
    A second scheduled task searches for new and closed postings each day and keeps the
    list current.
+
+5. **Board sweep.** The Boards tab lists open seats first, then the standing routes and
+   resources that lead to them, with filters for remote or Indianapolis seats, for paid or
+   volunteer seats, and for seats that expect donations. A third scheduled task searches
+   for new and closed seats each day. The page says when that task last reported and shows
+   a warning when it has been quiet for more than two days.
 
 ## Standing
 
@@ -99,6 +105,9 @@ Any source that fails or lacks a key is skipped and named in `data/run.json`.
   line for `employers` in `config.toml` (Greenhouse, Lever, Ashby, SmartRecruiters, Workable).
 - **An opportunity:** add an `[[item]]` to the right file in `curated/` with a `checked`
   date. Past deadlines drop off on their own; `opens` holds a call that isn't open yet.
+- **A board seat:** add an `[[item]]` to `curated/boards.toml` with `listing = "seat"` for a
+  named opening or `listing = "resource"` for a route to seats. Fill in `compensation`,
+  `giving` and `eligibility` for a seat, because the page shows them beside the title.
 - **A doctoral program:** add a `[[program]]` to `curated/doctoral.toml`; every URL in
   `watch` is checked daily.
 - **An adjunct post:** add a `[[position]]` to `curated/adjunct.toml` with a `checked`

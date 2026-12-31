@@ -9,7 +9,7 @@ from unittest import mock
 
 from tradecraft import adjunct, doctoral, pipeline
 from tradecraft.model import Job, infer_clearance, infer_seniority, parse_salary
-from tradecraft.ops import collect, feeds
+from tradecraft.ops import boards, collect, feeds
 from tradecraft.ops.model import KINDS, Opportunity, standing
 from tradecraft.sources import apis, ats
 from tradecraft.taxonomy import classify, is_ai_x_security
@@ -269,8 +269,16 @@ class Curated(unittest.TestCase):
                 self.assertTrue(o.checked)
                 if o.kind == "board":
                     self.assertIn(o.board_type, ("startup", "nonprofit", "corporate", "committee"))
+                    self.assertIn(o.listing, boards.LISTINGS)
+                    self.assertIn(o.compensation, boards.COMPENSATION)
         types = {o.board_type for o in items if o.kind == "board"}
         self.assertEqual(types, {"startup", "nonprofit", "corporate", "committee"})
+
+    def test_no_curated_board_is_lost_to_deduplication(self):
+        items, _ = collect.load_curated(ROOT / CFG["ops"]["curated_dir"])
+        seats = [o for o in items if o.kind == "board"]
+        kept = {id(o) for o in collect.dedupe(list(items))}
+        self.assertEqual([o.title for o in seats if id(o) not in kept], [])
 
     def test_doctoral_list(self):
         progs = doctoral.load_programs(ROOT / CFG["doctoral"]["file"])
@@ -332,8 +340,59 @@ class Desk(unittest.TestCase):
         got = collect.from_jobs([{"title": "Adjunct Faculty, Cybersecurity", "company": "Purdue Global", "url": "https://u",
                                   "source": "himalayas", "work_mode": "remote", "pay": "$2,000 a course"},
                                  {"title": "Advisory Board Member, AI Security Startup", "company": "X", "url": "https://v",
-                                  "source": "remotive", "work_mode": "remote"}])
+                                  "source": "remotive", "work_mode": "remote", "board": True, "board_type": "startup"}])
         self.assertEqual([(o.kind, o.board_type) for o in got], [("teach", ""), ("board", "startup")])
+
+
+class Boards(unittest.TestCase):
+    def test_titles_that_are_seats(self):
+        for t in ("Board Member", "Nonprofit Board Member", "Advisory Board Member", "Treasurer, Board of Directors",
+                  "Trustee with IT Expertise", "Non-Executive Director", "Member of the Board of Advisors (Security & Risk Advisor)"):
+            with self.subTest(title=t):
+                self.assertTrue(boards.is_seat(t))
+
+    def test_titles_that_are_staff_jobs(self):
+        for t in ("Executive Assistant to the Board of Directors", "Board Certified Behavior Analyst", "Board Liaison",
+                  "Program Manager, Advisory Board", "Board Member Services Coordinator", "PCB Board Designer",
+                  "Corporate Trustee Administrator", "Whiteboard Designer"):
+            with self.subTest(title=t):
+                self.assertFalse(boards.is_seat(t))
+
+    def test_faith_and_pay_to_sit_are_left_out(self):
+        self.assertFalse(boards.is_seat("Board Member", "Every member must agree with our Statement of Faith."))
+        self.assertFalse(boards.is_seat("Advisory Board Member", "Requires a personal investment of $25,000."))
+
+    def test_terms_are_read_from_the_text(self):
+        text = ("This is a volunteer role on our 501(c)(3) board. Members must be registered voters. "
+                "We ask for a give/get of $5,000 per year. We meet quarterly.")
+        self.assertEqual(boards.compensation("", text), "volunteer")
+        self.assertEqual(boards.board_type("Board Member", "Org", text), "nonprofit")
+        self.assertIn("$5,000", boards.giving(text))
+        self.assertIn("registered voters", boards.eligibility(text))
+        self.assertEqual(boards.compensation("$40,000 a year", "You will thank our volunteers."), "paid")
+        self.assertEqual(boards.compensation("", "Equity participation on a vesting schedule."), "equity")
+        self.assertEqual(boards.board_type("Board Member", "Org", "Guide our work."), "")
+
+    def test_row_keeps_remote_and_near_home_only(self):
+        self.assertTrue(pipeline.board_row(job("Board Member", location="Remote (United States)", work_mode="remote")))
+        self.assertTrue(pipeline.board_row(job("Board Member", location="Carmel, IN", work_mode="onsite")))
+        self.assertIsNone(pipeline.board_row(job("Board Member", location="Bolton, CT", work_mode="onsite")))
+        self.assertIsNone(pipeline.board_row(job("Trustee", location="London, United Kingdom", work_mode="remote")))
+
+    def test_same_title_at_two_organizations_is_two_seats(self):
+        def seat(host, title, url, source="curated"):
+            return Opportunity(kind="board", title=title, host=host, url=url, source=source)
+        got = collect.dedupe([seat("Org A", "Board Member: finance", "https://a"), seat("Org B", "Board Member: finance", "https://b"),
+                              seat("Org C", "Org C: treasurer", "https://c/join"), seat("Org C", "Org C: secretary", "https://c/join")])
+        self.assertEqual(len(got), 4)
+        got = collect.dedupe([seat("WeVote", "WeVote: board member", "https://w"),
+                              seat("WeVote", "Board Member", "https://feed", "jobs:himalayas"),
+                              seat("WeVote Inc", "Director", "https://w", "jobs:remotive")])
+        self.assertEqual([o.source for o in got], ["curated"])
+
+    def test_donations_are_flagged(self):
+        o = collect.screen(Opportunity(kind="board", title="B", host="", url="https://b", source="t", giving="$5,000 a year"), TODAY)
+        self.assertIn("donation-expected", o.flags)
 
 
 class EndToEnd(unittest.TestCase):
@@ -342,12 +401,14 @@ class EndToEnd(unittest.TestCase):
                 job("Senior Incident Response Consultant", description="SentinelOne and M365 BEC investigations"),
                 job("Junior SOC Analyst"),
                 job("Adjunct Instructor, Cybersecurity")]
+        seats = [job("Board Member", company="Civic Org", description="Volunteer board seat at a nonprofit.")]
         feed_items = [Opportunity(kind="call", title="Test CFP", host="h", url="https://t", source="t", deadline="2099-01-01",
                                   tier=2, credit="talk", tags=["security"])]
         cfg = {**CFG, "sources": {"enabled": ["himalayas"]}, "employers": [],
                "ops": {**CFG["ops"], "enabled": ["sec-deadlines"]}, "press": {**CFG["press"], "enabled": []}}
         with tempfile.TemporaryDirectory() as d, \
                 mock.patch.dict(pipeline.SOURCES, {"himalayas": lambda c: [Job(**{**j.__dict__}) for j in jobs]}), \
+                mock.patch.dict(pipeline.BOARD_SOURCES, {"himalayas": lambda c: [Job(**{**j.__dict__}) for j in seats]}), \
                 mock.patch.dict(feeds.SOURCES, {"sec-deadlines": lambda c: list(feed_items)}), \
                 mock.patch.object(doctoral, "get_text", lambda url: "<p>Deadline March 31, 2027 for all applicants.</p>"):
             info = pipeline.run(cfg, Path(d))
@@ -362,6 +423,12 @@ class EndToEnd(unittest.TestCase):
             kinds = {o["kind"] for o in ops}
             self.assertTrue({"call", "board", "byline", "media", "teach", "grant", "bounty", "contribute", "comment"} <= kinds)
             self.assertTrue(any(o["title"] == "Adjunct Instructor, Cybersecurity" for o in ops))
+            seat = next(o for o in ops if o["host"] == "Civic Org")
+            self.assertEqual((seat["kind"], seat["listing"], seat["board_type"], seat["compensation"]),
+                             ("board", "seat", "nonprofit", "volunteer"))
+            self.assertEqual(info["jobs"]["sources"]["himalayas (board seats)"], "ok 1")
+            self.assertEqual(info["ops"]["boards"]["from_job_feeds"], 1)
+            self.assertNotIn("Board Member", [j["title"] for j in jl])
             self.assertTrue(doc["programs"])
             self.assertEqual(info["ops"]["sources"]["sec-deadlines"], "ok 1")
             self.assertFalse((out / "_side.json").exists())

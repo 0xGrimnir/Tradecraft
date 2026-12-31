@@ -21,7 +21,7 @@ from . import adjunct, doctoral, fit, roadmap
 from .model import (SENIOR_PLUS, Job, annualize, infer_clearance, infer_seniority, infer_work_mode, norm_key,
                     parse_salary, stable_id)
 from .net import FetchError
-from .ops import collect as ops_collect
+from .ops import boards, collect as ops_collect
 from .ops.feeds import SEC_AI
 from .sources import apis, ats
 from .taxonomy import (AI_GIG_FIRMS, COUNTRY_IN_TITLE, INDY_METRO, LANE_BY_ID, STAFFING_FIRMS,
@@ -32,6 +32,11 @@ SOURCES = {
     "usajobs": apis.fetch_usajobs, "adzuna": apis.fetch_adzuna, "themuse": apis.fetch_themuse,
     "himalayas": apis.fetch_himalayas, "remotive": apis.fetch_remotive, "remoteok": apis.fetch_remoteok,
     "jobicy": apis.fetch_jobicy, "jooble": apis.fetch_jooble,
+}
+# The same sources searched for board seats (config: search.board_terms). Results go to the desk only.
+BOARD_SOURCES = {
+    "himalayas": apis.fetch_himalayas_boards, "remotive": apis.fetch_remotive_boards,
+    "adzuna": apis.fetch_adzuna_boards, "jooble": apis.fetch_jooble_boards,
 }
 PRIORITY = {"greenhouse": 0, "lever": 0, "ashby": 0, "smartrecruiters": 0, "workable": 0,
             "usajobs": 1, "himalayas": 3, "remotive": 4, "jobicy": 5, "remoteok": 6, "adzuna": 7, "jooble": 8}
@@ -193,8 +198,7 @@ def market(jobs: list[Job]) -> dict:
 
 # ------------------------------------------------------------------ side work found in job feeds
 
-SIDE_TITLE = re.compile(r"\b(adjunct|instructor|lecturer|faculty|course (author|developer)|curriculum|"
-                        r"advisory board|board member|board of directors)\b", re.I)
+SIDE_TITLE = re.compile(r"\b(adjunct|instructor|lecturer|faculty|course (author|developer)|curriculum)\b", re.I)
 
 
 def side_row(j: Job) -> dict:
@@ -203,8 +207,29 @@ def side_row(j: Job) -> dict:
         pay = f"${j.salary_min:,.0f}" + (f"–${j.salary_max:,.0f}" if j.salary_max and j.salary_max != j.salary_min else "") \
               + (" an hour" if j.salary_period == "hour" else " a year" if j.salary_period == "year" else "")
     return {"title": _EMOJI.sub("", j.title).strip(), "company": j.company, "gig": bool(AI_GIG_FIRMS.search(j.company)), "url": j.url, "source": j.source, "location": j.location,
-            "work_mode": "remote", "closes_at": j.closes_at, "posted_at": j.posted_at, "pay": pay,
+            "work_mode": "remote", "board": False, "closes_at": j.closes_at, "posted_at": j.posted_at, "pay": pay,
             "description": j.description[:800], "attribution": j.attribution}
+
+
+def board_row(j: Job) -> dict | None:
+    """A board seat you could hold from Indianapolis: remote and open to the US, or in the metro area."""
+    if not boards.is_seat(j.title, j.description):
+        return None
+    mode = infer_work_mode(j.title, j.location, j.description, j.work_mode)
+    m = _CITY_ST.search(j.location or "")
+    city, state = (j.city or (m.group(1) if m else "")).lower().strip(), (j.state or (m.group(2) if m else "")).upper()
+    near = state in ("IN", "INDIANA") and city in INDY_METRO
+    abroad = _NOT_US.search(f"{j.title} {j.location}") and not re.search(
+        r"\b(US|USA|United States|North America|Americas|Worldwide|Anywhere)\b", j.location or "")
+    if not near and (mode != "remote" or abroad):
+        return None
+    row = side_row(j)
+    # An hourly or yearly figure on a volunteer seat is a feed's estimate, so the text decides first.
+    comp = boards.compensation(row["pay"], j.description)
+    return {**row, "board": True, "gig": False, "work_mode": mode, "compensation": comp,
+            "pay": "" if comp == "volunteer" else row["pay"],
+            "board_type": boards.board_type(j.title, j.company, j.description),
+            "giving": boards.giving(j.description), "eligibility": boards.eligibility(j.description)}
 
 
 # ------------------------------------------------------------------ run
@@ -230,8 +255,23 @@ def run_jobs(cfg: dict, out: Path, only: set[str] | None, today: datetime) -> di
                 status[label] = f"ok {len(batch)}"
             except Exception as e:
                 status[label] = f"error: {e}"
+    board_raw: list[Job] = []
+    for name in [s for s in cfg["sources"]["enabled"] if s in BOARD_SOURCES and (not only or s in only)]:
+        if not cfg["search"].get("board_terms"):
+            break
+        try:
+            batch = BOARD_SOURCES[name](cfg)
+            board_raw += batch
+            status[f"{name} (board seats)"] = f"ok {len(batch)}"
+        except FetchError as e:
+            status[f"{name} (board seats)"] = f"skipped: {e}"
+        except Exception as e:
+            status[f"{name} (board seats)"] = f"error: {type(e).__name__}: {e}"
+    seats = [r for r in (board_row(j) for j in raw + board_raw if not AI_GIG_FIRMS.search(j.company)) if r]
     side = [side_row(j) for j in raw if (AI_GIG_FIRMS.search(j.company) or SIDE_TITLE.search(j.title))
+            and not boards.is_seat(j.title, j.description)
             and SEC_AI.search(j.title) and infer_work_mode(j.title, j.location, j.description, j.work_mode) == "remote"]
+    side += seats
     (out / "_side.json").write_text(json.dumps(side))
     kept = [j for j in (enrich(j, cfg) for j in raw) if j]
     jobs = deduplicate(kept)

@@ -70,6 +70,12 @@ terms = [
   "vulnerability research", "penetration tester", "reverse engineer", "security director",
   "AI engineer", "machine learning engineer", "AI architect", "AI policy", "model risk", "AI safety",
 ]
+# Board seats are searched by their own titles, since few of them mention security or AI.
+board_terms = [
+  "board member", "board of directors", "advisory board", "board of advisors", "board of trustees",
+  "non-executive director", "advisory council", "nonprofit board",
+]
+himalayas_board_pages = 5   # pages of 20 per board term, best match first
 himalayas_pages = 25        # pages of 20 per term; stops early when a term runs out
 adzuna_pages = 5            # pages of 50 per term (free quota allows this)
 usajobs_keywords = ["artificial intelligence", "incident response", "cyber threat intelligence", "digital forensics"]
