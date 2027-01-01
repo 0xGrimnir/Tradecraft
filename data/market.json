@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-31T18:15:08+00:00",
- "total": 1429,
- "ai_x_security": 95,
+ "generated_at": "2027-01-01T00:18:50+00:00",
+ "total": 1424,
+ "ai_x_security": 93,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 360,
-   "ai_x_security": 90,
+   "count": 357,
+   "ai_x_security": 88,
    "clearance_required": 15,
    "levels": {
-    "manager": 13,
+    "manager": 12,
     "staff": 37,
     "senior": 105,
     "executive": 7,
     "principal": 33,
     "lead": 45,
-    "unknown": 104,
+    "unknown": 102,
     "director": 16
    },
-   "salary_disclosed": 252,
-   "salary_median": 215000,
+   "salary_disclosed": 250,
+   "salary_median": 216200,
    "top_employers": [
     [
      "NVIDIA",
@@ -51,7 +51,7 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 516,
+   "count": 515,
    "ai_x_security": 18,
    "clearance_required": 19,
    "levels": {
@@ -61,10 +61,10 @@
     "lead": 45,
     "senior": 136,
     "director": 35,
-    "unknown": 167,
+    "unknown": 166,
     "executive": 8
    },
-   "salary_disclosed": 348,
+   "salary_disclosed": 347,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -231,12 +231,12 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 253,
+   "count": 252,
    "ai_x_security": 29,
    "clearance_required": 20,
    "levels": {
     "staff": 15,
-    "principal": 22,
+    "principal": 21,
     "senior": 78,
     "unknown": 89,
     "lead": 15,
@@ -244,7 +244,7 @@
     "executive": 5,
     "director": 13
    },
-   "salary_disclosed": 176,
+   "salary_disclosed": 175,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -264,32 +264,32 @@
      4
     ],
     [
-     "NVIDIA",
+     "Bishop Fox",
      4
     ],
     [
-     "Bishop Fox",
-     4
+     "Chainguard",
+     3
     ]
    ]
   },
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 795,
+   "count": 793,
    "ai_x_security": 54,
    "clearance_required": 43,
    "levels": {
     "staff": 47,
     "senior": 205,
     "lead": 86,
-    "manager": 67,
+    "manager": 68,
     "director": 55,
-    "unknown": 261,
-    "principal": 55,
+    "unknown": 259,
+    "principal": 54,
     "executive": 19
    },
-   "salary_disclosed": 542,
+   "salary_disclosed": 541,
    "salary_median": 190137,
    "top_employers": [
     [
@@ -305,23 +305,23 @@
      7
     ],
     [
-     "NVIDIA",
-     7
-    ],
-    [
      "Walmart - Internal",
      7
     ],
     [
      "Peraton",
      7
+    ],
+    [
+     "NVIDIA",
+     6
     ]
    ]
   },
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 522,
+   "count": 521,
    "ai_x_security": 64,
    "clearance_required": 20,
    "levels": {
@@ -330,7 +330,7 @@
     "principal": 52,
     "lead": 68,
     "manager": 19,
-    "unknown": 159,
+    "unknown": 158,
     "director": 21,
     "executive": 6
    },
@@ -365,7 +365,7 @@
   }
  },
  "sources": {
-  "himalayas": 1356,
+  "himalayas": 1351,
   "greenhouse": 29,
   "jobicy": 26,
   "remoteok": 7,
