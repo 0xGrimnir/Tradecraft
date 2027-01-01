@@ -53,7 +53,7 @@ def from_jobs(rows: list[dict]) -> list[Opportunity]:
                     else "Confirm the role on the organization's own page, then offer a small, defined first project." if helps
                     else "Apply with a short teaching statement and your CV."),
             attribution=j.get("attribution", ""),
-            **({k: j.get(k, "") for k in ("board_type", "listing", "compensation", "giving", "eligibility")} if kind == "board" else {}),
+            **({k: j.get(k, "") for k in ("board_type", "listing", "compensation", "giving", "eligibility", "cause", "time", "commitment")} if kind == "board" else {}),
             **({k: j.get(k) or d for k, d in (("help", []), ("listing", "open"), ("cause", ""), ("time", ""), ("commitment", ""),
                                               ("compensation", "volunteer"), ("giving", ""), ("eligibility", ""))} if kind == "help" else {}),
             tier=3, credit="title" if board else "named credit" if helps else "pay", reach=1, effort="ongoing",

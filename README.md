@@ -1,6 +1,6 @@
 # Tradecraft
 
-A private desk for building a name in security and AI. It does five things every
+A private desk for building a name in security and AI. It does six things every
 morning:
 
 1. **The opportunity desk.** Calls for papers and talks, journals and DOIs, grants and
@@ -27,6 +27,11 @@ morning:
    volunteer seats, and for seats that expect donations. A third scheduled task searches
    for new and closed seats each day. The page says when that task last reported and shows
    a warning when it has been quiet for more than two days.
+6. **Nonprofit help.** The Nonprofits tab lists open volunteer roles, programs to join,
+   organizations worth contacting and nonprofit board seats, ranked by Match instead of
+   Standing. Match adds skills used, the organization's need, whether you can start now and
+   whether it is close to home; time asked is shown and never lowers it. The contribution log
+   on that tab is stored in your browser only, with a CSV copy you can download and restore.
 
 ## Standing
 
@@ -108,6 +113,8 @@ Any source that fails or lacks a key is skipped and named in `data/run.json`.
 - **A board seat:** add an `[[item]]` to `curated/boards.toml` with `listing = "seat"` for a
   named opening or `listing = "resource"` for a route to seats. Fill in `compensation`,
   `giving` and `eligibility` for a seat, because the page shows them beside the title.
+- **Nonprofit work:** add an `[[item]]` with `kind = "help"` to `curated/nonprofits.toml`. The
+  file's header explains `listing`, `help`, `need`, `commitment` and `time`.
 - **A doctoral program:** add a `[[program]]` to `curated/doctoral.toml`; every URL in
   `watch` is checked daily.
 - **An adjunct post:** add a `[[position]]` to `curated/adjunct.toml` with a `checked`

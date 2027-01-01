@@ -246,7 +246,8 @@ def board_fields(j: Job, row: dict) -> dict:
     # An hourly or yearly figure on a volunteer seat is a feed's estimate, so the text decides first.
     comp = boards.compensation(row["pay"], j.description, j.title)
     return {"board": True, "compensation": comp, "pay": "" if comp == "volunteer" else row["pay"],
-            "listing": boards.listing(j.title, j.description),
+            "listing": boards.listing(j.title, j.description), "cause": helping.cause(j.company, j.description),
+            "time": helping.time_asked(j.description), "commitment": "ongoing",
             "board_type": boards.board_type(j.title, j.company, j.description)}
 
 

@@ -127,6 +127,8 @@ button.cp[disabled]{opacity:.5;cursor:default}
 .helplog form label{font:500 13px "IBM Plex Sans Condensed",sans-serif;color:var(--ink2);display:flex;flex-direction:column;gap:5px}
 .helplog form .wide{grid-column:1/-1}
 .helplog input,.helplog select,.helplog textarea{font:13px "IBM Plex Mono",monospace;background:var(--paper);color:var(--ink);border:1px solid var(--rule);padding:8px 10px;min-height:38px;border-radius:0;width:100%}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .helplog input{color-scheme:dark}}
+:root[data-theme="dark"] .helplog input{color-scheme:dark}
 .helplog textarea{min-height:66px;resize:vertical}
 .helplog .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
 .helplog .acts button,.helplog .acts label{font:12.5px "IBM Plex Mono",monospace;background:none;color:var(--ink);border:1px solid var(--rule);padding:8px 10px;cursor:pointer;min-height:36px}
@@ -512,6 +514,8 @@ function opportunities(sections, stateKey, title, chipsFrom) {
 // The contribution log lives in this browser only. The site is public, so nothing here is ever sent anywhere.
 let helpLog = store.get('tc-helplog', []);
 if (!Array.isArray(helpLog)) helpLog = [];
+// The log uses the reader's own date; the rest of the page counts days in UTC.
+const localDay = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
 const hoursOf = xs => Math.round(xs.reduce((n, x) => n + (Number(x.hours) || 0), 0) * 100) / 100;
 const orgsOf = xs => new Set(xs.map(x => String(x.org).trim().toLowerCase())).size;
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
@@ -569,7 +573,7 @@ function nonprofits() {
       <th scope="col">Time</th>
       <th scope="col"><button type="button" data-sort="deadline">Closes</button></th>
       <th scope="col">Status</th><th scope="col">Log</th></tr></thead><tbody id="nrows"></tbody></table>
-    <div class="legend">Match adds how well the work uses your skills (up to 40), how much the organization needs the help (30), whether you can start now (15) and whether it is close to home (15). The time asked is shown and never lowers the score, and every type of security, AI, training and mentoring help counts the same.</div></section>
+    <div class="legend">Match adds how well the work uses your skills (up to 40), how much the organization needs the help (30), whether you can start now (15) and whether it is close to home (15). Need is an estimate made when an entry is checked, and a feed posting gets the middle value. The time asked is shown and never lowers the score, and every type of security, AI, training and mentoring help counts the same.</div></section>
     <section class="helplog" id="helplog" aria-label="Your contributions"></section>
     ${founding.length ? `<section class="found"><h2>A group of your own</h2><details><summary>If you decide to start a volunteer security group (${founding.length} resources)</summary>
       <div class="prose"><p>Volunteering with an existing program first will show you how engagements are scoped. Before a group does hands-on work, it needs written permission from each nonprofit, a plan for liability cover, and a check against your employer's outside-activity policy.</p></div>
@@ -588,7 +592,7 @@ function nonprofits() {
       <td style="font-size:14.5px;max-width:180px">${esc(typesOf(o).map(k => HELP[k]).join(', '))}</td>
       <td style="font-size:14.5px;max-width:190px">${esc(o.time || 'Not stated')}</td>
       <td class="date">${o.deadline ? `${fmtDate(o.deadline)}<br><span style="color:var(--ink2)">${d === 0 ? 'today' : d + ' days'}</span>` : 'rolling'}</td>
-      <td>${memoSelect(o.id)}</td><td><button type="button" class="cp" data-log="${esc(o.id)}" aria-label="Log work for ${esc(o.host)}">log work</button></td></tr>`;
+      <td>${memoSelect(o.id)}</td><td>${o.listing === 'resource' ? '' : `<button type="button" class="cp" style="white-space:nowrap" data-log="${esc(o.id)}" aria-label="Log work for ${esc(o.host)}">log work</button>`}</td></tr>`;
   };
   const fill = () => {
     Object.assign(npState, {q: el('nq').value, commitment: el('ntime').value, cause: el('ncause').value, place: el('nplace').value, noGiving: el('ngive').checked, hidePassed: el('npassed').checked});
@@ -622,7 +626,7 @@ function nonprofits() {
     const xs = helpLog.slice().sort((a, b) => b.date.localeCompare(a.date));
     el('helplog').innerHTML = `<h2>Your contributions</h2>
       <div class="prose"><p style="margin:0">This log is saved in this browser only and is never published. Download a copy now and then, because clearing your browser data erases it. Leave out anything a nonprofit told you in confidence.</p></div>
-      <form id="lform"><label>Date<input type="date" id="ldate" required max="${today}" value="${esc(pre.date || today)}"></label>
+      <form id="lform"><label>Date<input type="date" id="ldate" required max="${localDay()}" value="${esc(pre.date || localDay())}"></label>
         <label class="org">Organization<input id="lorg" required maxlength="120" value="${esc(pre.org || '')}"></label>
         <label>Type of help<select id="ltype">${Object.entries(HELP).map(([k, l]) => `<option value="${k}" ${pre.type === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
         <label>Hours<input type="number" id="lhours" required min="0.25" max="1000" step="0.25" value="${esc(pre.hours ?? '')}"></label>

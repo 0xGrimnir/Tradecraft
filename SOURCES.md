@@ -63,3 +63,13 @@ searches each day, rechecks the entries against the organizations' own pages whe
 can be read, and writes what changed to `data/boards_brief.json`, including on days when
 nothing changed, so the page can tell when the sweep has stopped. Seats that require a
 statement of faith or a payment to sit are left out.
+
+## Nonprofit help
+
+`curated/nonprofits.toml` lists volunteer roles and programs that were read on the
+organization's own page or its listing. The same daily task that sweeps boards keeps it
+current and reports under `nonprofits` in `data/boards_brief.json`. Himalayas is also asked
+for postings that employers marked as volunteer (`search.help_terms`), and Jooble for
+volunteer work near Indianapolis when a key is set. A feed posting is kept only when it is
+unpaid, names a nonprofit and asks for security, AI or technology help. Internships and
+religious organizations are left out.
