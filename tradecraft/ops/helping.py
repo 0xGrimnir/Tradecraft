@@ -36,16 +36,23 @@ _TYPES = {
 # The same words in jobs that have nothing to do with technology, and roles meant for students.
 _OTHER = re.compile(r"security (guard|escort|patrol)|event security|food security|housing security|social security|national security|"
                     r"\b(intern|internship|trainee|apprentice|counsel|attorney|paralegal|lawyer)\b|\b(junior|entry[- ]level)\b", re.I)
-_NONPROFIT = re.compile(r"\bnon-?profit\b|\bnot-for-profit\b|501\s?\(?c\)?|\bcharit(y|able)\b|\bNGO\b|\bfoundation\b", re.I)
+# The organization has to be a nonprofit. "Foundation" and "charity" count in its name only, because
+# companies write about data foundations and charitable giving.
+_NONPROFIT = re.compile(r"\bnon-?profit\b|\bnot-for-profit\b|501\s?\(?c\)?|\bNGO\b|\bregistered charity\b|\b(we are|is) a charity\b", re.I)
+_NONPROFIT_NAME = re.compile(r"\bfoundation\b|\bcharit(y|ies|able)\b|\bnon-?profit\b", re.I)
+# The role itself has to be unpaid. Paid postings often mention volunteer days and volunteer opportunities.
+_UNPAID = re.compile(r"\bvolunteer[- ](role|position|basis|capacity)\b|\bunpaid[ ,-]+(volunteer|role|position)|volunteer \(unpaid\)|"
+                     r"\b(this|the|all)\b[^.\n]{0,40}\b(is|are) (an? )?(unpaid|volunteer|pro[- ]bono)\b|pro[- ]bono (\(unpaid\) )?(role|position)", re.I)
+_PAID = re.compile(r"\b(base salary|salary range|compensation range|pay range|401\(?k\)?|paid time off|health insurance|bonus eligible)\b", re.I)
 
 CAUSES = [
-    ("Health", r"health|patient|medical|disease|hospital"),
+    ("Health", r"public health|health (equity|literacy|outcomes|services|nonprofit)|mental health|patients|disease|hospital"),
     ("Children and youth", r"youth|children|child\b|kids|foster"),
-    ("Education", r"education|school|student|literacy|stem\b"),
+    ("Education", r"educational|\bschools?\b|\bstudents\b|literacy|\bSTEM\b|\bK-?12\b"),
     ("Disaster relief", r"disaster|emergency relief|humanitarian"),
     ("Civic and human rights", r"voter|civic|democracy|human rights|immigra|survivor|justice"),
     ("Housing and poverty", r"homeless|housing|hunger|food (bank|insecur)|poverty"),
-    ("Environment and animals", r"climate|environment|conservation|ocean|wildlife|animal"),
+    ("Environment and animals", r"climate change|environmental (protection|justice|nonprofit|education)|conservation|\bocean|wildlife|animal (welfare|rescue|shelter)"),
     ("Veterans", r"veteran|military famil"),
 ]
 
@@ -62,31 +69,40 @@ def help_types(title: str) -> list[str]:
     return [k for k in got if k != "technical"] if set(got) & {"incident", "assessment", "ai"} else got
 
 
-def is_help(title: str, company: str, text: str, employment: str = "") -> bool:
+def is_help(title: str, company: str, text: str, employment: str = "", salary: bool = False) -> bool:
     """True for unpaid work at a nonprofit that needs technical or security skill."""
     if boards.is_seat(title, text, company) or not help_types(title):
         return False
-    unpaid = boards.compensation("", text, title) == "volunteer" or "volunteer" in (employment or "").lower()
     blob = f"{title} {company} {text or ''}"
-    return bool(unpaid and _NONPROFIT.search(blob)) and not (
+    unpaid = "volunteer" in f"{title} {employment or ''}".lower() or _UNPAID.search(text or "")
+    nonprofit = _NONPROFIT_NAME.search(company or "") or _NONPROFIT.search(text or "")
+    return bool(unpaid and nonprofit) and not (
+        salary or _PAID.search(text or "") or 
         boards.FAITH_BODY.search(f"{title} {company}") or boards.FAITH_REQUIRED.search(blob)
         or boards.PAY_TO_SIT.search(blob) or boards.OTHER_STATE.search(blob))
 
 
 def cause(company: str, text: str) -> str:
-    """The cause the posting names most often, or "" when it names none."""
-    blob = f"{company} {text or ''}"
-    hits = [(len(re.findall(rx, blob, re.I)), -i, name) for i, (name, rx) in enumerate(CAUSES)]
+    """The cause the posting names most often. One passing mention is not enough unless it is in the
+    organization's name, and then the answer is ""."""
+    hits = [(len(re.findall(rx, text or "", re.I)) + 2 * bool(re.search(rx, company or "", re.I)), -i, name)
+            for i, (name, rx) in enumerate(CAUSES)]
     best = max(hits)
-    return best[2] if best[0] else ""
+    return best[2] if best[0] >= 2 else ""
 
 
-_TIME = re.compile(r"[^.\n;]{0,60}\b\d+\s?(-|–|to)?\s?\d*\+?\s?(hours?|hrs?)\b[^.\n;]{0,40}(week|month|session|project|mission)[^.\n;]{0,20}", re.I)
+_TIME = re.compile(r"\b(up to |at least |about |approximately |around )?(\d+)(?:\s?(?:-|–|to)\s?(\d+))?\+?\s?(hours?|hrs?)\)?\s?(?:per|a|an|each|every|/)\s?(week|month|session|project)\b", re.I)
 
 
 def time_asked(text: str) -> str:
+    """The first stated time commitment, written the same way for every posting."""
     m = _TIME.search(text or "")
-    return " ".join(m.group(0).split())[:140] if m else ""
+    if not m:
+        return ""
+    lead, lo, hi, _, per = m.groups()
+    n = f"{lo} to {hi}" if hi else lo
+    out = f"{(lead or '').lower()}{n} hour{'' if n == '1' else 's'} a {per.lower()}"
+    return out[0].upper() + out[1:]
 
 
 def match(o) -> None:

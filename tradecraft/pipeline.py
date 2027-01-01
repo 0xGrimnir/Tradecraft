@@ -220,7 +220,7 @@ def board_row(j: Job) -> dict | None:
 
 def help_row(j: Job) -> dict | None:
     """Volunteer work for a nonprofit that you could do from Indianapolis."""
-    return _reachable(j, help_fields) if helping.is_help(j.title, j.company, j.description, j.employment) else None
+    return _reachable(j, help_fields) if helping.is_help(j.title, j.company, j.description, j.employment, bool(j.salary_min)) else None
 
 
 def _reachable(j: Job, terms) -> dict | None:
@@ -294,7 +294,7 @@ def run_jobs(cfg: dict, out: Path, only: set[str] | None, today: datetime) -> di
     seats = [r for r in (board_row(j) for j in raw + desk_raw if not AI_GIG_FIRMS.search(j.company)) if r]
     helps = [r for r in (help_row(j) for j in raw + desk_raw if not AI_GIG_FIRMS.search(j.company)) if r]
     side = [side_row(j) for j in raw if (AI_GIG_FIRMS.search(j.company) or SIDE_TITLE.search(j.title))
-            and not boards.is_seat(j.title, j.description) and not helping.is_help(j.title, j.company, j.description, j.employment)
+            and not boards.is_seat(j.title, j.description) and not helping.is_help(j.title, j.company, j.description, j.employment, bool(j.salary_min))
             and SEC_AI.search(j.title) and infer_work_mode(j.title, j.location, j.description, j.work_mode) == "remote"]
     side += seats + helps
     (out / "_side.json").write_text(json.dumps(side))

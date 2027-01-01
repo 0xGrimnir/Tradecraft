@@ -414,7 +414,8 @@ function roadmapTab() {
 // ---------------------------------------------------------------- board sweep status
 // The scheduled task writes data/boards_brief.json every day, even when nothing changed.
 function boardSweep(part) {
-  const whole = D.boards?.brief || {}, b = part ? Object.assign({date: whole.date}, whole[part] || {}) : whole;
+  // A brief without the named part did not cover it, so that part has not been swept yet.
+  const whole = D.boards?.brief || {}, b = part ? (whole[part] ? Object.assign({date: whole.date}, whole[part]) : {}) : whole;
   const age = b.date ? -days(b.date) : null;
   const late = age != null && age > SWEEP_LATE_DAYS;
   const warn = late ? `<div class="draft" role="status" style="margin:0 0 12px"><b>OUT OF DATE</b>The daily sweep last reported ${age} days ago, on ${fmtDate(b.date)}. Openings below may have closed, and new ones may be missing.</div>` : '';

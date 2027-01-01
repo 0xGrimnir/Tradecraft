@@ -448,12 +448,20 @@ class Nonprofits(unittest.TestCase):
         self.assertFalse(helping.is_help("Cybersecurity Analyst", "Youth Org", "A nonprofit paying $90,000."))
         self.assertFalse(helping.is_help("Cybersecurity Volunteer", "Startup", "Unpaid until we raise our seed round."))
         self.assertFalse(helping.is_help("Cybersecurity Volunteer", "Hope Church", self.TEXT))
+        for text in ("We offer volunteer opportunities and serve nonprofit clients. Salary range $120,000.",
+                     "Employees get volunteer days and charitable matching. We help nonprofit clients."):
+            self.assertFalse(helping.is_help("Senior GRC Analyst", "Wealth Advisors", text))
+        self.assertFalse(helping.is_help("Senior Data Architect (Data Foundation & AI)", "Consultancy", "Unpaid role building a data foundation."))
+        self.assertFalse(helping.is_help("Cybersecurity Volunteer", "Youth Org", self.TEXT, salary=True))
         self.assertFalse(helping.is_help("Board Member, Cybersecurity", "Youth Org", self.TEXT))
 
     def test_row_reads_cause_and_time(self):
         row = pipeline.help_row(job("Cybersecurity Volunteer", company="Youth Org", description=self.TEXT))
         self.assertEqual((row["cause"], row["compensation"], row["listing"]), ("Children and youth", "volunteer", "open"))
-        self.assertIn("5 to 10 hours per week", row["time"])
+        self.assertEqual(row["time"], "5 to 10 hours a week")
+        self.assertEqual(helping.time_asked("one working day (6-8 hours) per week"), "6 to 8 hours a week")
+        self.assertEqual(helping.time_asked("Time Commitment: Up to 2 hours per week"), "Up to 2 hours a week")
+        self.assertEqual(helping.cause("Acme", "Our system runs in a complex environment."), "")
         self.assertIsNone(pipeline.help_row(job("Cybersecurity Volunteer", description=self.TEXT, location="Austin, TX", work_mode="onsite")))
 
     def test_match_ranks_need_and_skill_and_ignores_time(self):
