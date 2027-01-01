@@ -1,26 +1,26 @@
 {
- "generated_at": "2027-01-01T10:00:50+00:00",
- "total": 1433,
+ "generated_at": "2027-01-01T11:07:25+00:00",
+ "total": 1435,
  "ai_x_security": 95,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 367,
+   "count": 368,
    "ai_x_security": 90,
    "clearance_required": 15,
    "levels": {
     "manager": 12,
-    "staff": 38,
+    "staff": 39,
     "senior": 107,
     "executive": 7,
-    "principal": 33,
+    "principal": 34,
     "lead": 47,
-    "unknown": 107,
+    "unknown": 106,
     "director": 16
    },
-   "salary_disclosed": 255,
-   "salary_median": 217400,
+   "salary_disclosed": 256,
+   "salary_median": 216200,
    "top_employers": [
     [
      "NVIDIA",
@@ -51,7 +51,7 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 518,
+   "count": 516,
    "ai_x_security": 19,
    "clearance_required": 20,
    "levels": {
@@ -59,8 +59,8 @@
     "manager": 59,
     "principal": 41,
     "lead": 45,
-    "unknown": 166,
-    "senior": 136,
+    "unknown": 165,
+    "senior": 135,
     "director": 35,
     "executive": 8
    },
@@ -96,7 +96,7 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 375,
+   "count": 374,
    "ai_x_security": 27,
    "clearance_required": 13,
    "levels": {
@@ -106,7 +106,7 @@
     "lead": 24,
     "senior": 113,
     "director": 18,
-    "unknown": 112,
+    "unknown": 111,
     "executive": 5
    },
    "salary_disclosed": 264,
@@ -186,21 +186,21 @@
   "ai-governance": {
    "label": "AI governance, risk & policy",
    "family": "ai",
-   "count": 198,
+   "count": 201,
    "ai_x_security": 39,
    "clearance_required": 4,
    "levels": {
-    "principal": 23,
+    "principal": 25,
     "executive": 6,
-    "staff": 5,
+    "staff": 6,
     "manager": 22,
-    "senior": 43,
+    "senior": 44,
     "lead": 29,
     "director": 19,
-    "unknown": 51
+    "unknown": 50
    },
-   "salary_disclosed": 145,
-   "salary_median": 196790,
+   "salary_disclosed": 148,
+   "salary_median": 200000,
    "top_employers": [
     [
      "Crowdstrike",
@@ -276,7 +276,7 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 796,
+   "count": 797,
    "ai_x_security": 55,
    "clearance_required": 44,
    "levels": {
@@ -286,10 +286,10 @@
     "manager": 69,
     "unknown": 260,
     "director": 55,
-    "principal": 56,
+    "principal": 57,
     "executive": 17
    },
-   "salary_disclosed": 540,
+   "salary_disclosed": 541,
    "salary_median": 190137,
    "top_employers": [
     [
@@ -321,21 +321,21 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 529,
+   "count": 532,
    "ai_x_security": 65,
    "clearance_required": 20,
    "levels": {
-    "staff": 59,
-    "senior": 140,
-    "principal": 51,
+    "staff": 60,
+    "senior": 141,
+    "principal": 52,
     "lead": 70,
     "manager": 19,
     "unknown": 163,
     "director": 21,
     "executive": 6
    },
-   "salary_disclosed": 361,
-   "salary_median": 217400,
+   "salary_disclosed": 364,
+   "salary_median": 218200,
    "top_employers": [
     [
      "Bask Health",
@@ -365,7 +365,7 @@
   }
  },
  "sources": {
-  "himalayas": 1357,
+  "himalayas": 1359,
   "greenhouse": 29,
   "jobicy": 29,
   "remoteok": 7,

@@ -1,13 +1,13 @@
 {
- "ran_at": "2027-01-01T09:37:50+00:00",
+ "ran_at": "2027-01-01T10:43:41+00:00",
  "jobs": {
-  "fetched": 18271,
-  "in_scope": 4375,
-  "unique": 1433,
+  "fetched": 18274,
+  "in_scope": 4379,
+  "unique": 1435,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12424",
+   "himalayas": "ok 12427",
    "remotive": "ok 396",
    "jobicy": "ok 1004",
    "remoteok": "ok 100",
@@ -49,24 +49,24 @@
   "roadmap": {
    "verdicts": {
     "unclear": 298,
-    "build-toward": 759,
+    "build-toward": 761,
     "apply-now": 211,
     "apply-and-close": 137,
     "not-your-road": 28
    },
    "step_up_verdicts": {
-    "build-toward": 284,
+    "build-toward": 287,
     "unclear": 97,
     "apply-now": 62,
     "apply-and-close": 42,
     "not-your-road": 8
    },
-   "parsed": 1202
+   "parsed": 1204
   }
  },
  "ops": {
-  "kept": 312,
-  "fetched": 611,
+  "kept": 333,
+  "fetched": 632,
   "sources": {
    "sec-deadlines": "ok 47",
    "ai-deadlines": "ok 0",
@@ -79,20 +79,20 @@
    "github-issues": "ok 12",
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
-   "curated": "ok 104",
+   "curated": "ok 125",
    "job-feeds (teaching, advisory)": "ok 395"
   },
   "curated_problems": [],
   "boards": {
-   "open_seats": 21,
-   "resources": 23,
+   "open_seats": 32,
+   "resources": 33,
    "from_job_feeds": 23,
-   "last_swept": ""
+   "last_swept": "2027-01-01"
   },
   "nonprofits": {
    "open_roles": 12,
    "programs": 6,
-   "board_seats": 16,
+   "board_seats": 24,
    "from_job_feeds": 8
   }
  },

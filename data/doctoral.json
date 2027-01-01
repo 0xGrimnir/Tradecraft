@@ -383,24 +383,24 @@
   }
  ],
  "brief": {
-  "date": "2026-12-31",
-  "headline": "No verified change today: for the second day running, page fetches to the Augusta, Capitol, Maryland approval-log, Buffalo and Dakota State pages were blocked, so nothing was rechecked. The nearest deadline on file is Buffalo's online DBA Spring 2027 cutoff of January 10, last confirmed on December 25.",
+  "date": "2027-01-01",
+  "headline": "No verified change today: for the third day running, fetches of the watched program pages were blocked, so nothing could be rechecked. The nearest deadline on file is Buffalo's online DBA Spring 2027 cutoff of January 10, last confirmed on December 25.",
   "findings": [
    {
-    "text": "Today's fetches of the Augusta, Capitol Technology, Maryland MHEC, Buffalo and Dakota State pages were refused before reaching the sites, as they were yesterday. The deadlines, approval status and costs on the program list therefore stand as last confirmed between December 21 and 27, and none of them has been reconfirmed today.",
+    "text": "Today's fetches of the Buffalo, Augusta, Capitol Technology, Maryland MHEC and Dakota State pages were refused by a permission block before they reached the sites. The deadlines, approval status and costs on the program list therefore have not been reconfirmed since December 21 to 27. Buffalo's January 10 Spring 2027 cutoff is nine days away and is worth checking by hand.",
     "url": "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html"
    },
    {
-    "text": "Southwest Baptist University offers a Ph.D. in Technology in Artificial Intelligence with applied, management-leaning core courses such as Applied AI for Problem Solving in Organizations and IT Governance, Ethics, and Policy Implementation. It was set aside because the program page requires three on-campus weekend residencies per year in Springfield, Missouri, which fails the no-residency rule.",
-    "url": "https://www.sbuniv.edu/academics/programs/phd-artificial-intelligence.php"
+    "text": "Oral Roberts University, a private nonprofit, announced a fully online 54-credit DBA in seven-week courses that launched in Fall 2026, with no residency mentioned. It has not been added because the announcement names no courses, so there is no evidence of real AI content.",
+    "url": "https://oru.edu/news/oru_news/2026/oru-dba-launching-fall-2026.php"
    },
    {
-    "text": "A December 30 copy of George Washington's online Doctor of Engineering in AI and Machine Learning page still says the January 2027 cohort is full and that applications for the September 2027 cohort open on January 11, 2027. The page monitor's only other flag, on Mississippi State's online CS PhD page, was a reworked contact block with no change to deadlines, cost or delivery.",
-    "url": "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
+    "text": "Lawrence Technological University, a private nonprofit in Michigan, offers a 100% online, asynchronous 54-credit DBA (30 credits of coursework and 24 of dissertation research) that its magazine says has deep integration of AI, with no residency mentioned. It has not been added because the article is from 2025 and names no AI courses, and the current program page could not be fetched today.",
+    "url": "https://ltu.edu/magazine-article/lawrence-tech-launches-two-groundbreaking-fully-online-programs-in-health-sciences-and-business-administration/"
    }
   ],
   "new_programs": [],
   "next_deadlines": []
  },
- "checked_at": "2027-01-01T09:37:50+00:00"
+ "checked_at": "2027-01-01T10:43:41+00:00"
 }
