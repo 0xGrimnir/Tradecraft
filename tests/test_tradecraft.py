@@ -340,7 +340,7 @@ class Desk(unittest.TestCase):
         got = collect.from_jobs([{"title": "Adjunct Faculty, Cybersecurity", "company": "Purdue Global", "url": "https://u",
                                   "source": "himalayas", "work_mode": "remote", "pay": "$2,000 a course"},
                                  {"title": "Advisory Board Member, AI Security Startup", "company": "X", "url": "https://v",
-                                  "source": "remotive", "work_mode": "remote", "board": True, "board_type": "startup"}])
+                                  "source": "remotive", "work_mode": "remote", "board": True, "board_type": "startup", "listing": "seat"}])
         self.assertEqual([(o.kind, o.board_type) for o in got], [("teach", ""), ("board", "startup")])
 
 
@@ -361,6 +361,33 @@ class Boards(unittest.TestCase):
     def test_faith_and_pay_to_sit_are_left_out(self):
         self.assertFalse(boards.is_seat("Board Member", "Every member must agree with our Statement of Faith."))
         self.assertFalse(boards.is_seat("Advisory Board Member", "Requires a personal investment of $25,000."))
+
+        self.assertFalse(boards.is_seat("Board of Trustees", "A member in good standing of a member congregation."))
+
+        self.assertFalse(boards.is_seat("Board Member", "", "Grace Ministries"))
+        self.assertTrue(boards.is_seat("Board Member", "We work with the Ministry of Health and local congregations."))
+
+    def test_long_sentences_keep_the_part_that_matters(self):
+        got = boards.giving("Members " + "serve the organization and " * 15 + "meet a give/get obligation of $500 per year")
+        self.assertIn("$500", got)
+        self.assertLess(len(got), 265)
+
+    def test_residency_in_another_state_is_left_out(self):
+        self.assertFalse(boards.is_seat("Board Member", "Must reside in New Jersey"))
+        self.assertTrue(boards.is_seat("Board Member", "Must reside in Indiana"))
+
+    def test_talent_pools_are_resources(self):
+        self.assertEqual(boards.listing("Board Chair / Trustee", "Evergreen Expression of Interest"), "resource")
+        self.assertEqual(boards.listing("Board Member", "We seek two members."), "seat")
+
+    def test_equity_as_a_mission_is_not_pay(self):
+        self.assertEqual(boards.compensation("", "We advance health equity for mothers."), "")
+        self.assertEqual(boards.compensation("", "We advance health equity.", "Board Advisor (Volunteer)"), "volunteer")
+        self.assertEqual(boards.compensation("", "Board Member with a vesting schedule."), "equity")
+
+    def test_long_country_lists_are_shortened(self):
+        row = pipeline.board_row(job("Board Member", location="Remote (Austria, Belgium, France, Spain, United States)", work_mode="remote"))
+        self.assertEqual(row["location"], "Remote (United States and 4 other countries)")
 
     def test_terms_are_read_from_the_text(self):
         text = ("This is a volunteer role on our 501(c)(3) board. Members must be registered voters. "

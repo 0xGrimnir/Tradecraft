@@ -51,7 +51,7 @@ def from_jobs(rows: list[dict]) -> list[Opportunity]:
                     else "Confirm the seat on the organization's own page, then apply with a short board statement and your CV." if board
                     else "Apply with a short teaching statement and your CV."),
             attribution=j.get("attribution", ""),
-            **({k: j.get(k, "") for k in ("board_type", "compensation", "giving", "eligibility")} | {"listing": "seat"} if kind == "board" else {}),
+            **({k: j.get(k, "") for k in ("board_type", "listing", "compensation", "giving", "eligibility")} if kind == "board" else {}),
             tier=3, credit="title" if board else "pay", reach=1, effort="ongoing",
             tags=feeds.tags_for(f"{title} {j.get('description', '')[:600]}")))
     return out

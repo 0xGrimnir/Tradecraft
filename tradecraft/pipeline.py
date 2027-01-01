@@ -213,7 +213,7 @@ def side_row(j: Job) -> dict:
 
 def board_row(j: Job) -> dict | None:
     """A board seat you could hold from Indianapolis: remote and open to the US, or in the metro area."""
-    if not boards.is_seat(j.title, j.description):
+    if not boards.is_seat(j.title, j.description, j.company):
         return None
     mode = infer_work_mode(j.title, j.location, j.description, j.work_mode)
     m = _CITY_ST.search(j.location or "")
@@ -225,8 +225,12 @@ def board_row(j: Job) -> dict | None:
         return None
     row = side_row(j)
     # An hourly or yearly figure on a volunteer seat is a feed's estimate, so the text decides first.
-    comp = boards.compensation(row["pay"], j.description)
-    return {**row, "board": True, "gig": False, "work_mode": mode, "compensation": comp,
+    comp = boards.compensation(row["pay"], j.description, j.title)
+    # A worldwide feed can name fifty countries; the page needs only the one that matters here.
+    places = [p for p in re.sub(r"^Remote \(|\)$", "", row["location"]).split(", ") if p]
+    if mode == "remote" and len(places) > 4 and "United States" in places:
+        row["location"] = f"Remote (United States and {len(places) - 1} other countries)"
+    return {**row, "board": True, "gig": False, "work_mode": mode, "compensation": comp, "listing": boards.listing(j.title, j.description),
             "pay": "" if comp == "volunteer" else row["pay"],
             "board_type": boards.board_type(j.title, j.company, j.description),
             "giving": boards.giving(j.description), "eligibility": boards.eligibility(j.description)}
