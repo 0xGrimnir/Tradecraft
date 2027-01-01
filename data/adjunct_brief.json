@@ -1,37 +1,45 @@
 {
- "date": "2026-12-31",
- "headline": "One row was added today: Boise State University's adjunct instructor post in its Cyber Operations and Resilience program, which is taught fully online. No row was removed, and the nearest date is January 3, 2027, when UNC Pembroke's Chronicle listing runs out.",
+ "date": "2027-01-01",
+ "headline": "One row was added today: the University of Tulsa's adjunct post for its online MS in Cyber Security, which was seen on job boards because the university's own posting page could not be read. No row was removed, and the nearest date is January 3, 2027, when UNC Pembroke's Chronicle listing runs out.",
  "findings": [
   {
-   "text": "Boise State University lists an adjunct instructor post for its Cyber Operations and Resilience program on its own careers site, and the posting says adjuncts teach fully online courses. It welcomes expertise in fields that include digital forensics and cyber operations, and applications go through an interest form that shows the course offerings. The posting gives no pay, degree requirement, closing date or residency rule, and it was read in a stored copy of unknown date, so the live page and Indiana eligibility both need to be confirmed.",
-   "url": "https://jobs.boisestate.edu/cw/en-us/job/499168/adjunct-instructor-cyber-operations-and-resilience-core"
+   "text": "The University of Tulsa is seeking adjuncts to teach online in its MS in Cyber Security program. Job-board copies ask for a graduate degree in a related field with either three years of industry experience in cybersecurity or one year of teaching in it, and they give no pay, course list or residency rule. The university's own history page says it operates today as an independent, nondenominational university and that it began as a Presbyterian school, so say if that history rules it out.",
+   "url": "https://www.tealhq.com/job/adjunct-professor_7ea1ab13e668220d981698d467ae456829b0d"
   },
   {
-   "text": "Four rows now look closed on every copy that could be read, and they stay on the list only because the institutions' own pages could not be opened. The AnitaB.org jobs board says the University of Arizona post is no longer accepting applications, and the Inside Higher Ed listing for Angelo State says the job has expired. The Texas Southmost College copy says the posting is not available, and UMGC's page for the SecurityX and AI post returned an error for the third time, although two job boards still carry that post.",
-   "url": "https://jobs.anitab.org/companies/national-institute-for-civil-discourse-2-9b0df2ea-20f3-49aa-a52a-59c1d765b74a/jobs/76980800-adjunct-instructor-advanced-cyber-operations-and-ai-cyber-updated"
+   "text": "The Johns Hopkins listing on the Chronicle was read live today. It still pays $10,152 per section with rolling review, and its expiry field now reads March 2, 2027 where it read February 25 before, so the date on that row is a listing expiry that renews and not an application deadline.",
+   "url": "https://jobs.chronicle.com/job/37962285/part-time-lecturer/?TrackID=10"
   },
   {
-   "text": "The other rows that could be read show no change. UC Berkeley's lecturer pool, in a copy dated December 30, still closes on March 4, 2027, and UMGC's digital forensics and cyber operations posts still say open until filled. A job-board copy dated December 30 still carries UNC Pembroke's adjunct pool, and a Simplify copy of Penn State York's post says it was confirmed live within a day of that copy.",
-   "url": "https://aprecruit.berkeley.edu/JPF05271"
+   "text": "Northeastern's part-time lecturer post for the MS in Cybersecurity is still shown with an Apply button on the MassCyberCenter jobs board, which was read live today. Its current Chronicle listing has an expiry field of January 19, 2027, and Northeastern's own Workday page could be read only in a copy from October 3, 2026.",
+   "url": "https://jobs.masscybercenter.org/companies/northeastern-university-2-37ae23ac-2df9-47e6-8f37-cd79d1fd04bf/jobs/90678067-part-time-lecturer-ms-in-cybersecurity-khoury-college-of-computer-sciences"
   },
   {
-   "text": "Neither Indianapolis school has a part-time security opening. The Luddy School's openings page, in a copy dated December 30, lists no adjunct opening, and Purdue's School of Applied and Creative Computing page, in a copy dated December 29, lists no lecturer post. Five lecturer postings on Purdue's careers site that searches returned, including one titled Lecturer, Purdue Indianapolis, all say the job is not available.",
+   "text": "UNC Pembroke's Chronicle listing expires on January 3, 2027, but the posting itself says open until filled and a Glassdoor results page read today still lists it, so the row stays. A Chronicle copy dated December 31 confirms the College of Southern Nevada pool at $925 per instructional unit with a close date of June 30, 2027.",
+   "url": "https://jobs.chronicle.com/job/38060596/computer-science-it-cybersecurity-adjuncts-2026-2027-/?TrackID=10"
+  },
+  {
+   "text": "The four rows that looked closed yesterday look the same today, and they stay only because the institutions' own pages were not read. The AnitaB.org board still says the University of Arizona post is no longer accepting applications, the Inside Higher Ed listing for Angelo State still says expired, the Texas Southmost College copy still says not available, and NYU Tandon's adjunct page lists seven openings with none in cybersecurity.",
+   "url": "https://engineering.nyu.edu/human-resources/careers-nyu-tandon/adjunct-positions"
+  },
+  {
+   "text": "Neither Indianapolis school has a part-time security opening. The Luddy School's openings page, in a copy dated today, lists no adjunct opening, and Purdue's School of Applied and Creative Computing page, in a copy dated December 31, lists only West Lafayette posts.",
    "url": "https://luddy.indianapolis.iu.edu/about/openings.html"
   },
   {
-   "text": "Several new finds were left out and recorded in the header. Penn State Harrisburg's part-time cybersecurity adjunct post teaches on campus, and Shoreline Community College's online post does not take applicants from Indiana. The University of Maine at Presque Isle's remote cyber security post closed in June 2025. The Minnesota State post flagged yesterday is at Metropolitan State University and closed on August 17, 2026, and the Union County College post flagged yesterday was left out because the only copy that opened describes evening courses in Cranford.",
-   "url": "https://freehire.me/jobs/part-time-cybersecurity-adjunct-instructor-psu-whultw7o"
+   "text": "New finds left out today are recorded in the header. They include Kennesaw State's part-time posts, which are face to face or hybrid with the work done in Georgia, and the UMGC post for Cybersecurity Management and Policy, which a job-board copy places on site in San Diego. Bellevue College and Zane State College, left out earlier for lack of remote wording, carry remote labels in Indeed results copies; their postings could not be opened, so they stay out until someone reads them.",
+   "url": "https://jobs.anitab.org/companies/georgia-college-state-university/jobs/98477561-part-time-and-limited-term-faculty-positions-in-the-department-of-information-systems-and-security"
   },
   {
-   "text": "Page reading was limited again. The first pass over every row failed because the page reader asked for an approval that nobody was present to give, and after that pages opened only when a web search returned their exact link, mostly as stored copies. Northeastern's Workday page and its MassCyberCenter listing were not read, and neither were the Chronicle listings for Johns Hopkins, Albany, UNC Pembroke and the College of Southern Nevada, so those rows keep their earlier values and dates.",
-   "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Part-Time-Lecturer---MS-in-Cybersecurity--Khoury-College-of-Computer-Sciences_R141718"
+   "text": "Page reading worked better than yesterday but still has a limit: the page reader opens a page only when a web search has returned its exact link. That kept Tulsa's own posting, UMGC's Workday site, Penn State's Workday page and Angelo State's page unread today, and HigherEdJobs pages returned a bot check.",
+   "url": "https://adjunctalert.com/"
   }
  ],
  "added": [
   {
-   "school": "Boise State University",
-   "role": "Adjunct Instructor, Cyber Operations and Resilience (CORe)",
-   "url": "https://jobs.boisestate.edu/cw/en-us/job/499168/adjunct-instructor-cyber-operations-and-resilience-core"
+   "school": "University of Tulsa",
+   "role": "Adjunct, Online Education, Cyber Security",
+   "url": "https://www.tealhq.com/job/adjunct-professor_7ea1ab13e668220d981698d467ae456829b0d"
   }
  ],
  "removed": [],
@@ -45,8 +53,8 @@
    "date": "2027-01-19"
   },
   {
-   "position": "Johns Hopkins Engineering for Professionals part-time lecturer listing expires",
-   "date": "2027-02-25"
+   "position": "Johns Hopkins Engineering for Professionals part-time lecturer: the Chronicle listing expires",
+   "date": "2027-03-02"
   },
   {
    "position": "UC Berkeley MICS lecturer pool closes",
