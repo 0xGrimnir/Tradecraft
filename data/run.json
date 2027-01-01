@@ -1,15 +1,15 @@
 {
- "ran_at": "2027-01-01T00:24:15+00:00",
+ "ran_at": "2027-01-01T03:12:14+00:00",
  "jobs": {
-  "fetched": 18231,
-  "in_scope": 4382,
-  "unique": 1433,
+  "fetched": 18263,
+  "in_scope": 4374,
+  "unique": 1436,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
    "himalayas": "ok 12408",
    "remotive": "ok 396",
-   "jobicy": "ok 978",
+   "jobicy": "ok 1011",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 736",
@@ -31,7 +31,7 @@
    "greenhouse:cloudflare": "ok 531",
    "greenhouse:datadog": "ok 373",
    "greenhouse:okta": "ok 306",
-   "greenhouse:elastic": "ok 294",
+   "greenhouse:elastic": "ok 293",
    "greenhouse:chainguard": "ok 87",
    "ashby:semgrep": "ok 16",
    "ashby:socket": "ok 27",
@@ -42,29 +42,31 @@
    "adzuna (board seats)": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
    "himalayas (board seats)": "ok 299",
    "remotive (board seats)": "ok 72",
-   "jooble (board seats)": "skipped: jooble: no JOOBLE_API_KEY (optional source)"
+   "jooble (board seats)": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
+   "himalayas (nonprofit help)": "ok 45",
+   "jooble (nonprofit help)": "skipped: jooble: no JOOBLE_API_KEY (optional source)"
   },
   "roadmap": {
    "verdicts": {
-    "unclear": 297,
-    "build-toward": 762,
-    "apply-now": 210,
+    "unclear": 299,
+    "build-toward": 761,
+    "apply-now": 211,
     "apply-and-close": 138,
-    "not-your-road": 26
+    "not-your-road": 27
    },
    "step_up_verdicts": {
-    "build-toward": 284,
-    "unclear": 94,
+    "build-toward": 283,
+    "unclear": 95,
     "apply-now": 61,
     "apply-and-close": 42,
     "not-your-road": 8
    },
-   "parsed": 1205
+   "parsed": 1206
   }
  },
  "ops": {
-  "kept": 291,
-  "fetched": 584,
+  "kept": 311,
+  "fetched": 611,
   "sources": {
    "sec-deadlines": "ok 47",
    "ai-deadlines": "ok 0",
@@ -77,15 +79,21 @@
    "github-issues": "ok 12",
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
-   "curated": "ok 92",
-   "job-feeds (teaching, advisory)": "ok 381"
+   "curated": "ok 104",
+   "job-feeds (teaching, advisory)": "ok 396"
   },
   "curated_problems": [],
   "boards": {
    "open_seats": 21,
-   "resources": 25,
+   "resources": 23,
    "from_job_feeds": 23,
    "last_swept": ""
+  },
+  "nonprofits": {
+   "open_roles": 12,
+   "programs": 6,
+   "board_seats": 16,
+   "from_job_feeds": 8
   }
  },
  "doctoral": {

@@ -23,6 +23,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "talk",
   "reach": 3,
@@ -51,6 +56,8 @@
    "not-open-yet"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -77,6 +84,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "byline",
   "reach": 3,
@@ -104,6 +116,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -130,6 +144,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "byline",
   "reach": 3,
@@ -157,6 +176,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -183,6 +204,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "byline",
   "reach": 3,
@@ -212,6 +238,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -238,6 +266,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "grant",
   "reach": 2,
@@ -266,6 +299,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "funding"
  },
  {
@@ -292,6 +327,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "talk",
   "reach": 2,
@@ -320,6 +360,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -346,6 +388,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "paper",
   "reach": 2,
@@ -374,6 +421,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -400,6 +449,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "title",
   "reach": 2,
@@ -427,6 +481,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -453,6 +509,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "named credit",
   "reach": 3,
@@ -479,6 +540,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -505,6 +568,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "talk",
   "reach": 3,
@@ -531,6 +599,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -557,6 +627,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "doi",
   "reach": 2,
@@ -584,6 +659,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -610,6 +687,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "byline",
   "reach": 3,
@@ -636,6 +718,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -662,6 +746,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "fellowship",
   "reach": 3,
@@ -688,6 +777,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "funding"
  },
  {
@@ -714,6 +805,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "byline",
   "reach": 3,
@@ -741,6 +837,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -767,6 +865,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "doi",
   "reach": 2,
@@ -793,6 +896,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -819,6 +924,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "public record",
   "reach": 2,
@@ -846,6 +956,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-17T09:53:08+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -872,6 +984,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "title",
   "reach": 2,
@@ -898,6 +1015,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -924,6 +1043,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "named credit",
   "reach": 3,
@@ -950,6 +1074,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -976,6 +1102,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "byline",
   "reach": 2,
@@ -1003,6 +1134,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -1029,6 +1162,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "byline",
   "reach": 2,
@@ -1056,6 +1194,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -1082,6 +1222,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "doi",
   "reach": 2,
@@ -1108,6 +1253,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -1134,6 +1281,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "cve",
   "reach": 2,
@@ -1162,6 +1314,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -1188,6 +1342,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "named credit",
   "reach": 2,
@@ -1214,6 +1373,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -1240,6 +1401,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "doi",
   "reach": 2,
@@ -1266,6 +1432,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -1292,6 +1460,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "public record",
   "reach": 2,
@@ -1317,6 +1490,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -1343,6 +1518,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "paper",
   "reach": 2,
@@ -1367,6 +1547,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -1393,6 +1575,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "named credit",
   "reach": 2,
@@ -1420,6 +1607,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -1446,6 +1635,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "public record",
   "reach": 2,
@@ -1473,6 +1667,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -1499,6 +1695,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "title",
   "reach": 2,
@@ -1526,6 +1727,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -1552,6 +1755,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "prize",
   "reach": 2,
@@ -1580,6 +1788,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -1606,6 +1816,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "prize",
   "reach": 2,
@@ -1634,6 +1849,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -1660,6 +1877,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "prize",
   "reach": 2,
@@ -1688,6 +1910,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -1714,6 +1938,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "quote",
   "reach": 3,
@@ -1739,6 +1968,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -1765,6 +1996,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "quote",
   "reach": 3,
@@ -1790,6 +2026,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -1816,6 +2054,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "named credit",
   "reach": 2,
@@ -1842,6 +2085,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -1868,6 +2113,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -1893,6 +2143,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "funding"
  },
  {
@@ -1919,6 +2171,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "byline",
   "reach": 3,
@@ -1947,6 +2204,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -1973,6 +2232,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "doi",
   "reach": 2,
@@ -1998,6 +2262,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -2024,6 +2290,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "byline",
   "reach": 2,
@@ -2050,6 +2321,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -2076,6 +2349,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "talk",
   "reach": 2,
@@ -2102,6 +2380,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -2128,6 +2408,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -2152,6 +2437,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "funding"
  },
  {
@@ -2178,6 +2465,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "cve",
   "reach": 2,
@@ -2203,6 +2495,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -2229,6 +2523,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "paper",
   "reach": 2,
@@ -2251,6 +2550,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -2277,6 +2578,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "paper",
   "reach": 2,
@@ -2299,6 +2605,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -2325,6 +2633,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "title",
   "reach": 1,
@@ -2352,6 +2665,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -2378,6 +2693,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "named credit",
   "reach": 2,
@@ -2404,6 +2724,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -2430,6 +2752,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "title",
   "reach": 2,
@@ -2455,6 +2782,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -2481,6 +2810,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 2,
@@ -2507,6 +2841,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -2533,6 +2869,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "byline",
   "reach": 2,
@@ -2558,6 +2899,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -2584,6 +2927,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "talk",
   "reach": 2,
@@ -2609,6 +2957,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -2635,6 +2985,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "talk",
   "reach": 2,
@@ -2660,6 +3015,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -2686,6 +3043,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "certificate",
   "reach": 2,
@@ -2710,6 +3072,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -2736,6 +3100,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "title",
   "reach": 1,
@@ -2764,6 +3133,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -2790,6 +3161,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "network",
   "reach": 2,
@@ -2817,6 +3193,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -2843,6 +3221,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "named credit",
   "reach": 1,
@@ -2869,6 +3252,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -2895,6 +3280,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "prize",
   "reach": 2,
@@ -2922,6 +3312,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -2948,6 +3340,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "prize",
   "reach": 2,
@@ -2975,6 +3372,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -3001,6 +3400,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "doi",
   "reach": 2,
@@ -3026,6 +3430,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -3052,6 +3458,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "title",
   "reach": 1,
@@ -3079,6 +3490,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -3105,6 +3518,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "named credit",
   "reach": 2,
@@ -3131,6 +3549,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -3157,6 +3577,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "prize",
   "reach": 2,
@@ -3182,6 +3607,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -3208,6 +3635,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "title",
   "reach": 1,
@@ -3234,7 +3666,77 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
+ },
+ {
+  "kind": "help",
+  "title": "Taproot Plus: one-hour sessions and projects for nonprofits",
+  "host": "Taproot Foundation",
+  "url": "https://taprootfoundation.org/taproot-plus",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "New requests are posted daily",
+  "starts": "",
+  "ends": "",
+  "cost": "Free for volunteers",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Matches skilled volunteers with nonprofits for a single consultation or a defined deliverable. Taproot also runs an AI readiness effort for nonprofits.",
+  "action": "Create a volunteer profile with security assessment and AI governance as skills, and take a one-hour session first.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "program",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "ai",
+   "assessment",
+   "technical"
+  ],
+  "cause": "Any cause",
+  "time": "One-hour sessions, or projects that run for several weeks",
+  "commitment": "short",
+  "need": 2,
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "ai",
+   "security"
+  ],
+  "id": "e147532cf35f5bc6",
+  "standing": 64,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 4,
+   "fit": 14,
+   "ease": 12
+  },
+  "why": [
+   "credit: named credit",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 71,
+  "match_parts": {
+   "skills": 40,
+   "need": 20,
+   "can start": 11,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "teach",
@@ -3260,6 +3762,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "named credit",
   "reach": 1,
@@ -3285,6 +3792,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -3311,6 +3820,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "grant",
   "reach": 1,
@@ -3336,7 +3850,77 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "funding"
+ },
+ {
+  "kind": "help",
+  "title": "The Builders (Protect.ngo, formerly CyberPeace Builders): security missions for nonprofits",
+  "host": "Protect.ngo Foundation",
+  "url": "https://protect.ngo/act-now/volunteer",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling volunteer intake",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "At least a year of security experience and employment at a company. Protect.ngo says you can join independently of your employer, while CISA's listing says to apply from a work email.",
+  "summary": "Short missions for vetted nonprofits, including assessments, awareness training, vulnerability scanning and incident response.",
+  "action": "Ask which email address to apply with, and check your employer's outside-activity policy first.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "program",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "incident",
+   "assessment",
+   "training"
+  ],
+  "cause": "Any cause",
+  "time": "1 to 4 hours a mission",
+  "commitment": "short",
+  "need": 3,
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "a54e2f9f2da9e1b0",
+  "standing": 63,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 4,
+   "fit": 13,
+   "ease": 12
+  },
+  "why": [
+   "credit: named credit",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 81,
+  "match_parts": {
+   "skills": 40,
+   "need": 30,
+   "can start": 11,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "grant",
@@ -3362,6 +3946,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "grant",
   "reach": 2,
@@ -3385,6 +3974,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "funding"
  },
  {
@@ -3411,6 +4002,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "byline",
   "reach": 2,
@@ -3436,6 +4032,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -3462,6 +4060,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "title",
   "reach": 1,
@@ -3487,6 +4090,13 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 60,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 5,
+   "close to home": 15
+  },
   "section": "boards"
  },
  {
@@ -3513,6 +4123,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 1,
   "credit": "certificate",
   "reach": 2,
@@ -3539,6 +4154,8 @@
    "costs-money"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -3565,6 +4182,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "grant",
   "reach": 2,
@@ -3590,6 +4212,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "funding"
  },
  {
@@ -3616,6 +4240,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "byline",
   "reach": 2,
@@ -3642,6 +4271,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -3668,6 +4299,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "named credit",
   "reach": 1,
@@ -3693,6 +4329,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-28T20:50:01+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -3719,6 +4357,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 2,
@@ -3744,6 +4387,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-15T07:39:46+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -3770,6 +4415,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "public record",
   "reach": 2,
@@ -3794,6 +4444,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -3820,6 +4472,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -3844,6 +4501,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -3870,6 +4529,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -3894,6 +4558,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -3920,6 +4586,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -3943,6 +4614,8 @@
    "abroad"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -3969,6 +4642,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -3992,6 +4670,8 @@
    "abroad"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -4018,6 +4698,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -4039,6 +4724,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-16T19:55:14+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -4065,6 +4752,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "public record",
   "reach": 2,
@@ -4087,6 +4779,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-22T17:33:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "credit"
  },
  {
@@ -4113,6 +4807,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -4134,6 +4833,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-19T09:51:14+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -4160,6 +4861,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -4181,6 +4887,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -4207,6 +4915,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -4228,6 +4941,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -4254,6 +4969,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "paper",
   "reach": 2,
@@ -4275,6 +4995,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -4301,6 +5023,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 1,
@@ -4329,6 +5056,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -4355,6 +5084,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "doi",
   "reach": 1,
@@ -4380,6 +5114,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -4406,6 +5142,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "grant",
   "reach": 1,
@@ -4429,6 +5170,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "funding"
  },
  {
@@ -4455,6 +5198,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -4477,6 +5225,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -4503,6 +5253,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -4529,6 +5284,8 @@
    "costs-money"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -4555,6 +5312,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "certificate",
   "reach": 2,
@@ -4582,6 +5344,8 @@
    "costs-money"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -4608,6 +5372,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "quote",
   "reach": 2,
@@ -4633,6 +5402,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -4659,6 +5430,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "quote",
   "reach": 2,
@@ -4684,6 +5460,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -4710,6 +5488,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "quote",
   "reach": 2,
@@ -4735,7 +5518,78 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
+ },
+ {
+  "kind": "help",
+  "title": "Human Health Project: Information Security Officer (volunteer)",
+  "host": "Human Health Project",
+  "url": "https://www.idealist.org/en/volunteer-opportunity/d524e00e736a471bbdcb1e6b697c2e6c-information-security-officer-human-health-project-los-angeles",
+  "source": "curated",
+  "location": "Remote",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "No deadline given",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "Senior security experience and knowledge of health privacy rules such as HIPAA. CISSP, CISM or CISA is an asset, not a requirement.",
+  "summary": "Builds and runs the security program for a health-literacy charity's new patient platform, including the security of its AI data pipelines.",
+  "action": "Confirm the role is open, then send the pre-screen questionnaire and a resume.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "assessment",
+   "ai",
+   "training"
+  ],
+  "cause": "Health",
+  "time": "5 to 10 hours a week",
+  "commitment": "ongoing",
+  "need": 3,
+  "tier": 3,
+  "credit": "title",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "ai",
+   "policy"
+  ],
+  "id": "7d35f15850998c3e",
+  "standing": 56,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 4,
+   "fit": 17,
+   "ease": 5
+  },
+  "why": [
+   "credit: title",
+   "AI \u00d7 security"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 85,
+  "match_parts": {
+   "skills": 40,
+   "need": 30,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "board",
@@ -4761,6 +5615,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -4788,7 +5647,78 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
+ },
+ {
+  "kind": "help",
+  "title": "Mentor A Promise: Director of IT Security and Privacy (volunteer)",
+  "host": "Mentor A Promise",
+  "url": "https://www.idealist.org/en/volunteer-opportunity/929b0f8227e94ed39401e2a0d388d120-director-of-it-security-privacy-volunteer-mentor-a-promise-new-york",
+  "source": "curated",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "No deadline given",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "U.S. based, with security or privacy experience. Familiarity with FERPA is preferred.",
+  "summary": "Leads security and privacy for a New York nonprofit that serves children in unstable housing. The work covers policy, access control, Google Workspace, incident response and staff training.",
+  "action": "Published in January 2026 with no closing date, so ask whether the role is still open before preparing a cover letter.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "assessment",
+   "incident",
+   "training"
+  ],
+  "cause": "Children and youth",
+  "time": "5 to 10 hours a week, with six months preferred",
+  "commitment": "ongoing",
+  "need": 3,
+  "tier": 3,
+  "credit": "title",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "dfir",
+   "policy"
+  ],
+  "id": "074375700d505e82",
+  "standing": 55,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 20,
+   "reach": 4,
+   "fit": 16,
+   "ease": 5
+  },
+  "why": [
+   "credit: title",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 85,
+  "match_parts": {
+   "skills": 40,
+   "need": 30,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "byline",
@@ -4814,6 +5744,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "byline",
   "reach": 2,
@@ -4838,6 +5773,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "press"
  },
  {
@@ -4864,6 +5801,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "cve",
   "reach": 1,
@@ -4889,6 +5831,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-22T17:33:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -4915,6 +5859,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "cve",
   "reach": 1,
@@ -4940,6 +5889,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-16T19:55:14+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -4966,6 +5917,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "cve",
   "reach": 1,
@@ -4991,6 +5947,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-22T17:33:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -5017,6 +5975,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "cve",
   "reach": 1,
@@ -5042,6 +6005,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-22T17:33:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -5068,6 +6033,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "cve",
   "reach": 1,
@@ -5093,6 +6063,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -5119,6 +6091,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "cve",
   "reach": 1,
@@ -5144,6 +6121,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -5170,6 +6149,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "cve",
   "reach": 1,
@@ -5195,6 +6179,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -5221,6 +6207,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "cve",
   "reach": 1,
@@ -5246,6 +6237,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-31T09:29:13+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -5272,6 +6265,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5295,6 +6293,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-22T17:33:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5321,6 +6321,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5342,6 +6347,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5368,6 +6375,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 2,
@@ -5391,6 +6403,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5417,6 +6431,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5438,6 +6457,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5464,6 +6485,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5485,6 +6511,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5511,6 +6539,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5532,6 +6565,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5558,6 +6593,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "title",
   "reach": 1,
@@ -5583,7 +6623,76 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
+ },
+ {
+  "kind": "help",
+  "title": "US Cyber Resilience Corps: find a cyber volunteer group",
+  "host": "Protect.ngo and UC Berkeley CLTC",
+  "url": "https://www.cybervolunteers.us/en",
+  "source": "curated",
+  "location": "United States",
+  "mode": "",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling. The map has to be opened by hand.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Connects volunteers with groups that protect nonprofits, schools, hospitals and local governments, with a map of active groups by state.",
+  "action": "Open \"I Want to Volunteer\" and check the map for a group that covers Indiana.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "program",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "incident",
+   "assessment"
+  ],
+  "cause": "Any cause",
+  "time": "",
+  "commitment": "",
+  "need": 3,
+  "tier": 2,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "16f4ad72976c5a95",
+  "standing": 54,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 14,
+   "reach": 4,
+   "fit": 13,
+   "ease": 3
+  },
+  "why": [
+   "credit: named credit",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 81,
+  "match_parts": {
+   "skills": 40,
+   "need": 30,
+   "can start": 11,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "journal",
@@ -5609,6 +6718,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "doi",
   "reach": 1,
@@ -5632,6 +6746,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5658,6 +6774,11 @@
   "listing": "seat",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -5681,6 +6802,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -5707,6 +6830,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5730,6 +6858,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5756,6 +6886,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5779,6 +6914,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-22T17:33:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5805,6 +6942,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5826,6 +6968,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5852,6 +6996,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5873,6 +7022,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-18T16:14:44+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5899,6 +7050,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5920,6 +7076,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5946,6 +7104,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -5967,6 +7130,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-18T16:14:44+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -5993,6 +7158,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -6014,6 +7184,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-22T17:33:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -6040,6 +7212,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -6061,6 +7238,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -6087,6 +7266,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 1,
@@ -6112,7 +7296,74 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "funding"
+ },
+ {
+  "kind": "help",
+  "title": "Indiana University Cybersecurity Clinic: possible partner",
+  "host": "Indiana University",
+  "url": "https://www.cisa.gov/resources-tools/services/indiana-university-cybersecurity-clinic",
+  "source": "curated",
+  "location": "Indiana",
+  "mode": "",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "Volunteers must be Indiana University students. Outside professionals are not invited on the page.",
+  "summary": "Students advise nonprofits, hospitals and local governments under faculty mentorship, at no charge.",
+  "action": "Ask the clinic what it turns away, because that shows where a professional group would be useful.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "founding",
+  "compensation": "",
+  "giving": "",
+  "help": [
+   "assessment"
+  ],
+  "cause": "Any cause",
+  "time": "",
+  "commitment": "",
+  "need": 2,
+  "tier": 2,
+  "credit": "network",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "local",
+   "security"
+  ],
+  "id": "1ec3ddadb5ce5669",
+  "standing": 52,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 6,
+   "reach": 4,
+   "fit": 12,
+   "ease": 10
+  },
+  "why": [
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 73,
+  "match_parts": {
+   "skills": 34,
+   "need": 20,
+   "can start": 4,
+   "close to home": 15
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "board",
@@ -6138,6 +7389,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -6163,55 +7419,13 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "boards"
- },
- {
-  "kind": "board",
-  "title": "CyberPeace Builders: volunteer security for NGOs",
-  "host": "CyberPeace Institute",
-  "url": "https://cyberpeaceinstitute.org",
-  "source": "curated",
-  "location": "Online",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "",
-  "deadline_note": "Rolling volunteer intake",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Corporate and individual volunteers help humanitarian NGOs with security. Closest existing match to the volunteer nonprofit-security group you've considered starting.",
-  "action": "Volunteer for a cycle before deciding whether to found your own group.",
-  "attribution": "",
-  "checked": "2026-12-10",
-  "board_type": "nonprofit",
-  "listing": "resource",
-  "compensation": "",
-  "giving": "",
-  "tier": 2,
-  "credit": "named credit",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "security"
-  ],
-  "id": "58c6ddcc468b5404",
-  "standing": 51,
-  "standing_parts": {
-   "prestige": 20,
-   "credit": 14,
-   "reach": 4,
-   "fit": 8,
-   "ease": 5
+  "match": 60,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 5,
+   "close to home": 15
   },
-  "why": [
-   "credit: named credit"
-  ],
-  "flags": [
-   "rolling"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "boards"
  },
  {
@@ -6238,6 +7452,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "prize",
   "reach": 1,
@@ -6265,6 +7484,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -6291,6 +7512,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -6313,6 +7539,13 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 65,
+  "match_parts": {
+   "skills": 30,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -6339,6 +7572,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -6361,7 +7599,77 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 65,
+  "match_parts": {
+   "skills": 30,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
+ },
+ {
+  "kind": "help",
+  "title": "Roadmap to Community Cyber Defense: how volunteer programs are built",
+  "host": "UC Berkeley CLTC",
+  "url": "https://cltc.berkeley.edu/publication/roadmap-to-community-cybersecurity/",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Linked from the program page, which was read; the report itself was not.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "A 2025 report on community cyber defense from the center that co-leads the Cyber Resilience Corps.",
+  "action": "Use it to decide whether a clinic, a volunteer corps or a smaller referral group fits Indianapolis.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "founding",
+  "compensation": "",
+  "giving": "",
+  "help": [
+   "assessment"
+  ],
+  "cause": "Any cause",
+  "time": "",
+  "commitment": "",
+  "need": 2,
+  "tier": 2,
+  "credit": "none",
+  "reach": 1,
+  "effort": "hours",
+  "tags": [
+   "security",
+   "policy"
+  ],
+  "id": "6797db58c924014f",
+  "standing": 50,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 3,
+   "reach": 4,
+   "fit": 11,
+   "ease": 12
+  },
+  "why": [],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 58,
+  "match_parts": {
+   "skills": 34,
+   "need": 20,
+   "can start": 4,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "competition",
@@ -6387,6 +7695,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "ranking",
   "reach": 1,
@@ -6410,7 +7723,75 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
+ },
+ {
+  "kind": "help",
+  "title": "TECH401: Security and Data Protection Lead",
+  "host": "JerseySTEM",
+  "url": "https://himalayas.app/companies/jerseystem/jobs/tech401-security-and-data-protection-lead",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-16",
+  "deadline_note": "Posted 2026-11-17",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About JerseySTEM\nAll JerseySTEM roles are pro-bono (unpaid) positions.\nAreas of Focus - Technical Operations, Governance, Data Privacy\nIdentity & Access Management: Implement and manage robust authentication services and access controls to ensure only authorized contributors have access to sensitive systems.\nCybersecurity Risk Management: Conduct regular vul",
+  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "assessment"
+  ],
+  "cause": "Education",
+  "time": "mitment: Ability to dedicate approximately one working day (6-8 hours) per week to have a tangible",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "dfir",
+   "policy"
+  ],
+  "id": "7e8d51711b8f50a8",
+  "standing": 49,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 16,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit",
+   "DFIR"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 69,
+  "match_parts": {
+   "skills": 34,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "call",
@@ -6436,6 +7817,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 2,
@@ -6457,6 +7843,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -6483,6 +7871,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 2,
@@ -6504,6 +7897,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -6530,6 +7925,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "ranking",
   "reach": 1,
@@ -6551,6 +7951,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-24T09:52:03+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -6577,6 +7979,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 2,
@@ -6598,6 +8005,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -6624,6 +8033,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 2,
@@ -6645,6 +8059,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -6671,6 +8087,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 2,
@@ -6692,6 +8113,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -6718,6 +8141,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 2,
@@ -6739,6 +8167,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-19T09:51:14+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -6765,6 +8195,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "paper",
   "reach": 2,
@@ -6786,6 +8221,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -6812,6 +8249,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -6835,57 +8277,13 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
-  "section": "boards"
- },
- {
-  "kind": "board",
-  "title": "Catchafire: skills-based volunteering and board matching",
-  "host": "Catchafire",
-  "url": "https://www.catchafire.org",
-  "source": "curated",
-  "location": "Online",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "",
-  "deadline_note": "Rolling",
-  "starts": "",
-  "ends": "",
-  "cost": "Free for volunteers",
-  "pay": "",
-  "eligibility": "",
-  "summary": "Nonprofits post defined projects (security assessments, IT policy) and board roles. A finished project is often how a board invitation starts; it also fits your idea of volunteer security for nonprofits.",
-  "action": "Take one security-assessment project for an Indianapolis nonprofit.",
-  "attribution": "",
-  "checked": "2026-12-10",
-  "board_type": "nonprofit",
-  "listing": "resource",
-  "compensation": "",
-  "giving": "",
-  "tier": 3,
-  "credit": "named credit",
-  "reach": 1,
-  "effort": "days",
-  "tags": [
-   "security",
-   "local"
-  ],
-  "id": "7e3beae644fd4f72",
-  "standing": 49,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 14,
-   "reach": 4,
-   "fit": 12,
-   "ease": 9
+  "match": 45,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 5,
+   "close to home": 0
   },
-  "why": [
-   "credit: named credit",
-   "Indianapolis"
-  ],
-  "flags": [
-   "rolling"
-  ],
-  "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "boards"
  },
  {
@@ -6912,6 +8310,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -6937,6 +8340,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -6963,6 +8368,11 @@
   "listing": "seat",
   "compensation": "equity",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -6986,6 +8396,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -7012,6 +8424,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -7035,6 +8452,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -7061,6 +8480,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "This includes making personal financial contributions and leveraging personal and professional networks to ensure the success of CSAJ\u2019s fundraising efforts.",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -7084,6 +8508,13 @@
    "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 65,
+  "match_parts": {
+   "skills": 30,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -7110,6 +8541,11 @@
   "listing": "seat",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -7131,6 +8567,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -7157,6 +8595,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "$5,000 a year, given personally or raised from others.",
+  "help": [],
+  "cause": "Civic and human rights",
+  "time": "4 to 8 hours a month",
+  "commitment": "ongoing",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 2,
@@ -7181,6 +8624,13 @@
    "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -7207,6 +8657,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "The listing sets a give-or-raise requirement and does not state the amount.",
+  "help": [],
+  "cause": "Disaster relief",
+  "time": "About 3 hours a month",
+  "commitment": "ongoing",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 2,
@@ -7231,6 +8686,13 @@
    "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -7257,6 +8719,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 2,
   "credit": "network",
   "reach": 1,
@@ -7280,6 +8747,8 @@
    "rolling"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -7306,6 +8775,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -7325,7 +8799,76 @@
   ],
   "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
+ },
+ {
+  "kind": "help",
+  "title": "Believe in Me: Cybersecurity Analyst, nonprofit and education technology (volunteer)",
+  "host": "Believe in Me",
+  "url": "https://www.idealist.org/en/volunteer-opportunity/d098e33c267a43d9997bf059563b2649-remote-volunteer-cybersecurity-analyst-nonprofit-edtech-believe-in-me-seattle",
+  "source": "curated",
+  "location": "Remote",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "No deadline given. Three volunteers are wanted.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "A background check, for which the listing asks for a Social Security number, and experience in security analysis, risk or SOC work.",
+  "summary": "Reviews alerts, logs and vulnerabilities, keeps the risk register and supports incident triage across nonprofit and school systems.",
+  "action": "Confirm who runs the background check before sharing a Social Security number.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "assessment",
+   "incident"
+  ],
+  "cause": "Children and youth",
+  "time": "At least 10 hours a month for a year",
+  "commitment": "ongoing",
+  "need": 3,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security",
+   "dfir"
+  ],
+  "id": "5ed1b9c529bf081c",
+  "standing": 46,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 13,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit",
+   "DFIR"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 85,
+  "match_parts": {
+   "skills": 40,
+   "need": 30,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "paid",
@@ -7351,6 +8894,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -7378,6 +8926,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -7404,6 +8954,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -7433,6 +8988,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -7459,6 +9016,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -7488,6 +9050,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -7514,6 +9078,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -7533,6 +9102,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -7559,6 +9130,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -7578,6 +9154,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -7604,6 +9182,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -7623,6 +9206,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -7649,6 +9234,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -7668,6 +9258,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -7694,6 +9286,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -7719,6 +9316,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -7745,6 +9344,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -7764,6 +9368,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -7790,6 +9396,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -7809,6 +9420,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -7835,6 +9448,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -7860,6 +9478,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -7886,6 +9506,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -7905,6 +9530,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-18T16:14:44+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
  },
  {
@@ -7931,6 +9558,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "talk",
   "reach": 2,
@@ -7950,7 +9582,71 @@
   ],
   "flags": [],
   "first_seen": "2026-12-14T01:54:43+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "stage"
+ },
+ {
+  "kind": "help",
+  "title": "Cyber Resilience Corps resources: templates and guides for volunteer groups",
+  "host": "US Cyber Resilience Corps",
+  "url": "https://www.cybervolunteers.us/en/resources",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Tools, templates and guides for organizing cyber volunteers. A new group can also be added to the national map.",
+  "action": "Read the templates for engagement scope and volunteer conduct before recruiting anyone.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "founding",
+  "compensation": "",
+  "giving": "",
+  "help": [
+   "assessment"
+  ],
+  "cause": "Any cause",
+  "time": "",
+  "commitment": "",
+  "need": 2,
+  "tier": 2,
+  "credit": "none",
+  "reach": 1,
+  "effort": "days",
+  "tags": [
+   "security"
+  ],
+  "id": "15cc39f4723613e7",
+  "standing": 44,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 3,
+   "reach": 4,
+   "fit": 8,
+   "ease": 9
+  },
+  "why": [],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 58,
+  "match_parts": {
+   "skills": 34,
+   "need": 20,
+   "can start": 4,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "paid",
@@ -7976,6 +9672,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8005,7 +9706,142 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
+ },
+ {
+  "kind": "help",
+  "title": "TechPoint Youth: STEM mentor for Indiana school teams",
+  "host": "TechPoint Youth",
+  "url": "https://www.techpointyouth.org/volunteer",
+  "source": "curated",
+  "location": "Indianapolis, IN and across Indiana",
+  "mode": "in person",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Recruitment for the 2026\u201327 school year was listed as open",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Mentors support teachers and student robotics teams with coding and technical help. The organization also runs one-time classroom events, including an Hour of AI.",
+  "action": "Write to volunteer@techpointyouth.org and ask about mid-year placement and the next one-time event.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "program",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "mentoring",
+   "training"
+  ],
+  "cause": "Education",
+  "time": "A full school year; one-time events are also offered",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "local",
+   "ai"
+  ],
+  "id": "d5efd6ab19a0c0e4",
+  "standing": 43,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 12,
+   "ease": 3
+  },
+  "why": [
+   "credit: named credit",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 86,
+  "match_parts": {
+   "skills": 40,
+   "need": 20,
+   "can start": 11,
+   "close to home": 15
+  },
+  "section": "nonprofits"
+ },
+ {
+  "kind": "help",
+  "title": "CyberBridge Indiana: security volunteers for Indiana nonprofits",
+  "host": "CyberBridge Indiana",
+  "url": "https://cyberbridgeindiana.org/",
+  "source": "curated",
+  "location": "Indiana",
+  "mode": "",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Getting started; a mailing list is open",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "The site describes volunteers as emerging security professionals and does not list a mentor role.",
+  "summary": "A new group that connects people entering security with Indiana nonprofits that need practical help. Its site does not say who runs it.",
+  "action": "Write to contact@cyberbridgeindiana.org and offer to mentor volunteers or review their work.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "lead",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "assessment"
+  ],
+  "cause": "Any cause",
+  "time": "",
+  "commitment": "ongoing",
+  "need": 3,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "local",
+   "security"
+  ],
+  "id": "66de21bb88ef4b36",
+  "standing": 43,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 12,
+   "ease": 3
+  },
+  "why": [
+   "credit: named credit",
+   "Indianapolis"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 83,
+  "match_parts": {
+   "skills": 34,
+   "need": 30,
+   "can start": 4,
+   "close to home": 15
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "board",
@@ -8031,6 +9867,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -8054,6 +9895,13 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 45,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 5,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -8080,6 +9928,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8107,6 +9960,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8133,6 +9988,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -8154,6 +10014,13 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -8180,6 +10047,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8204,6 +10076,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8230,6 +10104,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8257,6 +10136,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8283,6 +10164,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8310,6 +10196,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8336,6 +10224,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8363,6 +10256,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8389,6 +10284,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8416,6 +10316,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8442,6 +10344,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8469,6 +10376,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8495,6 +10404,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8522,6 +10436,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8548,6 +10464,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -8569,6 +10490,13 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -8595,6 +10523,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8622,6 +10555,8 @@
    "paid"
   ],
   "first_seen": "2026-12-24T09:52:03+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8648,6 +10583,11 @@
   "listing": "seat",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -8669,6 +10609,13 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -8695,6 +10642,11 @@
   "listing": "seat",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -8716,7 +10668,266 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
+ },
+ {
+  "kind": "help",
+  "title": "Senior Data Architect (Data Foundation & AI Data Readiness)",
+  "host": "Phase2",
+  "url": "https://himalayas.app/companies/phase2/jobs/senior-data-architect-data-foundation-ai-data-readiness",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-06",
+  "deadline_note": "Posted 2026-11-19",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About Phase2\nOur remote first employees join and stay at Phase2 to be a force. In pursuit of digital experience that advances the human experience, you will do your best work, live fully, and succeed as a team.\nPhase2 a digital agency passionate about customer experience, grounded in data & insights, and rooted in more than two decades of successful technolo",
+  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "ai"
+  ],
+  "cause": "Environment and animals",
+  "time": "",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "b80ae99acfda7311",
+  "standing": 41,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 69,
+  "match_parts": {
+   "skills": 34,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
+ },
+ {
+  "kind": "help",
+  "title": "Principal AI Architect \u2014 OleOle",
+  "host": "Travoom",
+  "url": "https://himalayas.app/companies/travoom/jobs/principal-ai-architect-oleole",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-09",
+  "deadline_note": "Posted 2026-11-19",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "OleOle is seeking an exceptional, hands-on Principal AI Architect to lead the architecture, development, deployment, and ongoing evolution of artificial intelligence initiatives across our global consumer SuperApp.\nThis is not a position for someone whose primary experience is connecting applications to ChatGPT, Claude, or Gemini APIs. We need an engineer wi",
+  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "ai"
+  ],
+  "cause": "Education",
+  "time": "",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "e202c8777557f705",
+  "standing": 41,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 69,
+  "match_parts": {
+   "skills": 34,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
+ },
+ {
+  "kind": "help",
+  "title": "Cyber Security Volunteer",
+  "host": "Bridges for Enterprise",
+  "url": "https://himalayas.app/companies/bridges-for-enterprise/jobs/cyber-security-volunteer",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-15",
+  "deadline_note": "Posted 2026-12-16",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "THIS IS AN UNPAID, REMOTE NONPROFIT STARTUP VOLUNTEER ROLE.\nRead carefully before applying.\nAs a rapidly growing global nonprofit with a large network of entrepreneurs, professionals and students, we are developing and maintaining web services that handle a large influx of confidential data on a day-to-day basis. We are looking for an Security Expert who has",
+  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "assessment"
+  ],
+  "cause": "Education",
+  "time": "**Commitment: 5-8 hrs/week",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security"
+  ],
+  "id": "670157dd0a3f64f5",
+  "standing": 41,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 69,
+  "match_parts": {
+   "skills": 34,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
+ },
+ {
+  "kind": "help",
+  "title": "Believe in Me: IT and Cybersecurity Specialist (volunteer)",
+  "host": "Believe in Me",
+  "url": "https://www.idealist.org/en/volunteer-opportunity/06b6d80e1f874389947ecf02b66bfecd-remote-volunteer-it-cybersecurity-specialist-nonprofit-systems-believe-in-me-seattle",
+  "source": "curated",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "No deadline given",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "U.S. based, with IT administration or security experience.",
+  "summary": "Reviews devices, accounts, cloud services and configurations for a youth nonprofit, then documents risks and recovery plans and supports staff awareness.",
+  "action": "Confirm the role is open, then propose a configuration review as a first piece of work.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "assessment",
+   "training",
+   "technical"
+  ],
+  "cause": "Children and youth",
+  "time": "Up to 10 hours a month",
+  "commitment": "ongoing",
+  "need": 3,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "security"
+  ],
+  "id": "5ab89e6a10efe07d",
+  "standing": 41,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 8,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 85,
+  "match_parts": {
+   "skills": 40,
+   "need": 30,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "competition",
@@ -8742,6 +10953,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -8765,6 +10981,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -8791,6 +11009,11 @@
   "listing": "seat",
   "compensation": "paid",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -8814,6 +11037,8 @@
    "paid"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -8840,6 +11065,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -8863,6 +11093,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-20T15:41:38+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -8889,6 +11121,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -8910,6 +11147,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-15T07:39:46+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -8936,6 +11175,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -8962,6 +11206,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -8988,6 +11234,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9014,6 +11265,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9040,6 +11293,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -9061,6 +11319,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-16T19:55:14+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -9087,6 +11347,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9113,6 +11378,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9139,6 +11406,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9162,6 +11434,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9188,6 +11462,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9214,6 +11493,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9240,6 +11521,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9266,6 +11552,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9292,6 +11580,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9318,6 +11611,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9344,6 +11639,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9370,6 +11670,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9396,6 +11698,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9422,6 +11729,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9448,6 +11757,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9474,6 +11788,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9500,6 +11816,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9526,6 +11847,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9552,6 +11875,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9578,6 +11906,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9604,6 +11934,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9630,6 +11965,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9656,6 +11993,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -9675,6 +12017,13 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -9701,6 +12050,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9727,6 +12081,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9753,6 +12109,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -9772,6 +12133,13 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -9798,6 +12166,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -9819,6 +12192,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-24T17:15:28+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -9845,6 +12220,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9871,6 +12251,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9897,6 +12279,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -9923,6 +12310,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -9949,6 +12338,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -9970,6 +12364,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-25T17:14:38+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -9996,6 +12392,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -10017,6 +12418,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-16T19:55:14+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -10043,6 +12446,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10069,6 +12477,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10095,6 +12505,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10121,6 +12536,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10147,6 +12564,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10173,6 +12595,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10199,6 +12623,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -10220,6 +12649,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -10246,6 +12677,11 @@
   "listing": "seat",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -10265,6 +12701,13 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -10291,6 +12734,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -10310,6 +12758,13 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -10336,6 +12791,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10362,6 +12822,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10388,6 +12850,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "\u2026 agenda.Membership is a minimum two-year commitment of approximately two hours per month and includes a give/get obligation of $500 per school \u2026 Active K\u201312 educators and Veterans are exempt from the Give/Get obligation for Board Members.",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -10409,6 +12876,13 @@
    "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -10435,6 +12909,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "\u2026 agenda.Membership is a minimum two-year commitment of approximately two hours per week and includes a give/get obligation of $500 per school \u2026 Active K\u201312 educators and Veterans are exempt from the Give/Get obligation for Board Members.",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -10456,6 +12935,13 @@
    "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -10482,6 +12968,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10508,6 +12999,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10534,6 +13027,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10560,6 +13058,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10586,6 +13086,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10612,6 +13117,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10638,6 +13145,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10664,6 +13176,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10690,6 +13204,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10716,6 +13235,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10742,6 +13263,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10768,6 +13294,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10794,6 +13322,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10820,6 +13353,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10846,6 +13381,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10872,6 +13412,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10898,6 +13440,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10921,6 +13468,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10947,6 +13496,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -10973,6 +13527,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -10999,6 +13555,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "Financial Contributions Board members are asked to contribute to DRF's financial stability in whatever way is most appropriate\u2014through personal gifts, fundraising efforts, introducing DRF to potential donors, or amplifying fundraising campaigns.",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -11020,6 +13581,13 @@
    "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 45,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 5,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -11046,6 +13614,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -11067,6 +13640,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -11093,6 +13668,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -11114,6 +13694,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-23T09:51:13+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -11140,6 +13722,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11166,6 +13753,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11192,6 +13781,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11218,6 +13812,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11244,6 +13840,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11267,6 +13868,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11293,6 +13896,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "Fulfill the board's annual give-or-get commitment through personal giving and fundraising efforts. Fulfillment of the annual board-approved give-or-get requirement, including a personal financial contribution",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -11314,6 +13922,13 @@
    "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -11340,6 +13955,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11366,6 +13986,8 @@
    "paid"
   ],
   "first_seen": "2026-12-12T09:50:24+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11392,6 +14014,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11418,6 +14045,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11444,6 +14073,11 @@
   "listing": "seat",
   "compensation": "volunteer",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -11463,6 +14097,13 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 55,
+  "match_parts": {
+   "skills": 20,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
   "section": "boards"
  },
  {
@@ -11489,6 +14130,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11515,6 +14161,8 @@
    "paid"
   ],
   "first_seen": "2026-12-19T09:51:14+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11541,6 +14189,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -11560,6 +14213,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
  },
  {
@@ -11586,6 +14241,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -11607,6 +14267,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-30T17:40:44+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -11633,6 +14295,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11656,6 +14323,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11682,6 +14351,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -11703,6 +14377,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-31T09:29:13+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
  },
  {
@@ -11729,6 +14405,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "ranking",
   "reach": 1,
@@ -11750,7 +14431,74 @@
   ],
   "flags": [],
   "first_seen": "2026-12-29T17:58:52+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "findings"
+ },
+ {
+  "kind": "help",
+  "title": "More Human AI: AI coach or pro bono consultant for nonprofits",
+  "host": "More Human AI",
+  "url": "https://www.more-human.ai/get-involved",
+  "source": "curated",
+  "location": "Location not stated",
+  "mode": "",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "Experience putting AI into practice and clear communication.",
+  "summary": "Coaches nonprofit leaders on adopting AI, or helps with a specific project from strategy to implementation.",
+  "action": "Apply as an AI coach and offer responsible-use policy and data protection as your focus.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "program",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "ai",
+   "mentoring"
+  ],
+  "cause": "Any cause",
+  "time": "2 to 4 hours a month as a coach; consulting is by project",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "ai"
+  ],
+  "id": "556ca902d97e8be9",
+  "standing": 39,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 8,
+   "ease": 3
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 71,
+  "match_parts": {
+   "skills": 40,
+   "need": 20,
+   "can start": 11,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "paid",
@@ -11776,6 +14524,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11802,6 +14555,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11828,6 +14583,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11852,6 +14612,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11878,6 +14640,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11900,6 +14667,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11926,6 +14695,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -11951,6 +14725,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -11977,6 +14753,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12002,6 +14783,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12028,6 +14811,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12053,6 +14841,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12079,6 +14869,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12104,6 +14899,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12130,6 +14927,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12155,6 +14957,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12181,6 +14985,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12206,6 +15015,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12232,6 +15043,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12257,6 +15073,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12283,6 +15101,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12308,7 +15131,72 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
+ },
+ {
+  "kind": "help",
+  "title": "Senior Governance, Risk, and Compliance (GRC) Analyst",
+  "host": "Mercer Advisors",
+  "url": "https://himalayas.app/companies/mercer-advisors/jobs/senior-governance-risk-and-compliance-grc-analyst",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-03-01",
+  "deadline_note": "Posted 2026-12-31",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "identify required compensating controls and support visible, documented residual-risk acceptance by the appropriate executive authority.",
+  "summary": "Why Work at Mercer Advisors ?\nFor more than 40 years, Mercer Advisors has been helping families amplify and simplify their financial lives by integrating financial planning, investment management, business management, tax, estate, insurance, and more, all managed by a single team. We deliver the kind of comprehensive care once reserved for only the wealthies",
+  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "assessment"
+  ],
+  "cause": "Environment and animals",
+  "time": "",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [
+   "policy"
+  ],
+  "id": "dae151766d9d0f2c",
+  "standing": 36,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 3,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 69,
+  "match_parts": {
+   "skills": 34,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "board",
@@ -12334,6 +15222,11 @@
   "listing": "resource",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "certificate",
   "reach": 1,
@@ -12359,7 +15252,133 @@
    "costs-money"
   ],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "boards"
+ },
+ {
+  "kind": "help",
+  "title": "Catchafire: skills-based volunteering for nonprofits",
+  "host": "Catchafire",
+  "url": "https://www.catchafire.org/volunteer-discover",
+  "source": "curated",
+  "location": "Online",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "",
+  "deadline_note": "Rolling. Individual projects were not read.",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Nonprofits post strategy, finance, technology and other projects for skilled volunteers. The site's front page does not mention security projects by name.",
+  "action": "Search the open projects for security, privacy and IT policy work.",
+  "attribution": "",
+  "checked": "2026-12-31",
+  "board_type": "",
+  "listing": "program",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "technical"
+  ],
+  "cause": "Any cause",
+  "time": "",
+  "commitment": "project",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "weeks",
+  "tags": [],
+  "id": "86f213137802ea00",
+  "standing": 34,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 0,
+   "ease": 6
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "rolling",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 49,
+  "match_parts": {
+   "skills": 18,
+   "need": 20,
+   "can start": 11,
+   "close to home": 0
+  },
+  "section": "nonprofits"
+ },
+ {
+  "kind": "help",
+  "title": "TECH501: Lead Software/Solution Engineer",
+  "host": "JerseySTEM",
+  "url": "https://himalayas.app/companies/jerseystem/jobs/tech501-lead-software-solution-engineer",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-01-01",
+  "deadline_note": "Posted 2026-11-02",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About JerseySTEM\nAll JerseySTEM roles are pro-bono (unpaid) positions. JerseySTEM is a mission-driven professional network of pro-bono contributors dedicated to improving access to STEM education and career pathways for underserved middle school girls in New Jersey.\nMembers contribute their professional skills and leverage their networks in service of the or",
+  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "technical"
+  ],
+  "cause": "Education",
+  "time": "Commit to 6 hours per week for at least 6 months",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [],
+  "id": "3d3a9a416065e18c",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 0,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "closing-soon",
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 53,
+  "match_parts": {
+   "skills": 18,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "paid",
@@ -12385,6 +15404,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12410,6 +15434,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12436,6 +15462,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12459,6 +15490,8 @@
    "closing-soon"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12485,6 +15518,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12510,6 +15548,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12536,6 +15576,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12557,6 +15602,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12583,6 +15630,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12604,6 +15656,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12630,6 +15684,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12651,6 +15710,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12677,6 +15738,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12701,6 +15767,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12727,6 +15795,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12751,6 +15824,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12777,6 +15852,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12798,6 +15878,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12824,6 +15906,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12848,6 +15935,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12874,6 +15963,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12895,6 +15989,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12921,6 +16017,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12945,6 +16046,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -12971,6 +16074,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -12995,6 +16103,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13021,6 +16131,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13045,6 +16160,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13071,6 +16188,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13095,6 +16217,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13121,6 +16245,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13145,6 +16274,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13171,6 +16302,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13195,6 +16331,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13221,6 +16359,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13245,6 +16388,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13271,6 +16416,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13295,6 +16445,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13321,6 +16473,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13345,6 +16502,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13371,6 +16530,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13395,6 +16559,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13421,6 +16587,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13445,6 +16616,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13471,6 +16644,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13492,6 +16670,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13518,6 +16698,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13542,6 +16727,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13568,6 +16755,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13592,6 +16784,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13618,6 +16812,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13642,6 +16841,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13668,6 +16869,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13692,6 +16898,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13718,6 +16926,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13742,6 +16955,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13768,6 +16983,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13789,6 +17009,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13815,6 +17037,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13836,7 +17063,70 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
+ },
+ {
+  "kind": "help",
+  "title": "COLE901: Mentor to STEM College Students",
+  "host": "JerseySTEM",
+  "url": "https://himalayas.app/companies/jerseystem/jobs/cole901-mentor-to-stem-college-students-5516083164",
+  "source": "jobs:himalayas",
+  "location": "Remote (Canada, United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-01",
+  "deadline_note": "Posted 2026-12-03",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "Overview\nVVolunteer Externship Project Mentor \u2013 Spring 2027\nOrganization: JerseySTEM Location: Remote | United States & Canada Type: Volunteer (Unpaid) Time Commitment: Up to 2 hours per week Program Duration: 14 weeks | Spring 2027\nMMake an Impact. Mentor Future Talent. Grow as a Leader.\nWhat if just 2 hours of your week could help a college student gain th",
+  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "mentoring"
+  ],
+  "cause": "Education",
+  "time": "es & Canada Type: Volunteer (Unpaid) Time Commitment: Up to 2 hours per week Program Duration: 14 weeks | Spring 2027",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [],
+  "id": "d506a93f8f62aaea",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 0,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 69,
+  "match_parts": {
+   "skills": 34,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "paid",
@@ -13862,6 +17152,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13883,6 +17178,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13909,6 +17206,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13930,6 +17232,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -13956,6 +17260,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -13977,6 +17286,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14003,6 +17314,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14024,7 +17340,70 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
+ },
+ {
+  "kind": "help",
+  "title": "TECH000: Head of Technology/CIO",
+  "host": "JerseySTEM",
+  "url": "https://himalayas.app/companies/jerseystem/jobs/tech000-head-of-technology-cio",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-03",
+  "deadline_note": "Posted 2026-12-05",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About JerseySTEM\nJerseySTEM is a mission-driven network of professionals dedicated to closing the gender gap in STEM by expanding access to STEM education and career pathways for underserved middle school girls in New Jersey.\nRole Details & Commitment:\nType: Pro-bono (unpaid volunteer)\nTime Commitment: ~6 flexible hours per week for a minimum of 6 months\nMem",
+  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "technical"
+  ],
+  "cause": "Education",
+  "time": "Availability & Commitment: Ability to dedicate 8\u201310 hours per week for a 12+ month commitment",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [],
+  "id": "95d9f895897765c6",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 0,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 53,
+  "match_parts": {
+   "skills": 18,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  },
  {
   "kind": "paid",
@@ -14050,6 +17429,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14074,6 +17458,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14100,6 +17486,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14121,6 +17512,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14147,6 +17540,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14171,6 +17569,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14197,6 +17597,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14221,6 +17626,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14247,6 +17654,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14271,6 +17683,8 @@
    "paid"
   ],
   "first_seen": "2026-12-13T02:00:43+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14297,6 +17711,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14318,6 +17737,8 @@
   ],
   "flags": [],
   "first_seen": "2026-12-17T16:32:50+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14344,6 +17765,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14368,6 +17794,8 @@
    "paid"
   ],
   "first_seen": "2026-12-19T09:51:14+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14394,6 +17822,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14418,6 +17851,8 @@
    "paid"
   ],
   "first_seen": "2026-12-24T09:52:03+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14444,6 +17879,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14468,6 +17908,8 @@
    "paid"
   ],
   "first_seen": "2026-12-24T17:15:28+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14494,6 +17936,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14518,6 +17965,8 @@
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  },
  {
@@ -14544,6 +17993,11 @@
   "listing": "",
   "compensation": "",
   "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
   "tier": 3,
   "credit": "pay",
   "reach": 1,
@@ -14568,6 +18022,8 @@
    "paid"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
+  "match": 0,
+  "match_parts": {},
   "section": "side"
  }
 ]
