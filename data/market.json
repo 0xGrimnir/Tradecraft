@@ -1,26 +1,26 @@
 {
- "generated_at": "2027-01-01T00:18:50+00:00",
- "total": 1424,
- "ai_x_security": 93,
+ "generated_at": "2027-01-01T00:46:02+00:00",
+ "total": 1433,
+ "ai_x_security": 96,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 357,
-   "ai_x_security": 88,
+   "count": 365,
+   "ai_x_security": 91,
    "clearance_required": 15,
    "levels": {
-    "manager": 12,
-    "staff": 37,
-    "senior": 105,
+    "manager": 13,
+    "staff": 38,
+    "senior": 107,
     "executive": 7,
     "principal": 33,
-    "lead": 45,
-    "unknown": 102,
+    "lead": 46,
+    "unknown": 105,
     "director": 16
    },
-   "salary_disclosed": 250,
-   "salary_median": 216200,
+   "salary_disclosed": 254,
+   "salary_median": 217700,
    "top_employers": [
     [
      "NVIDIA",
@@ -51,20 +51,20 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 515,
-   "ai_x_security": 18,
+   "count": 521,
+   "ai_x_security": 19,
    "clearance_required": 19,
    "levels": {
     "staff": 27,
+    "manager": 59,
     "principal": 41,
-    "manager": 57,
-    "lead": 45,
-    "senior": 136,
+    "lead": 46,
+    "unknown": 168,
+    "senior": 137,
     "director": 35,
-    "unknown": 166,
     "executive": 8
    },
-   "salary_disclosed": 347,
+   "salary_disclosed": 350,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -96,20 +96,20 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 374,
+   "count": 377,
    "ai_x_security": 27,
    "clearance_required": 11,
    "levels": {
     "staff": 16,
     "principal": 42,
-    "manager": 43,
+    "manager": 45,
     "lead": 24,
     "senior": 113,
     "director": 18,
-    "unknown": 113,
+    "unknown": 114,
     "executive": 5
    },
-   "salary_disclosed": 265,
+   "salary_disclosed": 266,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -129,11 +129,11 @@
      6
     ],
     [
-     "Palo Alto Networks",
+     "Accenture",
      5
     ],
     [
-     "Accenture",
+     "True Zero Technologies",
      5
     ]
    ]
@@ -141,20 +141,20 @@
   "intel": {
    "label": "Threat intelligence & research",
    "family": "security",
-   "count": 281,
+   "count": 284,
    "ai_x_security": 16,
    "clearance_required": 17,
    "levels": {
     "staff": 14,
     "principal": 30,
-    "manager": 29,
-    "lead": 17,
+    "manager": 31,
+    "lead": 18,
     "unknown": 95,
     "senior": 77,
     "director": 16,
     "executive": 3
    },
-   "salary_disclosed": 199,
+   "salary_disclosed": 200,
    "salary_median": 180000,
    "top_employers": [
     [
@@ -162,12 +162,12 @@
      8
     ],
     [
-     "Palo Alto Networks",
+     "GuidePoint Security LLC",
      7
     ],
     [
-     "GuidePoint Security LLC",
-     7
+     "Palo Alto Networks",
+     6
     ],
     [
      "At-Bay",
@@ -187,19 +187,19 @@
    "label": "AI governance, risk & policy",
    "family": "ai",
    "count": 199,
-   "ai_x_security": 38,
+   "ai_x_security": 39,
    "clearance_required": 4,
    "levels": {
-    "principal": 24,
+    "principal": 23,
     "executive": 6,
     "staff": 5,
     "manager": 22,
     "senior": 46,
-    "lead": 27,
-    "director": 19,
-    "unknown": 50
+    "lead": 28,
+    "director": 18,
+    "unknown": 51
    },
-   "salary_disclosed": 149,
+   "salary_disclosed": 147,
    "salary_median": 200000,
    "top_employers": [
     [
@@ -231,20 +231,20 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 252,
-   "ai_x_security": 29,
+   "count": 256,
+   "ai_x_security": 30,
    "clearance_required": 20,
    "levels": {
     "staff": 15,
-    "principal": 21,
+    "principal": 22,
     "senior": 78,
-    "unknown": 89,
-    "lead": 15,
+    "unknown": 91,
+    "lead": 16,
     "manager": 16,
     "executive": 5,
     "director": 13
    },
-   "salary_disclosed": 175,
+   "salary_disclosed": 178,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -264,33 +264,33 @@
      4
     ],
     [
-     "Bishop Fox",
+     "NVIDIA",
      4
     ],
     [
-     "Chainguard",
-     3
+     "Bishop Fox",
+     4
     ]
    ]
   },
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 793,
-   "ai_x_security": 54,
+   "count": 796,
+   "ai_x_security": 55,
    "clearance_required": 43,
    "levels": {
     "staff": 47,
-    "senior": 205,
+    "senior": 206,
     "lead": 86,
-    "manager": 68,
+    "manager": 67,
+    "unknown": 262,
     "director": 55,
-    "unknown": 259,
-    "principal": 54,
-    "executive": 19
+    "principal": 55,
+    "executive": 18
    },
-   "salary_disclosed": 541,
-   "salary_median": 190137,
+   "salary_disclosed": 543,
+   "salary_median": 190000,
    "top_employers": [
     [
      "Accenture",
@@ -305,37 +305,37 @@
      7
     ],
     [
+     "NVIDIA",
+     7
+    ],
+    [
      "Walmart - Internal",
      7
     ],
     [
      "Peraton",
      7
-    ],
-    [
-     "NVIDIA",
-     6
     ]
    ]
   },
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 521,
-   "ai_x_security": 64,
+   "count": 524,
+   "ai_x_security": 65,
    "clearance_required": 20,
    "levels": {
-    "staff": 58,
-    "senior": 139,
-    "principal": 52,
+    "staff": 59,
+    "senior": 141,
+    "principal": 51,
     "lead": 68,
     "manager": 19,
-    "unknown": 158,
-    "director": 21,
+    "unknown": 160,
+    "director": 20,
     "executive": 6
    },
    "salary_disclosed": 359,
-   "salary_median": 217400,
+   "salary_median": 218400,
    "top_employers": [
     [
      "Bask Health",
@@ -365,7 +365,7 @@
   }
  },
  "sources": {
-  "himalayas": 1351,
+  "himalayas": 1360,
   "greenhouse": 29,
   "jobicy": 26,
   "remoteok": 7,

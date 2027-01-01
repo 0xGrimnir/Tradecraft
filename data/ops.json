@@ -370,7 +370,9 @@
    "AI \u00d7 security",
    "DFIR"
   ],
-  "flags": [],
+  "flags": [
+   "closing-soon"
+  ],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "stage"
  },
@@ -3888,7 +3890,8 @@
    "credit: paper"
   ],
   "flags": [
-   "abroad"
+   "abroad",
+   "closing-soon"
   ],
   "first_seen": "2026-12-11T13:52:11+00:00",
   "section": "stage"
@@ -5240,8 +5243,7 @@
    "AI \u00d7 security"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2026-12-31T09:29:13+00:00",
   "section": "findings"
@@ -5638,7 +5640,7 @@
   "host": "ComplexChaos",
   "url": "https://himalayas.app/companies/complexchaos/jobs/customer-advisory-board-member-c-level-svp-vp",
   "source": "jobs:himalayas",
-  "location": "Remote (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, United States, \u00c5land Islands)",
+  "location": "Remote (United States and 52 other countries)",
   "mode": "remote",
   "opens": "",
   "deadline": "2027-01-22",
@@ -5677,9 +5679,7 @@
    "credit: title",
    "AI \u00d7 security"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -6289,7 +6289,7 @@
   "checked": "",
   "board_type": "nonprofit",
   "listing": "seat",
-  "compensation": "",
+  "compensation": "volunteer",
   "giving": "",
   "tier": 3,
   "credit": "title",
@@ -6311,9 +6311,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -6361,9 +6359,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -6987,8 +6983,7 @@
    "credit: title"
   ],
   "flags": [
-   "closing-soon",
-   "new-today"
+   "closing-soon"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -7014,7 +7009,7 @@
   "attribution": "Himalayas",
   "checked": "",
   "board_type": "startup",
-  "listing": "seat",
+  "listing": "resource",
   "compensation": "",
   "giving": "",
   "tier": 3,
@@ -7037,8 +7032,7 @@
    "credit: title"
   ],
   "flags": [
-   "closing-soon",
-   "new-today"
+   "closing-soon"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -7087,8 +7081,7 @@
    "credit: title"
   ],
   "flags": [
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -7136,9 +7129,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -7187,8 +7178,7 @@
    "credit: title"
   ],
   "flags": [
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -7238,8 +7228,7 @@
   ],
   "flags": [
    "rolling",
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -8033,14 +8022,14 @@
   "ends": "",
   "cost": "",
   "pay": "",
-  "eligibility": "Particular appointments may require specialist expertise, credentials or committee experience.",
+  "eligibility": "",
   "summary": "This is a remote position.\nBoard Chair / Board Director / Trustee\nEvergreen Expression of Interest \u2014 Rutherford Talent Guild\u2122\nCanada \u00b7 United States \u00b7 United Kingdom Effective boards depend on prepared, independent judgement, constructive challenge and collective accountability. Rutherford International welcomes expressions of interest from experienced board",
   "action": "Confirm the seat on the organization's own page, then apply with a short board statement and your CV.",
   "attribution": "Himalayas",
   "checked": "",
   "board_type": "nonprofit",
-  "listing": "seat",
-  "compensation": "equity",
+  "listing": "resource",
+  "compensation": "",
   "giving": "",
   "tier": 3,
   "credit": "title",
@@ -8062,8 +8051,7 @@
    "credit: title"
   ],
   "flags": [
-   "closing-soon",
-   "new-today"
+   "closing-soon"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -8164,9 +8152,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -8219,55 +8205,6 @@
   "flags": [],
   "first_seen": "2026-12-11T13:00:32+00:00",
   "section": "side"
- },
- {
-  "kind": "board",
-  "title": "Board of Trustees",
-  "host": "Unitarian Universalist Association",
-  "url": "https://himalayas.app/companies/unitarian-universalist-association/jobs/board-of-trustees",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-05",
-  "deadline_note": "Posted 2026-12-07",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "A member in good standing of a UUA member congregation (per UUA By-Laws)",
-  "summary": "Purpose: The Board of Trustees conducts the affairs of the Association and carries out policies and directives, acting for the Association between General Assemblies.\nKey Responsibilities:\nWrite and monitor governance policies for the UUA\nLinkage to congregations, committees, current and future generations of Unitarian Universalists\nAct as faithful stewards ",
-  "action": "Confirm the seat on the organization's own page, then apply with a short board statement and your CV.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "listing": "seat",
-  "compensation": "",
-  "giving": "",
-  "tier": 3,
-  "credit": "title",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [
-   "policy"
-  ],
-  "id": "1424dce89a14f272",
-  "standing": 42,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 20,
-   "reach": 4,
-   "fit": 3,
-   "ease": 5
-  },
-  "why": [
-   "credit: title"
-  ],
-  "flags": [
-   "new-today"
-  ],
-  "first_seen": "2026-12-31T23:58:17+00:00",
-  "section": "boards"
  },
  {
   "kind": "paid",
@@ -8630,9 +8567,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -8704,7 +8639,7 @@
   "ends": "",
   "cost": "",
   "pay": "",
-  "eligibility": "Required Education, Skills, and Experience:",
+  "eligibility": "",
   "summary": "The Board will support the work of the Health Systems Insight (HSI), formerly known as ThinkWell Institute, and provide mission-based leadership and strategic governance. While day-to-day operations are led by HSI\u2019s Chief Executive O\ufb00icer and its Executive Leadership Team, the Board-Executive Leadership relationship is a partnership, and the appropriate invo",
   "action": "Confirm the seat on the organization's own page, then apply with a short board statement and your CV.",
   "attribution": "Himalayas",
@@ -8732,9 +8667,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -8781,9 +8714,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -8880,8 +8811,7 @@
   ],
   "flags": [
    "closing-soon",
-   "paid",
-   "new-today"
+   "paid"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -9724,7 +9654,7 @@
   "checked": "",
   "board_type": "nonprofit",
   "listing": "seat",
-  "compensation": "equity",
+  "compensation": "volunteer",
   "giving": "",
   "tier": 3,
   "credit": "title",
@@ -9743,9 +9673,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -9842,9 +9770,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -10337,9 +10263,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -10358,7 +10282,7 @@
   "ends": "",
   "cost": "",
   "pay": "",
-  "eligibility": "must be detail-oriented",
+  "eligibility": "",
   "summary": "About JerseySTEM\nAll JerseySTEM roles are pro-bono (unpaid) positions. JerseySTEM is a mission-driven professional network of pro-bono contributors dedicated to improving access to STEM education and career pathways for underserved middle school girls in New Jersey.\nMembers contribute their professional skills and leverage their networks in service of the or",
   "action": "Confirm the seat on the organization's own page, then apply with a short board statement and your CV.",
   "attribution": "Himalayas",
@@ -10384,9 +10308,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -10465,7 +10387,7 @@
   "board_type": "nonprofit",
   "listing": "seat",
   "compensation": "volunteer",
-  "giving": "Members contribute their professional skills and leverage their networks in service of the organization\u2019s gender-equity agenda.Membership is a minimum two-year commitment of approximately two hours per month and includes a give/get obligation of $500 per schoo Active K\u201312 educators and Veterans are exempt from the Give/Get obligation for Board Members.",
+  "giving": "\u2026 agenda.Membership is a minimum two-year commitment of approximately two hours per month and includes a give/get obligation of $500 per school \u2026 Active K\u201312 educators and Veterans are exempt from the Give/Get obligation for Board Members.",
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -10484,8 +10406,7 @@
    "credit: title"
   ],
   "flags": [
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -10513,7 +10434,7 @@
   "board_type": "nonprofit",
   "listing": "seat",
   "compensation": "volunteer",
-  "giving": "Members contribute their professional skills and leverage their networks in service of the organization\u2019s gender-equity agenda.Membership is a minimum two-year commitment of approximately two hours per week and includes a give/get obligation of $500 per school Active K\u201312 educators and Veterans are exempt from the Give/Get obligation for Board Members.",
+  "giving": "\u2026 agenda.Membership is a minimum two-year commitment of approximately two hours per week and includes a give/get obligation of $500 per school \u2026 Active K\u201312 educators and Veterans are exempt from the Give/Get obligation for Board Members.",
   "tier": 3,
   "credit": "title",
   "reach": 1,
@@ -10532,8 +10453,7 @@
    "credit: title"
   ],
   "flags": [
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -11076,7 +10996,7 @@
   "attribution": "Himalayas",
   "checked": "",
   "board_type": "nonprofit",
-  "listing": "seat",
+  "listing": "resource",
   "compensation": "",
   "giving": "Financial Contributions Board members are asked to contribute to DRF's financial stability in whatever way is most appropriate\u2014through personal gifts, fundraising efforts, introducing DRF to potential donors, or amplifying fundraising campaigns.",
   "tier": 3,
@@ -11097,8 +11017,7 @@
    "credit: title"
   ],
   "flags": [
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -11392,8 +11311,7 @@
    "credit: title"
   ],
   "flags": [
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
@@ -11504,53 +11422,6 @@
  },
  {
   "kind": "board",
-  "title": "Board of Directors Member - Health Care Service Firm - Home Care/Health",
-  "host": "Interim HealthCare of Sonoma-Marin, CA",
-  "url": "https://himalayas.app/companies/interim-healthcare-of-sonoma-marin-ca/jobs/board-of-directors-member-health-care-service-firm-home-care-health",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-02-13",
-  "deadline_note": "Posted 2026-12-15",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "Must reside in New Jersey",
-  "summary": "Healthcare, Business & Community Leaders Wanted for New Jersey Health Care Service Firm Home Care/Home Health Board of Directors\nLocated in New Jersey\nThe Board of Directors Member serves as a strategic advisor to ownership and executive leadership. This role provides independent insight, industry expertise, and professional guidance on matters related to bu",
-  "action": "Confirm the seat on the organization's own page, then apply with a short board statement and your CV.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "listing": "seat",
-  "compensation": "volunteer",
-  "giving": "",
-  "tier": 3,
-  "credit": "title",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [],
-  "id": "41a053f1b41631ea",
-  "standing": 39,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 20,
-   "reach": 4,
-   "fit": 0,
-   "ease": 5
-  },
-  "why": [
-   "credit: title"
-  ],
-  "flags": [
-   "new-today"
-  ],
-  "first_seen": "2026-12-31T23:58:17+00:00",
-  "section": "boards"
- },
- {
-  "kind": "board",
   "title": "Board Member",
   "host": "Bold City Education",
   "url": "https://himalayas.app/companies/bold-city-education/jobs/board-member",
@@ -11590,9 +11461,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -11669,8 +11538,8 @@
   "attribution": "Himalayas",
   "checked": "",
   "board_type": "startup",
-  "listing": "seat",
-  "compensation": "equity",
+  "listing": "resource",
+  "compensation": "",
   "giving": "",
   "tier": 3,
   "credit": "title",
@@ -11689,9 +11558,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "boards"
  },
@@ -11834,9 +11701,7 @@
   "why": [
    "credit: ranking"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2026-12-31T09:29:13+00:00",
   "section": "findings"
  },
@@ -12641,6 +12506,7 @@
    "paid"
   ],
   "flags": [
+   "closing-soon",
    "paid"
   ],
   "first_seen": "2026-12-11T16:42:18+00:00",
@@ -14699,8 +14565,7 @@
    "paid"
   ],
   "flags": [
-   "paid",
-   "new-today"
+   "paid"
   ],
   "first_seen": "2026-12-31T23:58:17+00:00",
   "section": "side"
