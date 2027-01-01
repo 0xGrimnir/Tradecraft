@@ -10,10 +10,10 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from ..model import norm_key, stable_id
-from . import boards, feeds
+from . import boards, feeds, helping
 from .model import KINDS, Opportunity, standing
 
-CURATED_KEYS = set(Opportunity.__dataclass_fields__) - {"id", "standing", "standing_parts", "why", "flags", "first_seen"}
+CURATED_KEYS = set(Opportunity.__dataclass_fields__) - {"id", "standing", "standing_parts", "why", "flags", "first_seen", "match", "match_parts"}
 
 
 def load_curated(folder: Path) -> tuple[list[Opportunity], list[str]]:
@@ -41,7 +41,8 @@ def from_jobs(rows: list[dict]) -> list[Opportunity]:
     for j in rows:
         title = j.get("title", "")
         board = bool(j.get("board"))
-        kind = "paid" if j.get("gig") else ("board" if board else "teach")
+        helps = bool(j.get("help"))
+        kind = "paid" if j.get("gig") else "board" if board else "help" if helps else "teach"
         out.append(Opportunity(
             kind=kind, title=title, host=j.get("company", ""), url=j.get("url", ""), source=f"jobs:{j.get('source')}",
             location=j.get("location", ""), mode="remote" if j.get("work_mode") == "remote" else "",
@@ -49,10 +50,13 @@ def from_jobs(rows: list[dict]) -> list[Opportunity]:
             pay=j.get("pay", ""), summary=(j.get("description") or "")[:360],
             action=("Apply; these are short paid projects writing or grading security tasks for AI labs." if j.get("gig")
                     else "Confirm the seat on the organization's own page, then apply with a short board statement and your CV." if board
+                    else "Confirm the role on the organization's own page, then offer a small, defined first project." if helps
                     else "Apply with a short teaching statement and your CV."),
             attribution=j.get("attribution", ""),
             **({k: j.get(k, "") for k in ("board_type", "listing", "compensation", "giving", "eligibility")} if kind == "board" else {}),
-            tier=3, credit="title" if board else "pay", reach=1, effort="ongoing",
+            **({k: j.get(k) or d for k, d in (("help", []), ("listing", "open"), ("cause", ""), ("time", ""), ("commitment", ""),
+                                              ("compensation", "volunteer"), ("giving", ""), ("eligibility", ""))} if kind == "help" else {}),
+            tier=3, credit="title" if board else "named credit" if helps else "pay", reach=1, effort="ongoing",
             tags=feeds.tags_for(f"{title} {j.get('description', '')[:600]}")))
     return out
 
@@ -91,12 +95,12 @@ def dedupe(items: list[Opportunity]) -> list[Opportunity]:
     best: dict[str, Opportunity] = {}
     link = lambda x: re.sub(r"^https?://(www\.)?|/$", "", x.url or "").lower()
     for o in sorted(items, key=lambda x: 0 if x.source == "curated" else 1):
-        if o.kind == "board":
-            k = boards.seat_key(o.host, o.title)
+        if o.kind in ("board", "help"):
+            k = f"{o.kind}:{boards.seat_key(o.host, o.title)}"
         else:
             k = norm_key(o.kind, re.sub(r"\b20\d\d\b|call for (papers|speakers|presentations)", "", o.title.split(":")[0]))
         hit = best.get(k) or next((b for b in best.values() if link(o) and link(b) == link(o)
-                                   and not (o.kind == b.kind == "board" and o.source == b.source)), None)
+                                   and not (o.kind == b.kind and o.kind in ("board", "help") and o.source == b.source)), None)
         if hit:
             if o.deadline and not hit.deadline:
                 hit.deadline, hit.deadline_note = o.deadline, o.deadline_note
@@ -133,6 +137,8 @@ def run(cfg: dict, root: Path, out: Path, today_dt: datetime) -> dict:
     stamp = today_dt.isoformat(timespec="seconds")
     for o in items:
         standing(o)
+        if o.kind == "help" or (o.kind == "board" and o.board_type == "nonprofit"):
+            helping.match(o)
         o.first_seen = seen.setdefault(o.id, stamp)
         if o.first_seen[:10] == today:
             o.flags.append("new-today")
@@ -149,6 +155,10 @@ def run(cfg: dict, root: Path, out: Path, today_dt: datetime) -> dict:
                   "resources": sum(o.listing != "seat" for o in seats),
                   "from_job_feeds": sum(o.source != "curated" for o in seats),
                   "last_swept": brief.get("date", "")}
+    helps = [o for o in items if o.kind == "help"]
+    help_info = {"open_roles": sum(o.listing == "open" for o in helps), "programs": sum(o.listing == "program" for o in helps),
+                 "board_seats": sum(o.board_type == "nonprofit" and o.listing == "seat" for o in seats),
+                 "from_job_feeds": sum(o.source != "curated" for o in helps)}
     by_section = Counter(KINDS[o.kind][0] for o in items)
-    return {"kept": len(items), "fetched": len(raw), "sources": status, "curated_problems": problems, "boards": board_info,
+    return {"kept": len(items), "fetched": len(raw), "sources": status, "curated_problems": problems, "boards": board_info, "nonprofits": help_info,
             "_summary": {"ops": len(items), "ops_sections": dict(by_section), "ops_kinds": dict(by_kind)}}

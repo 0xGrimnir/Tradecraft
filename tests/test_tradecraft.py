@@ -9,7 +9,7 @@ from unittest import mock
 
 from tradecraft import adjunct, doctoral, pipeline
 from tradecraft.model import Job, infer_clearance, infer_seniority, parse_salary
-from tradecraft.ops import boards, collect, feeds
+from tradecraft.ops import boards, collect, feeds, helping
 from tradecraft.ops.model import KINDS, Opportunity, standing
 from tradecraft.sources import apis, ats
 from tradecraft.taxonomy import classify, is_ai_x_security
@@ -270,13 +270,19 @@ class Curated(unittest.TestCase):
                 if o.kind == "board":
                     self.assertIn(o.board_type, ("startup", "nonprofit", "corporate", "committee"))
                     self.assertIn(o.listing, boards.LISTINGS)
+                if o.kind == "help":
+                    self.assertIn(o.listing, helping.LISTINGS)
+                    self.assertTrue(o.help and set(o.help) <= set(helping.HELP), o.title)
+                    self.assertIn(o.commitment, helping.COMMITMENTS)
+                    self.assertIn(o.need, (1, 2, 3))
+                if o.kind == "board":
                     self.assertIn(o.compensation, boards.COMPENSATION)
         types = {o.board_type for o in items if o.kind == "board"}
         self.assertEqual(types, {"startup", "nonprofit", "corporate", "committee"})
 
     def test_no_curated_board_is_lost_to_deduplication(self):
         items, _ = collect.load_curated(ROOT / CFG["ops"]["curated_dir"])
-        seats = [o for o in items if o.kind == "board"]
+        seats = [o for o in items if o.kind in ("board", "help")]
         kept = {id(o) for o in collect.dedupe(list(items))}
         self.assertEqual([o.title for o in seats if id(o) not in kept], [])
 
@@ -422,12 +428,55 @@ class Boards(unittest.TestCase):
         self.assertIn("donation-expected", o.flags)
 
 
+class Nonprofits(unittest.TestCase):
+    TEXT = "We are a 501(c)(3) nonprofit serving youth. This is a volunteer role of 5 to 10 hours per week."
+
+    def test_titles_are_read_as_types_of_help(self):
+        for t, want in {"Volunteer Cybersecurity Analyst": ["assessment"], "AI Policy Advisor (Volunteer)": ["ai"],
+                        "Technology Mentor": ["mentoring"], "Cybersecurity Trainer": ["assessment", "training"],
+                        "Volunteer IT Support Officer": ["technical"], "Incident Response Volunteer": ["incident"]}.items():
+            with self.subTest(title=t):
+                self.assertEqual(helping.help_types(t), want)
+        for t in ("Swim Coach", "Food Security Coordinator", "Security Guard Volunteer", "Cybersecurity Intern",
+                  "Volunteer Grant Writer", "Data Privacy Counsel", "Get it done volunteer"):
+            with self.subTest(title=t):
+                self.assertEqual(helping.help_types(t), [])
+
+    def test_only_unpaid_work_at_secular_nonprofits(self):
+        self.assertTrue(helping.is_help("Cybersecurity Volunteer", "Youth Org", self.TEXT))
+        self.assertTrue(helping.is_help("Security Analyst", "Youth Org", "A nonprofit for youth.", "Volunteer"))
+        self.assertFalse(helping.is_help("Cybersecurity Analyst", "Youth Org", "A nonprofit paying $90,000."))
+        self.assertFalse(helping.is_help("Cybersecurity Volunteer", "Startup", "Unpaid until we raise our seed round."))
+        self.assertFalse(helping.is_help("Cybersecurity Volunteer", "Hope Church", self.TEXT))
+        self.assertFalse(helping.is_help("Board Member, Cybersecurity", "Youth Org", self.TEXT))
+
+    def test_row_reads_cause_and_time(self):
+        row = pipeline.help_row(job("Cybersecurity Volunteer", company="Youth Org", description=self.TEXT))
+        self.assertEqual((row["cause"], row["compensation"], row["listing"]), ("Children and youth", "volunteer", "open"))
+        self.assertIn("5 to 10 hours per week", row["time"])
+        self.assertIsNone(pipeline.help_row(job("Cybersecurity Volunteer", description=self.TEXT, location="Austin, TX", work_mode="onsite")))
+
+    def test_match_ranks_need_and_skill_and_ignores_time(self):
+        def scored(**kw):
+            o = Opportunity(**{**dict(kind="help", title="t", host="h", url="https://h", source="curated", listing="open"), **kw})
+            helping.match(o)
+            return o.match
+        core = [scored(help=[k]) for k in helping.CORE]
+        self.assertEqual(len(set(core)), 1)
+        self.assertGreater(core[0], scored(help=["technical"]))
+        self.assertGreater(scored(help=["ai"], need=3), scored(help=["ai"], need=1))
+        self.assertGreater(scored(help=["ai"], tags=["local"]), scored(help=["ai"]))
+        self.assertEqual(scored(help=["ai"], commitment="ongoing"), scored(help=["ai"], commitment="short"))
+        self.assertLessEqual(scored(help=["ai", "incident"], need=3, tags=["local"]), 100)
+
+
 class EndToEnd(unittest.TestCase):
     def test_offline_run(self):
         jobs = [job("Staff AI Security Engineer", salary_min=200000, salary_max=250000, salary_period="year"),
                 job("Senior Incident Response Consultant", description="SentinelOne and M365 BEC investigations"),
                 job("Junior SOC Analyst"),
                 job("Adjunct Instructor, Cybersecurity")]
+        helps = [job("Volunteer Cybersecurity Analyst", company="Shelter Org", description="Volunteer role at a nonprofit.")]
         seats = [job("Board Member", company="Civic Org", description="Volunteer board seat at a nonprofit.")]
         feed_items = [Opportunity(kind="call", title="Test CFP", host="h", url="https://t", source="t", deadline="2099-01-01",
                                   tier=2, credit="talk", tags=["security"])]
@@ -436,6 +485,7 @@ class EndToEnd(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d, \
                 mock.patch.dict(pipeline.SOURCES, {"himalayas": lambda c: [Job(**{**j.__dict__}) for j in jobs]}), \
                 mock.patch.dict(pipeline.BOARD_SOURCES, {"himalayas": lambda c: [Job(**{**j.__dict__}) for j in seats]}), \
+                mock.patch.dict(pipeline.HELP_SOURCES, {"himalayas": lambda c: [Job(**{**j.__dict__}) for j in helps]}), \
                 mock.patch.dict(feeds.SOURCES, {"sec-deadlines": lambda c: list(feed_items)}), \
                 mock.patch.object(doctoral, "get_text", lambda url: "<p>Deadline March 31, 2027 for all applicants.</p>"):
             info = pipeline.run(cfg, Path(d))
@@ -455,6 +505,11 @@ class EndToEnd(unittest.TestCase):
                              ("board", "seat", "nonprofit", "volunteer"))
             self.assertEqual(info["jobs"]["sources"]["himalayas (board seats)"], "ok 1")
             self.assertEqual(info["ops"]["boards"]["from_job_feeds"], 1)
+            helped = next(o for o in ops if o["host"] == "Shelter Org")
+            self.assertEqual((helped["kind"], helped["section"], helped["help"], helped["listing"]), ("help", "nonprofits", ["assessment"], "open"))
+            self.assertGreater(helped["match"], 0)
+            self.assertEqual(info["ops"]["nonprofits"]["from_job_feeds"], 1)
+            self.assertNotIn("Volunteer Cybersecurity Analyst", [j["title"] for j in jl])
             self.assertNotIn("Board Member", [j["title"] for j in jl])
             self.assertTrue(doc["programs"])
             self.assertEqual(info["ops"]["sources"]["sec-deadlines"], "ok 1")

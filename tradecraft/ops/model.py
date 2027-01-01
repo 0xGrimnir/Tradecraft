@@ -22,13 +22,14 @@ KINDS: dict[str, tuple[str, str]] = {
     "byline": ("press", "Bylines & contributed articles"),
     "media": ("press", "Source networks & expert directories"),
     "board": ("boards", "Boards & committees"),
+    "help": ("nonprofits", "Hands-on nonprofit help"),
     "teach": ("side", "Teaching, reviewing & mentoring"),
     "paid": ("side", "Paid expert work"),
     "credential": ("side", "Credentials & milestones"),
 }
 SECTIONS = {
     "stage": "The stage", "funding": "Funding & fellowships", "findings": "Findings & bounties",
-    "credit": "Named credit & policy", "press": "Press", "boards": "Boards & committees", "side": "Side work & growth",
+    "credit": "Named credit & policy", "press": "Press", "boards": "Boards & committees", "nonprofits": "Nonprofits", "side": "Side work & growth",
 }
 BOARD_TYPES = {"startup": "Startup advisory", "nonprofit": "Nonprofit", "corporate": "Corporate (paid)",
                "committee": "Standards & program committees"}
@@ -64,9 +65,16 @@ class Opportunity:
     attribution: str = ""
     checked: str = ""           # date a hand-checked entry was verified
     board_type: str = ""        # boards only: startup | nonprofit | corporate | committee
-    listing: str = ""           # boards only: seat (a named opening) | resource (a route to seats)
+    listing: str = ""           # boards: seat (a named opening) | resource (a route to seats)
+                                # help: open (a named role or project) | program (a standing way in) | lead | founding
     compensation: str = ""      # boards only: paid | equity | volunteer | "" when not stated
     giving: str = ""            # boards only: donation or fundraising expected of members
+    # Nonprofit work (kind "help", and nonprofit board seats)
+    help: list = field(default_factory=list)   # keys of helping.HELP
+    cause: str = ""
+    time: str = ""              # what the organization asks for, in its own terms
+    commitment: str = ""        # short (a day or less) | project (weeks) | ongoing
+    need: int = 2               # 1 well resourced · 2 typical small nonprofit · 3 high risk or very thinly resourced
     # Standing inputs
     tier: int = 3               # 1 flagship · 2 strong · 3 community
     credit: str = "none"        # key of CREDIT_PTS
@@ -80,6 +88,8 @@ class Opportunity:
     why: list = field(default_factory=list)
     flags: list = field(default_factory=list)
     first_seen: str = ""
+    match: int = 0              # nonprofit work only: see helping.match
+    match_parts: dict = field(default_factory=dict)
 
     def to_dict(self) -> dict:
         d = asdict(self)

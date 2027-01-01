@@ -216,6 +216,22 @@ def fetch_himalayas(cfg: dict) -> list[Job]:
     return jobs
 
 
+def fetch_himalayas_help(cfg: dict) -> list[Job]:
+    """Postings the employer marked as volunteer, best match first."""
+    jobs: list[Job] = []
+    for term in cfg["search"]["help_terms"]:
+        for page in range(1, cfg["search"].get("himalayas_help_pages", 3) + 1):
+            payload = get_json("https://himalayas.app/jobs/api/search",
+                               {"q": term, "country": "US", "employment_type": "Volunteer", "sort": "relevant", "page": page})
+            batch = parse_himalayas(payload)
+            for j, r in zip(batch, payload.get("jobs") or []):
+                j.employment = str(r.get("employmentType") or j.employment)
+            jobs += batch
+            if not batch:
+                break
+    return jobs
+
+
 def fetch_himalayas_boards(cfg: dict) -> list[Job]:
     """Board seats, best match first, because the search reads more than the title."""
     jobs: list[Job] = []
@@ -361,4 +377,16 @@ def fetch_jooble_boards(cfg: dict) -> list[Job]:
     for term in cfg["search"]["board_terms"][: cfg["search"].get("jooble_max_terms", 6)]:
         jobs += parse_jooble(get_json(f"https://jooble.org/api/{key}",
                                       body={"keywords": term, "location": cfg["home"]["adzuna_where"]}))
+    return jobs
+
+
+def fetch_jooble_help(cfg: dict) -> list[Job]:
+    """Volunteer technology work near home."""
+    key = os.environ.get("JOOBLE_API_KEY")
+    if not key:
+        raise FetchError("jooble: no JOOBLE_API_KEY (optional source)")
+    jobs: list[Job] = []
+    for term in cfg["search"]["help_terms"][: cfg["search"].get("jooble_max_terms", 6)]:
+        jobs += parse_jooble(get_json(f"https://jooble.org/api/{key}",
+                                      body={"keywords": f"{term} volunteer", "location": cfg["home"]["adzuna_where"]}))
     return jobs

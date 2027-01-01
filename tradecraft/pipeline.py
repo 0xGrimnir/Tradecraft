@@ -21,7 +21,7 @@ from . import adjunct, doctoral, fit, roadmap
 from .model import (SENIOR_PLUS, Job, annualize, infer_clearance, infer_seniority, infer_work_mode, norm_key,
                     parse_salary, stable_id)
 from .net import FetchError
-from .ops import boards, collect as ops_collect
+from .ops import boards, collect as ops_collect, helping
 from .ops.feeds import SEC_AI
 from .sources import apis, ats
 from .taxonomy import (AI_GIG_FIRMS, COUNTRY_IN_TITLE, INDY_METRO, LANE_BY_ID, STAFFING_FIRMS,
@@ -38,6 +38,8 @@ BOARD_SOURCES = {
     "himalayas": apis.fetch_himalayas_boards, "remotive": apis.fetch_remotive_boards,
     "adzuna": apis.fetch_adzuna_boards, "jooble": apis.fetch_jooble_boards,
 }
+# Volunteer work at nonprofits (config: search.help_terms). Results go to the desk only.
+HELP_SOURCES = {"himalayas": apis.fetch_himalayas_help, "jooble": apis.fetch_jooble_help}
 PRIORITY = {"greenhouse": 0, "lever": 0, "ashby": 0, "smartrecruiters": 0, "workable": 0,
             "usajobs": 1, "himalayas": 3, "remotive": 4, "jobicy": 5, "remoteok": 6, "adzuna": 7, "jooble": 8}
 _EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]")
@@ -213,8 +215,16 @@ def side_row(j: Job) -> dict:
 
 def board_row(j: Job) -> dict | None:
     """A board seat you could hold from Indianapolis: remote and open to the US, or in the metro area."""
-    if not boards.is_seat(j.title, j.description, j.company):
-        return None
+    return _reachable(j, board_fields) if boards.is_seat(j.title, j.description, j.company) else None
+
+
+def help_row(j: Job) -> dict | None:
+    """Volunteer work for a nonprofit that you could do from Indianapolis."""
+    return _reachable(j, help_fields) if helping.is_help(j.title, j.company, j.description, j.employment) else None
+
+
+def _reachable(j: Job, terms) -> dict | None:
+    """The desk row for a posting that is remote and open to the US, or in the metro area; otherwise nothing."""
     mode = infer_work_mode(j.title, j.location, j.description, j.work_mode)
     m = _CITY_ST.search(j.location or "")
     city, state = (j.city or (m.group(1) if m else "")).lower().strip(), (j.state or (m.group(2) if m else "")).upper()
@@ -224,16 +234,26 @@ def board_row(j: Job) -> dict | None:
     if not near and (mode != "remote" or abroad):
         return None
     row = side_row(j)
-    # An hourly or yearly figure on a volunteer seat is a feed's estimate, so the text decides first.
-    comp = boards.compensation(row["pay"], j.description, j.title)
     # A worldwide feed can name fifty countries; the page needs only the one that matters here.
     places = [p for p in re.sub(r"^Remote \(|\)$", "", row["location"]).split(", ") if p]
     if mode == "remote" and len(places) > 4 and "United States" in places:
         row["location"] = f"Remote (United States and {len(places) - 1} other countries)"
-    return {**row, "board": True, "gig": False, "work_mode": mode, "compensation": comp, "listing": boards.listing(j.title, j.description),
-            "pay": "" if comp == "volunteer" else row["pay"],
-            "board_type": boards.board_type(j.title, j.company, j.description),
-            "giving": boards.giving(j.description), "eligibility": boards.eligibility(j.description)}
+    return {**row, "gig": False, "work_mode": mode, "giving": boards.giving(j.description),
+            "eligibility": boards.eligibility(j.description), **terms(j, row)}
+
+
+def board_fields(j: Job, row: dict) -> dict:
+    # An hourly or yearly figure on a volunteer seat is a feed's estimate, so the text decides first.
+    comp = boards.compensation(row["pay"], j.description, j.title)
+    return {"board": True, "compensation": comp, "pay": "" if comp == "volunteer" else row["pay"],
+            "listing": boards.listing(j.title, j.description),
+            "board_type": boards.board_type(j.title, j.company, j.description)}
+
+
+def help_fields(j: Job, row: dict) -> dict:
+    return {"help": helping.help_types(j.title), "listing": "program" if boards.TALENT_POOL.search(j.title) else "open",
+            "compensation": "volunteer", "pay": "", "cause": helping.cause(j.company, j.description),
+            "time": helping.time_asked(j.description), "commitment": "ongoing"}
 
 
 # ------------------------------------------------------------------ run
@@ -259,23 +279,23 @@ def run_jobs(cfg: dict, out: Path, only: set[str] | None, today: datetime) -> di
                 status[label] = f"ok {len(batch)}"
             except Exception as e:
                 status[label] = f"error: {e}"
-    board_raw: list[Job] = []
-    for name in [s for s in cfg["sources"]["enabled"] if s in BOARD_SOURCES and (not only or s in only)]:
-        if not cfg["search"].get("board_terms"):
-            break
-        try:
-            batch = BOARD_SOURCES[name](cfg)
-            board_raw += batch
-            status[f"{name} (board seats)"] = f"ok {len(batch)}"
-        except FetchError as e:
-            status[f"{name} (board seats)"] = f"skipped: {e}"
-        except Exception as e:
-            status[f"{name} (board seats)"] = f"error: {type(e).__name__}: {e}"
-    seats = [r for r in (board_row(j) for j in raw + board_raw if not AI_GIG_FIRMS.search(j.company)) if r]
+    desk_raw: list[Job] = []                         # searched for the desk only, never for positions
+    for group, key, label in ((BOARD_SOURCES, "board_terms", "board seats"), (HELP_SOURCES, "help_terms", "nonprofit help")):
+        for name in [s for s in cfg["sources"]["enabled"] if s in group and (not only or s in only) and cfg["search"].get(key)]:
+            try:
+                batch = group[name](cfg)
+                desk_raw += batch
+                status[f"{name} ({label})"] = f"ok {len(batch)}"
+            except FetchError as e:
+                status[f"{name} ({label})"] = f"skipped: {e}"
+            except Exception as e:
+                status[f"{name} ({label})"] = f"error: {type(e).__name__}: {e}"
+    seats = [r for r in (board_row(j) for j in raw + desk_raw if not AI_GIG_FIRMS.search(j.company)) if r]
+    helps = [r for r in (help_row(j) for j in raw + desk_raw if not AI_GIG_FIRMS.search(j.company)) if r]
     side = [side_row(j) for j in raw if (AI_GIG_FIRMS.search(j.company) or SIDE_TITLE.search(j.title))
-            and not boards.is_seat(j.title, j.description)
+            and not boards.is_seat(j.title, j.description) and not helping.is_help(j.title, j.company, j.description, j.employment)
             and SEC_AI.search(j.title) and infer_work_mode(j.title, j.location, j.description, j.work_mode) == "remote"]
-    side += seats
+    side += seats + helps
     (out / "_side.json").write_text(json.dumps(side))
     kept = [j for j in (enrich(j, cfg) for j in raw) if j]
     jobs = deduplicate(kept)

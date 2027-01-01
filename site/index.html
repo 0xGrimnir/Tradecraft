@@ -118,6 +118,24 @@ button.cp{font:12px "IBM Plex Mono",monospace;background:none;color:var(--ink);b
 .bignums b{display:block;font:500 34px "IBM Plex Mono",monospace;line-height:1.1}
 .bignums span{font-size:14px;color:var(--ink2)}
 .rmsec h2{font:600 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:30px 0 4px}
+/* nonprofits */
+.given{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;border-top:1px solid var(--rule);margin-top:16px;padding-top:12px;font-size:15px}
+button.cp[disabled]{opacity:.5;cursor:default}
+.helplog{padding:8px 0 40px}
+.helplog h2,.found h2{font:600 13px "IBM Plex Sans Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:30px 0 6px}
+.helplog form{display:grid;grid-template-columns:150px minmax(0,1.4fr) minmax(0,1fr) 100px;gap:12px 18px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:14px 0 16px;margin:14px 0 0}
+.helplog form label{font:500 13px "IBM Plex Sans Condensed",sans-serif;color:var(--ink2);display:flex;flex-direction:column;gap:5px}
+.helplog form .wide{grid-column:1/-1}
+.helplog input,.helplog select,.helplog textarea{font:13px "IBM Plex Mono",monospace;background:var(--paper);color:var(--ink);border:1px solid var(--rule);padding:8px 10px;min-height:38px;border-radius:0;width:100%}
+.helplog textarea{min-height:66px;resize:vertical}
+.helplog .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.helplog .acts button,.helplog .acts label{font:12.5px "IBM Plex Mono",monospace;background:none;color:var(--ink);border:1px solid var(--rule);padding:8px 10px;cursor:pointer;min-height:36px}
+.helplog .acts button.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.helplog .acts input[type=file]{position:absolute;width:1px;height:1px;min-height:0;padding:0;border:0;opacity:0}
+.helplog .acts label:focus-within{outline:2px solid var(--ink)}
+.helplog .msg{font:12.5px "IBM Plex Mono",monospace;color:var(--ink2);min-height:1.5em;margin:8px 0 0}
+.found details>summary{cursor:pointer;font-size:17px;font-weight:600;padding:10px 0;border-top:1px solid var(--ink)}
+@media (max-width:900px){.helplog form{grid-template-columns:1fr 1fr}.helplog form .org{grid-column:1/-1;order:-1}}
 @media (max-width:900px){.planrow,.bignums{grid-template-columns:1fr}.planrow .col{margin-bottom:14px}}
 @media (max-width:900px){
   .wrap{padding:0 16px}
@@ -164,7 +182,8 @@ const store = {
 let memos = store.get('tc-memos', {});
 const STATUSES = ['', 'interested', 'drafting', 'applied', 'submitted', 'accepted', 'declined', 'passed'];
 const SECTIONS = {stage: 'The stage', funding: 'Funding', findings: 'Findings & bounties', credit: 'Named credit & policy', side: 'Side work & growth'};
-const KIND = {call: 'Call for papers / talks', journal: 'Journal / DOI', grant: 'Grant', program: 'Fellowship / program', bounty: 'Bug bounty', competition: 'Competition', lead: 'Research lead', contribute: 'Named-credit contribution', comment: 'Public comment', press: 'Journalist request', byline: 'Byline', media: 'Source network', board: 'Board / committee', teach: 'Teaching / reviewing', paid: 'Paid expert work', credential: 'Credential'};
+const KIND = {call: 'Call for papers / talks', journal: 'Journal / DOI', grant: 'Grant', program: 'Fellowship / program', bounty: 'Bug bounty', competition: 'Competition', lead: 'Research lead', contribute: 'Named-credit contribution', comment: 'Public comment', press: 'Journalist request', byline: 'Byline', media: 'Source network', board: 'Board / committee', teach: 'Teaching / reviewing', paid: 'Paid expert work', credential: 'Credential', help: 'Nonprofit help'};
+const HELP = {incident: 'Incident response', assessment: 'Security assessments', ai: 'AI guidance', training: 'Training', mentoring: 'Mentoring', technical: 'General technology', board: 'Board service'};
 const BOARD = {startup: 'Startup advisory', nonprofit: 'Nonprofit', corporate: 'Corporate (paid)', committee: 'Standards & program committees'};
 const SWEEP_LATE_DAYS = 2;
 const RM = D.roadmap || {};
@@ -212,11 +231,14 @@ document.getElementById('refreshed').textContent = ran ? 'Data refreshed ' + ran
 
 // ---------------------------------------------------------------- tabs
 const opsIn = secs => D.ops.filter(o => secs.includes(o.section));
+// Hands-on help plus nonprofit board seats; the board seats are listed under Boards as well.
+const nonprofitPool = () => D.ops.filter(o => o.kind === 'help' ? o.listing !== 'founding' : o.kind === 'board' && o.board_type === 'nonprofit');
 const TABS = [
   ['positions', 'Positions', () => D.jobs.length],
   ['roadmap', 'Roadmap', () => RM.step_up_total ?? ''],
   ['opportunities', 'Opportunities', () => opsIn(Object.keys(SECTIONS)).length],
   ['press', 'Press', () => opsIn(['press']).length],
+  ['nonprofits', 'Nonprofits', () => nonprofitPool().length],
   ['boards', 'Boards', () => opsIn(['boards']).length],
   ['doctoral', 'Doctoral', () => (D.doctoral?.programs || []).length],
   ['adjunct', 'Adjunct', () => (D.adjunct?.positions || []).length],
@@ -240,6 +262,8 @@ function judgments(items, kind) {
     if (kind === 'job') return `<div class="kj"><div class="no">${i + 1}</div><div><a href="${esc(x.apply_url || x.url)}" target="_blank" rel="noopener">${esc(x.title)}, ${esc(x.company)}</a>
       <p>We assess with <b>${conf(x.fit).toLowerCase()} confidence</b> that this role fits: ${esc((x.fit_reasons || []).join('; ').toLowerCase())}.</p>
       <div class="m">Fit ${x.fit} · ${esc(x.seniority)} · ${pay(x)}${x.clearance === 'required' ? ' · clearance required' : ''}</div></div></div>`;
+    if (kind === 'help') return `<div class="kj"><div class="no">${i + 1}</div><div><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
+      <p>${esc(x.summary)}</p><div class="m">Match ${x.match} · ${esc((x.help || []).map(h => HELP[h]).join(', '))}${x.time ? ' · ' + esc(x.time) : ''}</div></div></div>`;
     const d = days(x.deadline);
     return `<div class="kj"><div class="no">${i + 1}</div><div><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
       <p>We assess with <b>${conf(x.standing).toLowerCase()} confidence</b> that this is worth your time. ${esc(x.action || '')}</p>
@@ -387,12 +411,12 @@ function roadmapTab() {
 
 // ---------------------------------------------------------------- board sweep status
 // The scheduled task writes data/boards_brief.json every day, even when nothing changed.
-function boardSweep() {
-  const b = D.boards?.brief || {};
+function boardSweep(part) {
+  const whole = D.boards?.brief || {}, b = part ? Object.assign({date: whole.date}, whole[part] || {}) : whole;
   const age = b.date ? -days(b.date) : null;
   const late = age != null && age > SWEEP_LATE_DAYS;
-  const warn = late ? `<div class="draft" role="status" style="margin:0 0 12px"><b>OUT OF DATE</b>The daily board sweep last reported ${age} days ago, on ${fmtDate(b.date)}. Seats below may have closed, and new ones may be missing.</div>` : '';
-  return `<section class="sweep" aria-label="Daily board sweep"><h2>Daily board sweep</h2>${warn}<div class="prose">${b.date
+  const warn = late ? `<div class="draft" role="status" style="margin:0 0 12px"><b>OUT OF DATE</b>The daily sweep last reported ${age} days ago, on ${fmtDate(b.date)}. Openings below may have closed, and new ones may be missing.</div>` : '';
+  return `<section class="sweep" aria-label="Daily sweep"><h2>${part ? 'Daily nonprofit sweep' : 'Daily board sweep'}</h2>${warn}<div class="prose">${b.date
     ? `<p style="font-size:19px;font-weight:600">${esc(b.headline || '')}</p><p class="mono" style="font-size:12.5px;color:var(--ink2)">Last swept ${fmtDate(b.date)}</p>${(b.findings || []).map(f => `<p>${esc(f.text || f)}${/^https:/.test(f.url || '') ? ` <a href="${esc(f.url)}" target="_blank" rel="noopener">Source</a>` : ''}</p>`).join('')}`
     : '<p style="color:var(--ink2)">No sweep has reported yet. The daily sweep runs at 5:31 a.m. Eastern, and its report appears here after the next refresh.</p>'}</div></section>`;
 }
@@ -484,6 +508,172 @@ function opportunities(sections, stateKey, title, chipsFrom) {
   fill();
 }
 
+// ---------------------------------------------------------------- nonprofits
+// The contribution log lives in this browser only. The site is public, so nothing here is ever sent anywhere.
+let helpLog = store.get('tc-helplog', []);
+if (!Array.isArray(helpLog)) helpLog = [];
+const hoursOf = xs => Math.round(xs.reduce((n, x) => n + (Number(x.hours) || 0), 0) * 100) / 100;
+const orgsOf = xs => new Set(xs.map(x => String(x.org).trim().toLowerCase())).size;
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+const LOG_COLS = ['date', 'org', 'type', 'hours', 'result'];
+const toCsv = xs => [LOG_COLS.join(','), ...xs.map(x => LOG_COLS.map(c => '"' + String(x[c] ?? '').replace(/"/g, '""') + '"').join(','))].join('\r\n');
+function fromCsv(text) {
+  const rows = []; let row = [], cell = '', q = false;
+  const s = text.replace(/^\uFEFF/, '');
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (q) { if (c === '"' && s[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') q = false; else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(cell); cell = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && s[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+    else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  const head = (rows.shift() || []).map(h => h.trim().toLowerCase());
+  if (!LOG_COLS.every(c => head.includes(c))) return null;
+  return rows.filter(r => r.some(Boolean)).map(r => Object.fromEntries(LOG_COLS.map(c => [c, r[head.indexOf(c)] ?? '']))).filter(x => x.org && /^\d{4}-\d\d-\d\d$/.test(x.date) && Number(x.hours) >= 0);
+}
+function logSummary(xs) {
+  const by = {}; xs.forEach(x => { by[x.type] = (by[x.type] || 0) + (Number(x.hours) || 0); });
+  const kinds = Object.entries(by).sort((a, b) => b[1] - a[1]).map(([k]) => (HELP[k] || 'Other help')).map(s => s.replace(/^[A-Z](?=[a-z])/, c => c.toLowerCase()));
+  const first = xs.map(x => x.date).sort()[0];
+  return `Since ${fmtDate(first)}${first.slice(0, 4) === today.slice(0, 4) ? ', ' + first.slice(0, 4) : ''}, I have given ${plural(hoursOf(xs), 'hour')} of volunteer work to ${plural(orgsOf(xs), 'nonprofit')}, covering ${kinds.join(', ')}.`
+    + xs.filter(x => x.result).map(x => `\n- ${x.org}: ${x.result}`).join('');
+}
+const npState = Object.assign({q: '', chip: '', commitment: '', cause: '', place: '', noGiving: false, hidePassed: false, sort: 'match', dir: -1}, store.get('tc-nonprofits', {}));
+function nonprofits() {
+  const v = document.getElementById('view'), pool = nonprofitPool(), founding = D.ops.filter(o => o.kind === 'help' && o.listing === 'founding');
+  const typesOf = o => o.kind === 'board' ? ['board'] : (o.help || []);
+  const causeOf = o => o.cause || 'Not stated';
+  const chips = Object.entries(HELP).filter(([k]) => pool.some(o => typesOf(o).includes(k)));
+  const causes = [...new Set(pool.map(causeOf))].sort((a, b) => (a === 'Not stated') - (b === 'Not stated') || a.localeCompare(b));
+  if (npState.cause && !causes.includes(npState.cause)) npState.cause = '';
+  if (npState.chip && !chips.some(([k]) => k === npState.chip)) npState.chip = '';
+  const pick = (id, label, cur, opts) => `<label>${label} <select id="${id}">${opts.map(([k, l]) => `<option value="${esc(k)}" ${cur === k ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label>`;
+  const lead = pool.filter(o => o.kind === 'help' && ['open', 'program'].includes(o.listing)).sort((a, b) => b.match - a.match);
+  v.innerHTML = boardSweep('nonprofits') + `<div class="given" id="given"></div>` + judgments(lead, 'help') + `<section class="reg" aria-label="All nonprofit work" style="padding-bottom:20px"><h2>All nonprofit work</h2>
+    <div class="controls">
+      <input type="search" id="nq" placeholder="Search organization, role, summary" aria-label="Search nonprofit work" value="${esc(npState.q)}">
+      <div class="chips" role="group" aria-label="Type of help">${[['', 'All'], ...chips].map(([k, l]) => `<button type="button" data-chip="${k}">${esc(l)}</button>`).join('')}</div>
+      ${pick('ntime', 'Commitment', npState.commitment, [['', 'any'], ['short', 'a day or less'], ['project', 'a few weeks'], ['ongoing', 'ongoing']])}
+      ${pick('ncause', 'Cause', npState.cause, [['', 'any'], ...causes.map(c => [c, c])])}
+      ${pick('nplace', 'Where', npState.place, [['', 'anywhere'], ['remote', 'remote'], ['indy', 'Indianapolis and Indiana']])}
+      <label><input type="checkbox" id="ngive" ${npState.noGiving ? 'checked' : ''}> Hide seats that expect donations</label>
+      <label><input type="checkbox" id="npassed" ${npState.hidePassed ? 'checked' : ''}> Hide passed</label>
+      <span class="count" id="ncount"></span>
+    </div>
+    <table class="list"><thead><tr>
+      <th scope="col"><button type="button" data-sort="match">Match</button></th>
+      <th scope="col"><button type="button" data-sort="title">Organization and role</button></th>
+      <th scope="col">Help needed</th>
+      <th scope="col">Time</th>
+      <th scope="col"><button type="button" data-sort="deadline">Closes</button></th>
+      <th scope="col">Status</th><th scope="col">Log</th></tr></thead><tbody id="nrows"></tbody></table>
+    <div class="legend">Match adds how well the work uses your skills (up to 40), how much the organization needs the help (30), whether you can start now (15) and whether it is close to home (15). The time asked is shown and never lowers the score, and every type of security, AI, training and mentoring help counts the same.</div></section>
+    <section class="helplog" id="helplog" aria-label="Your contributions"></section>
+    ${founding.length ? `<section class="found"><h2>A group of your own</h2><details><summary>If you decide to start a volunteer security group (${founding.length} resources)</summary>
+      <div class="prose"><p>Volunteering with an existing program first will show you how engagements are scoped. Before a group does hands-on work, it needs written permission from each nonprofit, a plan for liability cover, and a check against your employer's outside-activity policy.</p></div>
+      <table class="list"><tbody>${founding.map(o => `<tr><td class="t"><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a><div class="sub">${esc(o.host)}${o.location ? ' · ' + esc(o.location) : ''}</div><p class="req">${esc(o.summary)}</p>${o.eligibility ? `<p class="req"><b>Note</b>${esc(o.eligibility)}</p>` : ''}<p class="req"><b>Next</b>${esc(o.action)}</p></td></tr>`).join('')}</tbody></table></details></section>` : ''}`;
+  const el = id => document.getElementById(id);
+  const row = o => {
+    const d = days(o.deadline), hot = new Set(['closing-soon', 'new-today', 'donation-expected']);
+    const flags = [...(isIndy(o) ? ['indiana'] : []), ...(o.flags || []).filter(f => !['rolling', 'not-open-yet'].includes(f))];
+    const parts = Object.entries(o.match_parts || {}).map(([k, n]) => `${k} ${n}`).join(' · ');
+    return `<tr><td class="conf"><b>${o.match}</b>${conf(o.match)}</td>
+      <td class="t"><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>
+        <div class="sub">${esc(o.host)}${o.location ? ' · ' + esc(o.location) : ''}${o.cause ? ' · ' + esc(o.cause) : ''}${o.cost ? ' · ' + esc(o.cost) : ''}</div>
+        <div>${flags.map(f => `<span class="tag ${hot.has(f) ? 'hot' : ''}">${esc(f === 'indiana' ? 'Indiana' : f.replace(/-/g, ' '))}</span>`).join('')}</div>
+        ${o.eligibility ? `<p class="req"><b>Requires</b>${esc(o.eligibility)}</p>` : ''}${o.giving ? `<p class="req"><b>Donations</b>${esc(o.giving)}</p>` : ''}
+        <details class="more"><summary>details</summary>${o.summary ? `<p>${esc(o.summary)}</p>` : ''}${o.action ? `<p class="act">${esc(o.action)}</p>` : ''}${o.deadline_note ? `<p class="mono" style="font-size:12.5px;color:var(--ink2)">${esc(o.deadline_note)}</p>` : ''}<p class="mono" style="font-size:12px;color:var(--ink2)">${esc(parts)} · ${esc(o.attribution || o.source)}${o.checked ? ' · checked ' + esc(o.checked) : ''}</p></details></td>
+      <td style="font-size:14.5px;max-width:180px">${esc(typesOf(o).map(k => HELP[k]).join(', '))}</td>
+      <td style="font-size:14.5px;max-width:190px">${esc(o.time || 'Not stated')}</td>
+      <td class="date">${o.deadline ? `${fmtDate(o.deadline)}<br><span style="color:var(--ink2)">${d === 0 ? 'today' : d + ' days'}</span>` : 'rolling'}</td>
+      <td>${memoSelect(o.id)}</td><td><button type="button" class="cp" data-log="${esc(o.id)}" aria-label="Log work for ${esc(o.host)}">log work</button></td></tr>`;
+  };
+  const fill = () => {
+    Object.assign(npState, {q: el('nq').value, commitment: el('ntime').value, cause: el('ncause').value, place: el('nplace').value, noGiving: el('ngive').checked, hidePassed: el('npassed').checked});
+    store.set('tc-nonprofits', npState);
+    const st = npState, q = st.q.toLowerCase();
+    const xs = pool.filter(o => (!q || `${o.title} ${o.host} ${o.summary} ${o.cause}`.toLowerCase().includes(q))
+      && (!st.chip || typesOf(o).includes(st.chip)) && (!st.commitment || o.commitment === st.commitment)
+      && (!st.cause || causeOf(o) === st.cause) && (!st.place || (st.place === 'indy' ? isIndy(o) : isRemote(o)))
+      && !(st.noGiving && o.giving) && (!st.hidePassed || !['passed', 'declined'].includes(memos[o.id])));
+    const key = {match: o => o.match, title: o => o.title.toLowerCase(), deadline: o => o.deadline || (st.dir > 0 ? '9999' : '0000')}[st.sort];
+    xs.sort((a, b) => { const x = key(a), y = key(b); return (x < y ? -1 : x > y ? 1 : 0) * st.dir; });
+    v.querySelectorAll('th button[data-sort]').forEach(b => { if (b.dataset.sort === st.sort) b.dataset.dir = st.dir > 0 ? '↑' : '↓'; else delete b.dataset.dir; });
+    v.querySelectorAll('.chips button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.chip === st.chip)));
+    el('ncount').textContent = `Showing ${xs.length} of ${pool.length}`;
+    const groups = [['Open roles and projects', o => o.kind === 'help' && o.listing === 'open'], ['Programs you can join', o => o.kind === 'help' && o.listing === 'program'],
+      ['Organizations worth contacting', o => o.kind === 'help' && o.listing === 'lead'],
+      ['Nonprofit board seats', o => o.kind === 'board' && o.listing === 'seat'], ['Routes to a nonprofit board', o => o.kind === 'board' && o.listing !== 'seat']];
+    el('nrows').innerHTML = groups.map(([label, test]) => [label, xs.filter(test)]).filter(([, list]) => list.length)
+      .map(([label, list]) => `<tr class="grp"><th colspan="7" scope="colgroup">${label} (${list.length})</th></tr>${list.map(row).join('')}`).join('')
+      || '<tr><td colspan="7" class="empty">Nothing matches these filters.</td></tr>';
+  };
+  let editing = null;
+  const say = m => { const n = el('lmsg'); if (n) n.textContent = m; };
+  const save = () => store.set('tc-helplog', helpLog);
+  const drawGiven = () => {
+    el('given').innerHTML = (helpLog.length ? `<span>You have logged <b>${plural(hoursOf(helpLog), 'hour')}</b> for <b>${plural(orgsOf(helpLog), 'organization')}</b>.</span>` : '<span style="color:var(--ink2)">You have not logged any nonprofit work yet.</span>')
+      + '<button type="button" class="cp" id="gotolog">Open your contribution log</button>';
+    el('gotolog').onclick = () => { el('helplog').scrollIntoView(); el('lorg').focus({preventScroll: true}); };
+  };
+  const drawLog = (pre = {}) => {
+    const xs = helpLog.slice().sort((a, b) => b.date.localeCompare(a.date));
+    el('helplog').innerHTML = `<h2>Your contributions</h2>
+      <div class="prose"><p style="margin:0">This log is saved in this browser only and is never published. Download a copy now and then, because clearing your browser data erases it. Leave out anything a nonprofit told you in confidence.</p></div>
+      <form id="lform"><label>Date<input type="date" id="ldate" required max="${today}" value="${esc(pre.date || today)}"></label>
+        <label class="org">Organization<input id="lorg" required maxlength="120" value="${esc(pre.org || '')}"></label>
+        <label>Type of help<select id="ltype">${Object.entries(HELP).map(([k, l]) => `<option value="${k}" ${pre.type === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+        <label>Hours<input type="number" id="lhours" required min="0.25" max="1000" step="0.25" value="${esc(pre.hours ?? '')}"></label>
+        <label class="wide">What changed for them<textarea id="lresult" maxlength="600" placeholder="For example: turned on multifactor sign-in for 14 staff accounts">${esc(pre.result || '')}</textarea></label>
+        <div class="acts wide" style="margin:0"><button type="submit" class="go">${editing ? 'Save changes' : 'Add to log'}</button>${editing ? '<button type="button" id="lcancel">Cancel</button>' : ''}</div></form>
+      ${xs.length ? `<table class="list"><thead><tr><th scope="col">Date</th><th scope="col">Organization and result</th><th scope="col">Help</th><th scope="col">Hours</th><th scope="col"></th></tr></thead><tbody>${xs.map(x => `<tr><td class="date">${esc(x.date)}</td><td class="t"><b>${esc(x.org)}</b>${x.result ? `<div class="sub">${esc(x.result)}</div>` : ''}</td><td style="font-size:14.5px">${esc(HELP[x.type] || x.type)}</td><td class="num">${esc(x.hours)}</td><td><button type="button" class="cp" data-edit="${esc(x.id)}">edit</button> <button type="button" class="cp" data-del="${esc(x.id)}">delete</button></td></tr>`).join('')}</tbody></table>` : ''}
+      <div class="acts"><button type="button" id="lcsv" ${xs.length ? '' : 'disabled'}>Download a copy (CSV)</button><label>Restore from a copy<input type="file" id="lfile" accept=".csv,text/csv"></label><button type="button" id="lsum" ${xs.length ? '' : 'disabled'}>Copy a summary for board applications</button></div>
+      <p class="msg" id="lmsg" role="status"></p>`;
+    el('lform').onsubmit = e => {
+      e.preventDefault();
+      const x = {id: editing || Date.now().toString(36) + Math.random().toString(36).slice(2, 6), date: el('ldate').value, org: el('lorg').value.trim(), type: el('ltype').value, hours: Number(el('lhours').value), result: el('lresult').value.trim()};
+      if (!x.org) return;
+      helpLog = editing ? helpLog.map(y => y.id === editing ? x : y) : [...helpLog, x];
+      const was = editing; editing = null; save(); drawGiven(); drawLog(); say(was ? 'The entry was updated.' : 'The entry was added.');
+    };
+    if (el('lcancel')) el('lcancel').onclick = () => { editing = null; drawLog(); };
+    el('lcsv').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([toCsv(xs)], {type: 'text/csv'})); a.download = 'nonprofit-contributions.csv'; a.click(); };
+    el('lsum').onclick = () => { const p = navigator.clipboard?.writeText(logSummary(xs)); p ? p.then(() => say('The summary was copied.'), () => say('The browser blocked copying.')) : say('This browser does not allow copying here.'); };
+    el('lfile').onchange = async e => {
+      const f = e.target.files[0]; if (!f) return;
+      const got = fromCsv(await f.text());
+      if (!got) return say('That file is not a copy of this log, so nothing was changed.');
+      const sig = x => LOG_COLS.map(c => String(x[c])).join('|'), have = new Set(helpLog.map(sig));
+      const add = got.filter(x => !have.has(sig(x))).map((x, i) => ({...x, hours: Number(x.hours), id: Date.now().toString(36) + 'r' + i}));
+      helpLog = [...helpLog, ...add]; save(); drawGiven(); drawLog(); say(add.length ? `${add.length === 1 ? 'One entry was' : add.length + ' entries were'} restored.` : 'Every entry in that copy was already here.');
+    };
+  };
+  el('helplog').addEventListener('click', e => {
+    const ed = e.target.closest('button[data-edit]'), del = e.target.closest('button[data-del]');
+    if (ed) { editing = ed.dataset.edit; drawLog(helpLog.find(x => x.id === editing)); el('lorg').focus(); }
+    if (del) {
+      if (!del.dataset.sure) { del.dataset.sure = '1'; del.textContent = 'delete for good?'; setTimeout(() => { if (del.isConnected) { delete del.dataset.sure; del.textContent = 'delete'; } }, 4000); return; }
+      helpLog = helpLog.filter(x => x.id !== del.dataset.del); if (editing === del.dataset.del) editing = null;
+      save(); drawGiven(); drawLog(); say('The entry was deleted.');
+    }
+  });
+  el('nrows').addEventListener('click', e => {
+    const b = e.target.closest('button[data-log]'); if (!b) return;
+    const o = pool.find(x => x.id === b.dataset.log); editing = null;
+    drawLog({org: o.host, type: typesOf(o)[0]}); el('helplog').scrollIntoView(); el('lhours').focus({preventScroll: true});
+  });
+  ['nq', 'ntime', 'ncause', 'nplace', 'ngive', 'npassed'].forEach(id => el(id).addEventListener('input', fill));
+  v.querySelector('.chips').addEventListener('click', e => { const b = e.target.closest('button[data-chip]'); if (!b) return; npState.chip = b.dataset.chip; fill(); });
+  v.querySelector('thead').addEventListener('click', e => {
+    const b = e.target.closest('button[data-sort]'); if (!b) return;
+    if (npState.sort === b.dataset.sort) npState.dir *= -1; else { npState.sort = b.dataset.sort; npState.dir = b.dataset.sort === 'match' ? -1 : 1; }
+    fill();
+  });
+  drawGiven(); drawLog(); fill();
+}
+
 // ---------------------------------------------------------------- doctoral
 function doctoral() {
   const d = D.doctoral || {}, b = d.brief || {}, ps = (d.programs || []).slice().sort((a, x) => a.rank - x.rank);
@@ -528,7 +718,8 @@ function sources() {
     <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">OPPORTUNITY FEEDS</h2><table class="list"><tbody>${rows(r.ops?.sources)}</tbody></table>
     <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">DOCTORAL WATCH</h2><table class="list"><tbody>${rows(r.doctoral)}</tbody></table>
     <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">ADJUNCT WATCH</h2><table class="list"><tbody>${rows(r.adjunct)}</tbody></table>
-    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">BOARDS</h2><table class="list"><tbody>${rows(r.ops?.boards)}</tbody></table></section>`;
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">BOARDS</h2><table class="list"><tbody>${rows(r.ops?.boards)}</tbody></table>
+    <h2 style="font:600 13px 'IBM Plex Sans Condensed',sans-serif;letter-spacing:.14em;color:var(--ink2);margin:24px 0 0">NONPROFITS</h2><table class="list"><tbody>${rows(r.ops?.nonprofits)}</tbody></table></section>`;
 }
 
 // ---------------------------------------------------------------- shell
@@ -538,6 +729,7 @@ function render() {
   else if (tab === 'roadmap') { h.textContent = 'Roadmap to hire'; roadmapTab(); }
   else if (tab === 'opportunities') { h.textContent = 'Key judgments: opportunities'; opportunities(Object.keys(SECTIONS), 'all', 'All opportunities', 'section'); }
   else if (tab === 'press') { h.textContent = 'Key judgments: press'; opportunities(['press'], 'press', 'All press opportunities', null); }
+  else if (tab === 'nonprofits') { h.textContent = 'Where you can help'; nonprofits(); }
   else if (tab === 'boards') { h.textContent = 'Key judgments: boards'; opportunities(['boards'], 'boards', 'All boards and committees', 'board'); }
   else if (tab === 'doctoral') { h.textContent = 'Doctoral watch'; doctoral(); }
   else if (tab === 'adjunct') { h.textContent = 'Adjunct watch'; adjunct(); }

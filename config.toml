@@ -76,6 +76,12 @@ board_terms = [
   "non-executive director", "advisory council", "nonprofit board",
 ]
 himalayas_board_pages = 5   # pages of 20 per board term, best match first
+# Volunteer work at nonprofits. The source is asked for volunteer postings only.
+help_terms = [
+  "cybersecurity", "information security", "incident response", "privacy", "AI", "artificial intelligence",
+  "information technology", "technology mentor", "technology trainer", "IT support", "nonprofit technology",
+]
+himalayas_help_pages = 3    # pages of 20 per term
 himalayas_pages = 25        # pages of 20 per term; stops early when a term runs out
 adzuna_pages = 5            # pages of 50 per term (free quota allows this)
 usajobs_keywords = ["artificial intelligence", "incident response", "cyber threat intelligence", "digital forensics"]

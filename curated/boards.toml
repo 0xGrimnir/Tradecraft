@@ -16,6 +16,9 @@ board_type = "nonprofit"
 listing = "seat"
 title = "WeVote: board member, 501(c)(3)"
 host = "WeVote"
+cause = "Civic and human rights"
+time = "4 to 8 hours a month"
+commitment = "ongoing"
 url = "https://wevote.applytojob.com/apply/v5cDVmqbQ5/Board-Member-501c3"
 location = "Remote (United States)"
 mode = "remote"
@@ -39,6 +42,9 @@ board_type = "nonprofit"
 listing = "seat"
 title = "Disaster Accountability Project: board member, tech sector background"
 host = "Disaster Accountability Project"
+cause = "Disaster relief"
+time = "About 3 hours a month"
+commitment = "ongoing"
 url = "https://www.idealist.org/en/volunteer-opportunity/d6c1b5e8679640e3acc5c9d479fb906a-board-member-tech-sector-background-disaster-accountability-project-smartresponse-rockville"
 location = "Remote"
 mode = "remote"
@@ -234,45 +240,6 @@ credit = "title"
 reach = 1
 effort = "hours"
 tags = ["governance"]
-
-[[item]]
-kind = "board"
-board_type = "nonprofit"
-listing = "resource"
-title = "Catchafire: skills-based volunteering and board matching"
-host = "Catchafire"
-url = "https://www.catchafire.org"
-location = "Online"
-mode = "remote"
-cost = "Free for volunteers"
-deadline_note = "Rolling"
-summary = "Nonprofits post defined projects (security assessments, IT policy) and board roles. A finished project is often how a board invitation starts; it also fits your idea of volunteer security for nonprofits."
-action = "Take one security-assessment project for an Indianapolis nonprofit."
-checked = "2026-12-10"
-tier = 3
-credit = "named credit"
-reach = 1
-effort = "days"
-tags = ["security", "local"]
-
-[[item]]
-kind = "board"
-board_type = "nonprofit"
-listing = "resource"
-title = "CyberPeace Builders: volunteer security for NGOs"
-host = "CyberPeace Institute"
-url = "https://cyberpeaceinstitute.org"
-location = "Online"
-mode = "remote"
-deadline_note = "Rolling volunteer intake"
-summary = "Corporate and individual volunteers help humanitarian NGOs with security. Closest existing match to the volunteer nonprofit-security group you've considered starting."
-action = "Volunteer for a cycle before deciding whether to found your own group."
-checked = "2026-12-10"
-tier = 2
-credit = "named credit"
-reach = 1
-effort = "ongoing"
-tags = ["security"]
 
 # ---------------------------------------------------------------- standards & program committees
 

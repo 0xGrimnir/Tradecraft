@@ -1,0 +1,346 @@
+# Hands-on help for nonprofits. Hand-checked; the date is in `checked`.
+# Nonprofit board seats stay in boards.toml, and the Nonprofits tab shows both.
+#
+# `listing` is "open" for a named role or project, "program" for a standing way
+# in, "lead" for an organization worth contacting that advertises no role for an
+# experienced professional, and "founding" for resources that help someone start a volunteer group.
+# `help` takes any of: incident, assessment, ai, training, mentoring, technical.
+# `need` is 1 for a well-resourced organization, 2 for a typical small nonprofit
+# and 3 for one that protects sensitive data or vulnerable people on thin staffing.
+# `commitment` is short (a day or less), project (weeks) or ongoing, and `time`
+# gives the organization's own figure. Time never lowers the Match score.
+# A daily scheduled task keeps this file current.
+#
+# Left out, 2026-12-31: religious organizations, internships, and listings whose
+# own page could not be read.
+
+# ---------------------------------------------------------------- open roles
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "Mentor A Promise: Director of IT Security and Privacy (volunteer)"
+host = "Mentor A Promise"
+url = "https://www.idealist.org/en/volunteer-opportunity/929b0f8227e94ed39401e2a0d388d120-director-of-it-security-privacy-volunteer-mentor-a-promise-new-york"
+location = "Remote (United States)"
+mode = "remote"
+help = ["assessment", "incident", "training"]
+cause = "Children and youth"
+time = "5 to 10 hours a week, with six months preferred"
+commitment = "ongoing"
+need = 3
+compensation = "volunteer"
+eligibility = "U.S. based, with security or privacy experience. Familiarity with FERPA is preferred."
+summary = "Leads security and privacy for a New York nonprofit that serves children in unstable housing. The work covers policy, access control, Google Workspace, incident response and staff training."
+action = "Published in January 2026 with no closing date, so ask whether the role is still open before preparing a cover letter."
+deadline_note = "No deadline given"
+checked = "2026-12-31"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["security", "dfir", "policy"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "Human Health Project: Information Security Officer (volunteer)"
+host = "Human Health Project"
+url = "https://www.idealist.org/en/volunteer-opportunity/d524e00e736a471bbdcb1e6b697c2e6c-information-security-officer-human-health-project-los-angeles"
+location = "Remote"
+mode = "remote"
+help = ["assessment", "ai", "training"]
+cause = "Health"
+time = "5 to 10 hours a week"
+commitment = "ongoing"
+need = 3
+compensation = "volunteer"
+eligibility = "Senior security experience and knowledge of health privacy rules such as HIPAA. CISSP, CISM or CISA is an asset, not a requirement."
+summary = "Builds and runs the security program for a health-literacy charity's new patient platform, including the security of its AI data pipelines."
+action = "Confirm the role is open, then send the pre-screen questionnaire and a resume."
+deadline_note = "No deadline given"
+checked = "2026-12-31"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["security", "ai", "policy"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "Believe in Me: IT and Cybersecurity Specialist (volunteer)"
+host = "Believe in Me"
+url = "https://www.idealist.org/en/volunteer-opportunity/06b6d80e1f874389947ecf02b66bfecd-remote-volunteer-it-cybersecurity-specialist-nonprofit-systems-believe-in-me-seattle"
+location = "Remote (United States)"
+mode = "remote"
+help = ["assessment", "training", "technical"]
+cause = "Children and youth"
+time = "Up to 10 hours a month"
+commitment = "ongoing"
+need = 3
+compensation = "volunteer"
+eligibility = "U.S. based, with IT administration or security experience."
+summary = "Reviews devices, accounts, cloud services and configurations for a youth nonprofit, then documents risks and recovery plans and supports staff awareness."
+action = "Confirm the role is open, then propose a configuration review as a first piece of work."
+deadline_note = "No deadline given"
+checked = "2026-12-31"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["security"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "Believe in Me: Cybersecurity Analyst, nonprofit and education technology (volunteer)"
+host = "Believe in Me"
+url = "https://www.idealist.org/en/volunteer-opportunity/d098e33c267a43d9997bf059563b2649-remote-volunteer-cybersecurity-analyst-nonprofit-edtech-believe-in-me-seattle"
+location = "Remote"
+mode = "remote"
+help = ["assessment", "incident"]
+cause = "Children and youth"
+time = "At least 10 hours a month for a year"
+commitment = "ongoing"
+need = 3
+compensation = "volunteer"
+eligibility = "A background check, for which the listing asks for a Social Security number, and experience in security analysis, risk or SOC work."
+summary = "Reviews alerts, logs and vulnerabilities, keeps the risk register and supports incident triage across nonprofit and school systems."
+action = "Confirm who runs the background check before sharing a Social Security number."
+deadline_note = "No deadline given. Three volunteers are wanted."
+checked = "2026-12-31"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["security", "dfir"]
+
+# ---------------------------------------------------------------- programs to join
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "The Builders (Protect.ngo, formerly CyberPeace Builders): security missions for nonprofits"
+host = "Protect.ngo Foundation"
+url = "https://protect.ngo/act-now/volunteer"
+location = "Online"
+mode = "remote"
+help = ["incident", "assessment", "training"]
+cause = "Any cause"
+time = "1 to 4 hours a mission"
+commitment = "short"
+need = 3
+compensation = "volunteer"
+eligibility = "At least a year of security experience and employment at a company. Protect.ngo says you can join independently of your employer, while CISA's listing says to apply from a work email."
+summary = "Short missions for vetted nonprofits, including assessments, awareness training, vulnerability scanning and incident response."
+action = "Ask which email address to apply with, and check your employer's outside-activity policy first."
+deadline_note = "Rolling volunteer intake"
+checked = "2026-12-31"
+tier = 2
+credit = "named credit"
+reach = 1
+effort = "hours"
+tags = ["security", "dfir"]
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "Taproot Plus: one-hour sessions and projects for nonprofits"
+host = "Taproot Foundation"
+url = "https://taprootfoundation.org/taproot-plus"
+location = "Online"
+mode = "remote"
+help = ["ai", "assessment", "technical"]
+cause = "Any cause"
+time = "One-hour sessions, or projects that run for several weeks"
+commitment = "short"
+need = 2
+compensation = "volunteer"
+cost = "Free for volunteers"
+summary = "Matches skilled volunteers with nonprofits for a single consultation or a defined deliverable. Taproot also runs an AI readiness effort for nonprofits."
+action = "Create a volunteer profile with security assessment and AI governance as skills, and take a one-hour session first."
+deadline_note = "New requests are posted daily"
+checked = "2026-12-31"
+tier = 2
+credit = "named credit"
+reach = 1
+effort = "hours"
+tags = ["ai", "security"]
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "More Human AI: AI coach or pro bono consultant for nonprofits"
+host = "More Human AI"
+url = "https://www.more-human.ai/get-involved"
+location = "Location not stated"
+help = ["ai", "mentoring"]
+cause = "Any cause"
+time = "2 to 4 hours a month as a coach; consulting is by project"
+commitment = "ongoing"
+need = 2
+compensation = "volunteer"
+eligibility = "Experience putting AI into practice and clear communication."
+summary = "Coaches nonprofit leaders on adopting AI, or helps with a specific project from strategy to implementation."
+action = "Apply as an AI coach and offer responsible-use policy and data protection as your focus."
+deadline_note = "Rolling"
+checked = "2026-12-31"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["ai"]
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "TechPoint Youth: STEM mentor for Indiana school teams"
+host = "TechPoint Youth"
+url = "https://www.techpointyouth.org/volunteer"
+location = "Indianapolis, IN and across Indiana"
+mode = "in person"
+help = ["mentoring", "training"]
+cause = "Education"
+time = "A full school year; one-time events are also offered"
+commitment = "ongoing"
+need = 2
+compensation = "volunteer"
+summary = "Mentors support teachers and student robotics teams with coding and technical help. The organization also runs one-time classroom events, including an Hour of AI."
+action = "Write to volunteer@techpointyouth.org and ask about mid-year placement and the next one-time event."
+deadline_note = "Recruitment for the 2026–27 school year was listed as open"
+checked = "2026-12-31"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["local", "ai"]
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "Catchafire: skills-based volunteering for nonprofits"
+host = "Catchafire"
+url = "https://www.catchafire.org/volunteer-discover"
+location = "Online"
+mode = "remote"
+help = ["technical"]
+cause = "Any cause"
+commitment = "project"
+need = 2
+compensation = "volunteer"
+summary = "Nonprofits post strategy, finance, technology and other projects for skilled volunteers. The site's front page does not mention security projects by name."
+action = "Search the open projects for security, privacy and IT policy work."
+deadline_note = "Rolling. Individual projects were not read."
+checked = "2026-12-31"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "weeks"
+tags = []
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "US Cyber Resilience Corps: find a cyber volunteer group"
+host = "Protect.ngo and UC Berkeley CLTC"
+url = "https://www.cybervolunteers.us/en"
+location = "United States"
+help = ["incident", "assessment"]
+cause = "Any cause"
+need = 3
+compensation = "volunteer"
+summary = "Connects volunteers with groups that protect nonprofits, schools, hospitals and local governments, with a map of active groups by state."
+action = "Open \"I Want to Volunteer\" and check the map for a group that covers Indiana."
+deadline_note = "Rolling. The map has to be opened by hand."
+checked = "2026-12-31"
+tier = 2
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["security", "dfir"]
+
+# ---------------------------------------------------------------- worth contacting
+
+[[item]]
+kind = "help"
+listing = "lead"
+title = "CyberBridge Indiana: security volunteers for Indiana nonprofits"
+host = "CyberBridge Indiana"
+url = "https://cyberbridgeindiana.org/"
+location = "Indiana"
+help = ["assessment"]
+cause = "Any cause"
+commitment = "ongoing"
+need = 3
+compensation = "volunteer"
+eligibility = "The site describes volunteers as emerging security professionals and does not list a mentor role."
+summary = "A new group that connects people entering security with Indiana nonprofits that need practical help. Its site does not say who runs it."
+action = "Write to contact@cyberbridgeindiana.org and offer to mentor volunteers or review their work."
+deadline_note = "Getting started; a mailing list is open"
+checked = "2026-12-31"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["local", "security"]
+
+# ---------------------------------------------------------------- starting a group
+
+[[item]]
+kind = "help"
+listing = "founding"
+title = "Cyber Resilience Corps resources: templates and guides for volunteer groups"
+host = "US Cyber Resilience Corps"
+url = "https://www.cybervolunteers.us/en/resources"
+location = "Online"
+mode = "remote"
+help = ["assessment"]
+cause = "Any cause"
+summary = "Tools, templates and guides for organizing cyber volunteers. A new group can also be added to the national map."
+action = "Read the templates for engagement scope and volunteer conduct before recruiting anyone."
+checked = "2026-12-31"
+tier = 2
+credit = "none"
+reach = 1
+effort = "days"
+tags = ["security"]
+
+[[item]]
+kind = "help"
+listing = "founding"
+title = "Roadmap to Community Cyber Defense: how volunteer programs are built"
+host = "UC Berkeley CLTC"
+url = "https://cltc.berkeley.edu/publication/roadmap-to-community-cybersecurity/"
+location = "Online"
+mode = "remote"
+help = ["assessment"]
+cause = "Any cause"
+summary = "A 2025 report on community cyber defense from the center that co-leads the Cyber Resilience Corps."
+action = "Use it to decide whether a clinic, a volunteer corps or a smaller referral group fits Indianapolis."
+deadline_note = "Linked from the program page, which was read; the report itself was not."
+checked = "2026-12-31"
+tier = 2
+credit = "none"
+reach = 1
+effort = "hours"
+tags = ["security", "policy"]
+
+[[item]]
+kind = "help"
+listing = "founding"
+title = "Indiana University Cybersecurity Clinic: possible partner"
+host = "Indiana University"
+url = "https://www.cisa.gov/resources-tools/services/indiana-university-cybersecurity-clinic"
+location = "Indiana"
+help = ["assessment"]
+cause = "Any cause"
+eligibility = "Volunteers must be Indiana University students. Outside professionals are not invited on the page."
+summary = "Students advise nonprofits, hospitals and local governments under faculty mentorship, at no charge."
+action = "Ask the clinic what it turns away, because that shows where a professional group would be useful."
+checked = "2026-12-31"
+tier = 2
+credit = "network"
+reach = 1
+effort = "hours"
+tags = ["local", "security"]
