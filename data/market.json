@@ -1,22 +1,22 @@
 {
- "generated_at": "2027-01-01T11:47:02+00:00",
- "total": 1435,
- "ai_x_security": 95,
+ "generated_at": "2027-01-01T18:34:36+00:00",
+ "total": 1429,
+ "ai_x_security": 96,
  "lanes": {
   "ai-security": {
    "label": "AI security",
    "family": "ai",
-   "count": 368,
-   "ai_x_security": 90,
-   "clearance_required": 15,
+   "count": 365,
+   "ai_x_security": 91,
+   "clearance_required": 14,
    "levels": {
     "manager": 12,
-    "staff": 39,
+    "staff": 37,
     "senior": 107,
     "executive": 7,
-    "principal": 34,
-    "lead": 47,
-    "unknown": 106,
+    "principal": 35,
+    "lead": 46,
+    "unknown": 105,
     "director": 16
    },
    "salary_disclosed": 256,
@@ -24,7 +24,7 @@
    "top_employers": [
     [
      "NVIDIA",
-     9
+     10
     ],
     [
      "Accenture",
@@ -43,7 +43,7 @@
      4
     ],
     [
-     "SentinelOne",
+     "OpenAI",
      4
     ]
    ]
@@ -51,20 +51,20 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 516,
-   "ai_x_security": 19,
+   "count": 519,
+   "ai_x_security": 20,
    "clearance_required": 20,
    "levels": {
-    "staff": 28,
-    "manager": 59,
-    "principal": 41,
-    "lead": 45,
-    "unknown": 165,
+    "staff": 27,
+    "manager": 60,
+    "principal": 42,
+    "lead": 46,
+    "unknown": 166,
     "senior": 135,
     "director": 35,
     "executive": 8
    },
-   "salary_disclosed": 350,
+   "salary_disclosed": 353,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -77,7 +77,7 @@
     ],
     [
      "GuidePoint Security LLC",
-     8
+     7
     ],
     [
      "At-Bay",
@@ -96,20 +96,20 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 374,
+   "count": 371,
    "ai_x_security": 27,
    "clearance_required": 13,
    "levels": {
-    "staff": 16,
-    "principal": 42,
-    "manager": 45,
-    "lead": 24,
-    "senior": 113,
+    "staff": 15,
+    "principal": 41,
+    "manager": 44,
+    "lead": 25,
+    "senior": 112,
     "director": 18,
     "unknown": 111,
     "executive": 5
    },
-   "salary_disclosed": 264,
+   "salary_disclosed": 261,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -118,14 +118,10 @@
     ],
     [
      "GuidePoint Security LLC",
-     9
+     8
     ],
     [
      "Zscaler",
-     6
-    ],
-    [
-     "SentinelOne",
      6
     ],
     [
@@ -134,6 +130,10 @@
     ],
     [
      "True Zero Technologies",
+     5
+    ],
+    [
+     "SentinelOne",
      5
     ]
    ]
@@ -145,16 +145,16 @@
    "ai_x_security": 16,
    "clearance_required": 18,
    "levels": {
-    "staff": 14,
+    "staff": 13,
     "principal": 30,
     "manager": 31,
-    "lead": 18,
-    "unknown": 95,
-    "senior": 77,
+    "lead": 19,
+    "unknown": 96,
+    "senior": 76,
     "director": 16,
     "executive": 3
    },
-   "salary_disclosed": 201,
+   "salary_disclosed": 200,
    "salary_median": 180000,
    "top_employers": [
     [
@@ -162,11 +162,11 @@
      8
     ],
     [
-     "GuidePoint Security LLC",
-     7
+     "Palo Alto Networks",
+     6
     ],
     [
-     "Palo Alto Networks",
+     "GuidePoint Security LLC",
      6
     ],
     [
@@ -190,16 +190,16 @@
    "ai_x_security": 39,
    "clearance_required": 4,
    "levels": {
-    "principal": 25,
+    "principal": 26,
     "executive": 6,
-    "staff": 6,
+    "staff": 5,
     "manager": 22,
-    "senior": 44,
+    "senior": 45,
     "lead": 29,
     "director": 19,
-    "unknown": 50
+    "unknown": 49
    },
-   "salary_disclosed": 148,
+   "salary_disclosed": 149,
    "salary_median": 200000,
    "top_employers": [
     [
@@ -231,20 +231,20 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 254,
-   "ai_x_security": 30,
+   "count": 256,
+   "ai_x_security": 31,
    "clearance_required": 20,
    "levels": {
     "staff": 15,
-    "principal": 22,
-    "senior": 77,
-    "unknown": 90,
+    "principal": 23,
+    "senior": 76,
+    "unknown": 92,
     "lead": 16,
     "manager": 16,
     "executive": 5,
     "director": 13
    },
-   "salary_disclosed": 177,
+   "salary_disclosed": 178,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -256,12 +256,12 @@
      5
     ],
     [
-     "CACI International Inc",
+     "NVIDIA",
      5
     ],
     [
-     "NVIDIA",
-     4
+     "CACI International Inc",
+     5
     ],
     [
      "Bishop Fox",
@@ -276,21 +276,21 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 797,
-   "ai_x_security": 55,
-   "clearance_required": 44,
+   "count": 800,
+   "ai_x_security": 56,
+   "clearance_required": 45,
    "levels": {
-    "staff": 48,
-    "senior": 204,
-    "lead": 87,
+    "staff": 47,
+    "senior": 205,
+    "lead": 88,
     "manager": 69,
-    "unknown": 260,
+    "unknown": 263,
     "director": 55,
-    "principal": 57,
+    "principal": 56,
     "executive": 17
    },
-   "salary_disclosed": 541,
-   "salary_median": 190137,
+   "salary_disclosed": 540,
+   "salary_median": 190068,
    "top_employers": [
     [
      "Accenture",
@@ -301,52 +301,52 @@
      9
     ],
     [
+     "Humana",
+     8
+    ],
+    [
      "Walmart - Internal",
      8
     ],
     [
-     "Humana",
+     "Peraton",
      7
     ],
     [
      "NVIDIA",
-     7
-    ],
-    [
-     "Peraton",
-     7
+     6
     ]
    ]
   },
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 532,
-   "ai_x_security": 65,
-   "clearance_required": 20,
+   "count": 528,
+   "ai_x_security": 66,
+   "clearance_required": 19,
    "levels": {
-    "staff": 60,
+    "staff": 58,
     "senior": 141,
-    "principal": 52,
-    "lead": 70,
+    "principal": 51,
+    "lead": 69,
     "manager": 19,
     "unknown": 163,
     "director": 21,
     "executive": 6
    },
    "salary_disclosed": 364,
-   "salary_median": 218200,
+   "salary_median": 218400,
    "top_employers": [
     [
      "Bask Health",
      10
     ],
     [
-     "Lockheed Martin Corporation",
-     8
+     "NVIDIA",
+     9
     ],
     [
-     "NVIDIA",
+     "Lockheed Martin Corporation",
      8
     ],
     [
@@ -365,10 +365,10 @@
   }
  },
  "sources": {
-  "himalayas": 1359,
+  "himalayas": 1353,
   "greenhouse": 29,
-  "jobicy": 29,
-  "remoteok": 7,
+  "jobicy": 28,
+  "remoteok": 8,
   "ashby": 10,
   "workable": 1
  },

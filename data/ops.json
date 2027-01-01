@@ -16460,68 +16460,6 @@
   "section": "nonprofits"
  },
  {
-  "kind": "help",
-  "title": "TECH501: Lead Software/Solution Engineer",
-  "host": "JerseySTEM",
-  "url": "https://himalayas.app/companies/jerseystem/jobs/tech501-lead-software-solution-engineer",
-  "source": "jobs:himalayas",
-  "location": "Remote (United States)",
-  "mode": "remote",
-  "opens": "",
-  "deadline": "2027-01-01",
-  "deadline_note": "Posted 2026-11-02",
-  "starts": "",
-  "ends": "",
-  "cost": "",
-  "pay": "",
-  "eligibility": "",
-  "summary": "About JerseySTEM\nAll JerseySTEM roles are pro-bono (unpaid) positions. JerseySTEM is a mission-driven professional network of pro-bono contributors dedicated to improving access to STEM education and career pathways for underserved middle school girls in New Jersey.\nMembers contribute their professional skills and leverage their networks in service of the or",
-  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
-  "attribution": "Himalayas",
-  "checked": "",
-  "board_type": "",
-  "listing": "open",
-  "compensation": "volunteer",
-  "giving": "",
-  "help": [
-   "technical"
-  ],
-  "cause": "Education",
-  "time": "6 hours a week",
-  "commitment": "ongoing",
-  "need": 2,
-  "tier": 3,
-  "credit": "named credit",
-  "reach": 1,
-  "effort": "ongoing",
-  "tags": [],
-  "id": "3d3a9a416065e18c",
-  "standing": 33,
-  "standing_parts": {
-   "prestige": 10,
-   "credit": 14,
-   "reach": 4,
-   "fit": 0,
-   "ease": 5
-  },
-  "why": [
-   "credit: named credit"
-  ],
-  "flags": [
-   "closing-soon",
-   "new-today"
-  ],
-  "first_seen": "2027-01-01T03:12:14+00:00",
-  "match": 53,
-  "match_parts": {
-   "skills": 18,
-   "need": 20,
-   "can start": 15,
-   "close to home": 0
-  },
-  "section": "nonprofits"
- },
- {
   "kind": "paid",
   "title": "Member of Technical Staff, Cortex Lab (applied AI research)",
   "host": "micro1",

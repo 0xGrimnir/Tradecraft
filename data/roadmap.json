@@ -817,18 +817,18 @@
    "manager"
   ]
  },
- "total": 1435,
+ "total": 1429,
  "verdicts": {
-  "unclear": 298,
-  "build-toward": 761,
-  "apply-now": 211,
+  "unclear": 296,
+  "build-toward": 755,
+  "apply-now": 213,
   "apply-and-close": 137,
   "not-your-road": 28
  },
- "step_up_total": 496,
+ "step_up_total": 491,
  "step_up_verdicts": {
-  "build-toward": 287,
-  "unclear": 97,
+  "build-toward": 284,
+  "unclear": 95,
   "apply-now": 62,
   "apply-and-close": 42,
   "not-your-road": 8
@@ -838,15 +838,15 @@
    "id": "applied-ai",
    "label": "Applied AI and AI engineering",
    "headline": "Security engineer who builds AI tooling: primary AI SME for an MSSP's security services department, fluent in Python and PowerShell",
-   "count": 137,
+   "count": 133,
    "apply_now": 14,
    "apply_and_close": 9,
    "median_pay": 235000,
    "employers": [
     "Reddit",
     "OpenAI",
-    "SentinelOne",
-    "Crowdstrike"
+    "Crowdstrike",
+    "Anthropic"
    ],
    "titles": [
     "AI Architect",
@@ -859,19 +859,19 @@
    "id": "architecture",
    "label": "Security engineering and architecture",
    "headline": "Principal security practitioner with incident response and red team depth, who builds and ships security tooling",
-   "count": 130,
-   "apply_now": 14,
+   "count": 128,
+   "apply_now": 13,
    "apply_and_close": 7,
    "median_pay": 220000,
    "employers": [
     "Datavant",
-    "NVIDIA",
     "Anthropic",
-    "Peraton"
+    "Peraton",
+    "Zeta Global"
    ],
    "titles": [
-    "Staff Security Engineer",
     "Principal Security Engineer",
+    "Staff Security Engineer",
     "Security Architect",
     "Staff Product Security Engineer"
    ]
@@ -880,10 +880,10 @@
    "id": "detection",
    "label": "Detection and security operations",
    "headline": "Security operations and EDR specialist: SentinelOne SME at MSSP scale, with incident response and threat hunting depth",
-   "count": 41,
+   "count": 40,
    "apply_now": 9,
    "apply_and_close": 10,
-   "median_pay": 203125,
+   "median_pay": 205000,
    "employers": [
     "Agile Defense",
     "At-Bay #2",
@@ -922,15 +922,15 @@
    "id": "other",
    "label": "Other security roles",
    "headline": "Principal cybersecurity analyst: DFIR, threat hunting, red team and AI, 15 years in security",
-   "count": 29,
-   "apply_now": 3,
+   "count": 30,
+   "apply_now": 4,
    "apply_and_close": 7,
    "median_pay": 220000,
    "employers": [
     "Walmart - Internal",
+    "AGCO",
     "American Express Company",
-    "Purple Squirrel Enterprises",
-    "Thrivent Financial for Lutherans"
+    "Purple Squirrel Enterprises"
    ],
    "titles": [
     "Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation",
@@ -964,10 +964,10 @@
    "id": "leadership",
    "label": "Security leadership",
    "headline": "Principal security practitioner and DFIR lead who mentors analysts and serves as an MSSP's AI subject-matter expert",
-   "count": 30,
+   "count": 31,
    "apply_now": 1,
    "apply_and_close": 3,
-   "median_pay": 175000,
+   "median_pay": 172500,
    "employers": [
     "Accenture",
     "IREN",
@@ -1073,13 +1073,13 @@
    "effort": "medium",
    "time": "Two to four months",
    "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof.",
-   "jobs": 328,
+   "jobs": 329,
    "step_up": 119,
-   "unlocks": 85,
+   "unlocks": 84,
    "unlocks_step_up": 28,
-   "value": 55.8,
+   "value": 55.4,
    "focus_value": 32.5,
-   "unlocks_outside": 58
+   "unlocks_outside": 57
   },
   {
    "id": "ml-foundations",
@@ -1087,13 +1087,13 @@
    "effort": "medium",
    "time": "Three to six months",
    "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats.",
-   "jobs": 223,
-   "step_up": 90,
-   "unlocks": 70,
-   "unlocks_step_up": 28,
-   "value": 46.0,
+   "jobs": 221,
+   "step_up": 89,
+   "unlocks": 69,
+   "unlocks_step_up": 27,
+   "value": 45.5,
    "focus_value": 25.5,
-   "unlocks_outside": 48
+   "unlocks_outside": 47
   },
   {
    "id": "appsec",
@@ -1101,13 +1101,13 @@
    "effort": "medium",
    "time": "Three to six months",
    "steps": "A different specialty from yours. Worth it only if product-security roles appeal; otherwise skip these postings.",
-   "jobs": 236,
-   "step_up": 75,
-   "unlocks": 54,
-   "unlocks_step_up": 17,
-   "value": 31.6,
+   "jobs": 239,
+   "step_up": 76,
+   "unlocks": 55,
+   "unlocks_step_up": 18,
+   "value": 32.2,
    "focus_value": 15.0,
-   "unlocks_outside": 41
+   "unlocks_outside": 42
   },
   {
    "id": "cissp",
@@ -1138,27 +1138,13 @@
    "unlocks_outside": 20
   },
   {
-   "id": "giac",
-   "title": "Earn a GIAC certification (GCFA or GCIH first)",
-   "effort": "medium",
-   "time": "Two to four months",
-   "steps": "GIAC is what DFIR and IR postings name most. GCFA matches your work directly. GIAC sells the exam without the SANS course; with your background, self-study for the exam alone is realistic. Check current prices; employers often pay.",
-   "jobs": 38,
-   "step_up": 13,
-   "unlocks": 11,
-   "unlocks_step_up": 4,
-   "value": 8.4,
-   "focus_value": 6.0,
-   "unlocks_outside": 6
-  },
-  {
    "id": "budget",
    "title": "Own a budget line",
    "effort": "medium",
    "time": "A budget cycle",
    "steps": "Ask to own the budget or vendor relationship for one tool or service (a forensic tool, an AI platform). One owned line is enough to answer the question in an interview.",
-   "jobs": 29,
-   "step_up": 10,
+   "jobs": 30,
+   "step_up": 11,
    "unlocks": 8,
    "unlocks_step_up": 3,
    "value": 7.5,
@@ -1166,13 +1152,27 @@
    "unlocks_outside": 3
   },
   {
+   "id": "giac",
+   "title": "Earn a GIAC certification (GCFA or GCIH first)",
+   "effort": "medium",
+   "time": "Two to four months",
+   "steps": "GIAC is what DFIR and IR postings name most. GCFA matches your work directly. GIAC sells the exam without the SANS course; with your background, self-study for the exam alone is realistic. Check current prices; employers often pay.",
+   "jobs": 36,
+   "step_up": 13,
+   "unlocks": 10,
+   "unlocks_step_up": 4,
+   "value": 7.4,
+   "focus_value": 5.0,
+   "unlocks_outside": 6
+  },
+  {
    "id": "iac",
    "title": "Learn infrastructure as code",
    "effort": "medium",
    "time": "One to two months",
    "steps": "Terraform basics. Mostly needed for security engineering and architecture postings, less for IR and intel.",
-   "jobs": 68,
-   "step_up": 23,
+   "jobs": 66,
+   "step_up": 21,
    "unlocks": 8,
    "unlocks_step_up": 5,
    "value": 5.0,
@@ -1211,15 +1211,15 @@
  "top_gaps": [
   {
    "label": "Machine learning (model training, PyTorch and the like)",
-   "jobs": 90
+   "jobs": 89
   },
   {
    "label": "Cloud security",
-   "jobs": 80
+   "jobs": 81
   },
   {
    "label": "Application and product security",
-   "jobs": 75
+   "jobs": 76
   },
   {
    "label": "Compliance frameworks (ISO 27001, SOC 2, 800-53, PCI)",
@@ -1227,49 +1227,49 @@
   },
   {
    "label": "AWS",
-   "jobs": 66
-  },
-  {
-   "label": "Kubernetes and containers",
-   "jobs": 40
+   "jobs": 65
   },
   {
    "label": "Vulnerability management",
    "jobs": 39
   },
   {
+   "label": "Kubernetes and containers",
+   "jobs": 38
+  },
+  {
    "label": "Securing AI systems (prompt injection, model and agent security)",
-   "jobs": 37
+   "jobs": 36
   },
   {
    "label": "CISSP",
    "jobs": 31
   },
   {
-   "label": "AI governance frameworks (NIST AI RMF, EU AI Act)",
+   "label": "FedRAMP, CMMC or federal frameworks",
    "jobs": 31
   }
  ],
  "framing": [
   {
-   "label": "Identity security and IAM",
-   "jobs": 78
-  },
-  {
    "label": "Security frameworks (NIST CSF, 800-61)",
-   "jobs": 75
+   "jobs": 76
   },
   {
-   "label": "Executive and board communication",
-   "jobs": 46
+   "label": "Identity security and IAM",
+   "jobs": 76
   },
   {
    "label": "Network security",
-   "jobs": 46
+   "jobs": 47
+  },
+  {
+   "label": "Executive and board communication",
+   "jobs": 45
   },
   {
    "label": "Program and project management",
-   "jobs": 39
+   "jobs": 40
   },
   {
    "label": "Threat modeling",
@@ -1325,7 +1325,7 @@
     },
     {
      "title": "Show vulnerability management experience",
-     "why": "It comes up as a required gap in 131 of today's postings.",
+     "why": "It comes up as a required gap in 130 of today's postings.",
      "steps": "If you've run vulnerability triage or KEV-driven response for clients, say so. NemesIIS (an IIS vulnerability triage tool) is a concrete example to cite."
     }
    ]
@@ -1335,12 +1335,12 @@
    "items": [
     {
      "title": "Build AWS security depth",
-     "why": "Closing it moves 28 step-up postings (and 85 in all) from 'build toward' to apply-ready, and it is a gap in 328 today.",
+     "why": "Closing it moves 28 step-up postings (and 84 in all) from 'build toward' to apply-ready, and it is a gap in 329 today.",
      "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof."
     },
     {
      "title": "Outside your focus lanes: learn machine learning foundations",
-     "why": "It would open 48 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
+     "why": "It would open 47 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
      "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats."
     },
     {
@@ -1354,6 +1354,6 @@
    ]
   }
  ],
- "parsed": 1204,
+ "parsed": 1202,
  "reviewed": false
 }

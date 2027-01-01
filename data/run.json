@@ -1,15 +1,15 @@
 {
- "ran_at": "2027-01-01T11:25:35+00:00",
+ "ran_at": "2027-01-01T18:12:02+00:00",
  "jobs": {
-  "fetched": 18284,
-  "in_scope": 4379,
-  "unique": 1435,
+  "fetched": 18292,
+  "in_scope": 4398,
+  "unique": 1429,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12427",
+   "himalayas": "ok 12414",
    "remotive": "ok 396",
-   "jobicy": "ok 1014",
+   "jobicy": "ok 1035",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 736",
@@ -40,33 +40,33 @@
    "greenhouse:bishopfox": "ok 9",
    "greenhouse:specterops": "ok 3",
    "adzuna (board seats)": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas (board seats)": "ok 299",
+   "himalayas (board seats)": "ok 298",
    "remotive (board seats)": "ok 72",
    "jooble (board seats)": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
-   "himalayas (nonprofit help)": "ok 47",
+   "himalayas (nonprofit help)": "ok 43",
    "jooble (nonprofit help)": "skipped: jooble: no JOOBLE_API_KEY (optional source)"
   },
   "roadmap": {
    "verdicts": {
-    "unclear": 298,
-    "build-toward": 761,
-    "apply-now": 211,
+    "unclear": 296,
+    "build-toward": 755,
+    "apply-now": 213,
     "apply-and-close": 137,
     "not-your-road": 28
    },
    "step_up_verdicts": {
-    "build-toward": 287,
-    "unclear": 97,
+    "build-toward": 284,
+    "unclear": 95,
     "apply-now": 62,
     "apply-and-close": 42,
     "not-your-road": 8
    },
-   "parsed": 1204
+   "parsed": 1202
   }
  },
  "ops": {
-  "kept": 330,
-  "fetched": 627,
+  "kept": 329,
+  "fetched": 624,
   "sources": {
    "sec-deadlines": "ok 47",
    "ai-deadlines": "ok 0",
@@ -80,7 +80,7 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 125",
-   "job-feeds (teaching, advisory)": "ok 390"
+   "job-feeds (teaching, advisory)": "ok 387"
   },
   "curated_problems": [],
   "boards": {
@@ -90,10 +90,10 @@
    "last_swept": "2027-01-01"
   },
   "nonprofits": {
-   "open_roles": 9,
+   "open_roles": 8,
    "programs": 6,
    "board_seats": 24,
-   "from_job_feeds": 5
+   "from_job_feeds": 4
   }
  },
  "doctoral": {
