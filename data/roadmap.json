@@ -817,19 +817,19 @@
    "manager"
   ]
  },
- "total": 1436,
+ "total": 1437,
  "verdicts": {
   "unclear": 299,
-  "build-toward": 761,
+  "build-toward": 762,
   "apply-now": 211,
   "apply-and-close": 138,
   "not-your-road": 27
  },
- "step_up_total": 489,
+ "step_up_total": 490,
  "step_up_verdicts": {
   "build-toward": 283,
   "unclear": 95,
-  "apply-now": 61,
+  "apply-now": 62,
   "apply-and-close": 42,
   "not-your-road": 8
  },
@@ -838,10 +838,10 @@
    "id": "applied-ai",
    "label": "Applied AI and AI engineering",
    "headline": "Security engineer who builds AI tooling: primary AI SME for an MSSP's security services department, fluent in Python and PowerShell",
-   "count": 134,
-   "apply_now": 14,
+   "count": 135,
+   "apply_now": 15,
    "apply_and_close": 9,
-   "median_pay": 235000,
+   "median_pay": 237500,
    "employers": [
     "Reddit",
     "OpenAI",
@@ -1073,12 +1073,12 @@
    "effort": "medium",
    "time": "Two to four months",
    "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof.",
-   "jobs": 329,
+   "jobs": 331,
    "step_up": 118,
-   "unlocks": 85,
+   "unlocks": 86,
    "unlocks_step_up": 28,
-   "value": 55.8,
-   "focus_value": 32.5,
+   "value": 56.8,
+   "focus_value": 33.5,
    "unlocks_outside": 58
   },
   {
@@ -1089,11 +1089,11 @@
    "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats.",
    "jobs": 218,
    "step_up": 86,
-   "unlocks": 70,
+   "unlocks": 69,
    "unlocks_step_up": 28,
-   "value": 46.0,
+   "value": 45.6,
    "focus_value": 25.5,
-   "unlocks_outside": 48
+   "unlocks_outside": 47
   },
   {
    "id": "appsec",
@@ -1185,7 +1185,7 @@
    "effort": "medium",
    "time": "One to two months",
    "steps": "Terraform basics. Mostly needed for security engineering and architecture postings, less for IR and intel.",
-   "jobs": 65,
+   "jobs": 66,
    "step_up": 22,
    "unlocks": 7,
    "unlocks_step_up": 4,
@@ -1325,7 +1325,7 @@
     },
     {
      "title": "Show vulnerability management experience",
-     "why": "It comes up as a required gap in 131 of today's postings.",
+     "why": "It comes up as a required gap in 132 of today's postings.",
      "steps": "If you've run vulnerability triage or KEV-driven response for clients, say so. NemesIIS (an IIS vulnerability triage tool) is a concrete example to cite."
     }
    ]
@@ -1335,12 +1335,12 @@
    "items": [
     {
      "title": "Build AWS security depth",
-     "why": "Closing it moves 28 step-up postings (and 85 in all) from 'build toward' to apply-ready, and it is a gap in 329 today.",
+     "why": "Closing it moves 28 step-up postings (and 86 in all) from 'build toward' to apply-ready, and it is a gap in 331 today.",
      "steps": "Your cloud record is Azure and Microsoft 365. Learn AWS logging and incident response (CloudTrail, GuardDuty, IAM) in a personal account, then sit AWS's security specialty exam. Writing up one cloud incident-response lab on GitHub doubles as proof."
     },
     {
      "title": "Outside your focus lanes: learn machine learning foundations",
-     "why": "It would open 48 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
+     "why": "It would open 47 more postings, mostly outside the lanes you weight highest. Worth it only if that work appeals to you.",
      "steps": "Applied AI and AI security research roles expect you to know how models are trained and evaluated. A structured course plus one hands-on project (fine-tune a small model, then attack it) covers it. Only needed if you want the more ML-heavy AI security seats."
     },
     {
@@ -1354,6 +1354,6 @@
    ]
   }
  ],
- "parsed": 1206,
+ "parsed": 1208,
  "reviewed": false
 }

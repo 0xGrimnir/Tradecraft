@@ -1,13 +1,13 @@
 {
- "ran_at": "2027-01-01T03:12:14+00:00",
+ "ran_at": "2027-01-01T03:38:20+00:00",
  "jobs": {
-  "fetched": 18263,
-  "in_scope": 4374,
-  "unique": 1436,
+  "fetched": 18262,
+  "in_scope": 4373,
+  "unique": 1437,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12408",
+   "himalayas": "ok 12407",
    "remotive": "ok 396",
    "jobicy": "ok 1011",
    "remoteok": "ok 100",
@@ -49,7 +49,7 @@
   "roadmap": {
    "verdicts": {
     "unclear": 299,
-    "build-toward": 761,
+    "build-toward": 762,
     "apply-now": 211,
     "apply-and-close": 138,
     "not-your-road": 27
@@ -57,16 +57,16 @@
    "step_up_verdicts": {
     "build-toward": 283,
     "unclear": 95,
-    "apply-now": 61,
+    "apply-now": 62,
     "apply-and-close": 42,
     "not-your-road": 8
    },
-   "parsed": 1206
+   "parsed": 1208
   }
  },
  "ops": {
   "kept": 311,
-  "fetched": 611,
+  "fetched": 610,
   "sources": {
    "sec-deadlines": "ok 47",
    "ai-deadlines": "ok 0",
@@ -80,7 +80,7 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 104",
-   "job-feeds (teaching, advisory)": "ok 396"
+   "job-feeds (teaching, advisory)": "ok 395"
   },
   "curated_problems": [],
   "boards": {
