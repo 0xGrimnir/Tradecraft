@@ -1,0 +1,147 @@
+{
+ "date": "2027-01-01",
+ "headline": "11 open seats and 10 resources were added and none were removed, but this sweep was only partly completed because the 21 older entries could not be opened on their own pages. The nearest dates are two job-feed expiries, January 4 and January 7, and the nearest confirmed deadline is EuroSys 2027 on January 15.",
+ "findings": [
+  {
+   "text": "Two job-feed seats expire within seven days. The Elessar Systems board of advisors seat, posted under Q2IMPACT, offers equity for advising a defense AI company and expires on January 4. The dates come from the feed and were not confirmed on the company's own page.",
+   "url": "https://himalayas.app/companies/q2impact/jobs/member-board-of-advisors"
+  },
+  {
+   "text": "The JCTM Coast Guard advisory board posting expires on January 7 in the feed. It pays by the hour, covers several part-time openings and depends on a contract award, so it reads more like contract consulting than a board seat.",
+   "url": "https://himalayas.app/companies/jctm/jobs/senior-advisory-board-member-uscg-fd-i"
+  },
+  {
+   "text": "The IRS is taking applications for its Electronic Tax Administration Advisory Committee until January 31, 2027, and the notice names cybersecurity and information security among the backgrounds it wants. The seat is unpaid, travel is reimbursed, and applicants go through tax and FBI checks.",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations"
+  },
+  {
+   "text": "IDFC 2027 is recruiting program committee reviewers in digital forensics, cybersecurity and AI security. The page gives no closing date and does not say whether reviewing is fully remote.",
+   "url": "https://idfc-conference.org/cf-reviewers.php"
+  },
+  {
+   "text": "Atlas Assistance Dogs lists a remote board seat for a technology and data security director. The listing dates from January 2026 and the organization's own board page could not be read, so its status needs confirming.",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/bfd08f2c61f24b6f9a5bc11cc0428e88-technology-data-security-director-volunteer-board-role-atlas-assistance-dogs-bellevue"
+  },
+  {
+   "text": "The TechStarsGroup technical advisory posting in the job feed is a recruiter's listing for an unnamed healthcare startup. Nothing in the posting connects it to the Techstars accelerator.",
+   "url": "https://himalayas.app/companies/techstarsgroup/jobs/board-member-technical-advisory"
+  },
+  {
+   "text": "The web tools would not open addresses taken from the saved list without an approval, so the 21 older entries keep their earlier checked dates. WeVote's terms and its February 21 deadline were confirmed on BoardSeek only. The 100-call web limit was also reached before VolunteerMatch, Catchafire, Indeed, LinkedIn and the Indiana statewide boards could be read, and the Idealist pages were stored copies of unknown date.",
+   "url": "https://boardseek.com/board-seats/board-member-501-c-3-wevote"
+  }
+ ],
+ "added": [
+  {
+   "title": "Internal Revenue Service: Electronic Tax Administration Advisory Committee member",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations"
+  },
+  {
+   "title": "IDFC 2027: technical program committee reviewer",
+   "url": "https://idfc-conference.org/cf-reviewers.php"
+  },
+  {
+   "title": "Atlas Assistance Dogs: technology and data security director (board seat)",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/bfd08f2c61f24b6f9a5bc11cc0428e88-technology-data-security-director-volunteer-board-role-atlas-assistance-dogs-bellevue"
+  },
+  {
+   "title": "Women of Color on the Move: chief information security officer (board seat)",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/7ce460073b66414787711e337a81946f-chief-information-security-officer-ciso-board-member-three-year-term-remote-2026-2028-women-of-color-on-the-move-sacramento"
+  },
+  {
+   "title": "Protect Us Kids Foundation: board member, academic outreach, training and development",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/a41289dadceb44b88f973ff47fd75bb1-board-member-academic-outreach-training-and-development-protect-us-kids-foundation-washington"
+  },
+  {
+   "title": "EuroSys 2027: artifact evaluation committee member",
+   "url": "https://sysartifacts.github.io/eurosys2027/aec-call"
+  },
+  {
+   "title": "Rooted Futures Lab: board member",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/babca964943a4faeb984c70a510a6fee-board-of-directors-member-rooted-future-lab-claymont"
+  },
+  {
+   "title": "Young Authors Alliance: founding board director",
+   "url": "https://boardseek.com/board-seats/founding-board-director-youth-literacy-and-creative-writing"
+  },
+  {
+   "title": "The Premier Foundation: board member, governance and strategic oversight",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/84f1660dc78c4c848cb12e29b25afd0f-board-member-governance-strategic-oversight-remote-friendly-the-premier-foundation-inc-broomfield"
+  },
+  {
+   "title": "Sow America: board member, including secretary and treasurer",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/66c4030ca844498ba38c3e6d645adf8c-board-members-six-seats-open-including-secretary-and-treasurer-sow-america-inc-ft-walton-bch"
+  },
+  {
+   "title": "The Activism Network: board member",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/c7054b3bd2924d948aed4c429c85177b-volunteer-opportunity-board-member-the-activism-network-clare"
+  },
+  {
+   "title": "Indianapolis Community Land Trust: board and committee interest form",
+   "url": "https://www.indyclt.org/volunteer"
+  },
+  {
+   "title": "Indiana Pride of Color: working board of directors",
+   "url": "https://www.inpoc.org/BOARD"
+  },
+  {
+   "title": "City of Indianapolis: boards and commissions vacancies",
+   "url": "https://indianapolis.granicus.com/boards/w/f4a1ea9c05a8da69/vacancies"
+  },
+  {
+   "title": "National Institute of Standards and Technology: Information Security and Privacy Advisory Board nominations",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14585.htm"
+  },
+  {
+   "title": "National Institute of Standards and Technology: National Artificial Intelligence Advisory Committee nominations",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14585.htm"
+  },
+  {
+   "title": "FIRST: Cyber Threat Intelligence Conference program committee",
+   "url": "https://www.first.org/conference/firstcti27/program-committee"
+  },
+  {
+   "title": "ISSA International: volunteer committees",
+   "url": "https://www.members.issa.org/page/ISSAInternationalCommittees"
+  },
+  {
+   "title": "PMI Central Indiana Chapter: board of directors",
+   "url": "https://pmicic.org/elections"
+  },
+  {
+   "title": "OpenID Foundation: community representative on the board",
+   "url": "https://openid.net/announcing-the-2027-openid-foundation-community-representatives-election/"
+  },
+  {
+   "title": "OpenInfra Foundation: individual member director",
+   "url": "https://openinfra.org/election/2027-individual-director-election/"
+  }
+ ],
+ "removed": [],
+ "next_deadlines": [
+  {
+   "title": "Member, Board of Advisors (Elessar Systems, posted by Q2IMPACT; feed expiry)",
+   "date": "2027-01-04"
+  },
+  {
+   "title": "Senior Advisory Board Member - USCG FD&I (JCTM; feed expiry)",
+   "date": "2027-01-07"
+  },
+  {
+   "title": "EuroSys 2027: artifact evaluation committee member",
+   "date": "2027-01-15"
+  },
+  {
+   "title": "Internal Revenue Service: Electronic Tax Administration Advisory Committee member",
+   "date": "2027-01-31"
+  },
+  {
+   "title": "Young Authors Alliance: founding board director",
+   "date": "2027-01-31"
+  },
+  {
+   "title": "WeVote: board member, 501(c)(3)",
+   "date": "2027-02-21"
+  }
+ ]
+}

@@ -7,6 +7,19 @@
 # Seats also carry `compensation` (paid, equity or volunteer), `giving` (any
 # donation or fundraising expected of members) and `eligibility`.
 # A daily scheduled task keeps this file current and writes data/boards_brief.json.
+#
+# Left out, 2027-01-01:
+# - Closed: Tor Project, KC7 Foundation, Flipping Beaver, Outdoor Mindset, SEARCH Foundation, GTIA.
+# - Residency or in-person outside Indiana: The Social Creatures (New York), TINFA (Washington State),
+#   Imagine Black (Oregon), Montana state boards, D.C. Homeland Security Commission, Area Maritime
+#   Security Committee San Diego, Arizona insurance startup, and seats in Ireland, Canada and Australia.
+# - Payment for the seat: NTARI requires a $15 monthly membership.
+# - Religious: Yeshua's Arm. Christlike Agro-Tourism (Idealist) was screened out by its name.
+# - Requirements that do not fit: Impact 100 Indianapolis (recruits women, $1,000 gift), Institute for
+#   Democratic Discourse (academic leaders), CDC Advisory Committee to the Director (public health).
+# - Not confirmed, may be reconsidered: Citizens for Global Solutions assistant treasurer (start date
+#   passed in April 2026), American Society of Community Benefits (listing gives two different
+#   missions), FounderSupport and Qtonic Quantum advisory seats (no organization page was read).
 
 # ---------------------------------------------------------------- open seats
 
@@ -61,6 +74,266 @@ reach = 2
 effort = "ongoing"
 tags = ["governance"]
 
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "seat"
+title = "Internal Revenue Service: Electronic Tax Administration Advisory Committee member"
+host = "Internal Revenue Service"
+url = "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations"
+location = "United States (meeting format not stated; travel is reimbursed)"
+deadline = "2027-01-31"
+deadline_note = "Applications must be received on or before January 31, 2027, according to the Federal Register notice."
+compensation = "volunteer"
+eligibility = "Experience in an area such as cybersecurity and information security, tax software or state tax administration. Applicants go through fingerprinting, a tax check, an FBI criminal check and a practitioner check."
+summary = "Federal advisory committee on electronic tax filing that names cybersecurity and information security among the backgrounds it wants. Terms are three years, and the committee reports to Congress by June 30 each year."
+action = "Send the application form from irs.gov/etaac, a resume and a one- or two-page statement of skills to PublicLiaison@irs.gov."
+commitment = "ongoing"
+checked = "2027-01-01"
+tier = 1
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["security", "policy", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "seat"
+title = "IDFC 2027: technical program committee reviewer"
+host = "IDFC 2027"
+url = "https://idfc-conference.org/cf-reviewers.php"
+location = "Reviewing location not stated; the conference is in Porto, Portugal, September 6 to 8, 2027"
+deadline_note = "No closing date is given on the call for reviewers."
+eligibility = "Researchers and practitioners with expertise in digital forensics, cybersecurity, AI security or applied AI."
+summary = "Reviewer seat on the technical program committee of a digital forensics conference. The page describes the load as typically a few papers per round and does not say whether reviewers must travel."
+action = "Ask whether reviewing is fully remote, then complete the reviewer form with a profile link and areas of expertise."
+commitment = "project"
+checked = "2027-01-01"
+tier = 2
+credit = "title"
+reach = 2
+effort = "days"
+tags = ["dfir", "security", "ai"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "Atlas Assistance Dogs: technology and data security director (board seat)"
+host = "Atlas Assistance Dogs"
+cause = "Environment and animals"
+time = "About 15 hours a month"
+commitment = "ongoing"
+url = "https://www.idealist.org/en/volunteer-opportunity/bfd08f2c61f24b6f9a5bc11cc0428e88-technology-data-security-director-volunteer-board-role-atlas-assistance-dogs-bellevue"
+location = "Remote (United States)"
+mode = "remote"
+deadline_note = "No deadline given. The listing was published on January 11, 2026, and the organization's own board page could not be read, so confirm the seat is still open."
+compensation = "volunteer"
+eligibility = "Based in the United States, with experience in IT governance, cybersecurity, data privacy or technology risk. A background check is required."
+summary = "Board seat responsible for technology and data security at an assistance-dog nonprofit. The term is three years and renewable, with monthly virtual board meetings and quarterly longer meetings."
+action = "Confirm the seat is open and ask about any giving expectation, then apply through atlasdog.org/join-our-board-of-directors."
+checked = "2027-01-01"
+tier = 2
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "Women of Color on the Move: chief information security officer (board seat)"
+host = "Women of Color on the Move"
+cause = "Civic and human rights"
+time = "A few hours a week"
+commitment = "ongoing"
+url = "https://www.idealist.org/en/volunteer-opportunity/7ce460073b66414787711e337a81946f-chief-information-security-officer-ciso-board-member-three-year-term-remote-2026-2028-women-of-color-on-the-move-sacramento"
+location = "Remote"
+mode = "remote"
+deadline_note = "Applications are reviewed on a rolling basis. The listing was published on February 11, 2026, and the organization's own site was not read, so confirm the seat is still open."
+compensation = "volunteer"
+eligibility = "Bachelor's degree in cybersecurity, IT or a related field, CISSP, CISM or an equivalent, and a background check. The listing also asks for proof of active bar licensure, which looks like an error for this role."
+summary = "Three-year board seat covering 2026 to 2028 with responsibility for information security and cyber risk."
+action = "Ask whether the seat is still open, whether the bar licensure line applies and whether members are expected to give, then apply through the Idealist form."
+checked = "2027-01-01"
+tier = 2
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "Protect Us Kids Foundation: board member, academic outreach, training and development"
+host = "Protect Us Kids Foundation"
+cause = "Children and youth"
+time = "About 8 to 10 hours a month, plus a monthly board meeting"
+commitment = "ongoing"
+url = "https://www.idealist.org/en/volunteer-opportunity/a41289dadceb44b88f973ff47fd75bb1-board-member-academic-outreach-training-and-development-protect-us-kids-foundation-washington"
+location = "Remote"
+mode = "remote"
+deadline_note = "No deadline given. The organization's own site was not read."
+compensation = "volunteer"
+giving = "An annual member contribution and active fundraising are required. The amount is not stated."
+eligibility = "Age 21 or older, with a background check and proven leadership of academic outreach, curriculum or training programs. Cybersecurity or online-safety education experience is highly desirable."
+summary = "Board seat leading training and academic partnerships at a children's online-safety nonprofit."
+action = "Ask what the annual contribution is before applying through the Idealist form."
+checked = "2027-01-01"
+tier = 2
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "seat"
+title = "EuroSys 2027: artifact evaluation committee member"
+host = "EuroSys 2027"
+url = "https://sysartifacts.github.io/eurosys2027/aec-call"
+location = "Online"
+mode = "remote"
+deadline = "2027-01-15"
+deadline_note = "Self-nominations close January 15, 2027, anywhere on Earth. The form may close earlier."
+eligibility = "Work in computer systems research, such as operating systems, storage, distributed systems or cloud. The call says early-career researchers are especially suitable."
+summary = "Evaluators install and test the software behind accepted papers. The load is about two artifacts at roughly five hours each, and all discussion is online."
+action = "Complete the self-nomination form linked from the call."
+time = "About 10 hours in total"
+commitment = "project"
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 1
+effort = "days"
+tags = []
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "Rooted Futures Lab: board member"
+host = "Rooted Futures Lab"
+cause = "Environment and animals"
+time = "Up to 10 hours a month"
+commitment = "ongoing"
+url = "https://www.idealist.org/en/volunteer-opportunity/babca964943a4faeb984c70a510a6fee-board-of-directors-member-rooted-future-lab-claymont"
+location = "Remote (United States)"
+mode = "remote"
+deadline_note = "No deadline given. The listing was published on March 7, 2026, and the organization's own site was not read."
+giving = "Every member makes an annual contribution in line with their capacity. No amount is stated."
+eligibility = "Expertise in at least one of donor connections, startups, fundraising, financial management, or legal and risk."
+summary = "Two-year board seat at a nonprofit that works on environmental justice in technology through education and research."
+action = "Confirm the seat is still open, then apply through the form linked from Idealist."
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "Young Authors Alliance: founding board director"
+host = "Young Authors Alliance"
+cause = "Education"
+time = "About 2 to 4 hours a quarter"
+commitment = "ongoing"
+url = "https://boardseek.com/board-seats/founding-board-director-youth-literacy-and-creative-writing"
+location = "Remote"
+mode = "remote"
+deadline = "2027-01-31"
+deadline_note = "Applications are taken on BoardSeek through January 31, 2027. The organization's own site was not read, and it is still preparing its 501(c)(3) application."
+compensation = "volunteer"
+giving = "$250 a year, donated, raised or both."
+eligibility = "First-time directors are welcome. Risk management, finance, legal and governance are among the skills sought."
+summary = "Founding director seat at a youth-led creative-writing program for ages 12 to 17. Meetings are quarterly and the term is two years, renewable."
+action = "Ask about directors' liability insurance and the 501(c)(3) timeline before applying with a free BoardSeek account."
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "The Premier Foundation: board member, governance and strategic oversight"
+host = "The Premier Foundation"
+cause = "Housing and poverty"
+time = "Quarterly meetings and occasional committee work"
+commitment = "ongoing"
+url = "https://www.idealist.org/en/volunteer-opportunity/84f1660dc78c4c848cb12e29b25afd0f-board-member-governance-strategic-oversight-remote-friendly-the-premier-foundation-inc-broomfield"
+location = "Remote"
+mode = "remote"
+deadline_note = "No deadline given. The listing was published on February 11, 2026 with five openings, and the organization's own site was not read."
+compensation = "volunteer"
+eligibility = "A background check and orientation are required. Finance, governance, fundraising and strategy skills are mentioned."
+summary = "Two-year board seat at a housing-stabilization nonprofit associated with Broomfield, Colorado."
+action = "Confirm the seats are still open and ask about any giving expectation, then send a statement of interest."
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "Sow America: board member, including secretary and treasurer"
+host = "Sow America"
+cause = "Education"
+time = "A few hours a week"
+commitment = "ongoing"
+url = "https://www.idealist.org/en/volunteer-opportunity/66c4030ca844498ba38c3e6d645adf8c-board-members-six-seats-open-including-secretary-and-treasurer-sow-america-inc-ft-walton-bch"
+location = "Remote (United States)"
+mode = "remote"
+deadline_note = "No deadline given. Six seats are listed, and the organization's own site was not read."
+compensation = "volunteer"
+eligibility = "Located in the United States. The listing says experience helps but is not required."
+summary = "Six board seats, including secretary and treasurer, at a nonprofit that works on agriculture, entrepreneurship and education."
+action = "Ask about any giving expectation, then send a short note naming the seat through the Idealist form."
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "The Activism Network: board member"
+host = "The Activism Network"
+cause = "Civic and human rights"
+time = "About 3 hours a week"
+commitment = "ongoing"
+url = "https://www.idealist.org/en/volunteer-opportunity/c7054b3bd2924d948aed4c429c85177b-volunteer-opportunity-board-member-the-activism-network-clare"
+location = "Remote (United States)"
+mode = "remote"
+deadline_note = "No deadline given. Two openings are listed, and the organization's own site was not read."
+compensation = "volunteer"
+eligibility = "Age 18 or older and located in the United States. Members must be active on the group's Discord server."
+summary = "Board seat at a grassroots mutual-aid network, with one evening board meeting a month. The listing says it suits students and new graduates."
+action = "Ask about any giving expectation, then apply through the Idealist form."
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["governance"]
+
 # ---------------------------------------------------------------- startup advisory
 
 [[item]]
@@ -91,7 +364,7 @@ host = "gener8tor"
 url = "https://www.gener8tor.com"
 location = "Indianapolis, IN"
 mode = "hybrid"
-deadline_note = "Rolling; cohorts run through the year"
+deadline_note = "Rolling. The mentor page at gener8tor.com/mentor takes a mentor interest form and describes a one-time two-hour session with founders."
 summary = "Accelerator mentors meet founders during each cohort; the advisory-board asks usually start there."
 action = "Offer office hours on security and AI to the next Indianapolis cohort."
 checked = "2026-12-10"
@@ -110,7 +383,8 @@ host = "Techstars"
 url = "https://www.techstars.com"
 location = "Remote and program cities"
 mode = "remote"
-deadline_note = "Rolling"
+deadline_note = "Applications are open at any time through the Global Mentor Application at mentor.techstars.com and are reviewed twice a year."
+eligibility = "No formal requirements. Mentors are unpaid and may work remotely or in person."
 summary = "Mentors are listed by program; advisory equity offers commonly come from founders met there. Security-focused programs exist."
 action = "Apply to mentor a program with AI or security startups."
 checked = "2026-12-10"
@@ -192,7 +466,7 @@ url = "https://www.leadershipindianapolis.org"
 location = "Indianapolis, IN"
 mode = "in person"
 cost = "Free to attend; optional prep workshops"
-deadline_note = "Annual event each June (2026 edition presented by AES Indiana); watch for 2027 registration"
+deadline_note = "Annual event each June. The 2026 event was held on June 16, and no 2027 date was found on January 1, 2027."
 summary = "Indianapolis's board-matching fair: local nonprofits recruiting board, committee and volunteer members in one room."
 action = "Register in spring; target nonprofits that need technology and cyber-risk oversight."
 checked = "2026-12-10"
@@ -240,6 +514,47 @@ credit = "title"
 reach = 1
 effort = "hours"
 tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "resource"
+title = "Indianapolis Community Land Trust: board and committee interest form"
+host = "Indianapolis Community Land Trust"
+url = "https://www.indyclt.org/volunteer"
+location = "Indianapolis, IN"
+mode = "in person"
+cause = "Housing and poverty"
+deadline_note = "No deadline. The page says elections and committee formation happen a couple of times a year."
+eligibility = "Membership in the land trust comes first. Income decides which category of board seat applies and does not disqualify anyone."
+summary = "Local housing nonprofit that collects leadership interest forms and contacts people when it is ready to hold board elections and form committees."
+action = "Check what membership costs, join, and submit the leadership interest form."
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["local", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "resource"
+title = "Indiana Pride of Color: working board of directors"
+host = "Indiana Pride of Color"
+url = "https://www.inpoc.org/BOARD"
+location = "Indiana"
+cause = "Civic and human rights"
+deadline_note = "The page still shows the 2026 board cycle, which closed on August 15, 2025. No later window is posted."
+eligibility = "No residency or experience rule is stated."
+summary = "Working board whose roles include a director of technology and a director of safety and security. Terms are two years, with monthly meetings and at least one committee."
+action = "Ask at hello@inpoc.org when the next board cycle opens and whether the technology role is filled."
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["local", "governance"]
 
 # ---------------------------------------------------------------- standards & program committees
 
@@ -357,6 +672,159 @@ credit = "title"
 reach = 1
 effort = "weeks"
 tags = ["security", "dfir", "ai"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "City of Indianapolis: boards and commissions vacancies"
+host = "City of Indianapolis"
+url = "https://indianapolis.granicus.com/boards/w/f4a1ea9c05a8da69/vacancies"
+location = "Indianapolis, IN"
+mode = "in person"
+deadline_note = "The page itself was not read because it refuses automated reading. The checked date is the date this entry was added. Open it by hand for current vacancies."
+summary = "The city's own list of vacancies on its boards and commissions."
+action = "Open the page by hand and look for seats that involve technology, public safety or information policy."
+checked = "2027-01-01"
+tier = 2
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["local", "governance", "policy"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "National Institute of Standards and Technology: Information Security and Privacy Advisory Board nominations"
+host = "National Institute of Standards and Technology"
+url = "https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14585.htm"
+location = "United States (meetings may be in person, hybrid or virtual)"
+deadline_note = "Nominations are accepted on an ongoing basis and considered as vacancies arise. No current vacancy is named."
+eligibility = "Specific experience with information security or privacy issues. Most non-federal members file a yearly financial disclosure."
+summary = "Federal board of 12 members and a chair that advises on information security and privacy. It meets quarterly for two to three days, terms are generally three years, and members are not paid."
+action = "Send a resume and a nomination letter to the designated federal officer named in the notice."
+checked = "2027-01-01"
+tier = 1
+credit = "title"
+reach = 3
+effort = "ongoing"
+tags = ["security", "policy", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "National Institute of Standards and Technology: National Artificial Intelligence Advisory Committee nominations"
+host = "National Institute of Standards and Technology"
+url = "https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14585.htm"
+location = "United States (meetings may be in person, hybrid or virtual)"
+deadline_note = "Nominations are accepted on an ongoing basis and considered as vacancies arise. No current vacancy is named."
+eligibility = "Broad and interdisciplinary expertise in artificial intelligence. Most non-federal members file a yearly financial disclosure."
+summary = "Federal AI advisory committee of 9 to 35 members, with a subcommittee on AI and law enforcement. It meets at least twice a year, terms are generally three years, and members are not paid."
+action = "Send a resume and a nomination letter to the designated federal officer, and say whether the law enforcement subcommittee is of interest."
+checked = "2027-01-01"
+tier = 1
+credit = "title"
+reach = 3
+effort = "ongoing"
+tags = ["ai", "policy", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "FIRST: Cyber Threat Intelligence Conference program committee"
+host = "FIRST"
+url = "https://www.first.org/conference/firstcti27/program-committee"
+location = "Committee location not stated; the 2027 conference is in Berlin"
+deadline_note = "The 2027 committee is already named. The page does not say when the next open call starts."
+eligibility = "Open to members and non-members. Selection weighs subject expertise, regional representation and earlier committee service."
+summary = "Volunteer program committee for FIRST's threat intelligence conference, filled through an open call."
+action = "Ask FIRST when the open call for the next committee starts."
+checked = "2027-01-01"
+tier = 1
+credit = "title"
+reach = 2
+effort = "weeks"
+tags = ["security", "dfir"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "ISSA International: volunteer committees"
+host = "ISSA International"
+url = "https://www.members.issa.org/page/ISSAInternationalCommittees"
+location = "Meeting format not stated"
+deadline_note = "No deadlines. The page says volunteers are always welcome and needed."
+eligibility = "The awards committee asks for members in good standing, and the fellows committee is limited to ISSA Fellows. The page does not state the rule for the others."
+summary = "Committees include ethics, elections, annual awards, apprenticeship and mentorship, and the ISSA Journal's editorial advisory board. The ethics committee meets by phone for one hour a month."
+action = "Ask which committees have openings. The editorial advisory board and the ethics committee have the clearest duties."
+checked = "2027-01-01"
+tier = 2
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "PMI Central Indiana Chapter: board of directors"
+host = "PMI Central Indiana Chapter"
+url = "https://pmicic.org/elections"
+location = "Central Indiana (meeting format not stated)"
+deadline_note = "The page says nominations are being accepted for the 2027 to 2028 term but gives no closing date in text, and that term is due to have begun. Ask whether any seat is still open."
+eligibility = "The page text does not state a membership rule. The secretary role asks for knowledge of chapter bylaws and PMI policies."
+summary = "Project-management chapter listing president, secretary, communications, professional development and member engagement seats. Most ask for 20 to 30 hours a month."
+action = "Write to election@pmicic.org and ask which seats are unfilled and whether PMI membership is required."
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["local", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "OpenID Foundation: community representative on the board"
+host = "OpenID Foundation"
+url = "https://openid.net/announcing-the-2027-openid-foundation-community-representatives-election/"
+location = "Not stated"
+deadline_note = "Nominations for 2027 closed on December 24, 2026, and results are due January 11, 2027. The next window is not posted."
+eligibility = "OpenID Foundation members in good standing may nominate themselves."
+summary = "Elected, unpaid board seats at the standards body for OpenID Connect and related digital-identity protocols."
+action = "Join the foundation and a working group before the next nomination window."
+checked = "2027-01-01"
+tier = 2
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "OpenInfra Foundation: individual member director"
+host = "OpenInfra Foundation"
+url = "https://openinfra.org/election/2027-individual-director-election/"
+location = "Remote participation is allowed"
+mode = "remote"
+deadline_note = "Nominations for 2027 closed on December 11, 2026. The next election is in January 2028."
+eligibility = "The page does not state the candidate requirements beyond application questions about nonprofit and board experience. Voters had to be individual members by July 15, 2026."
+summary = "Seven of the 21 directors are elected by individual members for one-year terms at this open-source infrastructure foundation."
+action = "Join as an individual member by mid-2027 and watch for the nomination window late in the year."
+checked = "2027-01-01"
+tier = 3
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["governance"]
 
 # ---------------------------------------------------------------- corporate (paid)
 
