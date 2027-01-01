@@ -1,15 +1,15 @@
 {
- "ran_at": "2027-01-01T03:38:20+00:00",
+ "ran_at": "2027-01-01T09:37:50+00:00",
  "jobs": {
-  "fetched": 18262,
-  "in_scope": 4373,
-  "unique": 1437,
+  "fetched": 18271,
+  "in_scope": 4375,
+  "unique": 1433,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12407",
+   "himalayas": "ok 12424",
    "remotive": "ok 396",
-   "jobicy": "ok 1011",
+   "jobicy": "ok 1004",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 736",
@@ -23,7 +23,7 @@
    "greenhouse:sentinellabs": "ok 160",
    "greenhouse:huntress": "ok 41",
    "greenhouse:expel": "ok 3",
-   "greenhouse:recordedfuture": "ok 68",
+   "greenhouse:recordedfuture": "ok 67",
    "greenhouse:coalition": "ok 31",
    "greenhouse:atbay": "ok 2",
    "greenhouse:tines": "ok 28",
@@ -43,30 +43,30 @@
    "himalayas (board seats)": "ok 299",
    "remotive (board seats)": "ok 72",
    "jooble (board seats)": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
-   "himalayas (nonprofit help)": "ok 45",
+   "himalayas (nonprofit help)": "ok 47",
    "jooble (nonprofit help)": "skipped: jooble: no JOOBLE_API_KEY (optional source)"
   },
   "roadmap": {
    "verdicts": {
-    "unclear": 299,
-    "build-toward": 762,
+    "unclear": 298,
+    "build-toward": 759,
     "apply-now": 211,
-    "apply-and-close": 138,
-    "not-your-road": 27
+    "apply-and-close": 137,
+    "not-your-road": 28
    },
    "step_up_verdicts": {
-    "build-toward": 283,
-    "unclear": 95,
+    "build-toward": 284,
+    "unclear": 97,
     "apply-now": 62,
     "apply-and-close": 42,
     "not-your-road": 8
    },
-   "parsed": 1208
+   "parsed": 1202
   }
  },
  "ops": {
-  "kept": 311,
-  "fetched": 610,
+  "kept": 312,
+  "fetched": 611,
   "sources": {
    "sec-deadlines": "ok 47",
    "ai-deadlines": "ok 0",
@@ -74,7 +74,7 @@
    "developers.events": "ok 23",
    "ctftime": "ok 15",
    "grantsgov": "ok 0",
-   "federalregister": "ok 4",
+   "federalregister": "ok 5",
    "github-advisories": "ok 10",
    "github-issues": "ok 12",
    "mastodon": "ok 0",
@@ -102,8 +102,8 @@
   "errors": 1
  },
  "adjunct": {
-  "positions": 28,
-  "postings": 26,
+  "positions": 29,
+  "postings": 27,
   "leads": 2,
   "past_deadline": 0
  }

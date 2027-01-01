@@ -4675,6 +4675,63 @@
   "section": "stage"
  },
  {
+  "kind": "comment",
+  "title": "Privacy Act; Systems of Records",
+  "host": "Treasury Department, Comptroller of the Currency",
+  "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26672/privacy-act-systems-of-records",
+  "source": "federalregister",
+  "location": "United States",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-02-03",
+  "deadline_note": "Comments close (Notice)",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "In accordance with the Privacy Act of 1974, the Department of the Treasury (\"Treasury\" or the \"Department\"), Office of the Comptroller of the Currency (OCC), proposes to modify a system of records currently titled, \"Treasury/OCC.220-. Processing, Tracking and Recordkeeping System: 914 and other Background Checks.\" The OCC proposes to modify the title to \"Treasury/OCC .220 Information About Individuals Obtained from O",
+  "action": "File a comment as the notice directs; signed comments are public and citable.",
+  "attribution": "FederalRegister.gov",
+  "checked": "",
+  "board_type": "",
+  "listing": "",
+  "compensation": "",
+  "giving": "",
+  "help": [],
+  "cause": "",
+  "time": "",
+  "commitment": "",
+  "need": 2,
+  "tier": 2,
+  "credit": "public record",
+  "reach": 2,
+  "effort": "days",
+  "tags": [
+   "policy",
+   "security"
+  ],
+  "id": "6800e5c12e872115",
+  "standing": 59,
+  "standing_parts": {
+   "prestige": 20,
+   "credit": 10,
+   "reach": 9,
+   "fit": 11,
+   "ease": 9
+  },
+  "why": [
+   "credit: public record"
+  ],
+  "flags": [
+   "new-today"
+  ],
+  "first_seen": "2027-01-01T09:37:50+00:00",
+  "match": 0,
+  "match_parts": {},
+  "section": "credit"
+ },
+ {
   "kind": "call",
   "title": "Crypto 2027: International Cryptology Conference",
   "host": "International Cryptology Conference",
