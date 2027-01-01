@@ -1,7 +1,7 @@
 {
- "ran_at": "2027-01-01T10:43:41+00:00",
+ "ran_at": "2027-01-01T11:25:35+00:00",
  "jobs": {
-  "fetched": 18274,
+  "fetched": 18284,
   "in_scope": 4379,
   "unique": 1435,
   "sources": {
@@ -9,7 +9,7 @@
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
    "himalayas": "ok 12427",
    "remotive": "ok 396",
-   "jobicy": "ok 1004",
+   "jobicy": "ok 1014",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 736",
@@ -65,8 +65,8 @@
   }
  },
  "ops": {
-  "kept": 333,
-  "fetched": 632,
+  "kept": 330,
+  "fetched": 627,
   "sources": {
    "sec-deadlines": "ok 47",
    "ai-deadlines": "ok 0",
@@ -80,7 +80,7 @@
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
    "curated": "ok 125",
-   "job-feeds (teaching, advisory)": "ok 395"
+   "job-feeds (teaching, advisory)": "ok 390"
   },
   "curated_problems": [],
   "boards": {
@@ -90,10 +90,10 @@
    "last_swept": "2027-01-01"
   },
   "nonprofits": {
-   "open_roles": 12,
+   "open_roles": 9,
    "programs": 6,
    "board_seats": 24,
-   "from_job_feeds": 8
+   "from_job_feeds": 5
   }
  },
  "doctoral": {
