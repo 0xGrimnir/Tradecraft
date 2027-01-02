@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:59:23+00:00",
+ "generated_at": "2027-01-02T11:07:43+00:00",
  "total": 1436,
  "ai_x_security": 96,
  "lanes": {
@@ -51,7 +51,7 @@
   "dfir": {
    "label": "DFIR & incident response",
    "family": "security",
-   "count": 524,
+   "count": 523,
    "ai_x_security": 20,
    "clearance_required": 20,
    "levels": {
@@ -60,11 +60,11 @@
     "principal": 42,
     "lead": 47,
     "unknown": 167,
-    "senior": 136,
+    "senior": 135,
     "director": 35,
     "executive": 8
    },
-   "salary_disclosed": 356,
+   "salary_disclosed": 355,
    "salary_median": 185000,
    "top_employers": [
     [
@@ -96,7 +96,7 @@
   "detection": {
    "label": "Detection & security operations",
    "family": "security",
-   "count": 378,
+   "count": 377,
    "ai_x_security": 27,
    "clearance_required": 13,
    "levels": {
@@ -104,13 +104,13 @@
     "principal": 42,
     "manager": 45,
     "lead": 26,
-    "senior": 114,
+    "senior": 113,
     "director": 18,
     "unknown": 112,
     "executive": 5
    },
-   "salary_disclosed": 266,
-   "salary_median": 186000,
+   "salary_disclosed": 265,
+   "salary_median": 185000,
    "top_employers": [
     [
      "Crowdstrike",
@@ -231,21 +231,21 @@
   "offensive": {
    "label": "Offensive security",
    "family": "security",
-   "count": 257,
+   "count": 256,
    "ai_x_security": 31,
    "clearance_required": 21,
    "levels": {
     "staff": 15,
     "principal": 23,
-    "senior": 78,
+    "senior": 77,
     "unknown": 91,
     "lead": 16,
     "manager": 16,
     "executive": 5,
     "director": 13
    },
-   "salary_disclosed": 178,
-   "salary_median": 186125,
+   "salary_disclosed": 177,
+   "salary_median": 185000,
    "top_employers": [
     [
      "EvalLabs",
@@ -276,12 +276,12 @@
   "leadership": {
    "label": "Security leadership & architecture",
    "family": "security",
-   "count": 803,
+   "count": 802,
    "ai_x_security": 56,
    "clearance_required": 45,
    "levels": {
     "staff": 47,
-    "senior": 204,
+    "senior": 203,
     "lead": 89,
     "manager": 68,
     "unknown": 265,
@@ -289,7 +289,7 @@
     "principal": 58,
     "executive": 18
    },
-   "salary_disclosed": 543,
+   "salary_disclosed": 542,
    "salary_median": 190137,
    "top_employers": [
     [
@@ -321,12 +321,12 @@
   "applied-ai": {
    "label": "Applied AI & AI engineering",
    "family": "ai",
-   "count": 528,
+   "count": 529,
    "ai_x_security": 66,
    "clearance_required": 19,
    "levels": {
     "staff": 60,
-    "senior": 141,
+    "senior": 142,
     "principal": 51,
     "lead": 68,
     "manager": 20,
@@ -365,9 +365,9 @@
   }
  },
  "sources": {
-  "himalayas": 1357,
+  "himalayas": 1358,
   "greenhouse": 29,
-  "jobicy": 31,
+  "jobicy": 30,
   "remoteok": 8,
   "ashby": 10,
   "workable": 1

@@ -1,15 +1,15 @@
 {
- "ran_at": "2027-01-02T09:36:12+00:00",
+ "ran_at": "2027-01-02T10:45:52+00:00",
  "jobs": {
-  "fetched": 18368,
-  "in_scope": 4405,
+  "fetched": 18359,
+  "in_scope": 4401,
   "unique": 1436,
   "sources": {
    "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
    "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-   "himalayas": "ok 12428",
+   "himalayas": "ok 12423",
    "remotive": "ok 396",
-   "jobicy": "ok 1096",
+   "jobicy": "ok 1092",
    "remoteok": "ok 100",
    "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
    "greenhouse:anthropic": "ok 737",
@@ -48,8 +48,8 @@
   },
   "roadmap": {
    "verdicts": {
-    "unclear": 291,
-    "build-toward": 763,
+    "unclear": 292,
+    "build-toward": 762,
     "apply-now": 216,
     "apply-and-close": 138,
     "not-your-road": 28
@@ -61,12 +61,12 @@
     "apply-and-close": 42,
     "not-your-road": 8
    },
-   "parsed": 1205
+   "parsed": 1206
   }
  },
  "ops": {
-  "kept": 330,
-  "fetched": 627,
+  "kept": 353,
+  "fetched": 650,
   "sources": {
    "sec-deadlines": "ok 47",
    "ai-deadlines": "ok 0",
@@ -79,20 +79,20 @@
    "github-issues": "ok 12",
    "mastodon": "ok 0",
    "bluesky": "skipped: FetchError: bluesky: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not your login)",
-   "curated": "ok 125",
+   "curated": "ok 148",
    "job-feeds (teaching, advisory)": "ok 390"
   },
   "curated_problems": [],
   "boards": {
-   "open_seats": 32,
-   "resources": 33,
+   "open_seats": 39,
+   "resources": 36,
    "from_job_feeds": 23,
-   "last_swept": "2027-01-01"
+   "last_swept": "2027-01-02"
   },
   "nonprofits": {
-   "open_roles": 9,
-   "programs": 6,
-   "board_seats": 24,
+   "open_roles": 18,
+   "programs": 10,
+   "board_seats": 26,
    "from_job_feeds": 5
   }
  },

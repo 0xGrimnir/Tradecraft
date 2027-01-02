@@ -383,24 +383,24 @@
   }
  ],
  "brief": {
-  "date": "2027-01-01",
-  "headline": "No verified change today: for the third day running, fetches of the watched program pages were blocked, so nothing could be rechecked. The nearest deadline on file is Buffalo's online DBA Spring 2027 cutoff of January 10, last confirmed on December 25.",
+  "date": "2027-01-02",
+  "headline": "No change today: for the fourth day running, fetches of the watched program pages were blocked, so nothing could be rechecked. The nearest deadline on file is Buffalo's online DBA Spring 2027 cutoff of January 10, last confirmed on December 25.",
   "findings": [
    {
-    "text": "Today's fetches of the Buffalo, Augusta, Capitol Technology, Maryland MHEC and Dakota State pages were refused by a permission block before they reached the sites. The deadlines, approval status and costs on the program list therefore have not been reconfirmed since December 21 to 27. Buffalo's January 10 Spring 2027 cutoff is nine days away and is worth checking by hand.",
+    "text": "Today's fetches of the Buffalo, Augusta, Capitol Technology, Maryland MHEC, George Washington and Dakota State pages were refused by a permission block before they reached the sites, so no deadline, approval or cost on the program list has been reconfirmed since December 21 to 27. Buffalo's January 10 Spring 2027 cutoff is eight days away and should be checked by hand.",
     "url": "https://management.buffalo.edu/degree-programs/online/doctor-business-administration-dba/admissions.html"
    },
    {
-    "text": "Oral Roberts University, a private nonprofit, announced a fully online 54-credit DBA in seven-week courses that launched in Fall 2026, with no residency mentioned. It has not been added because the announcement names no courses, so there is no evidence of real AI content.",
-    "url": "https://oru.edu/news/oru_news/2026/oru-dba-launching-fall-2026.php"
+    "text": "The program list says applications for George Washington's September 2027 online Doctor of Engineering cohorts (AI and Machine Learning, and Cybersecurity Analytics) open on January 11. That date was last confirmed on December 16 and 21 and could not be rechecked today.",
+    "url": "https://online.engineering.gwu.edu/online-doctor-engineering-artificial-intelligence-machine-learning"
    },
    {
-    "text": "Lawrence Technological University, a private nonprofit in Michigan, offers a 100% online, asynchronous 54-credit DBA (30 credits of coursework and 24 of dissertation research) that its magazine says has deep integration of AI, with no residency mentioned. It has not been added because the article is from 2025 and names no AI courses, and the current program page could not be fetched today.",
-    "url": "https://ltu.edu/magazine-article/lawrence-tech-launches-two-groundbreaking-fully-online-programs-in-health-sciences-and-business-administration/"
+    "text": "George Mason University announced in August 2026 that it is preparing to launch a PhD in Cybersecurity. It has not been added because its delivery format and residency rules could not be checked today; George Mason is R1, so it is worth confirming whether the program can be completed fully online.",
+    "url": "https://content.gmu.edu/news/2026-08/george-mason-prepares-launch-new-phd-cybersecurity"
    }
   ],
   "new_programs": [],
   "next_deadlines": []
  },
- "checked_at": "2027-01-02T09:36:12+00:00"
+ "checked_at": "2027-01-02T10:45:52+00:00"
 }
