@@ -715,8 +715,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
@@ -775,8 +774,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
@@ -1490,8 +1488,7 @@
    "DFIR"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
@@ -1784,8 +1781,7 @@
    "DFIR"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
@@ -2023,9 +2019,7 @@
    "flagship venue",
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
   "match_parts": {},
@@ -3784,8 +3778,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 65,
@@ -3847,8 +3840,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 65,
@@ -3911,8 +3903,7 @@
   ],
   "flags": [
    "rolling",
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 65,
@@ -4215,8 +4206,7 @@
    "AI \u00d7 security"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 71,
@@ -4336,8 +4326,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
@@ -4394,8 +4383,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
@@ -4515,8 +4503,7 @@
    "DFIR"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 81,
@@ -5329,9 +5316,7 @@
   "why": [
    "credit: public record"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2027-01-01T09:37:50+00:00",
   "match": 0,
   "match_parts": {},
@@ -6241,8 +6226,7 @@
    "AI \u00d7 security"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 85,
@@ -6370,8 +6354,7 @@
    "DFIR"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 85,
@@ -7284,8 +7267,7 @@
    "Indianapolis"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
@@ -7404,8 +7386,7 @@
    "DFIR"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 81,
@@ -8075,8 +8056,7 @@
    "Indianapolis"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 73,
@@ -8381,8 +8361,7 @@
   },
   "why": [],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 58,
@@ -8503,9 +8482,7 @@
    "credit: named credit",
    "DFIR"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 69,
   "match_parts": {
@@ -9468,8 +9445,7 @@
   ],
   "flags": [
    "rolling",
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 55,
@@ -9530,8 +9506,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
@@ -9700,8 +9675,7 @@
    "DFIR"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 85,
@@ -10480,8 +10454,7 @@
    "Indianapolis"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 60,
@@ -10544,8 +10517,7 @@
    "Indianapolis"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 60,
@@ -10608,8 +10580,7 @@
    "Indianapolis"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
@@ -10665,8 +10636,7 @@
   },
   "why": [],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 58,
@@ -10786,9 +10756,7 @@
   "why": [
    "credit: title"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 0,
   "match_parts": {},
@@ -10848,8 +10816,7 @@
    "Indianapolis"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 86,
@@ -10914,8 +10881,7 @@
    "Indianapolis"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 83,
@@ -11156,8 +11122,7 @@
    "credit: title"
   ],
   "flags": [
-   "donation-expected",
-   "new-today"
+   "donation-expected"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 55,
@@ -11867,8 +11832,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 55,
@@ -11929,8 +11893,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 55,
@@ -11991,8 +11954,7 @@
    "credit: title"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T10:43:41+00:00",
   "match": 55,
@@ -12054,9 +12016,7 @@
   "why": [
    "credit: named credit"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 69,
   "match_parts": {
@@ -12120,8 +12080,7 @@
    "credit: named credit"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 85,
@@ -15691,8 +15650,7 @@
    "credit: named credit"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 71,
@@ -16446,8 +16404,7 @@
    "credit: named credit"
   ],
   "flags": [
-   "rolling",
-   "new-today"
+   "rolling"
   ],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 49,
@@ -18194,9 +18151,7 @@
   "why": [
    "credit: named credit"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 69,
   "match_parts": {
@@ -18471,9 +18426,7 @@
   "why": [
    "credit: named credit"
   ],
-  "flags": [
-   "new-today"
-  ],
+  "flags": [],
   "first_seen": "2027-01-01T03:12:14+00:00",
   "match": 53,
   "match_parts": {
@@ -19104,5 +19057,64 @@
   "match": 0,
   "match_parts": {},
   "section": "side"
+ },
+ {
+  "kind": "help",
+  "title": "TECH501: Lead Software/Solution Engineer",
+  "host": "JerseySTEM",
+  "url": "https://himalayas.app/companies/jerseystem/jobs/tech501-lead-software-solution-engineer",
+  "source": "jobs:himalayas",
+  "location": "Remote (United States)",
+  "mode": "remote",
+  "opens": "",
+  "deadline": "2027-03-02",
+  "deadline_note": "Posted 2027-01-01",
+  "starts": "",
+  "ends": "",
+  "cost": "",
+  "pay": "",
+  "eligibility": "",
+  "summary": "About JerseySTEM\nAll JerseySTEM roles are pro-bono (unpaid) positions. JerseySTEM is a mission-driven professional network of pro-bono contributors dedicated to improving access to STEM education and career pathways for underserved middle school girls in New Jersey.\nMembers contribute their professional skills and leverage their networks in service of the or",
+  "action": "Confirm the role on the organization's own page, then offer a small, defined first project.",
+  "attribution": "Himalayas",
+  "checked": "",
+  "board_type": "",
+  "listing": "open",
+  "compensation": "volunteer",
+  "giving": "",
+  "help": [
+   "technical"
+  ],
+  "cause": "Education",
+  "time": "6 hours a week",
+  "commitment": "ongoing",
+  "need": 2,
+  "tier": 3,
+  "credit": "named credit",
+  "reach": 1,
+  "effort": "ongoing",
+  "tags": [],
+  "id": "3d3a9a416065e18c",
+  "standing": 33,
+  "standing_parts": {
+   "prestige": 10,
+   "credit": 14,
+   "reach": 4,
+   "fit": 0,
+   "ease": 5
+  },
+  "why": [
+   "credit: named credit"
+  ],
+  "flags": [],
+  "first_seen": "2027-01-01T03:12:14+00:00",
+  "match": 53,
+  "match_parts": {
+   "skills": 18,
+   "need": 20,
+   "can start": 15,
+   "close to home": 0
+  },
+  "section": "nonprofits"
  }
 ]
