@@ -11,8 +11,29 @@
 # gives the organization's own figure. Time never lowers the Match score.
 # A daily scheduled task keeps this file current.
 #
-# Left out, 2026-12-31: religious organizations, internships, and listings whose
-# own page could not be read.
+# Coverage, date each source group was last searched:
+# - Idealist (security, AI, IT, Indianapolis): 2027-01-02
+# - Taproot Plus and Catchafire: 2027-01-02, one search that returned no named security project.
+#   VolunteerMatch: searched 2027-01-02 with no result returned.
+# - Indianapolis and Indiana: 2027-01-02 (TechPoint Youth, United Way, Indiana National Guard).
+#   Nextech and CyberBridge Indiana were not searched that day.
+# - Cyber volunteer programs: 2027-01-02 (Protect.ngo, CISA Region 5). A CyberPatriot search found no
+#   current mentor page, and the ISC2 and ISACA charity programs have not been searched.
+# - Disaster technology, data for good and AI for nonprofits: 2027-01-02 (ITDRC, DataKind)
+#
+# Left out, 2027-01-02:
+# - Religious organizations: Greater Impact Church, New Horizons Christian University (by name).
+# - Students, interns or beginners: MatchingDonors AI director (student-visa holders only), Resilience
+#   cybersecurity intern, Chicago Education Advocacy Cooperative fellowships, Doc Martyn Foundation. The
+#   last three were screened by their titles.
+# - Reads as a company or a path to a paid job: Community Dreams Foundation CTO, MySource Network
+#   (Menzies Philanthropic Foundation) security lead.
+# - Dates have passed: Global Paint for Charity AI adoption lead (ended August 8, 2026), Center for
+#   Responsible AI in Education (published December 9, 2025), TechBridge Initiative in Columbia City.
+# - The Idealist page could not be read: Solution Community lead security engineer, CrowdDoing data
+#   security analyst, and three more Mentor A Promise roles (security training manager, email
+#   security director, cyber strategy director).
+# - Helps small organizations directly and does not recruit volunteers: cyberprobono.com.
 
 # ---------------------------------------------------------------- open roles
 
@@ -32,9 +53,9 @@ need = 3
 compensation = "volunteer"
 eligibility = "U.S. based, with security or privacy experience. Familiarity with FERPA is preferred."
 summary = "Leads security and privacy for a New York nonprofit that serves children in unstable housing. The work covers policy, access control, Google Workspace, incident response and staff training."
-action = "Published in January 2026 with no closing date, so ask whether the role is still open before preparing a cover letter."
-deadline_note = "No deadline given"
-checked = "2026-12-31"
+action = "Ask whether the role is still open before preparing the resume and cover letter that Idealist asks for."
+deadline_note = "No deadline given. Published January 25, 2026."
+checked = "2027-01-02"
 tier = 3
 credit = "title"
 reach = 1
@@ -59,7 +80,7 @@ eligibility = "Senior security experience and knowledge of health privacy rules 
 summary = "Builds and runs the security program for a health-literacy charity's new patient platform, including the security of its AI data pipelines."
 action = "Confirm the role is open, then send the pre-screen questionnaire and a resume."
 deadline_note = "No deadline given"
-checked = "2026-12-31"
+checked = "2027-01-02"
 tier = 3
 credit = "title"
 reach = 1
@@ -83,8 +104,8 @@ compensation = "volunteer"
 eligibility = "U.S. based, with IT administration or security experience."
 summary = "Reviews devices, accounts, cloud services and configurations for a youth nonprofit, then documents risks and recovery plans and supports staff awareness."
 action = "Confirm the role is open, then propose a configuration review as a first piece of work."
-deadline_note = "No deadline given"
-checked = "2026-12-31"
+deadline_note = "No deadline given. The page read was a copy saved on October 4, 2026, about two months after publication."
+checked = "2027-01-02"
 tier = 3
 credit = "named credit"
 reach = 1
@@ -108,15 +129,264 @@ compensation = "volunteer"
 eligibility = "A background check, for which the listing asks for a Social Security number, and experience in security analysis, risk or SOC work."
 summary = "Reviews alerts, logs and vulnerabilities, keeps the risk register and supports incident triage across nonprofit and school systems."
 action = "Confirm who runs the background check before sharing a Social Security number."
-deadline_note = "No deadline given. Three volunteers are wanted."
-checked = "2026-12-31"
+deadline_note = "No deadline given. Three volunteers are wanted. The page read was a copy saved on October 21, 2026, about two months after publication."
+checked = "2027-01-02"
 tier = 3
 credit = "named credit"
 reach = 1
 effort = "ongoing"
 tags = ["security", "dfir"]
 
+[[item]]
+kind = "help"
+listing = "open"
+title = "Mentor A Promise: Chief Security Officer (volunteer)"
+host = "Mentor A Promise"
+url = "https://www.idealist.org/en/volunteer-opportunity/fb4d4aad990a47e3aa33e018314cb0f5-chief-security-officer-volunteer-mentor-a-promise-new-york"
+location = "Remote (United States)"
+mode = "remote"
+help = ["assessment", "incident", "training"]
+cause = "Children and youth"
+time = "5 to 10 hours a week for at least six months"
+commitment = "ongoing"
+need = 3
+compensation = "volunteer"
+eligibility = "U.S. based. Cybersecurity, cloud security or risk experience is described as helpful, and Google Workspace security administration is highly valued."
+summary = "Sets security strategy and incident preparedness for a New York nonprofit that serves children in unstable housing. The role also oversees account security and phishing education."
+action = "Ask how this role relates to the organization's separate Director of IT Security and Privacy listing, then apply through Idealist with a resume and a short statement of interest."
+deadline_note = "No deadline given. The page was a saved copy without a full publication date, so confirm the role is still open."
+checked = "2027-01-02"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["security", "dfir", "policy"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "Mentor A Promise: NIST Privacy and Cybersecurity Expert (volunteer)"
+host = "Mentor A Promise"
+url = "https://www.idealist.org/en/volunteer-opportunity/81492e3916f0411d96a07e73937844c3-nist-privacy-cybersecurity-expert-volunteer-mentor-a-promise-new-york"
+location = "Remote (United States)"
+mode = "remote"
+help = ["assessment", "training"]
+cause = "Children and youth"
+time = "5 to 10 hours a week, with six months preferred"
+commitment = "ongoing"
+need = 3
+compensation = "volunteer"
+eligibility = "U.S. based, with strong knowledge of the NIST Privacy Framework or Cybersecurity Framework and experience in security, privacy or data governance."
+summary = "Guides the organization's adoption of the two NIST frameworks and turns them into working policies. The work includes identifying risks and supporting staff training."
+action = "Confirm the role is open, then apply through Idealist with a resume and cover letter."
+deadline_note = "No deadline given. Published April 4, 2026."
+checked = "2027-01-02"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["security", "policy"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "Mentor A Promise: Director of Security Education and Digital Literacy (volunteer)"
+host = "Mentor A Promise"
+url = "https://www.idealist.org/en/volunteer-opportunity/65d01e8604cc46208ce2d030ab1c21e8-director-of-security-education-digital-literacy-volunteer-mentor-a-promise-new-york"
+location = "Remote (United States)"
+mode = "remote"
+help = ["training"]
+cause = "Children and youth"
+time = "5 to 10 hours a week for at least six months"
+commitment = "ongoing"
+need = 3
+compensation = "volunteer"
+eligibility = "U.S. based, with training or communication skills. Security awareness or online-safety experience is preferred."
+summary = "Builds a department that teaches security awareness, phishing recognition and digital literacy to staff, volunteers, young people and families."
+action = "Confirm the role is open, then apply through Idealist with a resume and a brief statement of interest."
+deadline_note = "No deadline given. The page was a saved copy without a full publication date."
+checked = "2027-01-02"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["security"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "Human Health Project: Data Privacy Lead (volunteer)"
+host = "Human Health Project"
+url = "https://www.idealist.org/en/volunteer-opportunity/e855e784fa5648c5ab547dfc1bf2e01a-data-privacy-lead-human-health-project-los-angeles"
+location = "Remote"
+mode = "remote"
+help = ["assessment"]
+cause = "Health"
+time = "5 to 10 hours a week"
+commitment = "ongoing"
+need = 3
+compensation = "volunteer"
+eligibility = "Working knowledge of GDPR, familiarity with at least one U.S. privacy law such as HIPAA, and data-mapping experience. Privacy certifications are preferred, and students may also apply."
+summary = "Builds the data inventory for a health-literacy charity with entities in the United States, Northern Ireland and Ireland, and advises on retention, consent and data-subject rights."
+action = "Confirm the role is open, then send the pre-screen questionnaire linked from the listing and a resume."
+deadline_note = "No deadline given. The page was a saved copy without a full publication date."
+checked = "2027-01-02"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["security", "policy"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "Health4TheWorld: AI Safety and Evaluation Lead (volunteer)"
+host = "Health4TheWorld"
+url = "https://www.idealist.org/en/volunteer-opportunity/1e64649d980a47e8848cd71b19729ee9-ai-safety-evaluation-lead-llm-systems-health4theworld-palo-alto"
+location = "Remote"
+mode = "remote"
+help = ["ai", "assessment"]
+cause = "Health"
+time = "4 to 6 hours a week"
+commitment = "ongoing"
+need = 2
+compensation = "volunteer"
+eligibility = "Age 21 or older, a background check, and experience with language-model evaluation, retrieval systems and model validation."
+summary = "Designs tests for healthcare chatbots, including medical safety cases and hallucination measurement, and writes guardrail and governance documents."
+action = "Confirm the role is open and that the organization is the one named in the listing's address, then apply through the Idealist form."
+deadline_note = "No deadline given. Published February 24, 2026 with two openings. The organization's own site was not read."
+checked = "2027-01-02"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["ai", "policy"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "The Humane Choices Foundation: Director of AI, Automation and Information Technology (volunteer)"
+host = "The Humane Choices Foundation"
+url = "https://www.idealist.org/en/volunteer-opportunity/c7c178ed81ea432aa2a30a889d715414-director-of-ai-automation-and-information-technology-the-humane-choices-foundation-toronto"
+location = "Remote"
+mode = "remote"
+help = ["ai", "technical"]
+cause = "Environment and animals"
+time = "5 to 7 hours a week"
+commitment = "ongoing"
+need = 2
+compensation = "volunteer"
+eligibility = "A degree or equivalent professional experience in IT, AI or software, with experience managing AI, automation or IT work. Applicants may live in any country."
+summary = "Sets AI and automation strategy for a volunteer-led animal-rights nonprofit based in Toronto, and builds its technology department, including oversight of cybersecurity."
+action = "Ask how many volunteers are already in place, then apply through the Idealist form with a PDF resume."
+deadline_note = "No deadline given, and the page shows no publication date. The organization's own site was not read."
+checked = "2027-01-02"
+tier = 3
+credit = "title"
+reach = 1
+effort = "ongoing"
+tags = ["ai"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "STEM for Others: STEM mentor, Indianapolis area"
+host = "STEM for Others"
+url = "https://www.idealist.org/en/volunteer-opportunity/a3bb78bb081f4352a62c4f0582998a0d-stem-mentors-needed-in-indianapolis-in-area-stem-for-others-inc-indianapolis"
+location = "Indianapolis, IN"
+mode = "hybrid"
+help = ["mentoring"]
+cause = "Education"
+time = "2 to 4 hours a week, for a semester or longer"
+commitment = "ongoing"
+need = 2
+compensation = "volunteer"
+eligibility = "In or near Indianapolis, and either a professional with a STEM background or a college student. Teaching experience is not required."
+summary = "One-to-one STEM tutoring and mentoring for K-12 students from underrepresented communities."
+action = "Complete the mentor application at stemforothers.org/become-a-mentor, and ask whether a computing or security topic would be useful."
+deadline_note = "No deadline given, and the page shows no publication date."
+checked = "2027-01-02"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["local"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "Damien Center: digital literacy coach (volunteer)"
+host = "Damien Center"
+url = "https://www.idealist.org/en/volunteer-opportunity/b44954b900bc46b8ab973b5e1ce6ee60-new-volunteer-digital-literacy-coaches-damien-center-indianapolis"
+location = "Indianapolis, IN"
+mode = "in person"
+help = ["training", "technical"]
+cause = "Health"
+time = "Shifts of 2 to 3 hours, three or four times a month"
+commitment = "ongoing"
+need = 2
+compensation = "volunteer"
+eligibility = "Age 18 or older, with an orientation before the first shift. IT experience is encouraged and not required."
+summary = "Helps clients of an Indianapolis health center use its computer lab for email, online forms and the patient portal. All shifts fall on weekday afternoons between noon and 5 p.m."
+action = "Ask whether an evening session or a one-time online-safety class would be welcome, then sign up at damien.org/volunteer."
+deadline_note = "No deadline given. Twenty volunteers are wanted, and the page was a saved copy without a publication date."
+checked = "2027-01-02"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["local"]
+
+[[item]]
+kind = "help"
+listing = "open"
+title = "SCORE Central Indianapolis: volunteer business mentor"
+host = "SCORE Central Indianapolis"
+url = "https://www.idealist.org/en/volunteer-opportunity/98be110e4bf14f27bc1ec447cc135c6a-score-central-indianapolis-score-central-indianapolis-indianapolis"
+location = "Indianapolis, IN"
+mode = "hybrid"
+help = ["mentoring"]
+cause = "Any cause"
+time = "Flexible; client meetings usually run about an hour"
+commitment = "ongoing"
+need = 1
+compensation = "volunteer"
+eligibility = "Must be in Indiana. Mentors are working or retired business people, and training is provided."
+summary = "Mentors entrepreneurs and small-business owners through the local chapter of a national organization associated with the U.S. Small Business Administration. The clients are small businesses, not nonprofits."
+action = "Apply through the Idealist form and offer security and technology questions as the subject to be matched on."
+deadline_note = "No deadline given. Published March 10, 2026 with ten openings."
+checked = "2027-01-02"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "ongoing"
+tags = ["local"]
+
 # ---------------------------------------------------------------- programs to join
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "Indiana Civilian Cyber Corps: volunteer or advisor member"
+host = "Indiana Civilian Cyber Corps"
+url = "https://www.in.gov/indiana-national-guard/adjutant-generals-office/indiana-civilian-cyber-corps/"
+location = "Indiana"
+help = ["incident", "assessment", "training"]
+cause = "Any cause"
+time = "One in-person event a year, optional quarterly meetings, and deployments of 48 hours by default that members may decline"
+commitment = "ongoing"
+need = 2
+compensation = "volunteer"
+eligibility = "A criminal history check for everyone. Volunteers also need a DoD 8140 certification, such as Security+, CISSP, CISM, GSEC, CISA or GCIH, and two to four years of security work. People without the certification or with a conflicting role can join as advisors, who do not deploy."
+summary = "Civilian volunteers, organized under the Indiana Guard Reserve, who respond to cyber incidents, assess vulnerabilities and teach cyber hygiene. Clients are state agencies, local governments, state schools and critical infrastructure. Travel costs may be reimbursed."
+action = "Ask the program manager named on the page whether applications are being accepted, then read the volunteer agreement before sending the member application."
+deadline_note = "No deadline given. The page offers a membership application and does not say whether recruiting is active."
+checked = "2027-01-02"
+tier = 1
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["local", "security", "dfir"]
 
 [[item]]
 kind = "help"
@@ -132,11 +402,11 @@ time = "1 to 4 hours a mission"
 commitment = "short"
 need = 3
 compensation = "volunteer"
-eligibility = "At least a year of security experience and employment at a company. Protect.ngo says you can join independently of your employer, while CISA's listing says to apply from a work email."
+eligibility = "At least a year of professional security experience. The program page names no employer requirement, while CISA's listing says to apply from a work email."
 summary = "Short missions for vetted nonprofits, including assessments, awareness training, vulnerability scanning and incident response."
 action = "Ask which email address to apply with, and check your employer's outside-activity policy first."
-deadline_note = "Rolling volunteer intake"
-checked = "2026-12-31"
+deadline_note = "Rolling volunteer intake. Read on the program's own page at protect.ngo/the-builders."
+checked = "2027-01-02"
 tier = 2
 credit = "named credit"
 reach = 1
@@ -202,14 +472,15 @@ location = "Indianapolis, IN and across Indiana"
 mode = "in person"
 help = ["mentoring", "training"]
 cause = "Education"
-time = "A full school year; one-time events are also offered"
+time = "At least 1 hour a month from September to April; robot events ask for 2 to 8 hours a month"
 commitment = "ongoing"
 need = 2
 compensation = "volunteer"
 summary = "Mentors support teachers and student robotics teams with coding and technical help. The organization also runs one-time classroom events, including an Hour of AI."
 action = "Write to volunteer@techpointyouth.org and ask about mid-year placement and the next one-time event."
-deadline_note = "Recruitment for the 2026–27 school year was listed as open"
-checked = "2026-12-31"
+deadline_note = "Mentor recruitment for the 2026–27 school year was listed as open in a copy saved on November 9, 2026. Sign-up for the 2027 state robotics championship was due to open in January."
+eligibility = "STEM mentors are described as employees of STEM-focused companies. Robot events welcome all backgrounds."
+checked = "2027-01-02"
 tier = 3
 credit = "named credit"
 reach = 1
@@ -224,15 +495,17 @@ host = "Catchafire"
 url = "https://www.catchafire.org/volunteer-discover"
 location = "Online"
 mode = "remote"
-help = ["technical"]
+help = ["technical", "assessment"]
 cause = "Any cause"
 commitment = "project"
 need = 2
 compensation = "volunteer"
-summary = "Nonprofits post strategy, finance, technology and other projects for skilled volunteers. The site's front page does not mention security projects by name."
+summary = "Nonprofits post one-hour calls and defined projects for skilled volunteers. The volunteer page gives improving cybersecurity measures as an example of a project."
 action = "Search the open projects for security, privacy and IT policy work."
-deadline_note = "Rolling. Individual projects were not read."
-checked = "2026-12-31"
+deadline_note = "Rolling. Read on catchafire.org/volunteers; individual projects were not read."
+time = "One-hour calls, or projects of 5 to 50 hours"
+eligibility = "Each project sets its own prerequisites and asks for a short application and a resume."
+checked = "2027-01-02"
 tier = 3
 credit = "named credit"
 reach = 1
@@ -252,13 +525,84 @@ need = 3
 compensation = "volunteer"
 summary = "Connects volunteers with groups that protect nonprofits, schools, hospitals and local governments, with a map of active groups by state."
 action = "Open \"I Want to Volunteer\" and check the map for a group that covers Indiana."
-deadline_note = "Rolling. The map has to be opened by hand."
+deadline_note = "Rolling. The map has to be opened by hand. Protect.ngo said on December 17, 2026 that a new version of the site is due in early 2027."
 checked = "2026-12-31"
 tier = 2
 credit = "named credit"
 reach = 1
 effort = "ongoing"
 tags = ["security", "dfir"]
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "Information Technology Disaster Resource Center: Disaster Tech Response Team volunteer"
+host = "Information Technology Disaster Resource Center"
+url = "https://www.idealist.org/en/volunteer-opportunity/6fb729548f5c40ef97ab52256d7202f2-disaster-tech-response-team-information-technology-disaster-resource-center-inc-fort-worth"
+location = "Remote, with on-site deployments in U.S. disaster areas"
+mode = "remote"
+help = ["technical"]
+cause = "Disaster relief"
+time = "Flexible; varies by project"
+commitment = "ongoing"
+need = 2
+compensation = "volunteer"
+eligibility = "Age 21 or older, with a driver's license, a background check and an orientation. Cybersecurity, network and help-desk backgrounds are welcome."
+summary = "Restores internet and communications for U.S. communities after disasters. Remote volunteers give IT support and may help with cybersecurity, data recovery or documentation."
+action = "Register at go.itdrc.org/volunteer and say whether you want remote work only or also deployments."
+deadline_note = "No deadline given. The team page lists 100 volunteers needed."
+checked = "2027-01-02"
+tier = 2
+credit = "named credit"
+reach = 2
+effort = "ongoing"
+tags = []
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "United Way of Central Indiana: Volunpair, the Indianapolis volunteer hub"
+host = "United Way of Central Indiana"
+url = "https://www.uwci.org/blog/volunpair"
+location = "Indianapolis, IN"
+help = ["technical"]
+cause = "Any cause"
+need = 2
+compensation = "volunteer"
+cost = "Free for volunteers and nonprofits"
+summary = "A central site for volunteer openings at Indianapolis nonprofits and civic groups, run by United Way of Central Indiana."
+action = "Open volunpair.org by hand and search for technology, computer and security help."
+deadline_note = "Rolling. United Way's announcement was read; the listings on volunpair.org were not and have to be opened by hand."
+checked = "2027-01-02"
+tier = 3
+credit = "named credit"
+reach = 1
+effort = "hours"
+tags = ["local"]
+
+[[item]]
+kind = "help"
+listing = "program"
+title = "DataKind: volunteer on data projects for social-impact groups"
+host = "DataKind"
+url = "https://www.datakind.org/volunteer-with-us"
+location = "Online, with some in-person work in chapter cities"
+mode = "remote"
+help = ["technical"]
+cause = "Any cause"
+commitment = "project"
+need = 2
+compensation = "volunteer"
+eligibility = "Data science or quantitative experience."
+summary = "Matches volunteers who have data skills with projects on subjects such as poverty, healthcare access and climate change."
+action = "Create a profile at datakind.rosterfy.com and subscribe to the newsletter, which carries the calls for volunteers."
+deadline_note = "Rolling. No open project was named on the page."
+checked = "2027-01-02"
+tier = 3
+credit = "named credit"
+reach = 2
+effort = "weeks"
+tags = []
 
 # ---------------------------------------------------------------- worth contacting
 

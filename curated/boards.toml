@@ -8,18 +8,36 @@
 # donation or fundraising expected of members) and `eligibility`.
 # A daily scheduled task keeps this file current and writes data/boards_brief.json.
 #
-# Left out, 2027-01-01:
-# - Closed: Tor Project, KC7 Foundation, Flipping Beaver, Outdoor Mindset, SEARCH Foundation, GTIA.
+# Coverage, date each source group was last searched:
+# - Idealist and BoardSeek: 2027-01-02. BoardSeek lists 253 U.S. seats, and only the first page of 20 was read.
+# - Leadership Indianapolis: 2027-01-02. Indeed, LinkedIn and Indianapolis "join our board" pages: no
+#   recorded search.
+# - Open-source, digital-rights, civic-tech and AI-governance boards: 2027-01-02, one search
+# - ISACA, ISC2 and Cloud Security Alliance: 2027-01-02. FIRST, ISSA and OpenID: 2027-01-01. OWASP, HTCIA,
+#   CoSAI, OpenSSF and BSides: no recorded search. The ISACA Central Indiana page needs a login.
+# - Federal Register and the Indiana Executive Council on Cybersecurity: 2027-01-02. Indiana gubernatorial
+#   boards: no recorded search.
+# - Conference program committees: 2027-01-02
+# - Techstars and gener8tor: 2027-01-02. Nurole and BoardProspects: no recorded search.
+#
+# Left out, 2027-01-02:
+# - Closed: Tor Project, KC7 Foundation, Flipping Beaver, Outdoor Mindset, SEARCH Foundation, GTIA,
+#   Advisory Committee on Actuarial Examinations (also actuaries only).
 # - Residency or in-person outside Indiana: The Social Creatures (New York), TINFA (Washington State),
 #   Imagine Black (Oregon), Montana state boards, D.C. Homeland Security Commission, Area Maritime
-#   Security Committee San Diego, Arizona insurance startup, and seats in Ireland, Canada and Australia.
+#   Security Committee San Diego, Arizona insurance startup, The Progress XChange (North Carolina), The
+#   Narrative Project (Houston), Dream Keepers (Texas), ISACA North America conference lead (Chicago),
+#   and seats in Ireland, Canada and Australia.
 # - Payment for the seat: NTARI requires a $15 monthly membership.
 # - Religious: Yeshua's Arm. Christlike Agro-Tourism (Idealist) was screened out by its name.
 # - Requirements that do not fit: Impact 100 Indianapolis (recruits women, $1,000 gift), Institute for
-#   Democratic Discourse (academic leaders), CDC Advisory Committee to the Director (public health).
+#   Democratic Discourse (academic leaders), CDC Advisory Committee to the Director (public health),
+#   Family-Led Autism Collective connector (needs a donor or autism network), It's P Foundation (bilingual),
+#   ISACA CMMI customer panel (for CMMI customers, by its title), and FDA, EPA and volcano science committees.
 # - Not confirmed, may be reconsidered: Citizens for Global Solutions assistant treasurer (start date
 #   passed in April 2026), American Society of Community Benefits (listing gives two different
-#   missions), FounderSupport and Qtonic Quantum advisory seats (no organization page was read).
+#   missions), FounderSupport and Qtonic Quantum advisory seats (no organization page was read),
+#   Share My Smile (Idealist page could not be read).
 
 # ---------------------------------------------------------------- open seats
 
@@ -36,12 +54,12 @@ url = "https://wevote.applytojob.com/apply/v5cDVmqbQ5/Board-Member-501c3"
 location = "Remote (United States)"
 mode = "remote"
 deadline = "2027-02-21"
-deadline_note = "Listed as open on WeVote's own portal. The deadline and terms come from the BoardSeek listing."
+deadline_note = "Status is uncertain. BoardSeek still showed a February 21, 2027 deadline on January 2, while the Tech Nonprofit Job Board says the role no longer accepts applications. WeVote's own page could not be read that day."
 compensation = "volunteer"
 giving = "$5,000 a year, given personally or raised from others."
 eligibility = "Registered U.S. voter with budget and financial-review skills. One to three years of nonprofit board experience is preferred."
 summary = "Governing board of a nonpartisan nonprofit that builds voter-information software. Four to eight hours a month, with quarterly meetings and optional subcommittees."
-action = "Decide whether the $5,000 yearly expectation works for you, then send a resume and short cover letter through WeVote's portal."
+action = "Open WeVote's portal first to see whether the role is still listed, then decide whether the $5,000 yearly expectation works for you."
 checked = "2026-12-31"
 tier = 3
 credit = "title"
@@ -61,13 +79,13 @@ commitment = "ongoing"
 url = "https://www.idealist.org/en/volunteer-opportunity/d6c1b5e8679640e3acc5c9d479fb906a-board-member-tech-sector-background-disaster-accountability-project-smartresponse-rockville"
 location = "Remote"
 mode = "remote"
-deadline_note = "No deadline given. Two openings listed."
+deadline_note = "No deadline given. Two openings are listed, and the listing was renewed in mid-October 2026."
 compensation = "volunteer"
 giving = "The listing sets a give-or-raise requirement and does not state the amount."
 eligibility = "A technology-sector background is wanted. No other criteria are listed."
 summary = "Board seat at a disaster-relief oversight nonprofit that is recruiting from the technology sector. About three hours a month, with three phone meetings and one in-person meeting a year."
 action = "Ask what the yearly giving requirement is before applying through the Idealist form."
-checked = "2026-12-31"
+checked = "2027-01-02"
 tier = 3
 credit = "title"
 reach = 2
@@ -334,6 +352,181 @@ reach = 1
 effort = "ongoing"
 tags = ["governance"]
 
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "seat"
+title = "ISACA: 2027 Emerging Trends Working Group member"
+host = "ISACA"
+url = "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
+location = "Online"
+mode = "remote"
+deadline = "2027-01-10"
+deadline_note = "Sign-up closes January 10, 2027, according to ISACA's volunteer list. Work starts January 18."
+starts = "2027-01-18"
+compensation = "volunteer"
+eligibility = "An ISACA login, a volunteer profile and the ISACA participation agreement. The public pages do not say whether paid membership is required, and the role's own criteria are behind the login."
+summary = "Online ISACA task force on emerging trends for 2027. The public list gives the title and dates and no description."
+action = "Log in to ISACA Engage, read the role's criteria, and apply before January 10."
+time = "Listed for 20 continuing-education credits; hours are not stated"
+commitment = "project"
+checked = "2027-01-02"
+tier = 1
+credit = "title"
+reach = 2
+effort = "weeks"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "seat"
+title = "ISACA: 2027 CMMI Crosswalk Review Group member, security bundle"
+host = "ISACA"
+url = "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
+location = "Online"
+mode = "remote"
+deadline = "2027-01-15"
+deadline_note = "Sign-up closes January 15, 2027, according to ISACA's volunteer list. Work starts January 18."
+starts = "2027-01-18"
+compensation = "volunteer"
+eligibility = "An ISACA login, a volunteer profile and the ISACA participation agreement. The public pages do not say whether paid membership is required, and the role's own criteria are behind the login."
+summary = "Online review group for the security part of ISACA's CMMI crosswalk. ISACA lists it as a small volunteer task."
+action = "Log in to ISACA Engage and check whether experience with CMMI is required before applying."
+time = "Listed for 10 continuing-education credits; hours are not stated"
+commitment = "project"
+checked = "2027-01-02"
+tier = 2
+credit = "title"
+reach = 2
+effort = "weeks"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "seat"
+title = "ISACA: 2027 Chapter Compliance Advisory Group member"
+host = "ISACA"
+url = "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
+location = "Online"
+mode = "remote"
+deadline = "2027-01-17"
+deadline_note = "Sign-up closes January 17, 2027, according to ISACA's volunteer list. Work starts February 1."
+starts = "2027-02-01"
+compensation = "volunteer"
+eligibility = "An ISACA login, a volunteer profile and the ISACA participation agreement. The public pages do not say whether paid membership is required, and the role's own criteria are behind the login."
+summary = "Online ISACA task force on chapter compliance. The public list gives the title and dates and no description."
+action = "Log in to ISACA Engage and check whether experience on a chapter board is required before applying."
+time = "Listed for 20 continuing-education credits; hours are not stated"
+commitment = "project"
+checked = "2027-01-02"
+tier = 2
+credit = "title"
+reach = 2
+effort = "weeks"
+tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "seat"
+title = "ISACA: 2027 Membership Experience Advisory Group member"
+host = "ISACA"
+url = "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
+location = "Online"
+mode = "remote"
+deadline = "2027-01-08"
+deadline_note = "Sign-up closes January 8, 2027, according to ISACA's volunteer list. Work starts February 1."
+starts = "2027-02-01"
+compensation = "volunteer"
+eligibility = "An ISACA login, a volunteer profile and the ISACA participation agreement. The public pages do not say whether paid membership is required, and the role's own criteria are behind the login."
+summary = "Online ISACA working group that advises on the membership experience."
+action = "Log in to ISACA Engage, read the role's criteria, and apply before January 8."
+time = "Listed for 20 continuing-education credits; hours are not stated"
+commitment = "project"
+checked = "2027-01-02"
+tier = 2
+credit = "title"
+reach = 2
+effort = "weeks"
+tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "seat"
+title = "ISACA: 2027 ISACA Student Group Task Force member"
+host = "ISACA"
+url = "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
+location = "Online"
+mode = "remote"
+deadline = "2027-01-03"
+deadline_note = "Sign-up closes January 3, 2027, according to ISACA's volunteer list. Work starts February 1."
+starts = "2027-02-01"
+compensation = "volunteer"
+eligibility = "An ISACA login, a volunteer profile and the ISACA participation agreement. The public pages do not say whether paid membership is required, and the role's own criteria are behind the login."
+summary = "Online ISACA task force on student groups."
+action = "Log in to ISACA Engage and check the role's criteria on or before January 3."
+time = "Listed for 15 continuing-education credits; hours are not stated"
+commitment = "project"
+checked = "2027-01-02"
+tier = 3
+credit = "title"
+reach = 2
+effort = "weeks"
+tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "Disaster Accountability Project: advisory board member (SmartResponse)"
+host = "Disaster Accountability Project"
+cause = "Disaster relief"
+time = "At least 3 to 5 hours a month, plus quarterly virtual meetings"
+commitment = "ongoing"
+url = "https://www.idealist.org/en/volunteer-opportunity/50e4eb4120d94e2687f5b00314679202-advisory-board-member-disaster-accountability-projectsmartresponse-disaster-accountability-project-rockville"
+location = "Remote"
+mode = "remote"
+deadline_note = "No deadline given, and the page shows no publication date. Twenty openings are listed."
+compensation = "volunteer"
+giving = "$2,500 a year, given or raised, in full or in installments."
+eligibility = "A demonstrated commitment to disaster work and expertise that fits one of the volunteer teams. Board experience is a plus and not required."
+summary = "One-year, renewable advisory seat at a nonprofit that monitors disaster relief. It is separate from the governing-board seat for people from the technology sector."
+action = "Compare the giving requirement with the governing-board seat, then send a letter of interest and a resume to volunteer@disasteraccountability.org."
+checked = "2027-01-02"
+tier = 3
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "nonprofit"
+listing = "seat"
+title = "Great Plains Institute: board member"
+host = "Great Plains Institute"
+cause = "Environment and animals"
+time = "At least 10 to 15 hours a month, including one committee"
+commitment = "ongoing"
+url = "https://www.idealist.org/en/volunteer-opportunity/4e99b439011940bbbede7095b1242f61-board-member-great-plains-institute-minneapolis"
+location = "Remote (United States), with travel to at least two meetings a year"
+mode = "remote"
+deadline_note = "No deadline given, and the page shows no publication date. The institute adds up to about two members a year."
+compensation = "volunteer"
+giving = "A personally meaningful gift every year. No amount is stated."
+eligibility = "Based in the United States. Fundraising and policy or government-relations experience are the top priorities."
+summary = "Governing board of a Minneapolis nonprofit that works on the transition to net-zero carbon emissions. The board meets quarterly."
+action = "Ask whether technology or risk oversight is a skill the board still needs before applying."
+checked = "2027-01-02"
+tier = 3
+credit = "title"
+reach = 2
+effort = "ongoing"
+tags = ["governance"]
+
 # ---------------------------------------------------------------- startup advisory
 
 [[item]]
@@ -364,10 +557,10 @@ host = "gener8tor"
 url = "https://www.gener8tor.com"
 location = "Indianapolis, IN"
 mode = "hybrid"
-deadline_note = "Rolling. The mentor page at gener8tor.com/mentor takes a mentor interest form and describes a one-time two-hour session with founders."
+deadline_note = "Rolling. The mentor page at gener8tor.com/mentor takes a mentor interest form and describes a one-time two-hour session with founders. It does not mention Indianapolis."
 summary = "Accelerator mentors meet founders during each cohort; the advisory-board asks usually start there."
-action = "Offer office hours on security and AI to the next Indianapolis cohort."
-checked = "2026-12-10"
+action = "Ask whether an Indianapolis cohort is planned, then offer office hours on security and AI."
+checked = "2027-01-02"
 tier = 3
 credit = "title"
 reach = 1
@@ -387,7 +580,8 @@ deadline_note = "Applications are open at any time through the Global Mentor App
 eligibility = "No formal requirements. Mentors are unpaid and may work remotely or in person."
 summary = "Mentors are listed by program; advisory equity offers commonly come from founders met there. Security-focused programs exist."
 action = "Apply to mentor a program with AI or security startups."
-checked = "2026-12-10"
+time = "No set amount; many mentors spend one to two hours a week during a 13-week program"
+checked = "2027-01-02"
 tier = 2
 credit = "title"
 reach = 2
@@ -466,7 +660,7 @@ url = "https://www.leadershipindianapolis.org"
 location = "Indianapolis, IN"
 mode = "in person"
 cost = "Free to attend; optional prep workshops"
-deadline_note = "Annual event each June. The 2026 event was held on June 16, and no 2027 date was found on January 1, 2027."
+deadline_note = "Annual event each June. The 2026 event was held on June 16, and no 2027 date was found on January 2, 2027."
 summary = "Indianapolis's board-matching fair: local nonprofits recruiting board, committee and volunteer members in one room."
 action = "Register in spring; target nonprofits that need technology and cyber-risk oversight."
 checked = "2026-12-10"
@@ -567,10 +761,10 @@ host = "State of Indiana (IDHS, IOT, ISP, Indiana National Guard)"
 url = "https://www.in.gov/cybersecurity/executive-council/index"
 location = "Indiana"
 mode = "hybrid"
-deadline_note = "Membership lists are voted in periodically (the latest in April 2026)"
+deadline_note = "Membership lists are voted in periodically (the latest in April 2026). The page does not explain how advisory members are chosen."
 summary = "35 members and more than 250 advisory members across government, industry, research and academia. An advisory seat puts you on the state's cyber committees."
 action = "Contact David Ayers (IOT communications, dayers@iot.in.gov) about advisory membership and which committee needs DFIR and AI expertise."
-checked = "2026-12-10"
+checked = "2027-01-02"
 tier = 2
 credit = "title"
 reach = 1
@@ -586,10 +780,10 @@ host = "TechPoint"
 url = "https://techpoint.org/mira-judges/mira-awards-judges/"
 location = "Indianapolis, IN"
 mode = "in person"
-deadline_note = "Live judging Feb 10–11, 2027; winners Apr 23, 2027"
+deadline_note = "Live judging is February 10 and 11, 2027, and the gala is April 23, 2027. The page named no 2027 judges on January 2."
 summary = "Indiana's tech awards. Judges are senior leaders and subject-matter experts; the page doesn't describe an application, so ask."
 action = "Email mikela@techpoint.org offering to judge an AI or security category."
-checked = "2026-12-10"
+checked = "2027-01-02"
 tier = 2
 credit = "title"
 reach = 2
@@ -825,6 +1019,67 @@ credit = "title"
 reach = 2
 effort = "ongoing"
 tags = ["governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "IEEE Symposium on Security and Privacy 2027: artifact evaluation committee"
+host = "IEEE Symposium on Security and Privacy"
+url = "https://sp2027.ieee-security.org/cfartifacts.html"
+location = "Not stated"
+deadline_note = "The second-cycle committee is listed as to be decided, and artifacts for that cycle are due March 12, 2027. The site's \"Artifact Evaluators\" form was not read, so its closing date is unknown."
+eligibility = "The page does not state requirements for evaluators."
+summary = "Committee that checks the software and data behind accepted papers at a leading security research conference."
+action = "Open the \"Artifact Evaluators\" link in the site menu, or write to ae-27@sp.ieee-security.org and ask whether second-cycle evaluators are still needed."
+commitment = "project"
+checked = "2027-01-02"
+tier = 1
+credit = "title"
+reach = 2
+effort = "days"
+tags = ["security"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "ISC2: Technical Advisory Panel"
+host = "ISC2"
+url = "https://isc2.org/volunteer/volunteer-opportunities/technical-advisory-panel"
+location = "Online"
+mode = "remote"
+deadline_note = "Listed as ongoing, with a button to register interest. The page does not say whether places are open now."
+eligibility = "ISC2 membership in good standing and the CISSP certification."
+summary = "Reviews ISC2's bodies of knowledge and recommends updates. Members earn continuing-education credits and are not paid."
+action = "Register interest on the page, or ask UBK_Project@isc2.org when new members are added."
+time = "One-hour meetings every two weeks, plus self-directed tasks"
+commitment = "project"
+checked = "2027-01-02"
+tier = 2
+credit = "title"
+reach = 2
+effort = "weeks"
+tags = ["security", "governance"]
+
+[[item]]
+kind = "board"
+board_type = "committee"
+listing = "resource"
+title = "Internet Society: Board of Trustees election"
+host = "Internet Society"
+url = "https://www.internetsociety.org/board-of-trustees/elections/"
+location = "Not stated"
+deadline_note = "Nominations for 2027 closed on December 11, 2026. Voting runs from March 24 to April 7, 2027. The next nomination window is not posted."
+eligibility = "Able to read a balance sheet and to communicate in English. The full criteria are in the closed call for nominations."
+summary = "Chapters and organization members each elect one trustee in 2027 to a three-year term. Trustees are reimbursed for travel and are not paid."
+action = "Join an Internet Society chapter and watch for the next call, which opened in early November for the 2027 election."
+checked = "2027-01-02"
+tier = 1
+credit = "title"
+reach = 3
+effort = "ongoing"
+tags = ["policy", "governance"]
 
 # ---------------------------------------------------------------- corporate (paid)
 

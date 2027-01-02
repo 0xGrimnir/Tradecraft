@@ -1,124 +1,80 @@
 {
- "date": "2027-01-01",
- "headline": "11 open seats and 10 resources were added and none were removed, but this sweep was only partly completed because the 21 older entries could not be opened on their own pages. The nearest dates are two job-feed expiries, January 4 and January 7, and the nearest confirmed deadline is EuroSys 2027 on January 15.",
+ "date": "2027-01-02",
+ "headline": "ISACA is taking volunteers for five 2027 committees, with sign-ups that close between January 3 and January 17, and the Emerging Trends Working Group on January 10 is the strongest. Ten board entries were added and none were removed, and WeVote's seat may already be closed.",
  "findings": [
   {
-   "text": "Two job-feed seats expire within seven days. The Elessar Systems board of advisors seat, posted under Q2IMPACT, offers equity for advising a defense AI company and expires on January 4. The dates come from the feed and were not confirmed on the company's own page.",
-   "url": "https://himalayas.app/companies/q2impact/jobs/member-board-of-advisors"
+   "text": "ISACA's 2027 volunteer list closes its Membership Experience Advisory Group on January 8, its Emerging Trends Working Group on January 10, its CMMI security review group on January 15 and its Chapter Compliance Advisory Group on January 17. All are online. Applying needs an ISACA login, and the public pages do not say whether paid membership is required.",
+   "url": "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
   },
   {
-   "text": "The JCTM Coast Guard advisory board posting expires on January 7 in the feed. It pays by the hour, covers several part-time openings and depends on a contract award, so it reads more like contract consulting than a board seat.",
-   "url": "https://himalayas.app/companies/jctm/jobs/senior-advisory-board-member-uscg-fd-i"
+   "text": "The WeVote board seat may be closed. The Tech Nonprofit Job Board says the role no longer accepts applications, while BoardSeek still shows a February 21 deadline. Check WeVote's own portal before preparing an application.",
+   "url": "https://jobs.ffwd.org/companies/we-vote/jobs/76244969-board-member-501-c-3"
   },
   {
-   "text": "The IRS is taking applications for its Electronic Tax Administration Advisory Committee until January 31, 2027, and the notice names cybersecurity and information security among the backgrounds it wants. The seat is unpaid, travel is reimbursed, and applicants go through tax and FBI checks.",
-   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations"
+   "text": "Disaster Accountability Project renewed its listing for a board member from the technology sector in mid-October 2026. It also lists a separate advisory board with 20 openings that asks each member to give or raise $2,500 a year.",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/50e4eb4120d94e2687f5b00314679202-advisory-board-member-disaster-accountability-projectsmartresponse-disaster-accountability-project-rockville"
   },
   {
-   "text": "IDFC 2027 is recruiting program committee reviewers in digital forensics, cybersecurity and AI security. The page gives no closing date and does not say whether reviewing is fully remote.",
-   "url": "https://idfc-conference.org/cf-reviewers.php"
+   "text": "The IEEE Symposium on Security and Privacy has not named its second-cycle artifact evaluation committee, and artifacts for that cycle are due March 12. Its site links a form for evaluators, which could not be read, so ask the organizers whether places remain.",
+   "url": "https://sp2027.ieee-security.org/cfartifacts.html"
   },
   {
-   "text": "Atlas Assistance Dogs lists a remote board seat for a technology and data security director. The listing dates from January 2026 and the organization's own board page could not be read, so its status needs confirming.",
-   "url": "https://www.idealist.org/en/volunteer-opportunity/bfd08f2c61f24b6f9a5bc11cc0428e88-technology-data-security-director-volunteer-board-role-atlas-assistance-dogs-bellevue"
+   "text": "TechPoint judges the Mira Awards live in Indianapolis on February 10 and 11, and its page names no 2027 judges yet. An offer to judge a security or AI category would need to be sent soon.",
+   "url": "https://techpoint.org/mira-judges/mira-awards-judges/"
   },
   {
-   "text": "The TechStarsGroup technical advisory posting in the job feed is a recruiter's listing for an unnamed healthcare startup. Nothing in the posting connects it to the Techstars accelerator.",
-   "url": "https://himalayas.app/companies/techstarsgroup/jobs/board-member-technical-advisory"
-  },
-  {
-   "text": "The web tools would not open addresses taken from the saved list without an approval, so the 21 older entries keep their earlier checked dates. WeVote's terms and its February 21 deadline were confirmed on BoardSeek only. The 100-call web limit was also reached before VolunteerMatch, Catchafire, Indeed, LinkedIn and the Indiana statewide boards could be read, and the Idealist pages were stored copies of unknown date.",
-   "url": "https://boardseek.com/board-seats/board-member-501-c-3-wevote"
+   "text": "Two job-feed entries from Rutherford International, Enterprise Advisory Board and Board Chair / Board Director / Trustee, are standing expressions of interest in a talent pool. Neither one is a named seat.",
+   "url": "https://himalayas.app/companies/rutherford-international/jobs/enterprise-advisory-board"
   }
  ],
  "added": [
   {
-   "title": "Internal Revenue Service: Electronic Tax Administration Advisory Committee member",
-   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25336/electronic-tax-administration-advisory-committee-request-for-nominations"
+   "title": "ISACA: 2027 Emerging Trends Working Group member",
+   "url": "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
   },
   {
-   "title": "IDFC 2027: technical program committee reviewer",
-   "url": "https://idfc-conference.org/cf-reviewers.php"
+   "title": "ISACA: 2027 CMMI Crosswalk Review Group member, security bundle",
+   "url": "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
   },
   {
-   "title": "Atlas Assistance Dogs: technology and data security director (board seat)",
-   "url": "https://www.idealist.org/en/volunteer-opportunity/bfd08f2c61f24b6f9a5bc11cc0428e88-technology-data-security-director-volunteer-board-role-atlas-assistance-dogs-bellevue"
+   "title": "ISACA: 2027 Chapter Compliance Advisory Group member",
+   "url": "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
   },
   {
-   "title": "Women of Color on the Move: chief information security officer (board seat)",
-   "url": "https://www.idealist.org/en/volunteer-opportunity/7ce460073b66414787711e337a81946f-chief-information-security-officer-ciso-board-member-three-year-term-remote-2026-2028-women-of-color-on-the-move-sacramento"
+   "title": "ISACA: 2027 Membership Experience Advisory Group member",
+   "url": "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
   },
   {
-   "title": "Protect Us Kids Foundation: board member, academic outreach, training and development",
-   "url": "https://www.idealist.org/en/volunteer-opportunity/a41289dadceb44b88f973ff47fd75bb1-board-member-academic-outreach-training-and-development-protect-us-kids-foundation-washington"
+   "title": "ISACA: 2027 ISACA Student Group Task Force member",
+   "url": "https://engage.isaca.org/volunteeropportunities/opportunities-list-public"
   },
   {
-   "title": "EuroSys 2027: artifact evaluation committee member",
-   "url": "https://sysartifacts.github.io/eurosys2027/aec-call"
+   "title": "Disaster Accountability Project: advisory board member (SmartResponse)",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/50e4eb4120d94e2687f5b00314679202-advisory-board-member-disaster-accountability-projectsmartresponse-disaster-accountability-project-rockville"
   },
   {
-   "title": "Rooted Futures Lab: board member",
-   "url": "https://www.idealist.org/en/volunteer-opportunity/babca964943a4faeb984c70a510a6fee-board-of-directors-member-rooted-future-lab-claymont"
+   "title": "Great Plains Institute: board member",
+   "url": "https://www.idealist.org/en/volunteer-opportunity/4e99b439011940bbbede7095b1242f61-board-member-great-plains-institute-minneapolis"
   },
   {
-   "title": "Young Authors Alliance: founding board director",
-   "url": "https://boardseek.com/board-seats/founding-board-director-youth-literacy-and-creative-writing"
+   "title": "IEEE Symposium on Security and Privacy 2027: artifact evaluation committee",
+   "url": "https://sp2027.ieee-security.org/cfartifacts.html"
   },
   {
-   "title": "The Premier Foundation: board member, governance and strategic oversight",
-   "url": "https://www.idealist.org/en/volunteer-opportunity/84f1660dc78c4c848cb12e29b25afd0f-board-member-governance-strategic-oversight-remote-friendly-the-premier-foundation-inc-broomfield"
+   "title": "ISC2: Technical Advisory Panel",
+   "url": "https://isc2.org/volunteer/volunteer-opportunities/technical-advisory-panel"
   },
   {
-   "title": "Sow America: board member, including secretary and treasurer",
-   "url": "https://www.idealist.org/en/volunteer-opportunity/66c4030ca844498ba38c3e6d645adf8c-board-members-six-seats-open-including-secretary-and-treasurer-sow-america-inc-ft-walton-bch"
-  },
-  {
-   "title": "The Activism Network: board member",
-   "url": "https://www.idealist.org/en/volunteer-opportunity/c7054b3bd2924d948aed4c429c85177b-volunteer-opportunity-board-member-the-activism-network-clare"
-  },
-  {
-   "title": "Indianapolis Community Land Trust: board and committee interest form",
-   "url": "https://www.indyclt.org/volunteer"
-  },
-  {
-   "title": "Indiana Pride of Color: working board of directors",
-   "url": "https://www.inpoc.org/BOARD"
-  },
-  {
-   "title": "City of Indianapolis: boards and commissions vacancies",
-   "url": "https://indianapolis.granicus.com/boards/w/f4a1ea9c05a8da69/vacancies"
-  },
-  {
-   "title": "National Institute of Standards and Technology: Information Security and Privacy Advisory Board nominations",
-   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14585.htm"
-  },
-  {
-   "title": "National Institute of Standards and Technology: National Artificial Intelligence Advisory Committee nominations",
-   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-20/html/2026-14585.htm"
-  },
-  {
-   "title": "FIRST: Cyber Threat Intelligence Conference program committee",
-   "url": "https://www.first.org/conference/firstcti27/program-committee"
-  },
-  {
-   "title": "ISSA International: volunteer committees",
-   "url": "https://www.members.issa.org/page/ISSAInternationalCommittees"
-  },
-  {
-   "title": "PMI Central Indiana Chapter: board of directors",
-   "url": "https://pmicic.org/elections"
-  },
-  {
-   "title": "OpenID Foundation: community representative on the board",
-   "url": "https://openid.net/announcing-the-2027-openid-foundation-community-representatives-election/"
-  },
-  {
-   "title": "OpenInfra Foundation: individual member director",
-   "url": "https://openinfra.org/election/2027-individual-director-election/"
+   "title": "Internet Society: Board of Trustees election",
+   "url": "https://www.internetsociety.org/board-of-trustees/elections/"
   }
  ],
  "removed": [],
  "next_deadlines": [
+  {
+   "title": "ISACA: 2027 ISACA Student Group Task Force member",
+   "date": "2027-01-03"
+  },
   {
    "title": "Member, Board of Advisors (Elessar Systems, posted by Q2IMPACT; feed expiry)",
    "date": "2027-01-04"
@@ -128,8 +84,24 @@
    "date": "2027-01-07"
   },
   {
+   "title": "ISACA: 2027 Membership Experience Advisory Group member",
+   "date": "2027-01-08"
+  },
+  {
+   "title": "ISACA: 2027 Emerging Trends Working Group member",
+   "date": "2027-01-10"
+  },
+  {
    "title": "EuroSys 2027: artifact evaluation committee member",
    "date": "2027-01-15"
+  },
+  {
+   "title": "ISACA: 2027 CMMI Crosswalk Review Group member, security bundle",
+   "date": "2027-01-15"
+  },
+  {
+   "title": "ISACA: 2027 Chapter Compliance Advisory Group member",
+   "date": "2027-01-17"
   },
   {
    "title": "Internal Revenue Service: Electronic Tax Administration Advisory Committee member",
@@ -143,5 +115,85 @@
    "title": "WeVote: board member, 501(c)(3)",
    "date": "2027-02-21"
   }
- ]
+ ],
+ "nonprofits": {
+  "headline": "Thirteen entries were added and none were removed. The strongest is the Indiana Civilian Cyber Corps, a state volunteer group that responds to cyber incidents for Indiana governments, schools and critical infrastructure.",
+  "findings": [
+   {
+    "text": "The Indiana Civilian Cyber Corps accepts membership applications from experienced security professionals. Volunteers who deploy need a DoD 8140 certification and two to four years of security work, and people without the certification can join as advisors. The page does not say whether recruiting is active.",
+    "url": "https://www.in.gov/indiana-national-guard/adjutant-generals-office/indiana-civilian-cyber-corps/"
+   },
+   {
+    "text": "Mentor A Promise lists several remote security roles besides its Director of IT Security and Privacy. A Chief Security Officer, a NIST privacy and cybersecurity expert and a director of security education were added today, so ask which of them are still unfilled before choosing one.",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/fb4d4aad990a47e3aa33e018314cb0f5-chief-security-officer-volunteer-mentor-a-promise-new-york"
+   },
+   {
+    "text": "Health4TheWorld lists two openings for a remote lead who tests healthcare chatbots for safety and writes AI governance documents, at 4 to 6 hours a week. The listing dates from February 2026, so confirm that it is open.",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/1e64649d980a47e8848cd71b19729ee9-ai-safety-evaluation-lead-llm-systems-health4theworld-palo-alto"
+   },
+   {
+    "text": "Two security roles from the job feeds expire in the feed within two weeks. They are the Cyber Security Volunteer at Bridges for Enterprise on January 15 and the Security and Data Protection Lead at JerseySTEM on January 16. Neither date was confirmed with the organization.",
+    "url": "https://himalayas.app/companies/bridges-for-enterprise/jobs/cyber-security-volunteer"
+   },
+   {
+    "text": "TechPoint Youth planned to open volunteer sign-up for the 2027 Indiana Robotics State Championship in January, with more than 450 roles to fill.",
+    "url": "https://www.techpointyouth.org/volunteer"
+   }
+  ],
+  "added": [
+   {
+    "title": "Mentor A Promise: Chief Security Officer (volunteer)",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/fb4d4aad990a47e3aa33e018314cb0f5-chief-security-officer-volunteer-mentor-a-promise-new-york"
+   },
+   {
+    "title": "Mentor A Promise: NIST Privacy and Cybersecurity Expert (volunteer)",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/81492e3916f0411d96a07e73937844c3-nist-privacy-cybersecurity-expert-volunteer-mentor-a-promise-new-york"
+   },
+   {
+    "title": "Mentor A Promise: Director of Security Education and Digital Literacy (volunteer)",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/65d01e8604cc46208ce2d030ab1c21e8-director-of-security-education-digital-literacy-volunteer-mentor-a-promise-new-york"
+   },
+   {
+    "title": "Human Health Project: Data Privacy Lead (volunteer)",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/e855e784fa5648c5ab547dfc1bf2e01a-data-privacy-lead-human-health-project-los-angeles"
+   },
+   {
+    "title": "Health4TheWorld: AI Safety and Evaluation Lead (volunteer)",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/1e64649d980a47e8848cd71b19729ee9-ai-safety-evaluation-lead-llm-systems-health4theworld-palo-alto"
+   },
+   {
+    "title": "The Humane Choices Foundation: Director of AI, Automation and Information Technology (volunteer)",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/c7c178ed81ea432aa2a30a889d715414-director-of-ai-automation-and-information-technology-the-humane-choices-foundation-toronto"
+   },
+   {
+    "title": "STEM for Others: STEM mentor, Indianapolis area",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/a3bb78bb081f4352a62c4f0582998a0d-stem-mentors-needed-in-indianapolis-in-area-stem-for-others-inc-indianapolis"
+   },
+   {
+    "title": "Damien Center: digital literacy coach (volunteer)",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/b44954b900bc46b8ab973b5e1ce6ee60-new-volunteer-digital-literacy-coaches-damien-center-indianapolis"
+   },
+   {
+    "title": "SCORE Central Indianapolis: volunteer business mentor",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/98be110e4bf14f27bc1ec447cc135c6a-score-central-indianapolis-score-central-indianapolis-indianapolis"
+   },
+   {
+    "title": "Indiana Civilian Cyber Corps: volunteer or advisor member",
+    "url": "https://www.in.gov/indiana-national-guard/adjutant-generals-office/indiana-civilian-cyber-corps/"
+   },
+   {
+    "title": "Information Technology Disaster Resource Center: Disaster Tech Response Team volunteer",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/6fb729548f5c40ef97ab52256d7202f2-disaster-tech-response-team-information-technology-disaster-resource-center-inc-fort-worth"
+   },
+   {
+    "title": "United Way of Central Indiana: Volunpair, the Indianapolis volunteer hub",
+    "url": "https://www.uwci.org/blog/volunpair"
+   },
+   {
+    "title": "DataKind: volunteer on data projects for social-impact groups",
+    "url": "https://www.datakind.org/volunteer-with-us"
+   }
+  ],
+  "removed": []
+ }
 }
