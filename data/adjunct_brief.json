@@ -1,53 +1,41 @@
 {
- "date": "2027-01-01",
- "headline": "One row was added today: the University of Tulsa's adjunct post for its online MS in Cyber Security, which was seen on job boards because the university's own posting page could not be read. No row was removed, and the nearest date is January 3, 2027, when UNC Pembroke's Chronicle listing runs out.",
+ "date": "2027-01-02",
+ "headline": "One row was removed today: the NYU Tandon adjunct post in Offensive Security, whose job-board copy gives a closing date of March 11, 2026. No row was added, and the nearest date is January 19, 2027, when the Chronicle listing for Northeastern's part-time lecturer post runs out.",
  "findings": [
   {
-   "text": "The University of Tulsa is seeking adjuncts to teach online in its MS in Cyber Security program. Job-board copies ask for a graduate degree in a related field with either three years of industry experience in cybersecurity or one year of teaching in it, and they give no pay, course list or residency rule. The university's own history page says it operates today as an independent, nondenominational university and that it began as a Presbyterian school, so say if that history rules it out.",
-   "url": "https://www.tealhq.com/job/adjunct-professor_7ea1ab13e668220d981698d467ae456829b0d"
-  },
-  {
-   "text": "The Johns Hopkins listing on the Chronicle was read live today. It still pays $10,152 per section with rolling review, and its expiry field now reads March 2, 2027 where it read February 25 before, so the date on that row is a listing expiry that renews and not an application deadline.",
-   "url": "https://jobs.chronicle.com/job/37962285/part-time-lecturer/?TrackID=10"
-  },
-  {
-   "text": "Northeastern's part-time lecturer post for the MS in Cybersecurity is still shown with an Apply button on the MassCyberCenter jobs board, which was read live today. Its current Chronicle listing has an expiry field of January 19, 2027, and Northeastern's own Workday page could be read only in a copy from October 3, 2026.",
-   "url": "https://jobs.masscybercenter.org/companies/northeastern-university-2-37ae23ac-2df9-47e6-8f37-cd79d1fd04bf/jobs/90678067-part-time-lecturer-ms-in-cybersecurity-khoury-college-of-computer-sciences"
-  },
-  {
-   "text": "UNC Pembroke's Chronicle listing expires on January 3, 2027, but the posting itself says open until filled and a Glassdoor results page read today still lists it, so the row stays. A Chronicle copy dated December 31 confirms the College of Southern Nevada pool at $925 per instructional unit with a close date of June 30, 2027.",
-   "url": "https://jobs.chronicle.com/job/38060596/computer-science-it-cybersecurity-adjuncts-2026-2027-/?TrackID=10"
-  },
-  {
-   "text": "The four rows that looked closed yesterday look the same today, and they stay only because the institutions' own pages were not read. The AnitaB.org board still says the University of Arizona post is no longer accepting applications, the Inside Higher Ed listing for Angelo State still says expired, the Texas Southmost College copy still says not available, and NYU Tandon's adjunct page lists seven openings with none in cybersecurity.",
+   "text": "The NYU Tandon adjunct post in Offensive Security came off the list. A job-board copy read today gives it a closing date of March 11, 2026 and a start date of January 19, 2026, and Tandon's own adjunct positions page, in a copy dated January 1, lists seven openings with none in cybersecurity. That page is the place to watch for a posting for a later term.",
    "url": "https://engineering.nyu.edu/human-resources/careers-nyu-tandon/adjunct-positions"
   },
   {
-   "text": "Neither Indianapolis school has a part-time security opening. The Luddy School's openings page, in a copy dated today, lists no adjunct opening, and Purdue's School of Applied and Creative Computing page, in a copy dated December 31, lists only West Lafayette posts.",
-   "url": "https://luddy.indianapolis.iu.edu/about/openings.html"
+   "text": "UNC Pembroke's Chronicle listing now says the job has expired, in a copy dated today. The posting text still says open until filled and gives no closing date, and the university's own portal refuses automated reading, so the row stays and its link now points to the university's posting page. Confirm there that the pool is still open before applying.",
+   "url": "https://jobs.chronicle.com/job/38060596/computer-science-it-cybersecurity-adjuncts-2026-2027-/?TrackID=10"
   },
   {
-   "text": "New finds left out today are recorded in the header. They include Kennesaw State's part-time posts, which are face to face or hybrid with the work done in Georgia, and the UMGC post for Cybersecurity Management and Policy, which a job-board copy places on site in San Diego. Bellevue College and Zane State College, left out earlier for lack of remote wording, carry remote labels in Indeed results copies; their postings could not be opened, so they stay out until someone reads them.",
-   "url": "https://jobs.anitab.org/companies/georgia-college-state-university/jobs/98477561-part-time-and-limited-term-faculty-positions-in-the-department-of-information-systems-and-security"
+   "text": "A fuller copy of the New England College posting, dated October 17, 2026, was read today. It says classes are online and asynchronous and that college-level teaching experience is required, and it adds that preference is given to candidates local to central New Hampshire, which may count against an application from Indiana.",
+   "url": "https://www.simplyhired.com/job/2dorak0W-LqUnBq9u1vM9IFxxUYZHxKPzWCC9KCOicdnS08OhtD9lw"
   },
   {
-   "text": "Page reading worked better than yesterday but still has a limit: the page reader opens a page only when a web search has returned its exact link. That kept Tulsa's own posting, UMGC's Workday site, Penn State's Workday page and Angelo State's page unread today, and HigherEdJobs pages returned a bot check.",
-   "url": "https://adjunctalert.com/"
-  }
- ],
- "added": [
+   "text": "The Stevenson row needed a correction. The CareerBuilder copy of its posting carries a posting date of January 5, 2024 and an open-until-filled field that reads No, where the row said open until filled yesterday. Adjunct Hub still lists the posting, and Stevenson's own portal was not opened, so treat the pool as unconfirmed.",
+   "url": "https://www.careerbuilder.com/job-details/adjunct-faculty-cybersecurity-and-digital-forensics-online-owings-mills-md--94278fe9-3371-43e8-90de-39e3f5a4c1b7"
+  },
   {
-   "school": "University of Tulsa",
-   "role": "Adjunct, Online Education, Cyber Security",
-   "url": "https://www.tealhq.com/job/adjunct-professor_7ea1ab13e668220d981698d467ae456829b0d"
+   "text": "Bellevue College is settled and stays out: a copy of its posting read today says the role is not suitable for fully remote work and has weekly on-site sessions. Other finds left out today are in the header, among them a Duke adjunct post in cybersecurity that is marked filled, a UMGC post that teaches on site at Shady Grove in Maryland and a Nicolet College post tied to its Wisconsin campus.",
+   "url": "https://www.simplyhired.com/job/pTC26uuTMlCpmCbBdYiJj6EUadqQc2KQWy4ceEUJyJxe-tKqBnpnOg"
+  },
+  {
+   "text": "Four HigherEdJobs listings for part-time cybersecurity teaching could not be screened, because the site returns a bot check and their schools could not be identified. WGU's Workday page for an instructor post in its cybersecurity master's program returned no job text, and the University of Tulsa's own posting page again could not be opened. The HigherEdJobs job codes are in the header so that they can be opened by hand.",
+   "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179554725"
   }
  ],
- "removed": [],
+ "added": [],
+ "removed": [
+  {
+   "school": "New York University (Tandon School of Engineering)",
+   "role": "Adjunct Professor, Offensive Security (graduate)",
+   "reason": "A job-board copy of the posting read today gives a closing date of March 11, 2026, and NYU Tandon's adjunct positions page no longer lists the post."
+  }
+ ],
  "next_deadlines": [
-  {
-   "position": "UNC Pembroke adjunct pool: the Chronicle listing runs out",
-   "date": "2027-01-03"
-  },
   {
    "position": "Northeastern MS in Cybersecurity part-time lecturer: the Chronicle listing runs out",
    "date": "2027-01-19"
